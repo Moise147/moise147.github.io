@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ro">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Știri rezumate în română</title>
   <style>
     body { font-family: sans-serif; padding: 20px; }
@@ -18,7 +19,7 @@
   <div class="script-run-time" id="script-run-time"></div>
   
   <script>
-  fetch("data.json")
+  fetch("data.json", { cache: "no-store" })
     .then(response => {
       if (!response.ok) throw new Error("HTTP " + response.status);
       return response.json();
@@ -34,12 +35,23 @@
 
       const list = document.createElement("ol");
       list.className = "news-list";
-      data.news.forEach((item, index) => {
+      data.news.forEach(item => {
         const li = document.createElement("li");
         li.className = "news-item";
-        const rank = item.rank || index + 1;
-        const linkPart = item.link ? ` <a href="${item.link}" target="_blank" rel="noopener">Link către postare</a>` : "";
-        li.innerHTML = `<strong>${rank}.</strong> ${item.summary}${linkPart}`;
+        // textContent: textul din canale nu este interpretat ca HTML
+        const text = document.createElement("div");
+        text.textContent = item.summary;
+        const meta = document.createElement("small");
+        meta.textContent = `Sursa: ${item.source} (neverificat), ${new Date(item.date).toLocaleString("ro-RO")} `;
+        li.append(text, meta);
+        if (typeof item.link === "string" && item.link.startsWith("https://t.me/")) {
+          const a = document.createElement("a");
+          a.href = item.link;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          a.textContent = "Link către postare";
+          meta.append(a);
+        }
         list.appendChild(li);
       });
       container.appendChild(list);
@@ -47,7 +59,7 @@
       if (data.script_run_time) {
         document.getElementById("script-run-time").textContent =
           "Scriptul a fost rulat la: " +
-          new Date(data.script_run_time).toLocaleString();
+          new Date(data.script_run_time).toLocaleString("ro-RO");
       }
     })
     .catch(err => {
