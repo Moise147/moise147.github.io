@@ -1,0 +1,116 @@
+{
+  "site_url": "https://moise147.github.io",
+  "interests": "1) războiul din Ucraina (front, atacuri aeriene cu drone și rachete, diplomație, sprijin occidental); 2) securitatea regională: România, Republica Moldova, Marea Neagră, NATO, UE; 3) evenimente politice și economice majore din România și Europa; 4) atacuri cibernetice și incidente majore de securitate cibernetică; 5) evenimente mondiale de mare impact.",
+  "max_age_hours": 24,
+  "max_per_source": 6,
+  "max_candidates": 90,
+  "top_n": 12,
+  "telegram": [
+    {
+      "name": "Forțele Aeriene ale Ucrainei",
+      "channel": "kpszsu"
+    },
+    {
+      "name": "AMK Mapping",
+      "channel": "AMK_Mapping"
+    },
+    {
+      "name": "South Front",
+      "channel": "southfronteng"
+    },
+    {
+      "name": "Kiber Boroshno",
+      "channel": "kiber_boroshno"
+    }
+  ],
+  "rss": [
+    {
+      "name": "BBC News – World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "name": "The Guardian – World",
+      "url": "https://www.theguardian.com/world/rss"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "name": "Deutsche Welle",
+      "url": "https://rss.dw.com/rdf/rss-en-all"
+    },
+    {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/rss?level=theme&name=news"
+    },
+    {
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/news-archive/rss/"
+    },
+    {
+      "name": "Ukrainska Pravda (EN)",
+      "url": "https://www.pravda.com.ua/eng/rss/"
+    },
+    {
+      "name": "HotNews.ro",
+      "url": "https://www.hotnews.ro/rss"
+    },
+    {
+      "name": "Digi24",
+      "url": "https://www.digi24.ro/rss"
+    },
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/"
+    },
+    {
+      "name": "The Record (cyber)",
+      "url": "https://therecord.media/feed"
+    }
+  ],
+  "keywords": [
+    "ucraina",
+    "ukraine",
+    "україн",
+    "украин",
+    "românia",
+    "romania",
+    "moldova",
+    "молдов",
+    "nato",
+    "marea neagră",
+    "black sea",
+    "kremlin",
+    "putin",
+    "zelensk",
+    "zelenski",
+    "dron",
+    "drone",
+    "дрон",
+    "rachet",
+    "missile",
+    "ракет",
+    "атак",
+    "ransomware",
+    "cyberattack",
+    "atac cibernetic",
+    "кібератак",
+    "хакер",
+    "sancțiuni",
+    "sanctions",
+    "ue ",
+    "european union",
+    "uniunea europeană"
+  ],
+  "alerts": {
+    "enabled": true,
+    "min_importance": 9,
+    "max_age_hours": 6
+  },
+  "digest": {
+    "enabled": true,
+    "hour": 7,
+    "timezone": "Europe/Bucharest"
+  }
+}

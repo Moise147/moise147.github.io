@@ -1,6 +1,5 @@
 requests
 beautifulsoup4
-transformers>=4.40,<5
-torch
-sentencepiece
-sacremoses
+feedparser
+anthropic>=0.40
+tzdata
