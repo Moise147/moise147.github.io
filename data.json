@@ -1,4 +1,7 @@
 {
   "news": [],
-  "script_run_time": null
+  "script_run_time": null,
+  "ai": false,
+  "model": null,
+  "stats": {}
 }
