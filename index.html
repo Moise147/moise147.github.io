@@ -185,7 +185,7 @@
       if (data.script_run_time && !data.ai)
         $("notice").append(el("div",
           "Filtrarea AI este inactivă: se afișează o selecție simplă, în limba originală. " +
-          "Verifică secretul ANTHROPIC_API_KEY din setările repo-ului.", "notice"));
+          "Verifică că Ollama este pornit și modelul qwen2.5:3b este instalat.", "notice"));
 
       chips(news);
       render(news, null);

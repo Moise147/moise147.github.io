@@ -1,7 +1,7 @@
-"""Culege știri din Telegram + RSS, alege cele mai importante cu un model AI
-(Claude, prin API) și scrie rezultatul în data.json, afișat de index.html.
+"""Culege știri din Telegram + RSS, alege cele mai importante cu Ollama
+și scrie rezultatul în data.json, afișat de index.html.
 
-Fără ANTHROPIC_API_KEY scriptul tot produce data.json, dar cu o selecție simplă
+Fără Ollama disponibil, scriptul tot produce data.json, dar cu o selecție simplă
 (cuvinte-cheie + noutate), fără traducere și fără rezumat AI.
 """
 import json
@@ -21,7 +21,7 @@ from bs4 import BeautifulSoup, MarkupResemblesLocatorWarning
 warnings.filterwarnings("ignore", category=MarkupResemblesLocatorWarning)
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_MODEL = "claude-haiku-5-5"
+DEFAULT_MODEL = "qwen2.5:3b"
 CATEGORIES = ["război", "securitate", "politică", "economie", "cyber",
               "externe", "România", "altele"]
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; NewsDigest/1.0)"}
@@ -230,13 +230,25 @@ def get_model():
 
 
 def call_model(system, prompt, max_tokens):
-    import anthropic  # importat aici, ca scriptul să meargă și fără pachet/cheie
-
-    client = anthropic.Anthropic(timeout=120)
-    response = client.messages.create(
-        model=get_model(), max_tokens=max_tokens, system=system,
-        messages=[{"role": "user", "content": prompt}])
-    return "".join(b.text for b in response.content if getattr(b, "type", "") == "text")
+    base_url = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434").rstrip("/")
+    if base_url.endswith("/v1"):
+        base_url = base_url[:-3]
+    response = requests.post(
+        f"{base_url}/api/chat",
+        json={
+            "model": get_model(),
+            "messages": [
+                {"role": "system", "content": system},
+                {"role": "user", "content": prompt},
+            ],
+            "stream": False,
+            "options": {"num_predict": max_tokens, "temperature": 0.1},
+        },
+        timeout=180,
+    )
+    response.raise_for_status()
+    data = response.json()
+    return data.get("message", {}).get("content", "")
 
 
 def call_json(system, prompt, max_tokens, validate):
@@ -513,14 +525,14 @@ def main():
         sys.exit("Nu am găsit nicio postare recentă; data.json rămâne neschimbat.")
 
     news, model = None, None
-    if os.environ.get("ANTHROPIC_API_KEY"):
+    if not truthy("AI_DISABLED"):
         try:
             news, model = ai_select(items, cfg)
         except Exception as e:
             print(f"::warning::Filtrarea AI a eșuat ({type(e).__name__}: {e}); "
                   "folosesc selecția simplă.")
     else:
-        print("::warning::Lipsește secretul ANTHROPIC_API_KEY; folosesc selecția simplă.")
+        print("::warning::Ollama nu este disponibil; folosesc selecția simplă.")
     if news is None:
         news = heuristic_select(items, cfg, now)
 
