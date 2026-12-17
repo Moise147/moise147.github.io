@@ -154,7 +154,7 @@ Your job:
 1. Select only the genuinely important stories, at most {{TOP_N}}. Quality over quantity: if fewer matter, return fewer. Importance = relevance to the reader's interests, scale (lives, territory, money, policy), novelty, and confirmation by several independent sources.
 2. Merge items that report the same event into ONE story and list all of their ids.
 3. Skip ads, donation requests, promotions, memes, pure opinion, routine daily statistics (unless unusual), celebrity/sport news (unless exceptional) and clickbait.
-4. Write in Romanian: a factual title (max 90 characters, no clickbait) and a summary of 1-3 sentences. Translate from Ukrainian/Russian/English. Do not add facts that are not in the items.
+4. Write in Romanian (never English, Russian or Ukrainian in title or summary): a factual title (max 90 characters, no clickbait) and a summary of 1-3 sentences. Translate from Ukrainian/Russian/English. Do not add facts that are not in the items.
 5. Items of type "telegram" are unverified claims made by the channel. Phrase them cautiously ("potrivit canalului ...", "se afirmă că ...") unless an "rss" item confirms them.
 6. importance is an integer 1-10 (10 = historic or very major event). Do not return stories below 5.
 7. category must be one of: {{CATEGORIES}}.
@@ -186,6 +186,13 @@ def parse_json(text):
     return json.loads(text[start:end + 1])
 
 
+ENGLISH_WORDS = re.compile(r"\b(the|and|of|with|from|that|which|is|are|was|were|has|have|said|after)\b", re.I)
+
+
+def looks_english(text):
+    return len(ENGLISH_WORDS.findall(text)) >= 2
+
+
 def validate_stories(data, by_id, top_n):
     stories = []
     for s in data.get("stories", []):
@@ -194,6 +201,8 @@ def validate_stories(data, by_id, top_n):
         summary = str(s.get("summary", "")).strip()[:700]
         if not (ids and title and summary):
             continue
+        if looks_english(title + " " + summary):
+            raise ValueError("titlu sau rezumat netradus (engleză)")
         try:
             importance = max(1, min(10, int(s.get("importance", 5))))
         except (TypeError, ValueError):
@@ -621,7 +630,9 @@ def main():
     else:
         print("::warning::Ollama nu este disponibil; folosesc selecția simplă.")
     if news is None:
-        news = heuristic_select(items, cfg, now)
+        # Nu publicăm știri netraduse: păstrăm ultima versiune tradusă.
+        print("::warning::Traducerea AI nu a reușit; arhiva și pagina nu se schimbă în această rulare.")
+        return
 
     first_run = not state.get("initialized")
     sent = 0

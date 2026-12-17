@@ -198,11 +198,6 @@
       if (data.ai && data.model) parts.push("filtrat cu AI (" + data.model + ")");
       $("status").textContent = parts.join(" · ");
 
-      if (data.script_run_time && !data.ai)
-        $("notice").append(el("div",
-          "Filtrarea AI este inactivă: se afișează o selecție simplă, în limba originală. " +
-          "Verifică că Ollama este pornit și modelul qwen2.5:3b este instalat.", "notice"));
-
       let query = "";
       let active = null; // categorie activă, partajată cu chips()
       $("search").addEventListener("input", e => {
