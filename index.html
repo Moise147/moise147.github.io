@@ -29,10 +29,12 @@
     .chip { border: 1px solid var(--border); background: var(--card); color: var(--text);
             border-radius: 999px; padding: 4px 12px; font: inherit; font-size: .85rem; cursor: pointer; }
     .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .day { margin: 24px 0 10px; font-size: .95rem; font-weight: 600; color: var(--muted);
+           text-transform: capitalize; border-bottom: 1px solid var(--border); padding-bottom: 4px; }
     .item { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent);
             border-radius: 8px; padding: 14px 16px; margin: 0 0 12px; }
     .item h2 { margin: 0 0 6px; font-size: 1.05rem; line-height: 1.35; }
-    .item p { margin: 0 0 10px; }
+    .item p { margin: 0 0 10px; white-space: pre-line; }
     .meta { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center;
             color: var(--muted); font-size: .8rem; }
     .badge { border: 1px solid var(--border); border-radius: 4px; padding: 0 6px; font-size: .75rem; }
@@ -74,6 +76,9 @@
   };
   const $ = id => document.getElementById(id);
   const fmt = iso => new Date(iso).toLocaleString("ro-RO", { dateStyle: "short", timeStyle: "short" });
+  const dayLabel = iso => new Date(iso).toLocaleDateString("ro-RO",
+    { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  const time = iso => new Date(iso).toLocaleTimeString("ro-RO", { hour: "2-digit", minute: "2-digit" });
 
   function ago(iso) {
     const min = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
@@ -104,6 +109,7 @@
 
     const meta = el("div", null, "meta");
     if (isAlert) meta.append(el("span", "ALERTĂ", "badge alert"));
+    if (n.date) meta.append(el("span", time(n.date)));
     if (n.category && n.category !== "altele") meta.append(el("span", n.category, "badge"));
     if (n.importance) {
       const dots = el("span", "●".repeat(Math.round(n.importance / 2)), "imp");
@@ -132,12 +138,23 @@
     return q.toLowerCase().split(/\s+/).every(w => hay.includes(w));
   }
 
+  // Toate știrile, cronologic: cele mai noi sus, cu separator pe zile.
   function render(news, filter, q) {
     const box = $("messages");
     box.replaceChildren();
-    const shown = news.filter(n => (!filter || n.category === filter) && matches(n, q));
-    if (!shown.length) { box.append(el("div", q ? "Nicio știre nu corespunde căutării." : "Nu există știri disponibile.", "empty")); return; }
-    shown.forEach(n => box.append(card(n)));
+    const shown = news
+      .filter(n => (!filter || n.category === filter) && matches(n, q))
+      .sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
+    if (!shown.length) {
+      box.append(el("div", q ? "Nicio știre nu corespunde căutării." : "Nu există știri disponibile.", "empty"));
+      return;
+    }
+    let lastDay = null;
+    shown.forEach(n => {
+      const day = n.date ? dayLabel(n.date) : "Fără dată";
+      if (day !== lastDay) { box.append(el("h3", day, "day")); lastDay = day; }
+      box.append(card(n));
+    });
   }
 
   function renderDigest(d) {
@@ -158,37 +175,24 @@
     $("digest").replaceChildren(box);
   }
 
-  function chips(news) {
-    const box = $("chips");
-    const cats = [...new Set(news.map(n => n.category).filter(Boolean))];
-    if (cats.length < 2) return;
-    const buttons = [["Toate", null], ...cats.map(c => [c, c])].map(([label, value]) => {
-      const b = el("button", label, "chip");
-      b.type = "button";
-      b.setAttribute("aria-pressed", String(value === null));
-      b.onclick = () => {
-        active = value;
-        buttons.forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-        render(news, active, query);
-      };
-      return b;
-    });
-    box.append(...buttons);
-  }
-
   // Rezumatul zilei este opțional: dacă lipsește sau eșuează, pagina rămâne neschimbată.
   fetch("digest.json", { cache: "no-store" })
     .then(r => r.ok ? r.json() : null)
     .then(renderDigest)
     .catch(() => {});
 
-  fetch("data.json", { cache: "no-store" })
-    .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-    .then(data => {
-      const news = Array.isArray(data.news) ? data.news : [];
+  // Arhiva completă (archive.json); dacă lipsește, se folosesc știrile curente din data.json.
+  Promise.all([
+    fetch("data.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }),
+    fetch("archive.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null)
+  ])
+    .then(([data, archive]) => {
+      const news = Array.isArray(archive) ? archive
+                 : (Array.isArray(data.news) ? data.news : []);
       if (Number.isFinite(data.alert_min_importance)) alertMin = data.alert_min_importance;
       const parts = [];
       if (data.script_run_time) parts.push("Actualizat: " + fmt(data.script_run_time));
+      parts.push(news.length + " știri în arhivă");
       if (data.stats && data.stats.sources_total)
         parts.push("surse active: " + data.stats.sources_ok + "/" + data.stats.sources_total);
       if (data.ai && data.model) parts.push("filtrat cu AI (" + data.model + ")");
@@ -206,7 +210,21 @@
         render(news, active, query);
       });
 
-      chips(news);
+      const cats = [...new Set(news.map(n => n.category).filter(Boolean))];
+      if (cats.length >= 2) {
+        const buttons = [["Toate", null], ...cats.map(c => [c, c])].map(([label, value]) => {
+          const b = el("button", label, "chip");
+          b.type = "button";
+          b.setAttribute("aria-pressed", String(value === null));
+          b.onclick = () => {
+            active = value;
+            buttons.forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+            render(news, active, query);
+          };
+          return b;
+        });
+        $("chips").append(...buttons);
+      }
       render(news, null, query);
     })
     .catch(err => {

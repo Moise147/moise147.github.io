@@ -67,5 +67,5 @@ jobs:
         run: |
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git add $(ls data.json digest.json state.json news_archive.txt 2>/dev/null)
+          git add $(ls data.json digest.json state.json archive.json news_archive.txt 2>/dev/null)
           git diff --cached --quiet || (git commit -m "actualizare știri" && git pull --rebase origin main && git push)

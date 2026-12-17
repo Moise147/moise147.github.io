@@ -541,6 +541,22 @@ def dedupe_news(news, state, now):
     return fresh
 
 
+def public_story(n):
+    return {k: v for k, v in n.items() if not k.startswith("_")}
+
+
+def append_archive_json(fresh):
+    """archive.json conține TOATE știrile noi, în ordine cronologică de adăugare.
+    Dacă fișierul există dar nu se poate citi, ridicăm eroarea: nu pierdem istoricul."""
+    if not fresh:
+        return
+    path = ROOT / "archive.json"
+    stories = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    stories.extend(public_story(n) for n in fresh)
+    stories.sort(key=lambda s: s["date"], reverse=True)
+    write_json("archive.json", stories)
+
+
 def append_archive(fresh, now):
     if not fresh:
         print("Nicio știre nouă pentru arhivă.")
@@ -620,6 +636,7 @@ def main():
 
     fresh = dedupe_news(news, state, now)
     added = append_archive(fresh, now)
+    append_archive_json(fresh)
 
     threshold = cfg.get("alerts", {}).get("min_importance", 9)
     public_news = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news]
