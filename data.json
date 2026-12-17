@@ -1,6 +1,22 @@
 {
   "news": [
     {
+      "title": "European leaders agree to open Ukraine's final accession clusters by end of year, EU Council says",
+      "summary": "\"In view of accession negotiations, the leaders expressed their support for opening the remaining clusters for Ukraine and Moldova by the end of the year,\" the European Council said after the meeting, which was also attended by President Volodymyr Zelensky.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-17T01:03:47+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
+        }
+      ],
+      "ai": false
+    },
+    {
       "title": "„Mama tuturor acordurilor”. Pactul semnat de UE și India",
       "summary": "Uniunea Europeană și India au semnat miercuri, în mod oficial, un acord comercial de amploare menit să creeze o piață de două miliarde de oameni, înțelegerea fiind încheiată la începutul acestui an după două decenii de negocieri. „Acesta este acordul-mamă al tuturor acordurilor”, a declarat președinta Comisiei Europene, Ursula von der Leyen, în cadrul ceremoniei …",
       "category": "altele",
@@ -129,22 +145,6 @@
       "ai": false
     },
     {
-      "title": "Ukraine war latest: Ukraine returns 1002 POWs over 2 days in biggest prisoner exchange of Russia's war",
-      "summary": "Key developments on Dec.16: Ukraine returns 1002 POWs over 2 days in the biggest prisoner exchange of Russia's war Russia launches daytime missile, drone attacks on Kharkiv, killing at least 3, injuring over 20 Ukrainian-European air defense initiative Freyja to launch in 2027, Zelensky says Ukraine strikes",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-16T18:53:50+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/"
-        }
-      ],
-      "ai": false
-    },
-    {
       "title": "Russian strike on Kropyvnytskyi kills 12-year-old girl and her parents",
       "summary": "A Russian drone strike on Kropyvnytskyi on the night of 15-16 December killed 12-year-old Karyna Kaprytsia and her parents after their home caught fire.",
       "category": "altele",
@@ -193,7 +193,7 @@
       "ai": false
     }
   ],
-  "script_run_time": "2026-12-16T23:04:46.351496+00:00",
+  "script_run_time": "2026-12-17T03:17:07.359392+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
@@ -209,7 +209,7 @@
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 18,
+        "found": 16,
         "used": 6
       },
       "South Front": {
