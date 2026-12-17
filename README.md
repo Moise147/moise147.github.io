@@ -82,3 +82,15 @@ Rezumatul este generat o dată pe zi, după ora `digest.hour` (implicit 07:00,
 
 Editează `sources.json` pentru canale Telegram, feed-uri RSS, interese, pragurile de alertă,
 ora rezumatului și cuvintele-cheie pentru fallback-ul simplu.
+
+## Cache-ul modelului Ollama
+
+GitHub Actions păstrează modelul în cache-ul Actions, nu în repository:
+
+- prima rulare descarcă `qwen2.5:3b`;
+- rulările următoare restaurează modelul din cache;
+- Ollama nu descarcă din nou modelul când cheia cache rămâne aceeași;
+- cache-ul este gestionat automat de GitHub și poate fi evitat/invalidat din **Actions → Caches**;
+- modificarea cheii `v1` din workflow va crea un cache nou și va provoca o singură redescărcare.
+
+Pentru a schimba modelul, setează variabila `NEWS_MODEL` în GitHub Actions și modifică cheia cache.

@@ -32,6 +32,14 @@ jobs:
           cache: pip
       - name: instalează dependențe Python
         run: pip install -r requirements.txt
+
+      - name: restaurează modelul Ollama din cache
+        id: model-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama
+          key: ollama-qwen25-3b-${{ runner.os }}-v1
+
       - name: instalează și pornește Ollama
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
@@ -40,7 +48,11 @@ jobs:
             curl -fsS http://127.0.0.1:11434/api/tags >/dev/null && break
             sleep 2
           done
-          ollama pull qwen2.5:3b
+          if [ "${{ steps.model-cache.outputs.cache-hit }}" != "true" ]; then
+            ollama pull qwen2.5:3b
+          else
+            echo "Modelul Ollama a fost restaurat din cache."
+          fi
       - name: culege și filtrează știrile
         run: python main.py
         env:
