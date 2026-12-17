@@ -193,7 +193,7 @@
       "ai": false
     }
   ],
-  "script_run_time": "2026-12-17T18:23:03.295644+00:00",
+  "script_run_time": "2026-12-17T18:31:13.183968+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
@@ -224,7 +224,7 @@
       },
       "War History Alcon After": {
         "ok": true,
-        "found": 17,
+        "found": 8,
         "used": 6
       },
       "BBC News – World": {
