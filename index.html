@@ -21,6 +21,10 @@
     main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
     h1 { margin: 0 0 4px; font-size: 1.6rem; }
     .status { color: var(--muted); font-size: .85rem; margin-bottom: 16px; }
+    .search { width: 100%; padding: 10px 14px; margin-bottom: 16px; font: inherit;
+             color: var(--text); background: var(--card); border: 1px solid var(--border);
+             border-radius: 8px; }
+    .search:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
     .chip { border: 1px solid var(--border); background: var(--card); color: var(--text);
             border-radius: 999px; padding: 4px 12px; font: inherit; font-size: .85rem; cursor: pointer; }
@@ -56,6 +60,7 @@
   <div class="status" id="status"></div>
   <div id="notice"></div>
   <div id="digest"></div>
+  <input type="search" id="search" class="search" placeholder="Caută știri după cuvinte cheie..." aria-label="Caută știri">
   <div class="chips" id="chips"></div>
   <div id="messages">Se încarcă știrile...</div>
 </main>
@@ -119,11 +124,19 @@
     return li;
   }
 
-  function render(news, filter) {
+  function matches(n, q) {
+    if (!q) return true;
+    const hay = [n.title, n.summary, n.category,
+                 ...(n.sources || []).map(s => s.name)].filter(Boolean).join(" ").toLowerCase();
+    // fiecare cuvânt din interogare trebuie să apară undeva
+    return q.toLowerCase().split(/\s+/).every(w => hay.includes(w));
+  }
+
+  function render(news, filter, q) {
     const box = $("messages");
     box.replaceChildren();
-    const shown = news.filter(n => !filter || n.category === filter);
-    if (!shown.length) { box.append(el("div", "Nu există știri disponibile.", "empty")); return; }
+    const shown = news.filter(n => (!filter || n.category === filter) && matches(n, q));
+    if (!shown.length) { box.append(el("div", q ? "Nicio știre nu corespunde căutării." : "Nu există știri disponibile.", "empty")); return; }
     shown.forEach(n => box.append(card(n)));
   }
 
@@ -149,7 +162,6 @@
     const box = $("chips");
     const cats = [...new Set(news.map(n => n.category).filter(Boolean))];
     if (cats.length < 2) return;
-    let active = null;
     const buttons = [["Toate", null], ...cats.map(c => [c, c])].map(([label, value]) => {
       const b = el("button", label, "chip");
       b.type = "button";
@@ -157,7 +169,7 @@
       b.onclick = () => {
         active = value;
         buttons.forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-        render(news, active);
+        render(news, active, query);
       };
       return b;
     });
@@ -187,8 +199,15 @@
           "Filtrarea AI este inactivă: se afișează o selecție simplă, în limba originală. " +
           "Verifică că Ollama este pornit și modelul qwen2.5:3b este instalat.", "notice"));
 
+      let query = "";
+      let active = null; // categorie activă, partajată cu chips()
+      $("search").addEventListener("input", e => {
+        query = e.target.value.trim();
+        render(news, active, query);
+      });
+
       chips(news);
-      render(news, null);
+      render(news, null, query);
     })
     .catch(err => {
       $("messages").textContent = "Eroare la încărcarea datelor";
