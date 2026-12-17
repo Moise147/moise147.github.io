@@ -2,13 +2,14 @@
 
 Site: https://moise147.github.io
 
-La fiecare oră, un workflow GitHub Actions rulează `main.py`, care:
+La fiecare 30 de minute, un workflow GitHub Actions rulează `main.py`, care:
 
 1. citește canalele Telegram și feed-urile RSS din `sources.json`;
 2. rulează modelul AI local **Qwen2.5 3B** prin Ollama pentru a alege știrile importante,
    a uni poveștile despre același eveniment, a traduce și a rezuma în română;
 3. trimite **alertă** pentru știrile cu importanță ≥ 9 și, o dată pe zi, **rezumatul zilei**;
-4. scrie rezultatul în `data.json` și `digest.json`, afișate de `index.html`.
+4. scrie rezultatul în `data.json` și `digest.json`, afișate de `index.html`;
+5. adaugă în `news_archive.txt` doar știrile noi, fără subiecte repetate.
 
 ## Configurare locală
 
