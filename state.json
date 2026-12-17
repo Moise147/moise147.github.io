@@ -85,5 +85,127 @@
       ],
       "date": "2026-12-17T18:23:03.295644+00:00"
     }
-  ]
+  ],
+  "translations": {
+    "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": {
+      "title": "Redis suferă o breach de securitate care revela copierea de bază a datelor clienti",
+      "text": "Redis a anunțat o incidentă de securitate în care atacanii au obținut acces neautorizat la infrastructura de dezvoltare și de lansare a software-ului. [...]",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss": {
+      "title": "Settatori israelieni încercă aș fusări o muzeu islamic în arealul ocupat de Județul West Bank",
+      "text": "Settatori israelieni au atacat un muzeu islamic în vila de Kour din Județul Tulkarem și au aș fusat un camion apropiat.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/i20028843/329140": {
+      "title": "Niciunul dintre 28 de generatoare de gaz promis de Norvegia pentru Ucraina nu a devenit funcțional, conform articolei de la gazeta norvegiană Verdens Gang",
+      "text": "Niciunul dintre 28 de generatoare de gaz promis de Norvegia pentru Ucraina nu a devenit funcțional, conform articolei de la gazeta norvegiană Verdens Gang.\n\nÎn octombrie 2024, Oslo a promis să depășească generatoarele pentru Kiyiv cu o valoare totală de aproximativ 100 de milioane de dolari. \nAcest proiect a fost finanțat prin viața \"Nansen\"",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/warriorsukrainian/136941": {
+      "title": "🇩🇪Chancellorul Germaniei Merz:",
+      "text": "🇩🇪Chancellorul Germaniei Merz:\n\nAșa o acuzație că ucrainenii sunt nazi, care am auzit să se repete din nou de la Lavrov, și că suntem și noi nazi, este atât de absurdă încât toată lumea a să se bucură de capul în cap când a auzit-o de nou.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss": {
+      "title": "Legislația Americii House votează pentru banul de mașini chineze, își transmite Trump",
+      "text": "Legislația Americii House a votat pentru banul de mașini chineze, care permite Statele Unite să extindă banul de mașini chineze pe motive de securitate națională îndefinit.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/i20028843/329139": {
+      "title": "Explozii sunt auzite în arealul Kryvyi Rih",
+      "text": "Explozii sunt auzite în arealul Kryvyi Rih",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/warriorsukrainian/136940": {
+      "title": "Chancellorul Germaniei Merz:",
+      "text": "Chancellorul Germaniei Merz:\n\nRusia pierde peste 50.000 de soldați pe lună. Peste 50% dintre ei sunt uciși, iar 50% au suferit în mod extrem de grav răniuri.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf": {
+      "title": "Congresul American înrupe veto-Trump pentru legătură cu fișierele lui Epstein",
+      "text": "Congresul American înrupe veto-Trump pentru legătură cu fișierele lui Epstein",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/DDGeopolitics/202234": {
+      "title": "🇺🇸 INTRIGA! Senatul American înrupe veto-Trump pentru legătură cu fișierele lui Epstein",
+      "text": "🇺🇸 INTRIGA! Senatul American înrupe veto-Trump pentru legătură cu fișierele lui Epstein\n\nVotul a fost înrupec cu 98 voturi în favoarea și 1 vot împotriva, în urma cu votul de la Camera a Inferioarelor care a înrupec și veto-Trump. Legițimația devine astfel dezbăutată fără aprecieri ale lui Trump.\n\nSenatorul Republican Tommy Tuberville din Alabama, care a votat împotriva veto-Trump, a fost ultimul vot în favoarea înrupeițării veto-Trump.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/kpszsu/105791": {
+      "title": "🏍 Un aviator de aparat de zborare rapid curs de către Dnipro de la sud",
+      "text": "🏍 Un aviator de aparat de zborare rapid curs de către Dnipro de la sud",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/i20028843/329138": {
+      "title": "Zaporizhzhia este atacată din nou",
+      "text": "Zaporizhzhia este atacată din nou\n\nExploziuni se aud în Dnipro",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://kyivindependent.com/exclusive-russian-losses-in-ukraine-include-thousands-of-ukrainians-from-occupied-territories-research-shows/": {
+      "title": "Exclusiv: Studiul de cercetare arată că pierderile militare ale Rusiei în Ucraina includ sute de oameni ucraineni din teritoriile ocupate",
+      "text": "Exclusiv: Studiul de cercetare arată că pierderile militare ale Rusiei în Ucraina includ sute de oameni ucraineni din teritoriile ocupate\n\nMobilizarea oamenilor ocupati împotriva civil a fost violată Convenția Geneva privind Protecția Persoanelor Civile în Situația de Război și este considerată o crime de război în drepturile omului internațional.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/southfronteng/66208": {
+      "title": "Starea militară în Iran pe 17 decembrie 2026 (actualizare a mapei)",
+      "text": "Starea militară în Iran pe 17 decembrie 2026 (actualizare a mapei)",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/kpszsu/105790": {
+      "title": "🏍 Un aviator de aparat de zborare rapid curs de către Dnipro de la sud",
+      "text": "🏍 Un aviator de aparat de zborare rapid curs de către Dnipro de la sud",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/DDGeopolitics/202231": {
+      "title": "🇺🇦 Ofisul de recrutare în Ucraina se confruntă cu blocajuri până în noaptea de azi",
+      "text": "Ofisul de recrutare în Ucraina se confruntă cu blocajuri până în noaptea de azi\n\nLvov și Odessa rămân în blocaj în această seara, cu checkpoint-uri de recrutare și controluri de vehicule pe mai multe orașe din țară.\n\nControlurile au fost reportate între timp pe orașe și pe căi stricte din întreaga Ucraina. În timpul matasei de astăzi, au fost reportate pe orașe și pe căi stricte în întreaga Ucraina. În timpul matasei de astăzi, au fost reportate controluri pe căi stricte în întreaga Ucraina.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity": {
+      "title": "ICC anunță arrestări cu mandat de arrestare pentru funcționari venezueleni în legătură cu supusele crimei împotriva poporului",
+      "text": "Doi funcționari sunt acuzați de supuse crimei împotriva poporului, inclusiv tăiere, raport și persecuție politică.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/warriorsukrainian/136938": {
+      "title": "Lipetsk, aeroport atacat ✈️",
+      "text": "Aeroportul Lipetsk a fost atacat ✈️",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/i20028843/329137": {
+      "title": "Orasul Novorossiysk a fost plasat sub pericol de atac de către vehicule aeriale (dronuri), conform președintelui mayor Kravchenko",
+      "text": "Orasul Novorossiysk a fost plasat sub pericol de atac de către vehicule aeriale (dronuri), conform președintelui mayor Kravchenko",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss": {
+      "title": "Momente importante: Lutnick întâlnit în Senate cu privire la chipele AI a Nvidia pentru China",
+      "text": "Secretarul de Stat al Comerțului Howard Lutnick se justifică față de acuzațiile că departamentul său nu a prevenit traficul de chipe AI a Nvidia către China în timpul unei întâlniri în Senate.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five": {
+      "title": "Tunisia: Submersiunea aflată de la zonelor de bătălie din orașul Dar es Salaam a dus la 5 de moșteniri",
+      "text": "Aflării de bătălie din orașul Dar es Salaam au fost submersițate, la încercări, la 5 persoane au fost moștenite, iar numeroase persoane au fost desfășurate de locuri de acasă și rute de transport majoră au fost interzicate.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://kyivindependent.com/zelensky-holds-first-talk-with-israels-new-pm-invites-him-to-ukraine/": {
+      "title": "Zelensky face prima întâlnire cu prim-ministrul Israelului și își invita său la Ukraine",
+      "text": "\"Țări fortează ar trebui să se cooperhe, în special în domeniul securității,\" a spus președintele Volodymyr Zelensky după prima întâlnire cu prim-ministrul Israelului, Gadi Eisenkot.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://t.me/warriorsukrainian/136937": {
+      "title": "🎄 OFERTĂ SPECIALĂ ÎN ÎNĂSTRIUL NOUANȚII! 🎄",
+      "text": "🎄 OFERTĂ SPECIALĂ ÎN ÎNĂSTRIUL NOUANȚII! 🎄\n\nDe la 14 decembrie până la 31 decembrie, oferim oferte excepționale de reduceri pentru seturile de souvenir ale ședinței militare ucrainene! 🇺🇦\n\n🎁 PREZEDENCIILE ULTIMALE:\n\n• 1 set de souvenir — $250\n• 2 seturi de souvenir — $400\n\nTransport internațional este disponibil la costuri suplimentare.\n\n🇺🇦 SETURI ULTIMALE DISPONIBILE:\n⬇️",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss": {
+      "title": "‘Ne vrem viața’: Tunicieni se arătă împotriva Saiedului la data de aniversa revoluției",
+      "text": "Protestanții denunță supravegherea politică, creșterea prețurilor de viață și deteriorarea serviciilor publice.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    },
+    "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss": {
+      "title": "Analiză: Trump se confruntă cu un nou furac republican din partea lui Epstein, deși acesta nu dorește să se finalizeze cu fisierele lui Epstein",
+      "text": "Președintele ar putea să dorească să se finalizeze cu fisierele lui Epstein, dar acestea nu se termină cu el, scrie analistul BBC, Anthony Zurcher.",
+      "date": "2026-12-17T19:25:32.800849+00:00"
+    }
+  }
 }
