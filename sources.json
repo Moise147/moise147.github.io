@@ -22,9 +22,21 @@
       "name": "Kiber Boroshno",
       "channel": "kiber_boroshno"
     },
-     {
+    {
       "name": "War History Alcon After",
       "channel": "warhistoryalconafter"
+    },
+    {
+      "name": "DD Geopolitics",
+      "channel": "DDGeopolitics"
+    },
+    {
+      "name": "Warriors Ukrainian",
+      "channel": "WarriorsUkrainian"
+    },
+    {
+      "name": "IL RUSSO",
+      "channel": "i20028843"
     }
   ],
   "rss": [
