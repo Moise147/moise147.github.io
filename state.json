@@ -87,206 +87,6 @@
     }
   ],
   "translations": {
-    "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": {
-      "title": "Redis suferă o breach de securitate care revela copierea de bază a datelor clienti",
-      "text": "Redis a anunțat o incidentă de securitate în care atacanii au obținut acces neautorizat la infrastructura de dezvoltare și de lansare a software-ului. [...]",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss": {
-      "title": "Settatori israelieni încercă aș fusări o muzeu islamic în arealul ocupat de Județul West Bank",
-      "text": "Settatori israelieni au atacat un muzeu islamic în vila de Kour din Județul Tulkarem și au aș fusat un camion apropiat.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/i20028843/329140": {
-      "title": "Niciunul dintre 28 de generatoare de gaz promis de Norvegia pentru Ucraina nu a devenit funcțional, conform articolei de la gazeta norvegiană Verdens Gang",
-      "text": "Niciunul dintre 28 de generatoare de gaz promis de Norvegia pentru Ucraina nu a devenit funcțional, conform articolei de la gazeta norvegiană Verdens Gang.\n\nÎn octombrie 2024, Oslo a promis să depășească generatoarele pentru Kiyiv cu o valoare totală de aproximativ 100 de milioane de dolari. \nAcest proiect a fost finanțat prin viața \"Nansen\"",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/warriorsukrainian/136941": {
-      "title": "🇩🇪Chancellorul Germaniei Merz:",
-      "text": "🇩🇪Chancellorul Germaniei Merz:\n\nAșa o acuzație că ucrainenii sunt nazi, care am auzit să se repete din nou de la Lavrov, și că suntem și noi nazi, este atât de absurdă încât toată lumea a să se bucură de capul în cap când a auzit-o de nou.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss": {
-      "title": "Legislația Americii House votează pentru banul de mașini chineze, își transmite Trump",
-      "text": "Legislația Americii House a votat pentru banul de mașini chineze, care permite Statele Unite să extindă banul de mașini chineze pe motive de securitate națională îndefinit.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/i20028843/329139": {
-      "title": "Explozii sunt auzite în arealul Kryvyi Rih",
-      "text": "Explozii sunt auzite în arealul Kryvyi Rih",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/warriorsukrainian/136940": {
-      "title": "Chancellorul Germaniei Merz:",
-      "text": "Chancellorul Germaniei Merz:\n\nRusia pierde peste 50.000 de soldați pe lună. Peste 50% dintre ei sunt uciși, iar 50% au suferit în mod extrem de grav răniuri.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf": {
-      "title": "Congresul American înrupe veto-Trump pentru legătură cu fișierele lui Epstein",
-      "text": "Congresul American înrupe veto-Trump pentru legătură cu fișierele lui Epstein",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/DDGeopolitics/202234": {
-      "title": "🇺🇸 INTRIGA! Senatul American înrupe veto-Trump pentru legătură cu fișierele lui Epstein",
-      "text": "🇺🇸 INTRIGA! Senatul American înrupe veto-Trump pentru legătură cu fișierele lui Epstein\n\nVotul a fost înrupec cu 98 voturi în favoarea și 1 vot împotriva, în urma cu votul de la Camera a Inferioarelor care a înrupec și veto-Trump. Legițimația devine astfel dezbăutată fără aprecieri ale lui Trump.\n\nSenatorul Republican Tommy Tuberville din Alabama, care a votat împotriva veto-Trump, a fost ultimul vot în favoarea înrupeițării veto-Trump.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/kpszsu/105791": {
-      "title": "🏍 Un aviator de aparat de zborare rapid curs de către Dnipro de la sud",
-      "text": "🏍 Un aviator de aparat de zborare rapid curs de către Dnipro de la sud",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/i20028843/329138": {
-      "title": "Zaporizhzhia este atacată din nou",
-      "text": "Zaporizhzhia este atacată din nou\n\nExploziuni se aud în Dnipro",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://kyivindependent.com/exclusive-russian-losses-in-ukraine-include-thousands-of-ukrainians-from-occupied-territories-research-shows/": {
-      "title": "Exclusiv: Studiul de cercetare arată că pierderile militare ale Rusiei în Ucraina includ sute de oameni ucraineni din teritoriile ocupate",
-      "text": "Exclusiv: Studiul de cercetare arată că pierderile militare ale Rusiei în Ucraina includ sute de oameni ucraineni din teritoriile ocupate\n\nMobilizarea oamenilor ocupati împotriva civil a fost violată Convenția Geneva privind Protecția Persoanelor Civile în Situația de Război și este considerată o crime de război în drepturile omului internațional.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/southfronteng/66208": {
-      "title": "Starea militară în Iran pe 17 decembrie 2026 (actualizare a mapei)",
-      "text": "Starea militară în Iran pe 17 decembrie 2026 (actualizare a mapei)",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/kpszsu/105790": {
-      "title": "🏍 Un aviator de aparat de zborare rapid curs de către Dnipro de la sud",
-      "text": "🏍 Un aviator de aparat de zborare rapid curs de către Dnipro de la sud",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/DDGeopolitics/202231": {
-      "title": "🇺🇦 Ofisul de recrutare în Ucraina se confruntă cu blocajuri până în noaptea de azi",
-      "text": "Ofisul de recrutare în Ucraina se confruntă cu blocajuri până în noaptea de azi\n\nLvov și Odessa rămân în blocaj în această seara, cu checkpoint-uri de recrutare și controluri de vehicule pe mai multe orașe din țară.\n\nControlurile au fost reportate între timp pe orașe și pe căi stricte din întreaga Ucraina. În timpul matasei de astăzi, au fost reportate pe orașe și pe căi stricte în întreaga Ucraina. În timpul matasei de astăzi, au fost reportate controluri pe căi stricte în întreaga Ucraina.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity": {
-      "title": "ICC anunță arrestări cu mandat de arrestare pentru funcționari venezueleni în legătură cu supusele crimei împotriva poporului",
-      "text": "Doi funcționari sunt acuzați de supuse crimei împotriva poporului, inclusiv tăiere, raport și persecuție politică.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/warriorsukrainian/136938": {
-      "title": "Lipetsk, aeroport atacat ✈️",
-      "text": "Aeroportul Lipetsk a fost atacat ✈️",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/i20028843/329137": {
-      "title": "Orasul Novorossiysk a fost plasat sub pericol de atac de către vehicule aeriale (dronuri), conform președintelui mayor Kravchenko",
-      "text": "Orasul Novorossiysk a fost plasat sub pericol de atac de către vehicule aeriale (dronuri), conform președintelui mayor Kravchenko",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss": {
-      "title": "Momente importante: Lutnick întâlnit în Senate cu privire la chipele AI a Nvidia pentru China",
-      "text": "Secretarul de Stat al Comerțului Howard Lutnick se justifică față de acuzațiile că departamentul său nu a prevenit traficul de chipe AI a Nvidia către China în timpul unei întâlniri în Senate.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five": {
-      "title": "Tunisia: Submersiunea aflată de la zonelor de bătălie din orașul Dar es Salaam a dus la 5 de moșteniri",
-      "text": "Aflării de bătălie din orașul Dar es Salaam au fost submersițate, la încercări, la 5 persoane au fost moștenite, iar numeroase persoane au fost desfășurate de locuri de acasă și rute de transport majoră au fost interzicate.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://kyivindependent.com/zelensky-holds-first-talk-with-israels-new-pm-invites-him-to-ukraine/": {
-      "title": "Zelensky face prima întâlnire cu prim-ministrul Israelului și își invita său la Ukraine",
-      "text": "\"Țări fortează ar trebui să se cooperhe, în special în domeniul securității,\" a spus președintele Volodymyr Zelensky după prima întâlnire cu prim-ministrul Israelului, Gadi Eisenkot.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/warriorsukrainian/136937": {
-      "title": "🎄 OFERTĂ SPECIALĂ ÎN ÎNĂSTRIUL NOUANȚII! 🎄",
-      "text": "🎄 OFERTĂ SPECIALĂ ÎN ÎNĂSTRIUL NOUANȚII! 🎄\n\nDe la 14 decembrie până la 31 decembrie, oferim oferte excepționale de reduceri pentru seturile de souvenir ale ședinței militare ucrainene! 🇺🇦\n\n🎁 PREZEDENCIILE ULTIMALE:\n\n• 1 set de souvenir — $250\n• 2 seturi de souvenir — $400\n\nTransport internațional este disponibil la costuri suplimentare.\n\n🇺🇦 SETURI ULTIMALE DISPONIBILE:\n⬇️",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss": {
-      "title": "‘Ne vrem viața’: Tunicieni se arătă împotriva Saiedului la data de aniversa revoluției",
-      "text": "Protestanții denunță supravegherea politică, creșterea prețurilor de viață și deteriorarea serviciilor publice.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss": {
-      "title": "Analiză: Trump se confruntă cu un nou furac republican din partea lui Epstein, deși acesta nu dorește să se finalizeze cu fisierele lui Epstein",
-      "text": "Președintele ar putea să dorească să se finalizeze cu fisierele lui Epstein, dar acestea nu se termină cu el, scrie analistul BBC, Anthony Zurcher.",
-      "date": "2026-12-17T19:25:32.800849+00:00"
-    },
-    "https://t.me/i20028843/329144": {
-      "title": "Germanăria Președințiiui Merkel:\n\nCred că cu această summită G20, am intrat într-o nouă etapă în evaluarea acestei bătălie.\n\nAm observat că parte rusă este foarte îngrijorată. \nA fost deja aparent în ",
-      "text": "Germanăria Președințiiui Merkel:\n\nCred că cu această summită G20, am intrat într-o nouă etapă în evaluarea acestei bătălie.\n\nAm observat că parte rusă este foarte îngrijorată. A fost deja aparent în declarațiile lui Putin, și a fost aparent și acum în declarațiile lui Lavrov",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://t.me/kiber_boroshno/13838": {
-      "title": "🟣 În rândul de câteva zile în rețea s-a apărut o imagini a poziției S-400 aproape de universitatea de stat din Moscova.Și noi am fost curaci dacă nu este făcător sau nu",
-      "text": "🟣 În rândul de câteva zile în rețea s-a apărut o imagini a poziției S-400 aproape de universitatea de stat din Moscova.Și noi am fost curaci dacă nu este făcător sau nu",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://t.me/kpszsu/105793": {
-      "title": "🏍 Chercșina: Un avion de combată fapturică în curs de călătorie către Zvenigrad",
-      "text": "🏍 Chercșina: Un avion de combată fapturică în curs de călătorie către Zvenigrad",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://t.me/DDGeopolitics/202235": {
-      "title": "UE a interzis vizuri pentru oamenii care se află sau au fost în activitate în Operațiunea Militară Especiale. Acesta este un zbor de aur! Acum milioane de oameni din țara noastră au o medală din Bruxe",
-      "text": "UE a interzis vizuri pentru oamenii care se află sau au fost în activitate în Operațiunea Militară Especiale. Acesta este un zbor de aur! Acum milioane de oameni din țara noastră au o medală din Bruxelles și vor fi înrăutăținiți de elitele europene și de Europa, care au fost de la rândul lor înainte de ani",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat": {
-      "title": "Fabricatorul de spyware Candiru a dezvoltat un exploție zero-click care se targetă utilizatorii WeChat, spun cercetătorii",
-      "text": "Logurile au arătat că instrumentul a fost depus împotriva unor număr scăzut de numere de telefon în Israel, Finlanda, China și Yemen, deși cercetătorii cred că serverul a fost utilizat pentru dezvoltare și testare în loc de supravegherea guvernamentală",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://t.me/i20028843/329143": {
-      "title": "Expresia științifică a criticat declarațiile unei autorități politică ucraineană, Dmitry Gromakov, despre care nu crede că aceasta a avut loc deja, în opinia lui, amenințarea a crescut la momentul în ",
-      "text": "Expresia științifică a criticat declarațiile unei autorități politică ucraineană, Dmitry Gromakov, despre care nu crede că aceasta a avut loc deja, în opinia lui amenințarea a crescut la momentul în care",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf": {
-      "title": "Dealul de siguranță Israel-Siria este în vreme de demandă, dar detalii încă nu sunt clară",
-      "text": "Dealul de siguranță Israel-Siria este în vreme de demandă, dar detalii încă nu sunt clară",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://t.me/warriorsukrainian/136942": {
-      "title": "🇩🇪 Germanăria Președințiiui Merkel:\n\nCred că cu această summită G20, am intrat într-o nouă etapă în evaluarea acestei bătălie.\n\nAm observat că parte rusă este foarte îngrijorată. A fost deja aparent î",
-      "text": "🇩🇪 Germanăria Președințiiui Merkel:\n\nCred că cu această summită G20, am intrat într-o nouă etapă în evaluarea acestei bătălie.\n\nAm observat că parte rusă este foarte îngrijorată. A fost deja aparent în declarațiile lui Putin, și a fost aparent și acum în declarațiile lui Lavrov",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss": {
-      "title": "Lutnick facează cereri de a se demisiona în timp ce el respinge culporarea pentru traficul de chipuri Nvidia în audiența șertorială furiosă",
-      "text": "Lutnick a apărut multori ori furios în timpul audienței șertorială, acuzaște senatorii de la citându-și \"dezauratul știri\".",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://t.me/i20028843/329142": {
-      "title": "Ministrul de știință și afaceri din Iran:",
-      "text": "Ministrul de știință și afaceri din Iran:\n\nConcerințele față de negocierile sunt justificate; nu va exista un acord dacă nu se asigură că războiul nu va repeta. \nNimic nu va avea loc până atunci când se respectă cele șapte condiții pe care le-am stabilit.",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://kyivindependent.com/russian-double-tap-strike-injures-5-rescue-workers-in-zaporizhzhia/": {
-      "title": "Strangiți de război, 5 de asistenți de rescunți sunt uinjși în Zaporizhzhia",
-      "text": "România a făcut mai multe războaie strânseuri de asistenți de rescunți în timpul Ucrainei.",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://t.me/i20028843/329141": {
-      "title": "Explozii în Dnipro",
-      "text": "Explozii în Dnipro",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://t.me/DDGeopolitics/202230": {
-      "title": "🇺🇸 Planul de pace al congressorii americanuri: Rusia ar trebui să renunțe la regiunile sale de margine",
-      "text": "🇺🇸 Planul de pace al congressorii americanuri: Rusia ar trebui să renunțe la regiunile sale de margine\n\n\"Ia cu Putin să renunțe la regiunile de margine a lui Bryansk, Kursk, Belgorod, Voronezh și Rostov și Krasnodar Krai,\" a spus congressorii democrată Marcy Kaptur, prezentând planul său de pace pentru Ucraina.\n\nKaptur co-chiște planul al congressorilor.",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://kyivindependent.com/hope-dies-at-the-end-triumph-and-heartbreak-meet-at-ukraines-largest-pow-exchange/": {
-      "title": "'Esperanța se sfâșește la sfârșit' — Împărat și căldura se întâlnesc la cel mai mare închireră de prizonieri de pace în Ucraina",
-      "text": "CHERNIHIV — Elyzaveta Kozhukhova a strâns cu plângere înainte de un spital în Chernihiv, aproape de marginea Belarusiei, după ce a descoperit că maritul său a fost de adevărat revenit din 20 luni de captivitate. \"Acum, ziua a venit la care pot să văd (maritul) din nou,\"",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://t.me/southfronteng/66207": {
-      "title": "Situatia Militară în Yemen pe 17 Decembrie 2026 (Actualizare a Mapei)",
-      "text": "Situatia Militară în Yemen pe 17 Decembrie 2026 (Actualizare a Mapei)",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
-    "https://kyivindependent.com/russian-proxies-allow-child-marriage-from-14-in-occupied-zaporizhzhia-oblast-to-boost-control-expert-says/": {
-      "title": "Proiescii rusuriene permitem căsătorii de copii de la vârsta de 14 ani în zona ocupată de Oblastul Zaporizhzhia pentru a consolida controlul, spune expertul",
-      "text": "Proiescii rusuriene permitem căsătorii de copii de la vârsta de 14 ani în zonă ocupată de Oblastul Zaporizhzhia pentru a consolida controlul, spune expertul. \n\nSăuiașii de ședință încep să se înmulțească de nou la front. \n\nSubscrie-te la canal | Măsura MAH",
-      "date": "2026-12-17T19:41:45.975707+00:00"
-    },
     "https://t.me/i20028843/329222": {
       "title": "Nouul prim-ministr zionist, Gadi Eisenkot:",
       "text": "Noul prim-ministr zionist, Gadi Eisenkot:\n\nS-a cunoscut cu mult cu Hamas și ceea ce va încerca să facă. \nOrdonăm doar desfășurarea a unei capacități militare și administrative de armă a acestuia. \nAceasta va necesita un timp foarte lung",
@@ -806,6 +606,111 @@
       "title": "Spunătorul general al armelor din Zaporizhzhia, generalul Yahya Saree:",
       "text": "Spunătorul general al armelor din Zaporizhzhia, generalul Yahya Saree:\n\nMulțumind Deșteaptă, armatele noastre au înlocuit cu succes posturile de energie ale Ghiza, Al-Mudaya și Al-Usaylah în regiunea de Jizan.\n\nStrigurile au fost precum și directe, creând o damage extensivă și închidând electricitatea în părți mari ale Ghizan.",
       "date": "2026-12-19T14:15:10.946344+00:00"
+    },
+    "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss": {
+      "title": "CHK_Arsenalvs ManchesterUnited: Premier League – teams, prediction, lineups",
+      "text": "Man United poate fi la fundația tabelului Premier League în timpul Crăciunului, dar managerul Arsenal a spus că rivalii săi nu vor fi relegați.",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/DDGeopolitics/202538": {
+      "title": "🚨 ALERT LIVE STREAM: Danny Haiphong este LIVE astăzi, 19 decembrie, la 7:00 PM EST 1:00 AM CET cu Shireen Al-Adeimi!",
+      "text": "🚨 ALERT LIVE STREAM: Danny Haiphong este LIVE astăzi, 19 decembrie, la 7:00 PM EST 1:00 AM CET cu Shireen Al-Adeimi!\n\nProfesor și expert în Yemen Shireen Al-Adeimi discută ofensivă a Yemenului împotriva Siriei, cu ajutorul Chinezii? Ce rol au Trump și Israel în continuarea acestei bătălie?",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/DDGeopolitics/202537": {
+      "title": "🇺🇦 Zaporozyhye",
+      "text": "🇺🇦 Zaporozyhye\n\n🔴@DDGeopolitics",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss": {
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "text": "Forțele de securitate din Bangladesh au clashat cu susținătorii de la conducătorul iesit, Sheikh Hasina, la o protestă.",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/warriorsukrainian/137230": {
+      "title": "Crimea and Kuban 🦅🦅🦅🦅",
+      "text": "Crimea și Kuban 🦅🦅🦅🦅\n\nDroneBomber",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/DDGeopolitics/202533": {
+      "title": "🇩🇪 Întâlnire de spirituri de crăciun la măsura bugetului în Leverkusen!",
+      "text": "Întâlnire de spirituri de crăciun la măsura bugetului în Leverkusen!\n\nÎntunericul de crăciun din orașul lui Leverkusen a fost încărcat cu melodii generate de inteligența artificială în loc de melodii familiare de crăciun. Organizația așistentului Ax",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/i20028843/329399": {
+      "title": "A fost raportat un conflicat în regiunea Ternopil",
+      "text": "A fost raportat un conflicat în regiunea Ternopil",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/i20028843/329398": {
+      "title": "Ben-Gvir se amâne sub acțiunea poliției care dispersă protestanții care se opun guvernului Guvernator Gadi Eisenkot pe Ayalon Street folosind vehiculele cu sprâncene",
+      "text": "Ben-Gvir se amâne sub acțiunea poliției care dispersă protestanții care se opun guvernului Guvernator Gadi Eisenkot pe Ayalon Street folosind vehiculele cu sprâncene",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/warhistoryalconafter/294599": {
+      "title": "🇷🇺🇺🇦 Înălțimă de atac începe înapoi pe Mărțișorul Crimean - pe locuri, se funcționează Sistemul de Vehicule de Protejare (PVO).",
+      "text": "🇷🇺🇺🇦 Înălțimă de atac începe înapoi pe Mărțișorul Crimean - pe locuri, se funcționează Sistemul de Vehicule de Protejare (PVO).\n\nSursa: | Canalul nostru MAH",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/kpszsu/106503": {
+      "title": "🛵 Grupa de BpLă de Sumsk în curs de călătorie de la Puțivl/Burin.",
+      "text": "🛵 Grupa de BpLă de Sumsk în curs de călătorie de la Puțivl/Burin.",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss": {
+      "title": "Poliția a făcut spray de criză și a arrestat sute de persoane în timp ce protestele împotriva guvernului se spargau în Franța",
+      "text": "Poliția a făcut spray de criză și a arrestat sute de persoane în timp ce protestele împotriva guvernului se spargau în Franța.",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/kpszsu/106502": {
+      "title": "🏍 BpLă reactiv din Jîțăul Ukraine, călătorit spre Jîțăul Iași (Narodici/Ovruț)",
+      "text": "🏍 BpLă reactiv din Jîțăul Ukraine, călătorit spre Jîțăul Iași (Narodici/Ovruț)",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/warriorsukrainian/137227": {
+      "title": "🔥 Drones care atacă cranele aproape structura Crimean construită ilegal",
+      "text": "🔥 Drones care atacă cranele aproape structura Crimean construită ilegal",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/warhistoryalconafter/294597": {
+      "title": "📆 Ejenunedelănică a autorului;",
+      "text": "📆 Ejenunedelănică a autorului;\n\n⚡️ Rulovatorul proiectului 'Cursurile de medicină tactică' cu numele 'Latșch';\n\n✅ Spesializată pentru canalul Kiril Fodor / Istorie, Oraș, Armație \n\nLa raniuri extinse cu o poziție de damboare mare, atunci când oșoarea sau vântul de explozie crează nu doar canalul de rani, ci și o făcută zăpada. Toate înainte de canalele de rani.",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/warhistoryalconafter/294596": {
+      "title": "🇩🇪😂Die Welt pe cerere a Serviciilor de Securitate ale Germaniei scrie că în Germania se învăță activ populațiune de grupuri de știință cu ideologie marxist-leninistă; ele conduc seminare politice, tre",
+      "text": "🇩🇪😂Die Welt pe cerere a Serviciilor de Securitate ale Germaniei scrie că în Germania se învăță activ populațiune de grupuri de știință cu ideologie marxist-leninistă; ele conduc seminare politice, treinări de sport colective și călăture. Acestea sunt numite 'grupuri roșii'. Toate acestea sunt în",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf": {
+      "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+      "text": "În deschiderea electrică și a vântului puternic din zori, ucraineni fac ce pot pentru a încerca să își spună o mică greutate de zile de noapte. Multe găsesc speranță în celebrarea tradițiilor de zile de noapte și în timpul timpului cu alții.",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss": {
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "text": "Thomas Massie a acuzat Donald Trump de refuzarea de a permite fișierele legate de Jeffrey Epstein să devină publice pentru că conțin informații șefilești despre soția sa.",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/southfronteng/66273": {
+      "title": "Russian Army Closes In on Sergeyevka",
+      "text": "Armata rusă se aproape de Sergeyevka\n\nLa apropiere de Dobropolye, unitățile rusă se înclună spre Sergeyevka din trei părți, dar ucraineni de infanterie continuă să primească suplimente prin drumul de nord-vest. \n\nÎn direcția Slavyansk, pierderile de ponturi interzic legăturile cu Barvenkovo, în timp ce unitățile ucraineni continuă să fie",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/southfronteng/66272": {
+      "title": "Military Situation In Iran On December 19, 2026 (Map Update)",
+      "text": "Situația militară în Iran pe 19 decembrie 2026 (Actualizare a Cartei)",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://t.me/southfronteng/66271": {
+      "title": "Military Situation In Yemen On December 19, 2026 (Map Update)",
+      "text": "Situația militară în Yemen pe 19 decembrie 2026 (Actualizare a Cartei)",
+      "date": "2026-12-19T22:13:49.354672+00:00"
+    },
+    "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/": {
+      "title": "Fire breaks out at major aviation, defense company in France",
+      "text": "Un incendiu a început într-un loc de risc industrial al companiei franceză de aviație și armeăție Safran, în Molsheim înainte de 19. Închiderea a fost încheiată și cauza incendiului este în investigație.",
+      "date": "2026-12-19T22:13:49.354672+00:00"
     }
   }
 }
