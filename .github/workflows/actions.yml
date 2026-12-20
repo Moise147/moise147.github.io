@@ -2,7 +2,7 @@ name: actualizare știri
 
 on:
   schedule:
-    - cron: '17,47 * * * *' # la fiecare 30 de minute
+    - cron: '*/10 * * * *' # la fiecare 10 minute
   workflow_dispatch:
     inputs:
       force_digest:
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -71,7 +71,7 @@ jobs:
         run: |
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          for f in data.json digest.json state.json archive.json news_archive.txt; do
+          for f in data.json digest.json state.json feed.json news_archive.txt; do
             [ -f "$f" ] && git add "$f"
           done
           if git diff --cached --quiet; then
