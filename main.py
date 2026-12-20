@@ -5,6 +5,7 @@ Fără Ollama disponibil, scriptul tot produce data.json, dar cu o selecție sim
 (cuvinte-cheie + noutate), fără traducere și fără rezumat AI.
 """
 import json
+import time
 import os
 import re
 import sys
@@ -335,11 +336,60 @@ def build_entry(title, summary, category, importance, members, ai):
             "_links": [m["link"] for m in members]}  # cheie internă, nu ajunge în data.json
 
 
+GEMINI_DEFAULT = "gemini-2.5-flash-lite"  # model gratuit, rate limit mai generos
+
+
+def use_gemini():
+    """Gemini dacă există cheia GEMINI_API_KEY (secret în GitHub); altfel Ollama local."""
+    return bool(os.environ.get("GEMINI_API_KEY", "").strip())
+
+
 def get_model():
+    if use_gemini():
+        return os.environ.get("NEWS_MODEL") or GEMINI_DEFAULT
     return os.environ.get("NEWS_MODEL") or DEFAULT_MODEL
 
 
+def gemini_schema(schema):
+    """Gemini cere tipurile cu majuscule (OBJECT, ARRAY, STRING)."""
+    if isinstance(schema, dict):
+        return {k: (v.upper() if k == "type" and isinstance(v, str) else gemini_schema(v))
+                for k, v in schema.items()}
+    if isinstance(schema, list):
+        return [gemini_schema(x) for x in schema]
+    return schema
+
+
+def call_gemini(system, prompt, max_tokens, timeout, fmt):
+    model = get_model()
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    gen = {"temperature": 0.1, "maxOutputTokens": max_tokens,
+           "responseMimeType": "application/json"}
+    if isinstance(fmt, dict):
+        gen["responseSchema"] = gemini_schema(fmt)
+    body = {"systemInstruction": {"parts": [{"text": system}]},
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": gen}
+    headers = {"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip(),
+               "Content-Type": "application/json"}
+    # limită gratuită: reîncercăm la 429 / erori temporare, cu pauză
+    for attempt in range(4):
+        r = requests.post(url, json=body, headers=headers, timeout=timeout)
+        if r.status_code in (429, 500, 503) and attempt < 3:
+            wait = int(r.headers.get("Retry-After", 20 * (attempt + 1)))
+            print(f"::warning::Gemini {r.status_code}; reîncerc în {wait} s.")
+            time.sleep(min(wait, 90))
+            continue
+        r.raise_for_status()
+        data = r.json()
+        parts = data.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+        return "".join(p.get("text", "") for p in parts)
+    return ""
+
+
 def call_model(system, prompt, max_tokens, timeout=180, fmt="json"):
+    if use_gemini():
+        return call_gemini(system, prompt, max_tokens, timeout, fmt)
     base_url = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434").rstrip("/")
     if base_url.endswith("/v1"):
         base_url = base_url[:-3]
