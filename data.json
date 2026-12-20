@@ -1,6 +1,38 @@
 {
   "news": [
     {
+      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+      "summary": "Au trecut mai bine de 90 de ani de la Holodomorul din Ucraina, o foamete care a ucis aproape 4 milioane de oameni. Mykhailo Rudenko, în vârstă de 102 ani, își poate aminti încă foametea și moartea și cum familia sa abia a supraviețuit.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T19:05:00+00:00",
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "kind": "rss",
+          "link": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "summary": "Ucraina afirmă că cele mai recente atacuri ale sale au contribuit la întreruperea completă a legăturilor de transport între Rusia și Crimeea ocupată de Rusia.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T19:04:00+00:00",
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "kind": "rss",
+          "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "ai": false
+    },
+    {
       "title": "Franţa, campioană europeană pentru a doua oară. Norvegia contestă bronzul Ungariei",
       "summary": "Naţionala Franţei a câştigat duminică, la Katowice, al doilea titlu european din palmares, după finala cu Germania, scor 28-18 (15-6), în finala CE2026. Medalia de bronz a revenit Ungariei, care a învins în prelungiri multipla campioană Norvegia, scor 41-38 (19-20, 33-33), rezultat contestat oficial de echipa nordică. România a încheiat competiţia pe locul 8.",
       "category": "altele",
@@ -12,38 +44,6 @@
           "name": "Digi24",
           "kind": "rss",
           "link": "https://www.digi24.ro/stiri/sport/handbal/franta-campioana-europeana-pentru-a-doua-oara-norvegia-contesta-bronzul-ungariei-4088779"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "🏍 Regiunea Harkov: o dronă cu reacție se îndreaptă spre Barvinkove",
-      "summary": "🏍 Regiunea Harkov: o dronă cu reacție se îndreaptă spre Barvinkove",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T18:50:14+00:00",
-      "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106682"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Momentul în care un judecător american izbucnește în lacrimi, după ce eliberează un bărbat care a stat 19 ani în închisoare pe nedrept",
-      "summary": "Un american care a petrecut 19 ani în închisoare pentru o crimă pe care nu a comis-o a fost eliberat vineri, după ce o instanță din Memphis, Tennessee, i-a anulat condamnarea. Judecătorul Javier Bailey II, în vârstă de 35 de ani, a izbucnit în lacrimi în timpul unui discurs adresat bărbatului, în care a vorbit despre anii pierduți și despre dificultățile reintegrării într-o societate care s-a schi",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T18:43:01+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/sua/momentul-in-care-un-judecator-american-izbucneste-in-lacrimi-dupa-ce-elibereaza-un-barbat-care-a-stat-19-ani-in-inchisoare-pe-nedrept-4088777"
         }
       ],
       "ai": false
@@ -97,54 +97,6 @@
       "ai": false
     },
     {
-      "title": "🏍 Regiunea Nikolaev: O dronă cu reacție se îndreaptă spre Berezanka.",
-      "summary": "🏍 Regiunea Nikolaev: O dronă cu reacție se îndreaptă spre Berezanka.",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T18:23:39+00:00",
-      "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106681"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "🏍 Regiunea Nikolaev: o dronă cu reacție se îndreaptă spre Bereznegovate",
-      "summary": "🏍 Regiunea Nikolaev: o dronă cu reacție se îndreaptă spre Bereznegovat",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T18:08:19+00:00",
-      "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106680"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "🚀Racheta de croazieră „Filin” în apropierea localităților Peregonivka, Babanka (regiunea Cerkasi) se îndreaptă spre regiunea Vinnița.",
-      "summary": "🚀Racheta de croazieră „Filin” în apropierea localităților Peregonivka, Babanka (regiunea Cerkasî) se îndreaptă spre regiunea Vinnița.",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T18:02:55+00:00",
-      "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106678"
-        }
-      ],
-      "ai": false
-    },
-    {
       "title": "„Nu știu ce altă țară se mai poate lăuda cu asta”, afirmă românca premiată internațional anul acesta la un mare festival de film",
       "summary": "Filmul „Fjord” al lui Cristian Mungiu e în centrul atenției datorită șanselor sale la Premiile Oscar, însă există și un alt lungmetraj românesc care ne-a reprezentat cu succes anul acesta în afara țării. Monica Felea, care conduce compania din România care a fost aleasă în 2026 distribuitorul european de film al anului, a vorbit recent, …",
       "category": "altele",
@@ -161,17 +113,17 @@
       "ai": false
     },
     {
-      "title": "Military Situation In Ukraine And Ukrainian Attacks On Russian Territory On December 20, 2026 (Maps Update)",
-      "summary": "Military Situation In Ukraine And Ukrainian Attacks On Russian Territory On December 20, 2026 (Maps Update)",
+      "title": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says",
+      "summary": "Anterior, pe 4 decembrie, ministrul german al apărării, Boris Pistorius, a anunțat că Berlinul va accelera livrările de rachete IRIS-T către Ucraina, după ce o dronă rusească a avariat ambasada Germaniei la Kiev.",
       "category": "altele",
       "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T17:35:35+00:00",
+      "status": "single",
+      "date": "2026-12-20T17:31:06+00:00",
       "sources": [
         {
-          "name": "South Front",
-          "kind": "telegram",
-          "link": "https://t.me/southfronteng/66288"
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/additional-german-iris-t-air-defense-system-arrive-in-ukraine-zelensky-says/"
         }
       ],
       "ai": false
@@ -191,16 +143,64 @@
         }
       ],
       "ai": false
+    },
+    {
+      "title": "Germany ratifies convention establishing International Claims Commission for Ukraine",
+      "summary": "Germania a devenit a 15-a țară care a ratificat convenția de înființare a unei Comisii Internaționale pentru Soluționarea Cererilor de Despăgubire pentru Ucraina, fiind necesare încă 10 ratificări.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T16:33:00+00:00",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068633/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Russia contradicts itself in reports on Ukrainian drones \"downed\" and drone factories \"hit\"",
+      "summary": "Analiștii OSINT afirmă că Rusia a susținut că a doborât peste 10.000 de drone ucrainene pe lună din iunie până în noiembrie 2026, inclusiv un număr record de 18.109 în august, în ciuda faptului că a raportat în mod regulat atacuri asupra instalațiilor de producție de drone.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T16:25:00+00:00",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068632/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Russia 'tormenting' Zaporizhzhia as energy strikes mount, Zelensky says",
+      "summary": "„Rușii pur și simplu chinuie Zaporojia. Există, de asemenea, multe provocări în regiunea Harkov”, a declarat președintele Volodimir Zelenski pe 20 decembrie.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T16:11:13+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/russia-tormenting-zaporizhzhia-as-energy-strikes-mount-zelensky-says-2/"
+        }
+      ],
+      "ai": false
     }
   ],
-  "script_run_time": "2026-12-20T19:04:22.874782+00:00",
+  "script_run_time": "2026-12-20T19:15:15.201708+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
   "stats": {
     "sources_ok": 13,
     "sources_total": 15,
-    "candidates": 28,
+    "candidates": 43,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
