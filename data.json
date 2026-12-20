@@ -1,17 +1,33 @@
 {
   "news": [
     {
-      "title": "Ilie Bolojan acuză PSD de iresponsabilitate în privința salarizării: „A creat așteptări care nu pot fi susținute de buget”",
-      "summary": "Pensii și alocații mai mari, salarii înghețate în sectorul public și un deficit bugetar estimat la 5,3% din PIB. Acestea sunt câteva dintre prevederile planului Guvernului Niculescu pentru 2027. Într-un interviu acordat în exclusivitate pentru Digi24, Ilie Bolojan, președintele PNL, critică proiectul de buget și spune că reducerea deficitului trebuie să rămână o prioritate, pentru ca România să nu",
+      "title": "Atac cibernetic la cel mai mare retailer din Franța. Ce date au fost compromise",
+      "summary": "Grupul de supermarketuri și hipermarketuri E.Leclerc, cel mai mare distribuitor din Franța, a fost vizat de un atac cibernetic, fiind accesate date ale deținătorilor cardurilor de fidelitate, a anunțat retailerul duminică, confirmând informațiile publicate anterior de site-urile de specialitate Cyberattaque.org și FrenchBreaches. Datele care ar fi putut fi divulgate pot include „informații de iden",
       "category": "altele",
       "importance": null,
       "status": "single",
-      "date": "2026-12-20T19:17:56+00:00",
+      "date": "2026-12-20T19:27:16+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/atac-cibernetic-la-cel-mai-mare-retailer-din-franta-ce-date-au-fost-compromise-2438157"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Timișoara, primul oraș liber: Bolojan reamintește sacrificiul din 1989 și avertizează asupra pericolelor actuale",
+      "summary": "Preşedintele PNL, Ilie Bolojan, a amintit duminică, într-un mesaj, că, acum 37 de ani, pe 20 decembrie 1989, Timişoara devenea primul oraş liber de comunism din România, zeci de mii de oameni ieşind în centrul oraşului, iar armata retrăgându-se în cazărmi, „după câteva zile de proteste, de fapte de curaj şi de jertfe”.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T19:24:44+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/ilie-bolojan-acuza-psd-de-iresponsabilitate-in-privinta-salarizarii-a-creat-asteptari-care-nu-pot-fi-sustinute-de-buget-4088791"
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/timisoara-primul-oras-liber-bolojan-reaminteste-sacrificiul-din-1989-si-avertizeaza-asupra-pericolelor-actuale-4088819"
         }
       ],
       "ai": false
@@ -60,22 +76,6 @@
           "name": "Digi24",
           "kind": "rss",
           "link": "https://www.digi24.ro/stiri/sport/handbal/franta-campioana-europeana-pentru-a-doua-oara-norvegia-contesta-bronzul-ungariei-4088779"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Manchester United ajunge pe ultimul loc în clasamentul Premier League după înfrângerea cu Arsenal",
-      "summary": "Arsenal a învins-o pe Manchester United cu 3-2, obținând un avans de șase puncte în fruntea clasamentului, în timp ce echipa lui Pochettino se prăbușește.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T18:33:17+00:00",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "kind": "rss",
-          "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss"
         }
       ],
       "ai": false
@@ -193,14 +193,14 @@
       "ai": false
     }
   ],
-  "script_run_time": "2026-12-20T19:24:35.241856+00:00",
+  "script_run_time": "2026-12-20T19:29:28.613533+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
   "stats": {
     "sources_ok": 14,
     "sources_total": 15,
-    "candidates": 56,
+    "candidates": 57,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
