@@ -3,3 +3,4 @@ beautifulsoup4
 feedparser
 anthropic>=0.40
 tzdata
+deep-translator>=1.11
