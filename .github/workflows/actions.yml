@@ -2,7 +2,7 @@ name: actualizare știri
 
 on:
   schedule:
-    - cron: '*/10 * * * *' 
+    - cron: '*/10 * * * *' # la fiecare 30 de minute
   workflow_dispatch:
     inputs:
       force_digest:
