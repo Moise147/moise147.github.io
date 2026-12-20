@@ -1,65 +1,81 @@
 {
   "news": [
     {
-      "title": "Bolojan: Dacă guvernul păstrează echilibrele, PNL nu va susține o moțiune de cenzură. Asta nu pentru că girăm acest executiv",
-      "summary": "Ilie Bolojan a declarat la Digi24, duminică seara, că Partidul Național Liberal se va comporta responsabil și nu va susține moțiunea de cenzură anunțată de AUR. Dar, subliniază președintele PNL, „nu pentru că am vrea, într-o formă sau alta, să girăm acest guvern”, ci pentru că România are nevoie de guvern în contextul evaluărilor de rating din ianuarie și februarie.",
+      "title": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
+      "summary": "Cu câteva ore înainte, Zelenski a dezvăluit, de asemenea, că Uniunea Europeană va plăti încă 9,85 miliarde de euro (10,5 miliarde USD) Ucrainei înainte de sfârșitul anului 2026.",
       "category": "altele",
       "importance": null,
       "status": "single",
-      "date": "2026-12-20T19:33:48+00:00",
+      "date": "2026-12-20T21:47:01+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "🛵 Regiunea Harkov: un grup de drone se îndreaptă spre Bohoduhiv.",
+      "summary": "🛵 Regiunea Harkov: un grup de drone se îndreaptă spre Bohoduhiv.",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-20T21:34:11+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106692"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "🛵 Regiunea Sumî: un grup de drone lângă Ohtîrka în direcția regiunii Poltava.",
+      "summary": "🛵 Regiunea Sumî: un grup de drone lângă Ohtîrka în direcția regiunii Poltava.",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-20T21:13:41+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106691"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Volodimir Zelenski anunță noi fonduri europene pentru Ucraina: aproape 10 miliarde de euro, până la finalul anului",
+      "summary": "Noi tranşe de sprijin financiar pentru apărarea şi bugetul Ucrainei urmează să sosească din partea Uniunii Europene în această săptămână. Kievul se aşteaptă să primească 9 miliarde 850 de milioane de euro, a anunţat preşedintele Volodimir Zelenski, potrivit Ukrinform.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T20:34:21+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/bolojan-daca-guvernul-pastreaza-echilibrele-pnl-nu-va-sustine-o-motiune-de-cenzura-asta-nu-pentru-ca-giram-acest-executiv-4088835"
+          "link": "https://www.digi24.ro/stiri/externe/ue/volodimir-zelenski-anunta-noi-fonduri-europene-pentru-ucraina-aproape-10-miliarde-de-euro-pana-la-finalul-anului-4088867"
         }
       ],
       "ai": false
     },
     {
-      "title": "Atac cibernetic la cel mai mare retailer din Franța. Ce date au fost compromise",
-      "summary": "Grupul de supermarketuri și hipermarketuri E.Leclerc, cel mai mare distribuitor din Franța, a fost vizat de un atac cibernetic, fiind accesate date ale deținătorilor cardurilor de fidelitate, a anunțat retailerul duminică, confirmând informațiile publicate anterior de site-urile de specialitate Cyberattaque.org și FrenchBreaches. Datele care ar fi putut fi divulgate pot include „informații de iden",
+      "title": "Volodimir Zelenski îl invită pe Trump să facă prima sa vizită la Kiev, după ce Putin „a acceptat un armistițiu de sărbători”",
+      "summary": "Volodimir Zelenski spune că l-a invitat pe Donald Trump să efectueze prima sa vizită în Ucraina în calitate de președinte, „pentru a putea vedea și auzi el însuși ce gândesc cu adevărat ucrainenii”.",
       "category": "altele",
       "importance": null,
       "status": "single",
-      "date": "2026-12-20T19:27:16+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/atac-cibernetic-la-cel-mai-mare-retailer-din-franta-ce-date-au-fost-compromise-2438157"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Timișoara, primul oraș liber: Bolojan reamintește sacrificiul din 1989 și avertizează asupra pericolelor actuale",
-      "summary": "Preşedintele PNL, Ilie Bolojan, a amintit duminică, într-un mesaj, că, acum 37 de ani, pe 20 decembrie 1989, Timişoara devenea primul oraş liber de comunism din România, zeci de mii de oameni ieşind în centrul oraşului, iar armata retrăgându-se în cazărmi, „după câteva zile de proteste, de fapte de curaj şi de jertfe”.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T19:24:44+00:00",
+      "date": "2026-12-20T19:56:13+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/timisoara-primul-oras-liber-bolojan-reaminteste-sacrificiul-din-1989-si-avertizeaza-asupra-pericolelor-actuale-4088819"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-      "summary": "Au trecut mai bine de 90 de ani de la Holodomorul din Ucraina, o foamete care a ucis aproape 4 milioane de oameni. Mykhailo Rudenko, în vârstă de 102 ani, își poate aminti încă foametea și moartea și cum familia sa abia a supraviețuit.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T19:05:00+00:00",
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "kind": "rss",
-          "link": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf"
+          "link": "https://www.digi24.ro/stiri/externe/volodimir-zelenski-il-invita-pe-trump-sa-faca-prima-sa-vizita-la-kiev-dupa-ce-putin-a-acceptat-un-armistitiu-de-sarbatori-4088855"
         }
       ],
       "ai": false
@@ -175,32 +191,16 @@
         }
       ],
       "ai": false
-    },
-    {
-      "title": "Zelensky announces almost 10 billion euros in EU aid to come by end of 2026",
-      "summary": "„Datorită acestui lucru, ne vom finanța integral bugetul de apărare pentru acest an, așa cum am convenit cu Uniunea Europeană”, a declarat Zelenski.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T15:09:04+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
-        }
-      ],
-      "ai": false
     }
   ],
-  "script_run_time": "2026-12-20T19:38:09.024658+00:00",
+  "script_run_time": "2026-12-20T22:16:17.416704+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
   "stats": {
     "sources_ok": 14,
     "sources_total": 15,
-    "candidates": 57,
+    "candidates": 58,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -209,7 +209,7 @@
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 17,
+        "found": 18,
         "used": 6
       },
       "South Front": {
