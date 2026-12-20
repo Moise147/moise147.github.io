@@ -7,12 +7,12 @@
   <style>
     :root {
       --bg: #f5f6f8; --card: #ffffff; --text: #1b1f24; --muted: #6a737d;
-      --accent: #007acc; --border: #e1e4e8; --warn: #b35900; --ok: #1a7f37; --alert: #d1242f;
+      --accent: #007acc; --border: #e1e4e8; --warn: #b35900; --alert: #d1242f;
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #12151a; --card: #1b2027; --text: #e6e9ee; --muted: #9aa4af;
-        --accent: #4aa8e8; --border: #2c333c; --warn: #e3a05a; --ok: #56c271; --alert: #ff7b72;
+        --accent: #4aa8e8; --border: #2c333c; --warn: #e3a05a; --alert: #ff7b72;
       }
     }
     * { box-sizing: border-box; }
@@ -20,123 +20,116 @@
            font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
     main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
     h1 { margin: 0 0 4px; font-size: 1.6rem; }
-    .status { color: var(--muted); font-size: .85rem; margin-bottom: 16px; }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-    .chip { border: 1px solid var(--border); background: var(--card); color: var(--text);
-            border-radius: 999px; padding: 4px 12px; font: inherit; font-size: .85rem; cursor: pointer; }
-    .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
-    .item { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent);
-            border-radius: 8px; padding: 14px 16px; margin: 0 0 12px; }
-    .item h2 { margin: 0 0 6px; font-size: 1.05rem; line-height: 1.35; }
-    .item p { margin: 0 0 10px; }
-    .meta { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center;
-            color: var(--muted); font-size: .8rem; }
-    .badge { border: 1px solid var(--border); border-radius: 4px; padding: 0 6px; font-size: .75rem; }
-    .imp { letter-spacing: 1px; color: var(--accent); }
-    .confirmed { color: var(--ok); } .unverified { color: var(--warn); }
-    .meta a { color: var(--accent); text-decoration: none; }
-    .meta a:hover { text-decoration: underline; }
-    .item.alert { border-left-color: var(--alert); }
-    .badge.alert { background: var(--alert); border-color: var(--alert); color: #fff; font-weight: 600; }
-    .digest { background: var(--card); border: 1px solid var(--border); border-radius: 8px;
-              padding: 14px 16px; margin: 0 0 16px; }
-    .digest summary { cursor: pointer; font-weight: 600; }
-    .digest .date { color: var(--muted); font-weight: 400; font-size: .85rem; margin-left: 6px; }
-    .digest h2 { margin: 10px 0 6px; font-size: 1.05rem; line-height: 1.35; }
+    .status { color: var(--muted); font-size: .85rem; margin-bottom: 12px; }
+    .refresh { display: inline-block; margin: 0 0 16px; padding: 8px 14px; border-radius: 8px;
+               background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: .9rem; }
+    .refresh-hint { color: var(--muted); font-size: .8rem; margin: -10px 0 16px; }
+    .digest { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent);
+              border-radius: 8px; padding: 14px 16px; margin: 0 0 20px; }
+    .digest h2 { margin: 0 0 6px; font-size: 1.1rem; line-height: 1.35; }
+    .digest .when { color: var(--muted); font-size: .8rem; margin-bottom: 8px; }
     .digest p { margin: 0 0 8px; }
     .digest ul { margin: 0; padding-left: 20px; }
-    .empty, .notice { color: var(--muted); }
-    .notice { border: 1px dashed var(--warn); border-radius: 8px; padding: 8px 12px;
-              margin-bottom: 16px; font-size: .85rem; color: var(--warn); }
+    .search { width: 100%; padding: 10px 14px; margin-bottom: 8px; font: inherit; color: var(--text);
+             background: var(--card); border: 1px solid var(--border); border-radius: 8px; }
+    .search:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+    .day { margin: 22px 0 8px; font-size: .95rem; font-weight: 600; color: var(--muted);
+           text-transform: capitalize; border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+    .item { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent);
+            border-radius: 8px; padding: 12px 14px; margin: 0 0 10px; }
+    .item.important { border-left-color: var(--alert); }
+    .item h2 { margin: 0 0 4px; font-size: 1rem; line-height: 1.35; }
+    .item p { margin: 0 0 8px; }
+    .meta { display: flex; flex-wrap: wrap; gap: 4px 12px; color: var(--muted); font-size: .8rem; }
+    .meta a { color: var(--accent); text-decoration: none; }
+    .meta a:hover { text-decoration: underline; }
+    .badge { border: 1px solid var(--alert); color: var(--alert); border-radius: 4px; padding: 0 6px; font-weight: 600; }
+    .empty { color: var(--muted); }
+    .notice { border: 1px dashed var(--warn); border-radius: 8px; padding: 8px 12px; margin-bottom: 16px;
+              font-size: .85rem; color: var(--warn); }
   </style>
 </head>
 <body>
 <main>
   <h1>Știri importante</h1>
-  <div class="status" id="status"></div>
+  <div class="status" id="status">Se încarcă...</div>
+  <a class="refresh" id="refresh" target="_blank" rel="noopener noreferrer"
+     href="https://github.com/Moise147/moise147.github.io/actions/workflows/actions.yml">Regenerează rezumatul și caută știri noi</a>
+  <div class="refresh-hint">Se deschide GitHub Actions: apasă „Run workflow”, bifează „Regenerează acum rezumatul zilei” și apoi „Run workflow” din nou.</div>
   <div id="notice"></div>
   <div id="digest"></div>
-  <div class="chips" id="chips"></div>
-  <div id="messages">Se încarcă știrile...</div>
+  <input type="search" id="search" class="search" placeholder="Caută în știrile din ultimele 3 zile..." aria-label="Caută știri">
+  <div id="messages"></div>
 </main>
 
 <script>
 (function () {
-  const STATUS = {
-    confirmed: ["Confirmat de mai multe surse", "confirmed"],
-    single: ["O singură sursă", ""],
-    unverified: ["Neverificat (doar Telegram)", "unverified"]
-  };
+  const TZ = "Europe/Bucharest";
   const $ = id => document.getElementById(id);
-  const fmt = iso => new Date(iso).toLocaleString("ro-RO", { dateStyle: "short", timeStyle: "short" });
+
+  function el(tag, text, cls) {
+    const e = document.createElement(tag);
+    if (text != null) e.textContent = text;   // textContent: nimic din surse nu e interpretat ca HTML
+    if (cls) e.className = cls;
+    return e;
+  }
+  function safeUrl(u) {
+    try { const p = new URL(u); return (p.protocol === "https:" || p.protocol === "http:") ? p.href : null; }
+    catch (e) { return null; }
+  }
+  const dayKey = iso => new Date(iso).toLocaleDateString("sv-SE", { timeZone: TZ });   // AAAA-LL-ZZ, ora României
+  const dayLabel = iso => new Date(iso).toLocaleDateString("ro-RO", { timeZone: TZ, weekday: "long", day: "numeric", month: "long" });
+  const hm = iso => new Date(iso).toLocaleTimeString("ro-RO", { timeZone: TZ, hour: "2-digit", minute: "2-digit" });
+  const stamp = iso => new Date(iso).toLocaleString("ro-RO", { timeZone: TZ, dateStyle: "short", timeStyle: "short" });
 
   function ago(iso) {
     const min = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
     if (min < 60) return "acum " + min + " min";
     const h = Math.round(min / 60);
-    return h < 24 ? "acum " + h + " h" : fmt(iso);
+    return h < 24 ? "acum " + h + " h" : stamp(iso);
   }
 
-  function el(tag, text, cls) {
-    const e = document.createElement(tag);
-    if (text != null) e.textContent = text;   // textContent: nimic din surse nu este interpretat ca HTML
-    if (cls) e.className = cls;
-    return e;
-  }
+  let feed = [], important = new Set();
 
-  function safeUrl(u) {
-    try { const p = new URL(u); return (p.protocol === "https:" || p.protocol === "http:") ? p.href : null; }
-    catch (e) { return null; }
-  }
-
-  let alertMin = 9;
-
-  function card(n) {
-    const isAlert = n.ai && n.importance >= alertMin;
-    const li = el("article", null, "item" + (isAlert ? " alert" : ""));
-    li.append(el("h2", n.title || n.summary || ""));
-    if (n.title && n.summary) li.append(el("p", n.summary));
-
+  function card(f) {
+    const isImp = important.has(f.link);
+    const li = el("article", null, "item" + (isImp ? " important" : ""));
+    li.append(el("h2", f.title));
+    if (f.text) li.append(el("p", f.text));
     const meta = el("div", null, "meta");
-    if (isAlert) meta.append(el("span", "ALERTĂ", "badge alert"));
-    if (n.category && n.category !== "altele") meta.append(el("span", n.category, "badge"));
-    if (n.importance) {
-      const dots = el("span", "●".repeat(Math.round(n.importance / 2)), "imp");
-      dots.title = "Importanță " + n.importance + "/10";
-      meta.append(dots);
-    }
-    const st = STATUS[n.status];
-    if (st) meta.append(el("span", st[0], st[1]));
-    if (n.date) meta.append(el("span", ago(n.date)));
-    (n.sources || []).forEach(s => {
-      const href = safeUrl(s.link);
-      if (!href) return;
-      const a = el("a", s.name + (s.kind === "telegram" ? " (Telegram)" : ""));
-      a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer";
-      meta.append(a);
-    });
+    if (isImp) meta.append(el("span", "IMPORTANTĂ", "badge"));
+    meta.append(el("span", hm(f.date)));
+    meta.append(el("span", ago(f.date)));
+    const href = safeUrl(f.link);
+    const src = el("a", f.source + (f.kind === "telegram" ? " (Telegram)" : ""));
+    if (href) { src.href = href; src.target = "_blank"; src.rel = "noopener noreferrer"; }
+    meta.append(src);
     li.append(meta);
     return li;
   }
 
-  function render(news, filter) {
+  function render(query) {
     const box = $("messages");
     box.replaceChildren();
-    const shown = news.filter(n => !filter || n.category === filter);
-    if (!shown.length) { box.append(el("div", "Nu există știri disponibile.", "empty")); return; }
-    shown.forEach(n => box.append(card(n)));
+    const q = (query || "").trim().toLowerCase();
+    const shown = feed.filter(f => !q || [f.title, f.text, f.source].join(" ").toLowerCase().includes(q));
+    if (!shown.length) { box.append(el("div", q ? "Nicio știre nu corespunde căutării." : "Nu există știri în ultimele 3 zile.", "empty")); return; }
+    let lastDay = null;
+    shown.forEach(f => {                       // feed-ul este deja sortat cronologic, cel mai nou primul
+      const day = dayKey(f.date);
+      if (day !== lastDay) { box.append(el("h3", dayLabel(f.date), "day")); lastDay = day; }
+      box.append(card(f));
+    });
   }
 
   function renderDigest(d) {
     if (!d || !d.headline || !d.overview) return;
-    const box = el("details", null, "digest");
-    box.open = true;
-    const sum = el("summary", "Rezumatul zilei");
-    if (d.date) {
-      const [y, m, day] = String(d.date).split("-");
-      if (y && m && day) sum.append(el("span", day + "." + m + "." + y, "date"));
-    }
-    box.append(sum, el("h2", d.headline), el("p", d.overview));
+    const box = el("section", null, "digest");
+    box.append(el("h2", d.headline));
+    const today = dayKey(new Date().toISOString());
+    const when = d.date === today ? "Rezumatul zilei de azi" : "Rezumatul din " + d.date;
+    box.append(el("div", when + (d.generated ? " · generat " + stamp(d.generated) : ""), "when"));
+    box.append(el("p", d.overview));
     if (Array.isArray(d.points) && d.points.length) {
       const ul = el("ul");
       d.points.forEach(p => ul.append(el("li", String(p))));
@@ -145,53 +138,34 @@
     $("digest").replaceChildren(box);
   }
 
-  function chips(news) {
-    const box = $("chips");
-    const cats = [...new Set(news.map(n => n.category).filter(Boolean))];
-    if (cats.length < 2) return;
-    let active = null;
-    const buttons = [["Toate", null], ...cats.map(c => [c, c])].map(([label, value]) => {
-      const b = el("button", label, "chip");
-      b.type = "button";
-      b.setAttribute("aria-pressed", String(value === null));
-      b.onclick = () => {
-        active = value;
-        buttons.forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-        render(news, active);
-      };
-      return b;
-    });
-    box.append(...buttons);
-  }
+  // Rezumatul este opțional: dacă lipsește, pagina rămâne funcțională.
+  const digestReq = fetch("digest.json", { cache: "no-store" })
+    .then(r => r.ok ? r.json() : null).then(renderDigest).catch(() => {});
 
-  // Rezumatul zilei este opțional: dacă lipsește sau eșuează, pagina rămâne neschimbată.
-  fetch("digest.json", { cache: "no-store" })
-    .then(r => r.ok ? r.json() : null)
-    .then(renderDigest)
-    .catch(() => {});
+  const feedReq = fetch("news_feed.json", { cache: "no-store" })
+    .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
+  const dataReq = fetch("data.json", { cache: "no-store" })
+    .then(r => r.ok ? r.json() : null).catch(() => null);
 
-  fetch("data.json", { cache: "no-store" })
-    .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-    .then(data => {
-      const news = Array.isArray(data.news) ? data.news : [];
-      if (Number.isFinite(data.alert_min_importance)) alertMin = data.alert_min_importance;
+  Promise.all([feedReq, dataReq, digestReq])
+    .then(([items, data]) => {
+      feed = (Array.isArray(items) ? items : []).sort((a, b) => new Date(b.date) - new Date(a.date));
+      if (data && Array.isArray(data.news)) {
+        data.news.forEach(n => (n.sources || []).forEach(s => important.add(s.link)));
+      }
       const parts = [];
-      if (data.script_run_time) parts.push("Actualizat: " + fmt(data.script_run_time));
-      if (data.stats && data.stats.sources_total)
-        parts.push("surse active: " + data.stats.sources_ok + "/" + data.stats.sources_total);
-      if (data.ai && data.model) parts.push("filtrat cu AI (" + data.model + ")");
+      if (data && data.script_run_time) parts.push("Actualizat: " + stamp(data.script_run_time));
+      parts.push(feed.length + " știri din ultimele 3 zile");
       $("status").textContent = parts.join(" · ");
-
-      if (data.script_run_time && !data.ai)
-        $("notice").append(el("div",
-          "Filtrarea AI este inactivă: se afișează o selecție simplă, în limba originală. " +
-          "Verifică secretul ANTHROPIC_API_KEY din setările repo-ului.", "notice"));
-
-      chips(news);
-      render(news, null);
+      if (data && data.script_run_time && !data.ai)
+        $("notice").append(el("div", "Filtrarea AI nu este activă: se afișează toate știrile, dar fără selecție. " +
+          "Verifică secretele pentru AI din setările repo-ului.", "notice"));
+      $("search").addEventListener("input", e => render(e.target.value));
+      render("");
     })
     .catch(err => {
-      $("messages").textContent = "Eroare la încărcarea datelor";
+      $("status").textContent = "";
+      $("messages").textContent = "Eroare la încărcarea știrilor.";
       console.error(err);
     });
 })();
