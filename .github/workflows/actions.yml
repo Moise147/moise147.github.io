@@ -2,11 +2,11 @@ name: actualizare știri
 
 on:
   schedule:
-    - cron: '*/10 * * * *' # la fiecare 10 minute
+    - cron: '*/10 * * * *' 
   workflow_dispatch:
     inputs:
       force_digest:
-        description: 'Generează acum rezumatul zilei (chiar dacă a fost deja generat)'
+        description: 'Regenerează acum rezumatul zilei'
         type: boolean
         default: false
       test_alert:
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,34 +33,16 @@ jobs:
       - name: instalează dependențe Python
         run: pip install -r requirements.txt
 
-      - name: restaurează modelul Ollama din cache 
-        uses: actions/cache@v4
-        with:
-          path: ~/.ollama
-          key: ollama-qwen25-3b-${{ runner.os }}-v2
-
-      - name: instalează Ollama (rezervă, dacă Gemini nu răspunde)
-        run: curl -fsSL https://ollama.com/install.sh | sh
-
-      - name: pornește Ollama și descarcă modelul
-        run: |
-          # Nu există systemd în GitHub Actions: pornim serverul direct.
-          nohup ollama serve > ollama.log 2>&1 &
-          for i in $(seq 1 60); do
-            curl -fsS http://127.0.0.1:11434/api/tags >/dev/null 2>&1 && break
-            sleep 2
-          done
-          curl -fsS http://127.0.0.1:11434/api/tags >/dev/null || { echo "::error::Ollama nu pornește"; cat ollama.log; exit 1; }
-          # pull verifică doar dacă modelul din cache este la zi
-          ollama pull qwen2.5:3b
-
-      - name: culege, traduce și filtrează știrile
+      - name: culege, traduce, filtrează și generează rezumatul
         run: python main.py
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }} # gratuit: Google AI Studio
-          OLLAMA_HOST: http://127.0.0.1:11434 # rezerva locală pe runner
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }} # opțional, implicit gemini-2.5-flash-lite
-          OLLAMA_MODEL: ${{ vars.OLLAMA_MODEL }} # opțional, implicit qwen2.5:3b
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NEWS_MODEL: ${{ vars.NEWS_MODEL }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+          LIBRETRANSLATE_URL: ${{ vars.LIBRETRANSLATE_URL }}
+          LIBRETRANSLATE_API_KEY: ${{ secrets.LIBRETRANSLATE_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -71,7 +53,7 @@ jobs:
         run: |
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          for f in data.json digest.json state.json feed.json news_archive.txt; do
+          for f in data.json digest.json state.json news_feed.json news_archive.txt; do
             [ -f "$f" ] && git add "$f"
           done
           if git diff --cached --quiet; then
@@ -81,7 +63,3 @@ jobs:
           git commit -m "actualizare știri"
           git pull --rebase --autostash origin main
           git push
-
-      - name: log Ollama la eroare
-        if: failure()
-        run: cat ollama.log 2>/dev/null || true
