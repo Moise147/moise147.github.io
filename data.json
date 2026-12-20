@@ -1,17 +1,49 @@
 {
   "news": [
     {
-      "title": "Donald Trump investește un miliard de dolari în „zidul inteligent” de la granița cu Mexicul. Turnurile cu IA stârnesc controverse",
-      "summary": "Administrația Trump extinde rețeaua de turnuri autonome de supraveghere de la granița dintre Statele Unite și Mexic, într-un proiect care combină inteligența artificială, camerele de înaltă rezoluție și senzorii termici. Autoritățile susțin că tehnologia îi ajută pe agenții de frontieră să detecteze trecerile ilegale, însă criticii avertizează asupra costurilor ridicate, a defecțiunilor tehnice și",
+      "title": "Franţa, campioană europeană pentru a doua oară. Norvegia contestă bronzul Ungariei",
+      "summary": "Naţionala Franţei a câştigat duminică, la Katowice, al doilea titlu european din palmares, după finala cu Germania, scor 28-18 (15-6), în finala CE2026. Medalia de bronz a revenit Ungariei, care a învins în prelungiri multipla campioană Norvegia, scor 41-38 (19-20, 33-33), rezultat contestat oficial de echipa nordică. România a încheiat competiţia pe locul 8.",
       "category": "altele",
       "importance": null,
       "status": "single",
-      "date": "2026-12-20T18:38:53+00:00",
+      "date": "2026-12-20T18:51:35+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/sua/donald-trump-investeste-un-miliard-de-dolari-in-zidul-inteligent-de-la-granita-cu-mexicul-turnurile-cu-ia-starnesc-controverse-4088761"
+          "link": "https://www.digi24.ro/stiri/sport/handbal/franta-campioana-europeana-pentru-a-doua-oara-norvegia-contesta-bronzul-ungariei-4088779"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "🏍 Regiunea Harkov: o dronă cu reacție se îndreaptă spre Barvinkove",
+      "summary": "🏍 Regiunea Harkov: o dronă cu reacție se îndreaptă spre Barvinkove",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-20T18:50:14+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106682"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Manchester United ajunge pe ultimul loc în clasamentul Premier League după înfrângerea cu Arsenal",
+      "summary": "Arsenal a învins-o pe Manchester United cu 3-2, obținând un avans de șase puncte în fruntea clasamentului, în timp ce echipa lui Pochettino se prăbușește.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T18:33:17+00:00",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "kind": "rss",
+          "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss"
         }
       ],
       "ai": false
@@ -65,22 +97,6 @@
       "ai": false
     },
     {
-      "title": "🏍 Regiunea Nikolaev: o dronă cu reacție se îndreaptă spre Bereznegovate",
-      "summary": "🏍 Regiunea Mîkolaiv: dronă cu reacție în direcția Berezneguvate",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T18:08:19+00:00",
-      "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106680"
-        }
-      ],
-      "ai": false
-    },
-    {
       "title": "Un atac cu dronă oprește pomparea petrolului în Basra, în timp ce IRGC raportează explozii pe tancuri petroliere în Strâmtoarea Ormuz",
       "summary": "Pomparea țițeiului în Basra a fost suspendată temporar după ce o dronă a lovit un tanc petrolier în apele irakiene, iar resturile au lovit o a doua navă. Separat, Gardienii Revoluției din Iran au raportat explozii și incendii pe alte două petroliere din Strâmtoarea Ormuz.",
       "category": "altele",
@@ -97,38 +113,6 @@
       "ai": false
     },
     {
-      "title": "🚀Racheta de croazieră „Filin” în apropierea localităților Peregonivka, Babanka (regiunea Cerkasy), îndreptându-se spre regiunea Vinnița.",
-      "summary": "🚀Racheta de croazieră „Filin” în apropierea localităților Peregonivka, Babanka (regiunea Cerkasy), îndreptându-se spre regiunea Vinnița.",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T18:02:55+00:00",
-      "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106678"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "🏍 Regiunea Dnipropetrovsk - o dronă cu reacție a trecut pe lângă Radușne ➡️ îndreptându-se spre Krivoi Rog.",
-      "summary": "🏍 Regiunea Dnipropetrovsk - o dronă cu reacție a trecut pe lângă Radușne ➡️ îndreptându-se spre Krivoi Rog.",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T17:58:26+00:00",
-      "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106677"
-        }
-      ],
-      "ai": false
-    },
-    {
       "title": "„Nu știu ce altă țară se mai poate lăuda cu asta”, afirmă românca premiată internațional anul acesta la un mare festival de film",
       "summary": "Filmul „Fjord” al lui Cristian Mungiu e în centrul atenției datorită șanselor sale la Premiile Oscar, însă există și un alt lungmetraj românesc care ne-a reprezentat cu succes anul acesta în afara țării. Monica Felea, care conduce compania din România care a fost aleasă în 2026 distribuitorul european de film al anului, a vorbit recent, …",
       "category": "altele",
@@ -140,22 +124,6 @@
           "name": "HotNews.ro",
           "kind": "rss",
           "link": "https://hotnews.ro/nu-stiu-ce-alta-tara-se-mai-poate-lauda-cu-asta-afirma-romanca-premiata-international-anul-acesta-la-un-mare-festival-de-film-2438115"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Military Situation In Ukraine And Ukrainian Attacks On Russian Territory On December 20, 2026 (Maps Update)",
-      "summary": "Military Situation In Ukraine And Ukrainian Attacks On Russian Territory On December 20, 2026 (Maps Update)",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T17:35:35+00:00",
-      "sources": [
-        {
-          "name": "South Front",
-          "kind": "telegram",
-          "link": "https://t.me/southfronteng/66288"
         }
       ],
       "ai": false
@@ -191,20 +159,52 @@
         }
       ],
       "ai": false
+    },
+    {
+      "title": "Germany ratifies convention establishing International Claims Commission for Ukraine",
+      "summary": "Germania a devenit a 15-a țară care a ratificat convenția de înființare a unei Comisii Internaționale de Soluționare a Cererilor de Despăgubire pentru Ucraina, fiind necesare încă 10 ratificări.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T16:33:00+00:00",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068633/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Russia contradicts itself in reports on Ukrainian drones \"downed\" and drone factories \"hit\"",
+      "summary": "Analiștii OSINT afirmă că Rusia a susținut că a doborât peste 10.000 de drone ucrainene pe lună, din iunie până în noiembrie 2026, inclusiv un număr record de 18.109 în august, în ciuda faptului că a raportat în mod regulat atacuri asupra instalațiilor de producție de drone.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T16:25:00+00:00",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068632/"
+        }
+      ],
+      "ai": false
     }
   ],
-  "script_run_time": "2026-12-20T18:40:42.632576+00:00",
+  "script_run_time": "2026-12-20T18:54:02.000352+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
   "stats": {
     "sources_ok": 14,
     "sources_total": 15,
-    "candidates": 28,
+    "candidates": 42,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 19,
+        "found": 20,
         "used": 6
       },
       "AMK Mapping": {
