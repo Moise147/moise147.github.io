@@ -1,0 +1,5 @@
+{
+  "name": "Știri importante",
+  "description": "Agregator de știri importante în limba română cu arhivă, filtrare după categorie, căutare și rezumat zilnic.",
+  "requestFramePermissions": []
+}
