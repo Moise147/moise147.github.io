@@ -1,286 +1,135 @@
 {
   "news": [
     {
-      "title": "Putin reafirmă obiectivele operațiunii din Ucraina, iar Belousov avertizează asupra unui posibil război cu NATO",
-      "summary": "Putin a spus că vor fi atinse toate obiectivele operațiunii militare speciale din Ucraina. Ministrul Apărării, Andrei Belousov, a avertizat că NATO se pregătește pentru un posibil război de mare amploare în jurul anului 2030. Declarațiile au fost făcute pe 17 decembrie, la o reuniune extinsă; textul sursei este incomplet.",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-17T18:17:08+00:00",
+      "title": "Ucraina și UE: Asistențe și Reintroducere",
+      "summary": "Ucraina anunță asistențe financiară de 10 miliarde de euro de către UE, în timp ce Romsilva pregătește reintroducerea elanului în fauna României. Consiliul de Securitate al Națiunilor Unite a decis ca un înalt funcționar să conducă ONU în interim.",
+      "category": "război",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-20T15:29:13+00:00",
       "sources": [
         {
-          "name": "South Front",
-          "kind": "telegram",
-          "link": "https://t.me/southfronteng/66206"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Pentru tango sunt necesari doi, pentru crimă, unul",
-      "summary": "Opinie: articolul compară Donețkul cu Danzigul, puntea terestră spre Crimeea cu Coridorul polonez și cerințele Kremlinului față de guvernul de la Kiev cu cerințele lui Hitler față de Varșovia, afirmând că acesta este miezul argumentului Kremlinului.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-17T17:55:20+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
+          "name": "BBC News – World",
           "kind": "rss",
-          "link": "https://kyivindependent.com/it-takes-two-to-tango-and-one-to-murder/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "UE adoptă un nou pachet de sancțiuni împotriva Rusiei, dar sistemul dă semne de oboseală",
-      "summary": "Al 22-lea pachet de sancțiuni al UE împotriva Rusiei a intrat în vigoare pe 17 decembrie. Articolul arată însă că UE întâmpină dificultăți în a găsi noi modalități de a crește presiunea asupra Moscovei.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-17T17:47:55+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Forțele ruse lovesc din nou salvatorii din Zaporijjea și rănesc cinci persoane",
-      "summary": "Pe 17 decembrie, forțele ruse au atacat din nou cu drone salvatorii din Zaporijjea. Cinci persoane au fost rănite și duse la spital.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-17T17:43:00+00:00",
-      "sources": [
-        {
-          "name": "Ukrainska Pravda (EN)",
-          "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068261/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Curtea de Justiție a UE susține sancțiunile împotriva unor oligarhi ruși, anulând o hotărâre anterioară",
-      "summary": "Curtea de Justiție a UE a confirmat că Mihail Fridman și Petr Aven „au beneficiat de la factorii de decizie ruși responsabili de destabilizarea Ucrainei”.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-17T17:41:13+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/eu-court-backs-sanctions-against-russian-oligarchs-overturning-earlier-ruling/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Putin decorează ruși responsabili de crime de război în Ucraina, arată o anchetă",
-      "summary": "O anchetă comună arată că Kremlinul acordă distincții de stat unor ruși responsabili de crime de război în Ucraina și le sprijină cariera politică.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-17T17:21:00+00:00",
-      "sources": [
-        {
-          "name": "Ukrainska Pravda (EN)",
-          "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068254/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Episodul Lavric. Una dintre cele mai discrete intelectuale din România oferă o lecție de rezistență și omenie. Povestea ei trebuie să fie și",
-      "summary": "Cred că față de trecut avem o obligație și o libertate. Obligația de a-l cunoaște în întregime și libertatea de a alege ce ducem mai departe. În timp ce senatorul AUR Sorin Lavric stârnea reacții cu vorbele sale despre femei, Monica Pillat, fiica scriitorului Dinu Pillat, condamnat de comunişti la 25 de ani de muncă …",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-17T17:07:52+00:00",
-      "sources": [
+          "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/episodul-lavric-una-dintre-cele-mai-discrete-intelectuale-din-romania-ofera-o-lectie-de-rezistenta-si-omenie-povestea-ei-trebuie-sa-fie-si-mai-cunoscuta-2434465"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Israelul extinde licențele de export de apărare către Ucraina",
-      "summary": "Israelul emite mai multe licențe pentru exportul de produse și tehnologie militară către Ucraina, în special sisteme antidronă, potrivit The Jerusalem Post.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-17T17:05:00+00:00",
-      "sources": [
-        {
-          "name": "Ukrainska Pravda (EN)",
-          "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068252/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Lovituri ruse asupra podurilor și instalațiilor energetice din Ucraina (video)",
-      "summary": "Pe 17 decembrie, Rusia a anunțat că a lovit mai multe instalații de transport și energie din Ucraina, printre care poduri din Zaporijjea, o stație electrică de înaltă tensiune și o locomotivă. Ministerul rus al Apărării a făcut anunțul într-un comunicat de dimineață.",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-17T16:30:19+00:00",
-      "sources": [
-        {
-          "name": "South Front",
-          "kind": "telegram",
-          "link": "https://t.me/southfronteng/66199"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Răsturnare de situație privind armistițiul anunțat de Rusia. Kremlinul spune acum că va cuprinde și Marea Neagră, cu o condiție pentru Ucrai",
-      "summary": "Armistițiile temporare din perioada Crăciunului și a Anului Nou vor include și Marea Neagră dacă Ucraina nu efectuează niciun atac acolo, a declarat joi purtătorul de cuvânt al Kremlinului, Dmitri Peskov, citat de agenția de presă Interfax. La îndemnul președintelui american Donald Trump, Rusia și Ucraina urmează să respecte trei încetări ale focului separate, de …",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-17T16:29:20+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/rasturnare-de-situatie-privind-armistitiul-anuntat-de-rusia-kremlinul-spune-acum-ca-va-cuprinde-si-marea-neagra-cu-o-conditie-pentru-ucraina-2435502"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Acordul UE–Ucraina privind transportul rutier, reînnoit pentru doi ani, cât timp Marea Neagră rămâne blocată",
-      "summary": "Premierul Serhii Koretskyi a spus că acordul este important, deoarece Rusia atacă sistematic infrastructura de transport a Ucrainei. Anul trecut, transportul rutier a reprezentat 40% din valoarea exporturilor ucrainene și 73% din importuri.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-17T16:02:16+00:00",
-      "sources": [
+          "link": "https://hotnews.ro/blocaj-major-la-onu-organizatia-nu-a-reusit-sa-si-aleaga-un-nou-secretar-general-cine-este-femeia-propusa-sa-preia-interimatul-dupa-plecarea-lui-guterres-2437962"
+        },
         {
           "name": "Kyiv Independent",
           "kind": "rss",
-          "link": "https://kyivindependent.com/ukraine-eu-trucking-agreement-renewed-for-two-years-as-black-sea-remains-blocked/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Germania va livra Ucrainei 6.000 de drone cu probleme tehnice",
-      "summary": "Germania pregătește livrarea a aproximativ 6.000 de drone de atac HX-2, produse de Helsing, deși au apărut raportări despre probleme tehnice care au afectat performanța în testele de pe front. Comanda, finanțată de guvernul german, a fost primită de compania cu sediul la München.",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-17T11:56:55+00:00",
-      "sources": [
+          "link": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
+        },
         {
-          "name": "South Front",
-          "kind": "telegram",
-          "link": "https://t.me/southfronteng/66191"
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/ce-animal-va-fi-reintrodus-in-fauna-romaniei-patru-exemplare-se-aclimatizeaza-in-neamt-2437970"
         }
       ],
-      "ai": false
+      "ai": true
     }
   ],
-  "script_run_time": "2026-12-17T18:31:13.183968+00:00",
-  "ai": false,
-  "model": null,
+  "script_run_time": "2026-12-20T15:33:25.483885+00:00",
+  "ai": true,
+  "model": "qwen2.5:3b",
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 15,
-    "sources_total": 16,
-    "candidates": 84,
+    "sources_ok": 18,
+    "sources_total": 18,
+    "candidates": 24,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 20,
-        "used": 6
+        "found": 17,
+        "used": 4
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 14,
-        "used": 6
+        "found": 17,
+        "used": 4
       },
       "South Front": {
         "ok": true,
         "found": 7,
-        "used": 6
+        "used": 4
       },
       "Kiber Boroshno": {
         "ok": true,
-        "found": 17,
-        "used": 1
+        "found": 14,
+        "used": 4
       },
       "War History Alcon After": {
         "ok": true,
-        "found": 8,
-        "used": 6
+        "found": 9,
+        "used": 4
+      },
+      "DD Geopolitics": {
+        "ok": true,
+        "found": 11,
+        "used": 4
+      },
+      "Warriors Ukrainian": {
+        "ok": true,
+        "found": 20,
+        "used": 4
+      },
+      "IL RUSSO": {
+        "ok": true,
+        "found": 18,
+        "used": 4
       },
       "BBC News – World": {
         "ok": true,
-        "found": 25,
-        "used": 6
-      },
-      "The Guardian – World": {
-        "ok": false,
-        "found": 0,
-        "used": 0
+        "found": 22,
+        "used": 4
       },
       "Al Jazeera": {
         "ok": true,
         "found": 25,
-        "used": 6
+        "used": 4
       },
       "Deutsche Welle": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 4
       },
       "Euronews": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 4
       },
       "Kyiv Independent": {
         "ok": true,
         "found": 15,
-        "used": 6
+        "used": 4
       },
       "Ukrainska Pravda (EN)": {
         "ok": true,
         "found": 20,
-        "used": 6
+        "used": 4
       },
       "HotNews.ro": {
         "ok": true,
         "found": 20,
-        "used": 6
+        "used": 4
       },
       "Digi24": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 4
       },
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 6
+        "used": 0
       },
       "The Record (cyber)": {
         "ok": true,
         "found": 5,
-        "used": 5
+        "used": 0
       }
     }
   }

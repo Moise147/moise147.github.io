@@ -1,5 +1,36 @@
 [
   {
+    "title": "Ucraina și UE: Asistențe și Reintroducere",
+    "summary": "Ucraina anunță asistențe financiară de 10 miliarde de euro de către UE, în timp ce Romsilva pregătește reintroducerea elanului în fauna României. Consiliul de Securitate al Națiunilor Unite a decis ca un înalt funcționar să conducă ONU în interim.",
+    "category": "război",
+    "importance": 8,
+    "status": "confirmed",
+    "date": "2026-12-20T15:29:13+00:00",
+    "sources": [
+      {
+        "name": "BBC News – World",
+        "kind": "rss",
+        "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "HotNews.ro",
+        "kind": "rss",
+        "link": "https://hotnews.ro/blocaj-major-la-onu-organizatia-nu-a-reusit-sa-si-aleaga-un-nou-secretar-general-cine-este-femeia-propusa-sa-preia-interimatul-dupa-plecarea-lui-guterres-2437962"
+      },
+      {
+        "name": "Kyiv Independent",
+        "kind": "rss",
+        "link": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
+      },
+      {
+        "name": "HotNews.ro",
+        "kind": "rss",
+        "link": "https://hotnews.ro/ce-animal-va-fi-reintrodus-in-fauna-romaniei-patru-exemplare-se-aclimatizeaza-in-neamt-2437970"
+      }
+    ],
+    "ai": true
+  },
+  {
     "title": "Putin reafirmă obiectivele operațiunii din Ucraina, iar Belousov avertizează asupra unui posibil război cu NATO",
     "summary": "Putin a spus că vor fi atinse toate obiectivele operațiunii militare speciale din Ucraina. Ministrul Apărării, Andrei Belousov, a avertizat că NATO se pregătește pentru un posibil război de mare amploare în jurul anului 2030. Declarațiile au fost făcute pe 17 decembrie, la o reuniune extinsă; textul sursei este incomplet.",
     "category": "altele",
