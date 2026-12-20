@@ -1,135 +1,281 @@
 {
   "news": [
     {
-      "title": "Ucraina și UE: Asistențe și Reintroducere",
-      "summary": "Ucraina anunță asistențe financiară de 10 miliarde de euro de către UE, în timp ce Romsilva pregătește reintroducerea elanului în fauna României. Consiliul de Securitate al Națiunilor Unite a decis ca un înalt funcționar să conducă ONU în interim.",
-      "category": "război",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-20T15:29:13+00:00",
+      "title": "Nicușor Dan, despre balonul meteo doborât de un F-16: „S-au respectat standardele de intervenție. Armata a procedat corect”",
+      "summary": "În cadrul conferinței de presă de la Bruxelles, președintele Nicușor Dan a fost întrebat despre nivelul de securitate al României, dar și despre balonul meteo doborât de un F-16.  Șeful statului a afirmat că, în zilele noastre, nicio țară nu este 100% apărată împotriva dronelor. În ceea ce privește balonul, acesta consideră că au fost respectate standardele de intervenție și, mai ales, criteriul d",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-17T10:03:07+00:00",
       "sources": [
         {
-          "name": "BBC News – World",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
-        },
+          "link": "https://www.digi24.ro/stiri/actualitate/nicusor-dan-despre-balonul-meteo-doborat-de-un-f-16-s-au-respectat-standardele-de-interventie-armata-a-procedat-corect-4084037"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Commander of Ukraine's Air Assault Forces about Russian general's falsified reports: In his place, I would have shot myself",
+      "summary": "Major General Oleh Apostol has told Libération that Valery Gerasimov is feeding Putin false reports about being two kilometres from Zaporizhzhia.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-17T09:03:00+00:00",
+      "sources": [
         {
-          "name": "HotNews.ro",
+          "name": "Ukrainska Pravda (EN)",
           "kind": "rss",
-          "link": "https://hotnews.ro/blocaj-major-la-onu-organizatia-nu-a-reusit-sa-si-aleaga-un-nou-secretar-general-cine-este-femeia-propusa-sa-preia-interimatul-dupa-plecarea-lui-guterres-2437962"
-        },
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068164/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Macron insisted on Zelenskyy's participation in EU summit despite no initial plans to invite him – Politico",
+      "summary": "Politico reports that Macron insisted on Zelenskyy's participation in the EU summit on 16 December after Ukraine was excluded from the G20 summit in Miami.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-17T08:26:00+00:00",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068162/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Death toll from Russian strike on Kharkiv rises to three",
+      "summary": "Rescue workers recovered the body of a third man killed in the 16 December Russian missile strike on Kharkiv. Earlier, emergency workers rescued a man who had been trapped under the rubble for over 21 hours.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-17T07:36:00+00:00",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068153/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "'This completely changes the nature of the battlefield' —Drone swarms have arrived to Ukraine's front lines",
+      "summary": "Editor's note: Soldiers interviewed in this story are identified by first names or callsigns only as per the unit's security rules. DNIPROPETROVSK OBLAST - Early this autumn, \"Afer,\" the man in charge of unmanned systems in Ukraine's 108th Separate Assault Battalion, also",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-17T07:18:57+00:00",
+      "sources": [
         {
           "name": "Kyiv Independent",
           "kind": "rss",
-          "link": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/ce-animal-va-fi-reintrodus-in-fauna-romaniei-patru-exemplare-se-aclimatizeaza-in-neamt-2437970"
+          "link": "https://kyivindependent.com/drone-swarms-have-arrived-to-ukraines-battlefield-but-they-dont-look-like-a-dystopian-fantasy/"
         }
       ],
-      "ai": true
+      "ai": false
+    },
+    {
+      "title": "Russia attacks Ukraine with 152 drones, air defences down over hundred",
+      "summary": "Russian forces launched 152 drones against Ukraine overnight on 16-17 December. Strikes were recorded at 19 locations, while debris fell at eight others.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-17T06:36:00+00:00",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068148/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Fires burn in Ryazan after Ukrainian forces launch drone strikes",
+      "summary": "Around 4 a.m. local time, Ukrainian monitoring channels reported drone strikes and fires in Ryazan, the capital of the Ryazan Oblast, located around 180 kilometers (120 miles) southeast of Moscow and about 450 kilometers (280 miles) from Ukraine's northeastern border with Russia along Sumy Oblast.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-17T05:10:55+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "'These are dangerous signals' — Zelensky slams Trump for saying Kyiv doesn't want peace",
+      "summary": "\"When the President of the United States says that the President of Russia, the aggressor who attacked us, wants the war to end, while the President of Ukraine does not, that's nonsense,\" Zelensky said.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-17T03:17:45+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/these-are-dangerous-signals-zelensky-slams-trump-for-saying-kyiv-doesnt-want-peace/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "In addition to strikes on bridges across the Dnieper River in Zaporizhzhia, Russia has resumed strikes on bridges across the Kazenyi Torets ",
+      "summary": "In addition to strikes on bridges across the Dnieper River in Zaporizhzhia, Russia has resumed strikes on bridges across the Kazenyi Torets River in Slovyansk. \n\nGeran-4 jet-drones were used in these strikes, targeting bridges used to resupply Ukrainian formations operating in areas east of the city.",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-17T03:12:02+00:00",
+      "sources": [
+        {
+          "name": "AMK Mapping",
+          "kind": "telegram",
+          "link": "https://t.me/AMK_Mapping/42076"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Substantial damage seen to the Vantovyy Bridge across the Dnieper River in Zaporizhzhia City following several nights of Russian Geran-4 jet",
+      "summary": "Substantial damage seen to the Vantovyy Bridge across the Dnieper River in Zaporizhzhia City following several nights of Russian Geran-4 jet-drone and KAB glide-bomb strikes. \n\nThe Vantovyy Bridge is one of multiple in Zaporizhzhia being hit daily by Russia right now.",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-17T03:07:56+00:00",
+      "sources": [
+        {
+          "name": "AMK Mapping",
+          "kind": "telegram",
+          "link": "https://t.me/AMK_Mapping/42075"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "European leaders agree to open Ukraine's final accession clusters by end of year, EU Council says",
+      "summary": "\"In view of accession negotiations, the leaders expressed their support for opening the remaining clusters for Ukraine and Moldova by the end of the year,\" the European Council said after the meeting, which was also attended by President Volodymyr Zelensky.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-17T01:03:47+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Russia Hits Ukrainian Missile Plant, Power Facilities and Military Supply Routes (Videos)",
+      "summary": "Russia Hits Ukrainian Missile Plant, Power Facilities and Military Supply Routes (Videos)\n\nRussia announced on December 16 that it had struck Ukrainian defense-industry and energy facilities in a massive overnight attack, followed by a separate series of daytime drone strikes targeting a bridge and a cargo vessel.\n\nIn a morning statement, the Russian Ministry of Defense said its forces had used hi",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-16T19:23:38+00:00",
+      "sources": [
+        {
+          "name": "South Front",
+          "kind": "telegram",
+          "link": "https://t.me/southfronteng/66171"
+        }
+      ],
+      "ai": false
     }
   ],
-  "script_run_time": "2026-12-20T15:33:25.483885+00:00",
-  "ai": true,
-  "model": "qwen2.5:3b",
+  "script_run_time": "2026-12-17T10:06:37.002367+00:00",
+  "ai": false,
+  "model": null,
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 18,
-    "sources_total": 18,
-    "candidates": 24,
+    "sources_ok": 13,
+    "sources_total": 15,
+    "candidates": 72,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 17,
-        "used": 4
+        "found": 18,
+        "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 17,
-        "used": 4
+        "found": 14,
+        "used": 6
       },
       "South Front": {
         "ok": true,
-        "found": 7,
-        "used": 4
+        "found": 5,
+        "used": 5
       },
       "Kiber Boroshno": {
         "ok": true,
-        "found": 14,
-        "used": 4
-      },
-      "War History Alcon After": {
-        "ok": true,
-        "found": 9,
-        "used": 4
-      },
-      "DD Geopolitics": {
-        "ok": true,
-        "found": 11,
-        "used": 4
-      },
-      "Warriors Ukrainian": {
-        "ok": true,
-        "found": 20,
-        "used": 4
-      },
-      "IL RUSSO": {
-        "ok": true,
-        "found": 18,
-        "used": 4
+        "found": 16,
+        "used": 2
       },
       "BBC News – World": {
         "ok": true,
-        "found": 22,
-        "used": 4
+        "found": 32,
+        "used": 6
+      },
+      "The Guardian – World": {
+        "ok": false,
+        "found": 0,
+        "used": 0
       },
       "Al Jazeera": {
         "ok": true,
         "found": 25,
-        "used": 4
+        "used": 6
       },
       "Deutsche Welle": {
         "ok": true,
         "found": 40,
-        "used": 4
+        "used": 6
       },
       "Euronews": {
-        "ok": true,
-        "found": 40,
-        "used": 4
+        "ok": false,
+        "found": 0,
+        "used": 0
       },
       "Kyiv Independent": {
         "ok": true,
         "found": 15,
-        "used": 4
+        "used": 6
       },
       "Ukrainska Pravda (EN)": {
         "ok": true,
         "found": 20,
-        "used": 4
+        "used": 6
       },
       "HotNews.ro": {
         "ok": true,
         "found": 20,
-        "used": 4
+        "used": 6
       },
       "Digi24": {
         "ok": true,
         "found": 40,
-        "used": 4
+        "used": 6
       },
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 0
+        "used": 6
       },
       "The Record (cyber)": {
         "ok": true,
         "found": 5,
-        "used": 0
+        "used": 5
       }
     }
   }

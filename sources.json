@@ -2,8 +2,8 @@
   "site_url": "https://moise147.github.io",
   "interests": "1) războiul din Ucraina (front, atacuri aeriene cu drone și rachete, diplomație, sprijin occidental); 2) securitatea regională: România, Republica Moldova, Marea Neagră, NATO, UE; 3) evenimente politice și economice majore din România și Europa; 4) atacuri cibernetice și incidente majore de securitate cibernetică; 5) evenimente mondiale de mare impact.",
   "max_age_hours": 24,
-  "max_per_source": 4,
-  "max_candidates": 40,
+  "max_per_source": 6,
+  "max_candidates": 90,
   "top_n": 12,
   "telegram": [
     {
@@ -21,28 +21,16 @@
     {
       "name": "Kiber Boroshno",
       "channel": "kiber_boroshno"
-    },
-    {
-      "name": "War History Alcon After",
-      "channel": "warhistoryalconafter"
-    },
-    {
-      "name": "DD Geopolitics",
-      "channel": "DDGeopolitics"
-    },
-    {
-      "name": "Warriors Ukrainian",
-      "channel": "WarriorsUkrainian"
-    },
-    {
-      "name": "IL RUSSO",
-      "channel": "i20028843"
     }
   ],
   "rss": [
     {
       "name": "BBC News – World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "name": "The Guardian – World",
+      "url": "https://www.theguardian.com/world/rss"
     },
     {
       "name": "Al Jazeera",
