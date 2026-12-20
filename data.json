@@ -1,8 +1,88 @@
 {
   "news": [
     {
-      "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
-      "summary": "Crude oil pumping in Basra was temporarily suspended after a drone struck a tanker in Iraqi waters, with debris hitting a second vessel. Separately, Iran’s Revolutionary Guards reported explosions and fires on two other tankers in the Strait of Hormuz.",
+      "title": "Donald Trump investește un miliard de dolari în „zidul inteligent” de la granița cu Mexicul. Turnurile cu IA stârnesc controverse",
+      "summary": "Administrația Trump extinde rețeaua de turnuri autonome de supraveghere de la granița dintre Statele Unite și Mexic, într-un proiect care combină inteligența artificială, camerele de înaltă rezoluție și senzorii termici. Autoritățile susțin că tehnologia îi ajută pe agenții de frontieră să detecteze trecerile ilegale, însă criticii avertizează asupra costurilor ridicate, a defecțiunilor tehnice și",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T18:38:53+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/sua/donald-trump-investeste-un-miliard-de-dolari-in-zidul-inteligent-de-la-granita-cu-mexicul-turnurile-cu-ia-starnesc-controverse-4088761"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Putin acuză „amenințările hibride” ale serviciilor secrete străine. „Dar Rusia dispune de un mare potențial”",
+      "summary": "Vladimir Putin a avertizat duminică că Rusia va răspunde tuturor încercărilor serviciilor secrete străine de a-i submina suveranitatea prin atacuri hibride. „Oricine ne va pune la încercare, toate încercările vor primi un răspuns adecvat”, a spus președintele rus Vladimir Putin într-un mesaj de felicitare adresat organelor de securitate ale statului, relatează agențiile EFE și Agerprs. …",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T18:32:37+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/putin-acuza-amenintarile-hibrideale-serviciilor-secrete-straine-dar-rusia-dispune-de-un-mare-potential-2438144"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula",
+      "summary": "Key developments on Dec. 19-20: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula Russia's 'hidden' draft: Forced mobilization already underway, monthly losses could reach 100,000 in 2027, drone chief says SBU formally identifies suspect behind Kyiv car",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T18:29:13+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "🏍 Regiunea Nikolaev: O dronă cu reacție se îndreaptă spre Berezanka.",
+      "summary": "🏍 Regiunea Nikolaev: O dronă cu reacție se îndreaptă spre Berezanka.",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-20T18:23:39+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106681"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "🏍 Regiunea Nikolaev: o dronă cu reacție se îndreaptă spre Bereznegovate",
+      "summary": "🏍 Regiunea Mîkolaiv: dronă cu reacție în direcția Berezneguvate",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-20T18:08:19+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106680"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Un atac cu dronă oprește pomparea petrolului în Basra, în timp ce IRGC raportează explozii pe tancuri petroliere în Strâmtoarea Ormuz",
+      "summary": "Pomparea țițeiului în Basra a fost suspendată temporar după ce o dronă a lovit un tanc petrolier în apele irakiene, iar resturile au lovit o a doua navă. Separat, Gardienii Revoluției din Iran au raportat explozii și incendii pe alte două petroliere din Strâmtoarea Ormuz.",
       "category": "altele",
       "importance": null,
       "status": "single",
@@ -17,8 +97,72 @@
       "ai": false
     },
     {
+      "title": "🚀Racheta de croazieră „Filin” în apropierea localităților Peregonivka, Babanka (regiunea Cerkasy), îndreptându-se spre regiunea Vinnița.",
+      "summary": "🚀Racheta de croazieră „Filin” în apropierea localităților Peregonivka, Babanka (regiunea Cerkasy), îndreptându-se spre regiunea Vinnița.",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-20T18:02:55+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106678"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "🏍 Regiunea Dnipropetrovsk - o dronă cu reacție a trecut pe lângă Radușne ➡️ îndreptându-se spre Krivoi Rog.",
+      "summary": "🏍 Regiunea Dnipropetrovsk - o dronă cu reacție a trecut pe lângă Radușne ➡️ îndreptându-se spre Krivoi Rog.",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-20T17:58:26+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106677"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "„Nu știu ce altă țară se mai poate lăuda cu asta”, afirmă românca premiată internațional anul acesta la un mare festival de film",
+      "summary": "Filmul „Fjord” al lui Cristian Mungiu e în centrul atenției datorită șanselor sale la Premiile Oscar, însă există și un alt lungmetraj românesc care ne-a reprezentat cu succes anul acesta în afara țării. Monica Felea, care conduce compania din România care a fost aleasă în 2026 distribuitorul european de film al anului, a vorbit recent, …",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T17:55:06+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/nu-stiu-ce-alta-tara-se-mai-poate-lauda-cu-asta-afirma-romanca-premiata-international-anul-acesta-la-un-mare-festival-de-film-2438115"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Military Situation In Ukraine And Ukrainian Attacks On Russian Territory On December 20, 2026 (Maps Update)",
+      "summary": "Military Situation In Ukraine And Ukrainian Attacks On Russian Territory On December 20, 2026 (Maps Update)",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-20T17:35:35+00:00",
+      "sources": [
+        {
+          "name": "South Front",
+          "kind": "telegram",
+          "link": "https://t.me/southfronteng/66288"
+        }
+      ],
+      "ai": false
+    },
+    {
       "title": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says",
-      "summary": "Previously on Dec. 4, Germany's Defense Minister Boris Pistorius announced that Berlin would rush IRIS-T missile shipments to Ukraine after a Russian drone damaged the German embassy in Kyiv.",
+      "summary": "Anterior, pe 4 decembrie, ministrul german al Apărării, Boris Pistorius, a anunțat că Berlinul va accelera livrările de rachete IRIS-T către Ucraina, după ce o dronă rusească a avariat ambasada Germaniei la Kiev.",
       "category": "altele",
       "importance": null,
       "status": "single",
@@ -33,174 +177,30 @@
       "ai": false
     },
     {
-      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-      "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "title": "Vinuri românești pentru Crăciun și Revelion. Experta în vinuri Marinela Ardelean face mai multe recomandări, pentru orice masă și buget",
+      "summary": "Vin alb sau spumant? Roșu sau roze? Meniul festiv trebuie să fie acompaniat și de o sticlă de vin, iar alegerea poate să fie uneori copleșitoare. Experta Marinela Ardelean a realizat pentru HotNews Food o listă de recomandări, cu prețuri care încep de la 20 de lei. România a produs în 2026 aproximativ 4,6 milioane …",
       "category": "altele",
       "importance": null,
       "status": "single",
-      "date": "2026-12-20T16:46:28+00:00",
+      "date": "2026-12-20T17:20:16+00:00",
       "sources": [
         {
-          "name": "Al Jazeera",
+          "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Russia contradicts itself in reports on Ukrainian drones \"downed\" and drone factories \"hit\"",
-      "summary": "OSINT analysts say Russia claimed to have downed over 10,000 Ukrainian drones a month from June to November 2026, including a record 18,109 in August, despite regularly reporting strikes on drone production facilities.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T16:25:00+00:00",
-      "sources": [
-        {
-          "name": "Ukrainska Pravda (EN)",
-          "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068632/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Zelenskyy says Ukraine will receive €9.85bn from EU next week",
-      "summary": "President Volodymyr Zelenskyy has announced that Ukraine expects €9.85 billion from the EU next week to fully fund its 2026 defence budget.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T15:54:00+00:00",
-      "sources": [
-        {
-          "name": "Ukrainska Pravda (EN)",
-          "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068628/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T15:50:30+00:00",
-      "sources": [
-        {
-          "name": "BBC News – World",
-          "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Zelensky announces almost 10 billion euros in EU aid to come by end of 2026",
-      "summary": "\"Thanks to this we will fully fund our defense budget for this year, just as agreed with the European Union,\" Zelensky said.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T15:09:04+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "росія цілий рік «знищує» українське виробництво дронів і ракет. Її власні цифри кажуть протилежне.",
-      "summary": "росія цілий рік «знищує» українське виробництво дронів і ракет. Її власні цифри кажуть протилежне.\n\nМи пройшли всі публікації міноборони рф за 2026 рік, майже 8 тисяч постів, і порівняли дві речі, про які воно звітує саме.\n\nЗаяви про удари по виробництву, 1 січня – 20 грудня:\n• щонайменше 133 дні із заявами загалом\n• 99 днів: цехи і підприємства, що збирають дрони\n• 98 днів: склади і місця зберіга",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T12:51:15+00:00",
-      "sources": [
-        {
-          "name": "Kiber Boroshno",
-          "kind": "telegram",
-          "link": "https://t.me/kiber_boroshno/13871"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Kyrgyzstan bows to EU's crypto sanctions pressure, Ukraine says",
-      "summary": "The move is an early test of whether the EU's new approach to stopping Russia from evading sanctions can push third countries to act.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T12:20:02+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/kyrgyzstan-bows-to-eus-crypto-sanctions-pressure-ukraine-says/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Ukraine Renews Attack on Crimean Bridge With Over 200 Drones and Missiles",
-      "summary": "Ukraine Renews Attack on Crimean Bridge With Over 200 Drones and Missiles\n\nUkraine launched another massive attack on the Crimean Bridge overnight into December 20, according to the head of the peninsula, Sergei Aksyonov.\n\n“The enemy has once again attacked the Crimean Bridge. In total, the adversary launched more than 200 drones and missiles. Traffic is currently suspended. Further updates on the",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T09:09:48+00:00",
-      "sources": [
-        {
-          "name": "South Front",
-          "kind": "telegram",
-          "link": "https://t.me/southfronteng/66280"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Austrian aid group supports Romania's poorest children",
-      "summary": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T08:07:00+00:00",
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "kind": "rss",
-          "link": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "The large-scale, combined Russian drone attack on Ukraine is largely over now. ",
-      "summary": "The large-scale, combined Russian drone attack on Ukraine is largely over now. \n\nNearly 400 Geran-2 drones and Geran-4/5 jet-drones were used in this attack. Numerous different locations were hit, primarily in the western and central regions of Ukraine. \n\nTonight there is an increased threat of a large-scale, combined Russian missile and drone attack involving strategic bombers being carried out. ",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T08:03:51+00:00",
-      "sources": [
-        {
-          "name": "AMK Mapping",
-          "kind": "telegram",
-          "link": "https://t.me/AMK_Mapping/42231"
+          "link": "https://hotnews.ro/vinuri-romanesti-pentru-craciun-si-revelion-experta-in-vinuri-marinela-ardelean-face-mai-multe-recomandari-pentru-orice-masa-si-buget-2431503"
         }
       ],
       "ai": false
     }
   ],
-  "script_run_time": "2026-12-20T18:17:16.831807+00:00",
+  "script_run_time": "2026-12-20T18:40:42.632576+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
   "stats": {
     "sources_ok": 14,
     "sources_total": 15,
-    "candidates": 75,
+    "candidates": 28,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
