@@ -34,26 +34,27 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: restaurează modelul Ollama din cache
-        id: model-cache
         uses: actions/cache@v4
         with:
           path: ~/.ollama
-          key: ollama-qwen25-3b-${{ runner.os }}-v1
+          key: ollama-qwen25-3b-${{ runner.os }}-v2
 
-      - name: instalează și pornește Ollama
+      - name: instalează Ollama
+        run: curl -fsSL https://ollama.com/install.sh | sh
+
+      - name: pornește Ollama și descarcă modelul
         run: |
-          curl -fsSL https://ollama.com/install.sh | sh
-          ollama serve > ollama.log 2>&1 &
-          for i in {1..30}; do
-            curl -fsS http://127.0.0.1:11434/api/tags >/dev/null && break
+          # Nu există systemd în GitHub Actions: pornim serverul direct.
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 60); do
+            curl -fsS http://127.0.0.1:11434/api/tags >/dev/null 2>&1 && break
             sleep 2
           done
-          if [ "${{ steps.model-cache.outputs.cache-hit }}" != "true" ]; then
-            ollama pull qwen2.5:3b
-          else
-            echo "Modelul Ollama a fost restaurat din cache."
-          fi
-      - name: culege și filtrează știrile
+          curl -fsS http://127.0.0.1:11434/api/tags >/dev/null || { echo "::error::Ollama nu pornește"; cat ollama.log; exit 1; }
+          # pull verifică doar dacă modelul din cache este la zi
+          ollama pull qwen2.5:3b
+
+      - name: culege, traduce și filtrează știrile
         run: python main.py
         env:
           OLLAMA_HOST: http://127.0.0.1:11434
@@ -63,9 +64,22 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           FORCE_DIGEST: ${{ inputs.force_digest }}
           TEST_ALERT: ${{ inputs.test_alert }}
-      - name: commit rezultate
+
+      - name: salvează rezultatele în repository
         run: |
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git add $(ls data.json digest.json state.json archive.json news_archive.txt 2>/dev/null)
-          git diff --cached --quiet || (git commit -m "actualizare știri" && git pull --rebase origin main && git push)
+          for f in data.json digest.json state.json archive.json news_archive.txt; do
+            [ -f "$f" ] && git add "$f"
+          done
+          if git diff --cached --quiet; then
+            echo "Nicio modificare de salvat."
+            exit 0
+          fi
+          git commit -m "actualizare știri"
+          git pull --rebase --autostash origin main
+          git push
+
+      - name: log Ollama la eroare
+        if: failure()
+        run: cat ollama.log 2>/dev/null || true

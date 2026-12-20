@@ -45,10 +45,6 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     {
-      "name": "The Guardian – World",
-      "url": "https://www.theguardian.com/world/rss"
-    },
-    {
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml"
     },

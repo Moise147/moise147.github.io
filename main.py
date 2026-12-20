@@ -156,6 +156,19 @@ def is_romanian(text):
     return any(ch in RO_LETTERS for ch in text)
 
 
+TRANSLATE_SCHEMA = {
+    "type": "object",
+    "properties": {"items": {"type": "array", "items": {
+        "type": "object",
+        "properties": {"id": {"type": "string"}, "title": {"type": "string"},
+                       "text": {"type": "string"}},
+        "required": ["id", "title", "text"]}}},
+    "required": ["items"],
+}
+TRANSLATE_BATCH = 4
+TRANSLATE_PER_RUN = 16  # restul se traduce în rulările următoare (cache în state.json)
+
+
 def translate_batch(batch):
     payload = json.dumps([{"id": i["id"], "title": i["title"], "text": i["text"][:300]}
                           for i in batch], ensure_ascii=False)
@@ -175,7 +188,8 @@ def translate_batch(batch):
                 out[iid] = (title, text)
         return out
 
-    return call_json(TRANSLATE_SYSTEM, "Items:\n" + payload, 2500, validate, timeout=300)
+    return call_json(TRANSLATE_SYSTEM, "Items:\n" + payload, 1500, validate,
+                     timeout=300, fmt=TRANSLATE_SCHEMA)
 
 
 def translate_items(items, state, now):
@@ -202,19 +216,28 @@ def translate_items(items, state, now):
             todo.append(it)
 
     print(f"Candidați de tradus: {len(todo)}; din cache sau deja în română: {len(ready)}")
-    for k in range(0, len(todo), 8):
-        batch = todo[k:k + 8]
-        try:
-            results = translate_batch(batch)
-        except Exception as e:
-            print(f"::warning::Traducerea unui lot a eșuat ({type(e).__name__}: {e}).")
-            continue
+    todo = todo[:TRANSLATE_PER_RUN]  # restul rămân candidați și se traduc la rularea următoare
+
+    def store(results, batch):
         for it in batch:
             if it["id"] in results:
                 it["title"], it["text"] = results[it["id"]]
                 cache[it["link"]] = {"title": it["title"], "text": it["text"],
                                      "date": now.isoformat()}
                 ready.append(it)
+
+    for k in range(0, len(todo), TRANSLATE_BATCH):
+        batch = todo[k:k + TRANSLATE_BATCH]
+        try:
+            store(translate_batch(batch), batch)
+        except Exception as e:
+            # un lot eșuat: reîncercăm fiecare item singur, ca să nu pierdem tot lotul
+            print(f"::warning::Lot de traducere eșuat ({type(e).__name__}); reîncerc item cu item.")
+            for single in batch:
+                try:
+                    store(translate_batch([single]), [single])
+                except Exception as e2:
+                    print(f"::warning::Item netradus ({type(e2).__name__}): {single['link']}")
     print(f"Știri traduse cu succes: {len(ready)} (eliminate netraduse: {len(items) - len(ready)})")
     return ready
 
@@ -279,7 +302,7 @@ def validate_stories(data, by_id, top_n):
         if not (ids and title and summary):
             continue
         if looks_english(title + " " + summary):
-            raise ValueError("titlu sau rezumat netradus (engleză)")
+            continue  # știrea este sărită; restul selecției rămâne valid
         try:
             importance = max(1, min(10, int(s.get("importance", 5))))
         except (TypeError, ValueError):
@@ -316,7 +339,7 @@ def get_model():
     return os.environ.get("NEWS_MODEL") or DEFAULT_MODEL
 
 
-def call_model(system, prompt, max_tokens, timeout=180):
+def call_model(system, prompt, max_tokens, timeout=180, fmt="json"):
     base_url = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434").rstrip("/")
     if base_url.endswith("/v1"):
         base_url = base_url[:-3]
@@ -329,7 +352,9 @@ def call_model(system, prompt, max_tokens, timeout=180):
                 {"role": "user", "content": prompt},
             ],
             "stream": False,
-            "options": {"num_predict": max_tokens, "temperature": 0.1},
+            "format": fmt,  # Ollama forțează JSON valid (fără ghilimele neescapate)
+            # Implicit Ollama taie promptul la 2–4k tokeni; selecția are ~5k.
+            "options": {"num_predict": max_tokens, "temperature": 0.1, "num_ctx": 8192},
         },
         timeout=timeout,
     )
@@ -338,11 +363,11 @@ def call_model(system, prompt, max_tokens, timeout=180):
     return data.get("message", {}).get("content", "")
 
 
-def call_json(system, prompt, max_tokens, validate, timeout=180):
+def call_json(system, prompt, max_tokens, validate, timeout=180, fmt="json"):
     """Cere JSON de la model; reîncearcă o dată dacă e invalid sau trunchiat."""
     last_error = None
     for _ in range(2):
-        text = call_model(system, prompt, max_tokens, timeout)
+        text = call_model(system, prompt, max_tokens, timeout, fmt)
         try:
             return validate(parse_json(text))
         except (ValueError, AttributeError, TypeError) as e:
