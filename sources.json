@@ -110,7 +110,7 @@
   },
   "digest": {
     "enabled": true,
-    "hour": 21,
+    "hour": 7,
     "timezone": "Europe/Bucharest"
   }
 }

@@ -505,8 +505,8 @@ def digest_due(cfg, state, now, force):
         return True, today
     if state.get("last_digest_date") == today:
         return False, today
-    hour = dcfg.get("hour", 21)
-    return local.hour == hour, today  # o singură oră; cron-ul rulează la 10 minute
+    hour = dcfg.get("hour", 7)
+    return hour <= local.hour < hour + 6, today  # fereastră de 6 h dacă o rulare întârzie
 
 
 def make_digest(news):
@@ -733,70 +733,6 @@ def write_json(name, data):
     tmp.replace(ROOT / name)
 
 
-FEED_DAYS = 3
-FEED_MAX_SUMMARY = 600
-
-
-def load_feed():
-    try:
-        feed = json.loads((ROOT / "feed.json").read_text(encoding="utf-8"))
-        return feed if isinstance(feed, list) else []
-    except (OSError, ValueError):
-        return []
-
-
-def update_feed(feed, new_items, now):
-    """feed.json = toate știrile culese și traduse din ultimele 3 zile, cronologic (cele mai noi sus)."""
-    known = {f["link"] for f in feed}
-    added = 0
-    for it in new_items:
-        if it["link"] in known:
-            continue
-        feed.append({"title": it["title"], "summary": it["text"][:FEED_MAX_SUMMARY],
-                     "date": it["date"].isoformat(), "source": it["name"],
-                     "kind": it["kind"], "link": it["link"]})
-        known.add(it["link"])
-        added += 1
-    cutoff = now - timedelta(days=FEED_DAYS)
-    feed = [f for f in feed if datetime.fromisoformat(f["date"]) >= cutoff]
-    feed.sort(key=lambda f: f["date"], reverse=True)
-    write_json("feed.json", feed)
-    return feed, added
-
-
-def process_digest_feed(feed, cfg, state, now, force):
-    """Rezumatul zilei (ora 21, ora locală), generat din toate știrile zilei din feed."""
-    due, today = digest_due(cfg, state, now, force)
-    if not due:
-        return None
-    if not ai_provider():
-        print("::warning::Rezumatul zilei necesită o cheie AI (GEMINI_API_KEY sau ANTHROPIC_API_KEY); sar peste.")
-        return None
-    tz = ZoneInfo(cfg.get("digest", {}).get("timezone", "Europe/Bucharest"))
-    todays = [f for f in feed
-              if datetime.fromisoformat(f["date"]).astimezone(tz).date().isoformat() == today]
-    if not todays:
-        print("Nicio știre din ziua de azi în feed; sar peste rezumat.")
-        return None
-    items = [{"title": f["title"], "summary": f["summary"][:300], "importance": 5,
-              "category": "general",
-              "status": "unverified" if f["kind"] == "telegram" else "single"}
-             for f in todays[:40]]
-    try:
-        digest = make_digest(items)
-    except Exception as e:
-        print(f"::warning::Rezumatul zilei a eșuat ({type(e).__name__}: {e}).")
-        return None
-    digest.update({"date": today, "generated": now.isoformat(), "model": get_model()})
-    state["last_digest_date"] = today
-    if notifier_configured():
-        title = f"📰 Rezumatul zilei · {today[8:10]}.{today[5:7]}.{today[:4]}"
-        if not notify(title, digest_message(digest), click_url=cfg.get("site_url"),
-                      priority=3, tags=["newspaper"]):
-            print("::warning::Rezumatul a fost generat, dar nu a putut fi trimis.")
-    return digest
-
-
 def main():
     cfg = load_config()
     now = datetime.now(timezone.utc)
@@ -809,52 +745,58 @@ def main():
                     click_url=cfg.get("site_url"))
         sys.exit(0 if ok else "Testul de notificare nu a putut fi livrat.")
 
-    state = load_state() or {}
-    feed = load_feed()
-
-    # 1) culegere (la 10 minute), traducere și arhivă cu tot ce e nou
     items, stats = collect(cfg, now)
     ok = sum(s["ok"] for s in stats.values())
     print(f"Surse active: {ok}/{len(stats)}; candidați: {len(items)}")
-    if items:
-        items = translate_candidates(items, state, now)
-        archive_new(items, state, now)  # news_archive.txt: tot ce s-a găsit și s-a tradus
-    feed, added = update_feed(feed, items, now)
-    print(f"Feed (3 zile): {len(feed)} știri; noi în această rulare: {added}")
+    state = load_state() or {}
+    if not items:
+        print("::warning::Nu am găsit nicio postare recentă; nimic nou în această rulare.")
+        save_state(state)
+        return
 
-    # 2) selecția AI pentru pagina principală: doar când apar știri noi (economisește AI)
+    # 1) traducem în română (titlu și rezumat) și arhivăm tot ce e nou
+    items = translate_candidates(items, state, now)
+    archive_new(items, state, now)
+    if not items:
+        save_state(state)
+        return
+
+    # 2) selecția AI (neschimbată) pe texte deja în română
+    news, model = None, None
+    if ai_provider() is not None:
+        try:
+            news, model = ai_select(items, cfg)
+        except Exception as e:
+            print(f"::warning::Filtrarea AI a eșuat ({type(e).__name__}: {e}); "
+                  "folosesc selecția simplă.")
+    else:
+        print("::warning::Nicio cheie AI (GEMINI_API_KEY / ANTHROPIC_API_KEY); folosesc selecția simplă.")
+    if news is None:
+        news = heuristic_select(items, cfg, now)
+
+    first_run = not state.get("initialized")
     sent = 0
-    if added and items:
-        news, model = None, None
-        if ai_provider() is not None:
-            try:
-                news, model = ai_select(items, cfg)
-            except Exception as e:
-                print(f"::warning::Filtrarea AI a eșuat ({type(e).__name__}: {e}); "
-                      "folosesc selecția simplă.")
-        if news is None:
-            news = heuristic_select(items, cfg, now)
-        first_run = not state.get("initialized")
-        if model is not None:
-            sent = process_alerts(news, cfg, state, now, first_run)
-            if first_run:
-                print("Prima rulare cu AI: știrile importante existente au fost memorate fără alertă.")
-            state["initialized"] = True
-        threshold = cfg.get("alerts", {}).get("min_importance", 9)
-        public_news = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news]
-        write_json("data.json", {
-            "news": public_news, "script_run_time": now.isoformat(),
-            "ai": model is not None, "model": model, "alert_min_importance": threshold,
-            "stats": {"sources_ok": ok, "sources_total": len(stats),
-                      "candidates": len(items), "sources": stats}})
+    digest = None
+    if model is not None:  # alertele și rezumatul au sens doar cu scoruri AI
+        sent = process_alerts(news, cfg, state, now, first_run)
+        digest = process_digest(news, cfg, state, now, truthy("FORCE_DIGEST"), model)
+        if first_run:
+            print("Prima rulare cu AI: știrile importante existente au fost memorate fără alertă.")
+        state["initialized"] = True
+    state["updated"] = now.isoformat()
 
-    # 3) rezumatul zilei, la ora 21
-    digest = process_digest_feed(feed, cfg, state, now, truthy("FORCE_DIGEST"))
+    threshold = cfg.get("alerts", {}).get("min_importance", 9)
+    public_news = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news]
+    write_json("data.json", {
+        "news": public_news, "script_run_time": now.isoformat(),
+        "ai": model is not None, "model": model, "alert_min_importance": threshold,
+        "stats": {"sources_ok": ok, "sources_total": len(stats),
+                  "candidates": len(items), "sources": stats}})
     if digest:
         write_json("digest.json", digest)
-    state["updated"] = now.isoformat()
     save_state(state)
-    print(f"Gata. Alerte: {sent}; rezumat nou: {'da' if digest else 'nu'}.")
+    print(f"Salvate {len(news)} știri (AI: {model or 'nu'}); alerte trimise: {sent}; "
+          f"rezumat nou: {'da' if digest else 'nu'}.")
 
 
 if __name__ == "__main__":
