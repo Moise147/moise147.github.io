@@ -1,6 +1,22 @@
 {
   "news": [
     {
+      "title": "Bolojan: Dacă guvernul păstrează echilibrele, PNL nu va susține o moțiune de cenzură. Asta nu pentru că girăm acest executiv",
+      "summary": "Ilie Bolojan a declarat la Digi24, duminică seara, că Partidul Național Liberal se va comporta responsabil și nu va susține moțiunea de cenzură anunțată de AUR. Dar, subliniază președintele PNL, „nu pentru că am vrea, într-o formă sau alta, să girăm acest guvern”, ci pentru că România are nevoie de guvern în contextul evaluărilor de rating din ianuarie și februarie.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T19:33:48+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/bolojan-daca-guvernul-pastreaza-echilibrele-pnl-nu-va-sustine-o-motiune-de-cenzura-asta-nu-pentru-ca-giram-acest-executiv-4088835"
+        }
+      ],
+      "ai": false
+    },
+    {
       "title": "Atac cibernetic la cel mai mare retailer din Franța. Ce date au fost compromise",
       "summary": "Grupul de supermarketuri și hipermarketuri E.Leclerc, cel mai mare distribuitor din Franța, a fost vizat de un atac cibernetic, fiind accesate date ale deținătorilor cardurilor de fidelitate, a anunțat retailerul duminică, confirmând informațiile publicate anterior de site-urile de specialitate Cyberattaque.org și FrenchBreaches. Datele care ar fi putut fi divulgate pot include „informații de iden",
       "category": "altele",
@@ -60,22 +76,6 @@
           "name": "Deutsche Welle",
           "kind": "rss",
           "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Franţa, campioană europeană pentru a doua oară. Norvegia contestă bronzul Ungariei",
-      "summary": "Naţionala Franţei a câştigat duminică, la Katowice, al doilea titlu european din palmares, după finala cu Germania, scor 28-18 (15-6), în finala CE2026. Medalia de bronz a revenit Ungariei, care a învins în prelungiri multipla campioană Norvegia, scor 41-38 (19-20, 33-33), rezultat contestat oficial de echipa nordică. România a încheiat competiţia pe locul 8.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T18:51:35+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/sport/handbal/franta-campioana-europeana-pentru-a-doua-oara-norvegia-contesta-bronzul-ungariei-4088779"
         }
       ],
       "ai": false
@@ -193,7 +193,7 @@
       "ai": false
     }
   ],
-  "script_run_time": "2026-12-20T19:29:28.613533+00:00",
+  "script_run_time": "2026-12-20T19:38:09.024658+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
