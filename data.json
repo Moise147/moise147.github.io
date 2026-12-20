@@ -1,6 +1,22 @@
 {
   "news": [
     {
+      "title": "Ilie Bolojan acuză PSD de iresponsabilitate în privința salarizării: „A creat așteptări care nu pot fi susținute de buget”",
+      "summary": "Pensii și alocații mai mari, salarii înghețate în sectorul public și un deficit bugetar estimat la 5,3% din PIB. Acestea sunt câteva dintre prevederile planului Guvernului Niculescu pentru 2027. Într-un interviu acordat în exclusivitate pentru Digi24, Ilie Bolojan, președintele PNL, critică proiectul de buget și spune că reducerea deficitului trebuie să rămână o prioritate, pentru ca România să nu",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T19:17:56+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/ilie-bolojan-acuza-psd-de-iresponsabilitate-in-privinta-salarizarii-a-creat-asteptari-care-nu-pot-fi-sustinute-de-buget-4088791"
+        }
+      ],
+      "ai": false
+    },
+    {
       "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
       "summary": "Au trecut mai bine de 90 de ani de la Holodomorul din Ucraina, o foamete care a ucis aproape 4 milioane de oameni. Mykhailo Rudenko, în vârstă de 102 ani, își poate aminti încă foametea și moartea și cum familia sa abia a supraviețuit.",
       "category": "altele",
@@ -65,22 +81,6 @@
       "ai": false
     },
     {
-      "title": "Putin acuză „amenințările hibride” ale serviciilor secrete străine. „Dar Rusia dispune de un mare potențial”",
-      "summary": "Vladimir Putin a avertizat duminică că Rusia va răspunde tuturor încercărilor serviciilor secrete străine de a-i submina suveranitatea prin atacuri hibride. „Oricine ne va pune la încercare, toate încercările vor primi un răspuns adecvat”, a spus președintele rus Vladimir Putin într-un mesaj de felicitare adresat organelor de securitate ale statului, relatează agențiile EFE și Agerprs. …",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T18:32:37+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/putin-acuza-amenintarile-hibrideale-serviciilor-secrete-straine-dar-rusia-dispune-de-un-mare-potential-2438144"
-        }
-      ],
-      "ai": false
-    },
-    {
       "title": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula",
       "summary": "Key developments on Dec. 19-20: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula Russia's 'hidden' draft: Forced mobilization already underway, monthly losses could reach 100,000 in 2027, drone chief says SBU formally identifies suspect behind Kyiv car",
       "category": "altele",
@@ -97,22 +97,6 @@
       "ai": false
     },
     {
-      "title": "„Nu știu ce altă țară se mai poate lăuda cu asta”, afirmă românca premiată internațional anul acesta la un mare festival de film",
-      "summary": "Filmul „Fjord” al lui Cristian Mungiu e în centrul atenției datorită șanselor sale la Premiile Oscar, însă există și un alt lungmetraj românesc care ne-a reprezentat cu succes anul acesta în afara țării. Monica Felea, care conduce compania din România care a fost aleasă în 2026 distribuitorul european de film al anului, a vorbit recent, …",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T17:55:06+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/nu-stiu-ce-alta-tara-se-mai-poate-lauda-cu-asta-afirma-romanca-premiata-international-anul-acesta-la-un-mare-festival-de-film-2438115"
-        }
-      ],
-      "ai": false
-    },
-    {
       "title": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says",
       "summary": "Anterior, pe 4 decembrie, ministrul german al apărării, Boris Pistorius, a anunțat că Berlinul va accelera livrările de rachete IRIS-T către Ucraina, după ce o dronă rusească a avariat ambasada Germaniei la Kiev.",
       "category": "altele",
@@ -124,22 +108,6 @@
           "name": "Kyiv Independent",
           "kind": "rss",
           "link": "https://kyivindependent.com/additional-german-iris-t-air-defense-system-arrive-in-ukraine-zelensky-says/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Vinuri românești pentru Crăciun și Revelion. Experta în vinuri Marinela Ardelean face mai multe recomandări, pentru orice masă și buget",
-      "summary": "Vin alb sau spumant? Roșu sau roze? Meniul festiv trebuie să fie acompaniat și de o sticlă de vin, iar alegerea poate să fie uneori copleșitoare. Experta Marinela Ardelean a realizat pentru HotNews Food o listă de recomandări, cu prețuri care încep de la 20 de lei. România a produs în 2026 aproximativ 4,6 milioane …",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T17:20:16+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/vinuri-romanesti-pentru-craciun-si-revelion-experta-in-vinuri-marinela-ardelean-face-mai-multe-recomandari-pentru-orice-masa-si-buget-2431503"
         }
       ],
       "ai": false
@@ -191,16 +159,48 @@
         }
       ],
       "ai": false
+    },
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Traficul pe pod a fost suspendat, deoarece autoritățile inspectează structura pentru a depista eventualele daune.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T15:50:30+00:00",
+      "sources": [
+        {
+          "name": "BBC News – World",
+          "kind": "rss",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Zelensky announces almost 10 billion euros in EU aid to come by end of 2026",
+      "summary": "„Datorită acestui lucru, ne vom finanța integral bugetul de apărare pentru acest an, așa cum am convenit cu Uniunea Europeană”, a declarat Zelenski.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T15:09:04+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
+        }
+      ],
+      "ai": false
     }
   ],
-  "script_run_time": "2026-12-20T19:15:15.201708+00:00",
+  "script_run_time": "2026-12-20T19:24:35.241856+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 13,
+    "sources_ok": 14,
     "sources_total": 15,
-    "candidates": 43,
+    "candidates": 56,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -243,9 +243,9 @@
         "used": 6
       },
       "Euronews": {
-        "ok": false,
-        "found": 0,
-        "used": 0
+        "ok": true,
+        "found": 40,
+        "used": 6
       },
       "Kyiv Independent": {
         "ok": true,
