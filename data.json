@@ -1,197 +1,211 @@
 {
   "news": [
     {
-      "title": "Noi atacuri rusești în Ucraina: victime în Zaporijia și Vinnița, pene de curent",
-      "summary": "Atacurile aeriene rusești au provocat moartea mai multor persoane, inclusiv un adolescent în regiunea Vinnița și doi morți în Zaporijia, unde au fost avariate clădiri rezidențiale și universitare. De asemenea, raidurile au generat întreruperi generalizate ale alimentării cu energie electrică în regiunile Sumî și Ternopil.",
-      "category": "război",
-      "importance": 9,
-      "status": "confirmed",
-      "date": "2026-12-21T18:10:40+00:00",
+      "title": "Rusia „regresează” în ceea ce privește echipamentele și desfășoară tancuri din perioada de după al Doilea Război Mondial, potrivit oficialil",
+      "summary": "• Jailed Wall Street Journal reporter Evan Gershkovich denied detention appeal in Moscow\n• Putin visits Russian troops at military headquarters in Kherson\n• Watch moment WSJ journalist appears in Russian court",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T18:34:27.456491+00:00",
       "sources": [
         {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106862"
-        },
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106861"
-        },
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106860"
-        },
-        {
-          "name": "Ukrainska Pravda (EN)",
+          "name": "CNN – Top Stories",
           "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068790/"
+          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
         }
       ],
-      "ai": true
+      "ai": false
     },
     {
-      "title": "Guvernul României a aprobat bugetul pe 2027 și își va angaja răspunderea în Parlament",
-      "summary": "Executivul a aprobat proiectul bugetului de stat și cel al asigurărilor sociale pe 2027, urmând să își angajeze răspunderea în Parlament. Ministrul Finanțelor a subliniat că bugetul vizează protejarea puterii de cumpărare și reducerea deficitului, în timp ce portofoliul Sănătății beneficiază de o alocare majorată.",
-      "category": "România",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-21T18:12:20+00:00",
+      "title": "CIS nations right to maintain cooperation — Putin",
+      "summary": "Președintele rus le-a mulțumit șefilor de stat pentru că au acceptat invitația de a vizita Sankt Petersburgul pentru ceea ce a devenit o întâlnire tradițională înainte de Anul Nou.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T18:32:15+00:00",
+      "sources": [
+        {
+          "name": "TASS (EN)",
+          "kind": "rss",
+          "link": "https://tass.com/politics/2239023"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Putin propune ca CSI să declare anul 2027 drept anul celei de-a 70-a aniversări a „zorilor erei spațiale”",
+      "summary": "Liderul rus a remarcat că CSI „a acumulat un număr substanțial de realizări, experiențe și tradiții comune”.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T18:29:58+00:00",
+      "sources": [
+        {
+          "name": "TASS (EN)",
+          "kind": "rss",
+          "link": "https://tass.com/politics/2239019"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Nazare, după aprobarea bugetului pe 2027: „Asistăm la o normalizare a investițiilor”. Acestea vor reprezenta 5,7% din PIB",
+      "summary": "Ministrul Finanțelor, Alexandru Nazare, a declarat luni seară, după aprobarea de către Guvern a proiectului bugetului de stat pe 2027, că România asistă la o „normalizare a investițiilor” ca pondere în PIB, după încheierea finanțărilor prin PNRR. Cheltuielile pentru investiții vor reprezenta anul viitor 5,7% din PIB, nivel care, potrivit ministrului, rămâne peste media europeană.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T18:27:53+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/guvernul-s-a-reunit-in-sedinta-pentru-aprobarea-bugetului-pe-2027-executivul-ar-urma-sa-isi-asume-raspunderea-in-parlament-marti-4090109"
-        },
+          "link": "https://www.digi24.ro/stiri/economie/nazare-dupa-aprobarea-bugetului-pe-2027-asistam-la-o-normalizare-a-investitiilor-acestea-vor-reprezenta-57-din-pib-4090227"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "BREAKING | Reuters: Aliații NATO au trimis echipamente anti-dronă în România, pe fondul intensificării atacurilor din Marea Neagră",
+      "summary": "Mai mulți aliați NATO au desfășurat în România echipamente pentru bruierea și interceptarea dronelor, în ultimele săptămâni, pe fondul intensificării atacurilor asupra navelor comerciale din Marea Neagră. Sistemele urmează să devină operaționale până în ianuarie, a declarat luni o sursă guvernamentală pentru Reuters. Măsura vine după o serie de atacuri cu drone asupra unor nave […] \n © G4Media.ro ",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T18:26:59+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/breaking-reuters-aliatii-nato-au-trimis-echipamente-anti-drona-in-romania-pe-fondul-intensificarii-atacurilor-din-marea-neagra.html"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Creatorul „Yellowstone” s-a întors în streaming cu un nou serial cu un actor legendar în rolul principal",
+      "summary": "Taylor Sheridan, apreciatul regizor american care a creat universul „Yellowstone”, dar și alte seriale foarte populare, va urmări probabil din nou pe clasamentele de streaming săptămâna aceasta, când, în mod neobișnuit, două producții ale sale atrag atenția pe SkyShowtime. Platforma de streaming SkyShowtime este, de altfel, cea pe care pot fi văzute în România și …",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T18:22:38+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/creatorul-yellowstone-s-a-intors-in-streaming-cu-un-nou-serial-cu-un-actor-legendar-in-rolul-principal-2438825"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "CNN scrie despre războiul hibrid al Rusiei în România: Neptun Deep, posibilă vulnerabilitate. Marius Lazurcă: „Nu intrăm în panică”",
+      "summary": "România se află în vizorul unei campanii ruseşti de război hibrid în plină expansiune, confruntându-se cu atacuri frecvente cu drone în largul coastei sale de la Marea Neagră şi cu incidente de sabotaj pe teritoriul său. Campania rusă depăşeşte însă cu mult atacurile cu drone, potrivit consilierului pentru securitate naţională al preşedintelui României, Marius Lazurca, citat într-o analiză CNN, pr",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T18:18:32+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/cnn-scrie-despre-razboiul-hibrid-al-rusiei-in-romania-neptun-deep-posibila-vulnerabilitate-marius-lazurca-nu-intram-in-panica-4090215"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Anunțul Ministrului de Finanțe, după ce guvernul a adoptat proiectul de buget pe 2027. „Este bugetul recâștigării încrederii românilor”",
+      "summary": "Guvernul a aprobat, într-o ședință de luni seară, proiectul bugetului de stat pentru 2027, alături de legea plafoanelor fiscal-bugetare, bugetul asigurărilor sociale de stat și noua strategie fiscal-bugetară. Anunțul a fost făcut de către ministrul Finanțelor Publice, Alexandru Nazare, care a spus că România continuă astfel scăderea ţintei de deficit bugetar pentru următorii ani. „Acest …",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T17:59:58+00:00",
+      "sources": [
         {
           "name": "HotNews.ro",
           "kind": "rss",
           "link": "https://hotnews.ro/anuntul-ministrului-de-finante-dupa-ce-guvernul-a-adoptat-proiectul-de-buget-pe-2027-este-bugetul-recastigarii-increderii-romanilor-2439154"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/buget-mai-mare-pentru-sanatate-in-2027-pe-ce-spune-rogobete-ca-trebuie-sa-se-cheltuie-banii-anul-viitor-4090195"
         }
       ],
-      "ai": true
+      "ai": false
     },
     {
-      "title": "Tensiuni între Zelenski și generalul Zalujnîi privind o candidatură prezidențială",
-      "summary": "Președintele Volodimir i-ar fi cerut ambasadorului ucrainean în Regatul Unit, Valeri Zalujnîi, să nu candideze la viitoarele alegeri prezidențiale. Refuzul generalului a dus la o deteriorare a relațiilor și la decizia acestuia de a rata o reuniune a diplomaților.",
-      "category": "politică",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-21T17:23:43+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/zelenski-i-ar-fi-cerut-lui-zalujnii-sa-nu-candideze-la-presedintie-generalul-a-refuzat-si-a-demisionat-din-functia-de-ambasador-in-uk-4090167"
-        },
-        {
-          "name": "Ukrainska Pravda (EN)",
-          "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068775/"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Val de incidente de securitate cibernetică: date compromise la mai multe companii",
-      "summary": "Operatorul feroviar Eurostar, platforma crypto Coinbase, gigantul alimentar Nestlé și furnizorul medical Quest Diagnostics au fost afectate de breșe de securitate și atacuri cibernetice, mii sau milioane de conturi și seturi de date fiind expuse.",
-      "category": "cyber",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-21T16:15:00+00:00",
-      "sources": [
-        {
-          "name": "The Record (cyber)",
-          "kind": "rss",
-          "link": "https://therecord.media/quest-cyberattack-data-sec"
-        },
-        {
-          "name": "BleepingComputer",
-          "kind": "rss",
-          "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
-        },
-        {
-          "name": "The Record (cyber)",
-          "kind": "rss",
-          "link": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted"
-        },
-        {
-          "name": "The Record (cyber)",
-          "kind": "rss",
-          "link": "https://therecord.media/eurostar-cyberattack-europe-trains"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Avertisment BCE: Cetățenii sunt sfătuiți să păstreze numerar din cauza atacurilor cibernetice",
-      "summary": "Un membru al Consiliului de supraveghere al Băncii Centrale Europene a recomandat populației să țină numerar în casă pentru situații de urgență. Măsura vine pe fondul dublării incidentelor cibernetice raportate de bănci, care riscă să blocheze plățile electronice.",
-      "category": "economie",
-      "importance": 7,
+      "title": "US miner strikes deal to buy Ukrainian titanium producer Velta",
+      "summary": "Tranzacția ar aduce un producător ucrainean de titan într-un lanț de aprovizionare care vizează industriile aerospațială și de apărare din SUA și NATO.",
+      "category": "altele",
+      "importance": null,
       "status": "single",
-      "date": "2026-12-21T18:16:47+00:00",
+      "date": "2026-12-21T17:41:31+00:00",
       "sources": [
         {
-          "name": "HotNews.ro",
+          "name": "Kyiv Independent",
           "kind": "rss",
-          "link": "https://hotnews.ro/avertisment-de-la-varful-bancii-centrale-europene-tineti-numerar-in-casa-clientii-bancilor-trebuie-sa-se-pregateasca-pentru-mai-multe-intarzieri-si-blocaje-2439161"
+          "link": "https://kyivindependent.com/us-miner-strikes-deal-to-buy-ukrainian-titanium-producer-velta/"
         }
       ],
-      "ai": true
+      "ai": false
     },
     {
-      "title": "România va transmite la Bruxelles documentația pentru ajutorul de stat la Cernavodă",
-      "summary": "Ministrul Energiei a anunțat că documentația privind ajutorul de stat pentru Unitățile 3 și 4 de la Centrala Nucleară Cernavodă va fi trimisă Comisiei Europene până la sfârșitul lunii ianuarie.",
-      "category": "România",
-      "importance": 7,
+      "title": "🏍 Zaporijjea: Drone cu propulsie reactivă deasupra orașului.",
+      "summary": "🏍 Zaporijjea: Drone cu propulsie reactivă deasupra orașului.",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-21T17:38:31+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106860"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "US ambassador links Belgium's F-35 purchase to its ability to arm Ukraine",
+      "summary": "„Belgia nu își poate permite să amâne o achiziție care consolidează capacitatea Europei de a se apăra pe fondul amenințărilor tot mai mari la adresa securității, inclusiv războiul din Ucraina”, a scris ambasadorul SUA în Belgia într-o scrisoare adresată prim-ministrului belgian Bart De Wever.",
+      "category": "altele",
+      "importance": null,
       "status": "single",
-      "date": "2026-12-21T17:42:22+00:00",
+      "date": "2026-12-21T17:09:54+00:00",
       "sources": [
         {
-          "name": "Digi24",
+          "name": "Kyiv Independent",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/economie/energie/busoi-dosarul-pentru-ajutorul-de-stat-pentru-unitatile-3-si-4-de-la-cernavoda-trebuie-trimis-la-bruxelles-pana-la-finele-lui-ianuarie-4090191"
+          "link": "https://kyivindependent.com/us-ambassador-links-belgiums-f-35-purchase-to-its-ability-to-arm-ukraine/"
         }
       ],
-      "ai": true
+      "ai": false
     },
     {
-      "title": "Rusia redirecționează spre consumul intern gazele dintr-un zăcământ din Arctica destinat Chinei",
-      "summary": "Președintele Vladimir Putin a aprobat începerea producției la un zăcământ uriaș de gaze din Arctica, care inițial trebuia să alimenteze exporturile către China prin conducta Power of Siberia 2. Gazul va fi folosit însă pentru a acoperi nevoile pieței interne ruse.",
-      "category": "externe",
-      "importance": 7,
+      "title": "Realism about Baltic war risk",
+      "summary": "Ne îndreptăm spre război în apropierea vârfului Europei? Vor testa rușii NATO invadând regiunea Narva din Estonia? Toate semnele indică faptul că Kremlinul este neliniștit în legătură cu situația din regiune, președintele Vladimir Putin sugerând că Rusia este cea care trebuie să își consolideze apărarea în",
+      "category": "altele",
+      "importance": null,
       "status": "single",
-      "date": "2026-12-21T17:09:32+00:00",
+      "date": "2026-12-21T16:51:08+00:00",
       "sources": [
         {
-          "name": "HotNews.ro",
+          "name": "Kyiv Independent",
           "kind": "rss",
-          "link": "https://hotnews.ro/lovitura-pentru-planul-energetic-al-lui-putin-gazul-dintr-un-zacamant-urias-din-arctica-pregatit-pentru-china-ramane-in-rusia-2439098"
+          "link": "https://kyivindependent.com/realism-about-baltic-war-risk/"
         }
       ],
-      "ai": true
-    },
-    {
-      "title": "Investigații internaționale privind exploziile de la o fabrică din Serbia",
-      "summary": "Anchetatorii UE au vizitat Serbia pentru a examina exploziile produse la o fabrică de explozibili, în timp ce serviciile de informații americane leagă agenția de spionaj militar a Rusiei de acest incident grav.",
-      "category": "securitate",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-21T17:08:05+00:00",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "kind": "rss",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "kind": "rss",
-          "link": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf"
-        }
-      ],
-      "ai": true
+      "ai": false
     }
   ],
-  "script_run_time": "2026-12-21T18:17:41.705054+00:00",
-  "ai": true,
-  "model": "gemini-3.5-flash-lite",
-  "ai_error": null,
+  "script_run_time": "2026-12-21T18:34:27.456491+00:00",
+  "ai": false,
+  "model": null,
+  "ai_error": "RuntimeError: Anthropic: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFMRFxkBAzwhRbaUTKbk, path",
   "keys": {
     "anthropic": true,
     "gemini": true
   },
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 14,
-    "sources_total": 15,
-    "candidates": 64,
+    "sources_ok": 37,
+    "sources_total": 47,
+    "candidates": 61,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -267,6 +281,166 @@
         "ok": true,
         "found": 5,
         "used": 3
+      },
+      "The Moscow Times": {
+        "ok": true,
+        "found": 40,
+        "used": 6
+      },
+      "Meduza (EN)": {
+        "ok": true,
+        "found": 30,
+        "used": 6
+      },
+      "TASS (EN)": {
+        "ok": true,
+        "found": 40,
+        "used": 6
+      },
+      "RBC News": {
+        "ok": false,
+        "found": 0,
+        "used": 0
+      },
+      "France 24 (EN)": {
+        "ok": true,
+        "found": 24,
+        "used": 6
+      },
+      "Le Monde": {
+        "ok": true,
+        "found": 16,
+        "used": 6
+      },
+      "Politico Europe": {
+        "ok": true,
+        "found": 10,
+        "used": 6
+      },
+      "EUobserver": {
+        "ok": true,
+        "found": 20,
+        "used": 6
+      },
+      "Tagesschau (DE)": {
+        "ok": true,
+        "found": 40,
+        "used": 6
+      },
+      "ANSA (EN)": {
+        "ok": false,
+        "found": 0,
+        "used": 0
+      },
+      "G4Media.ro": {
+        "ok": true,
+        "found": 30,
+        "used": 6
+      },
+      "Europa Liberă România": {
+        "ok": false,
+        "found": 0,
+        "used": 0
+      },
+      "Mediafax": {
+        "ok": true,
+        "found": 30,
+        "used": 6
+      },
+      "Euronews România": {
+        "ok": false,
+        "found": 0,
+        "used": 0
+      },
+      "Știri pe surse": {
+        "ok": false,
+        "found": 0,
+        "used": 0
+      },
+      "NPR – World": {
+        "ok": true,
+        "found": 10,
+        "used": 3
+      },
+      "The New York Times – World": {
+        "ok": true,
+        "found": 40,
+        "used": 6
+      },
+      "CNN – Top Stories": {
+        "ok": true,
+        "found": 40,
+        "used": 3
+      },
+      "The Hill": {
+        "ok": true,
+        "found": 40,
+        "used": 6
+      },
+      "Politico": {
+        "ok": false,
+        "found": 0,
+        "used": 0
+      },
+      "Global Times": {
+        "ok": true,
+        "found": 40,
+        "used": 0
+      },
+      "China Daily – World": {
+        "ok": false,
+        "found": 0,
+        "used": 0
+      },
+      "Xinhua (EN)": {
+        "ok": true,
+        "found": 20,
+        "used": 0
+      },
+      "CGTN – World": {
+        "ok": true,
+        "found": 40,
+        "used": 5
+      },
+      "South China Morning Post – China": {
+        "ok": true,
+        "found": 40,
+        "used": 6
+      },
+      "The Diplomat (Asia-Pacific/security)": {
+        "ok": true,
+        "found": 40,
+        "used": 1
+      },
+      "Asia Times": {
+        "ok": true,
+        "found": 20,
+        "used": 5
+      },
+      "Nikkei Asia": {
+        "ok": true,
+        "found": 40,
+        "used": 6
+      },
+      "Yonhap (Coreea de Sud)": {
+        "ok": true,
+        "found": 40,
+        "used": 6
+      },
+      "The Times of Israel": {
+        "ok": false,
+        "found": 0,
+        "used": 0
+      },
+      "Al Arabiya (EN)": {
+        "ok": false,
+        "found": 0,
+        "used": 0
+      },
+      "The Hindu – International": {
+        "ok": true,
+        "found": 40,
+        "used": 6
       }
     }
   }

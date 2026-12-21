@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:17:41.705054+00:00",
+  "updated": "2026-12-21T18:34:27.456491+00:00",
   "translations": {
     "https://t.me/kpszsu/106683": {
       "title": "🛵 UAV în regiunea Zaporojia, lângă localitatea Novomîkolaivka, îndreptându-se spre vest (Slavhorod)",
@@ -670,6 +670,86 @@
       "title": "Astăzi va fi din nou interesant pe pod, poate cel mai interesant dintre toate 🤨",
       "text": "Astăzi pe pod va fi din nou interesant, poate cel mai interesant dintre toate evenimentele de până acum 🤨",
       "date": "2026-12-21T18:17:41.705054+00:00"
+    },
+    "https://www.cnn.com/audio/podcasts/the-assignment/episodes/42a2f0e2-066a-4675-82ff-afe2016a0bb5": {
+      "title": "Podcast: One country musician is calling for other artists to oppose assault rifles",
+      "text": "",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html": {
+      "title": "Rusia „regresează” în ceea ce privește echipamentele și desfășoară tancuri din perioada de după al Doilea Război Mondial, potrivit oficialilor occidentali",
+      "text": "• Jailed Wall Street Journal reporter Evan Gershkovich denied detention appeal in Moscow\n• Putin visits Russian troops at military headquarters in Kherson\n• Watch moment WSJ journalist appears in Russian court",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8": {
+      "title": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
+      "text": "",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss": {
+      "title": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
+      "text": "",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations": {
+      "title": "Myanmar's mushrooming private schools face tighter regulations",
+      "text": "",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year": {
+      "title": "Trump hints at possible meeting with North Korea's Kim next year",
+      "text": "",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2": {
+      "title": "Japan weather agency warns snow in Tokyo area to cause disruptions",
+      "text": "",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers": {
+      "title": "Japan's Aeon to install perovskite solar cells on shopping centers",
+      "text": "",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom": {
+      "title": "Kashmir's iconic chinar trees threatened by development boom",
+      "text": "",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/": {
+      "title": "Live updates: House returns to polish off 119th business; roundtable focuses on Trump Accounts",
+      "text": "Luni, membrii Camerei Reprezentanților s-au întors pe Capitol Hill pentru a finaliza activitatea din cadrul celui de-al 119-lea Congres înainte de a intra în vacanța de sărbători, urmând ca, în ianuarie, să cedeze controlul ambelor Camere democraților. Camera Reprezentanților urmează să înceapă votarea la ora 16:00 EST a unei serii de acte legislative, inclusiv un pachet care consolidează restricțiile privind accesul Chinei...",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://tass.com/politics/2239023": {
+      "title": "CIS nations right to maintain cooperation — Putin",
+      "text": "Președintele rus le-a mulțumit șefilor de stat pentru că au acceptat invitația de a vizita Sankt Petersburgul pentru ceea ce a devenit o întâlnire tradițională înainte de Anul Nou.",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://tass.com/world/2239021": {
+      "title": "Uzbek President notes growth in trade turnover between Uzbekistan and Russia",
+      "text": "Potrivit serviciului de presă al liderului uzbec, șefii de stat au făcut schimb de opinii cu privire la agenda internațională și au discutat calendarul evenimentelor bilaterale pentru 2027.",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://tass.com/politics/2239019": {
+      "title": "Putin propune ca CSI să declare anul 2027 drept anul celei de-a 70-a aniversări a „zorilor erei spațiale”",
+      "text": "Liderul rus a remarcat că CSI „a acumulat un număr substanțial de realizări, experiențe și tradiții comune”.",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://tass.com/economy/2239017": {
+      "title": "Iran seeks to sign Rasht-Astara railway construction contract with Russia in early 2027",
+      "text": "Ambasadorul iranian în Rusia, Kazem Jalali, a precizat că au fost alocate trei ani pentru implementarea proiectului.",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://tass.com/economy/2239009": {
+      "title": "Russian consumers to receive gas from Kharasavey field until 2131",
+      "text": "Gazul din zăcământul Kharasavey este destinat în principal satisfacerii cererii în timpul sezonului de încălzire, a subliniat directorul general al Gazprom",
+      "date": "2026-12-21T18:34:27.456491+00:00"
+    },
+    "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html": {
+      "title": "Astronomul Stacy McGaugh afirmă că materia întunecată nu există. Este el un vizionar?",
+      "text": "Majoritatea oamenilor de știință consideră existența materiei întunecate un fapt stabilit al cosmosului. Cu reticență, Stacy McGaugh a adoptat o idee diferită.",
+      "date": "2026-12-21T18:34:27.456491+00:00"
     }
   },
   "archived": {
@@ -864,7 +944,42 @@
     "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": "2026-12-21T18:17:41.705054+00:00",
     "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf": "2026-12-21T18:17:41.705054+00:00",
     "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": "2026-12-21T18:17:41.705054+00:00",
-    "https://t.me/kiber_boroshno/13876": "2026-12-21T18:17:41.705054+00:00"
+    "https://t.me/kiber_boroshno/13876": "2026-12-21T18:17:41.705054+00:00",
+    "https://hotnews.ro/ce-se-intampla-la-bucuresti-pe-21-decembrie-1989-seara-imi-aduc-aminte-perfect-de-un-barbat-civil-care-printr-o-lovitura-m-a-facut-sa-mi-pierd-cunostinta-deci-am-lesinat-2438970": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.mediafax.ro/economic/raspunsul-ministrului-de-finante-la-propunerea-liderului-psd-privitoare-la-reducerea-tva-este-prematur-23864069": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.digi24.ro/stiri/actualitate/politica/nazare-despre-posibilitatea-reducerii-tva-la-19-de-la-1-iulie-2027-invocata-de-grindeanu-e-prematur-sa-facem-aceste-aproximari-4090237": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.g4media.ro/leul-a-pierdut-teren-in-fata-euro-dolarului-si-francului-elvetian-cat-au-ajuns-sa-valoreze-principalele-valute.html": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.mediafax.ro/politic/ministrul-finantelor-explica-structura-legii-bugetului-e-un-prim-buget-post-pnrr-cum-acopera-guvernul-gaura-deficitului-in-2027-23864065": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.digi24.ro/stiri/economie/nazare-dupa-aprobarea-bugetului-pe-2027-asistam-la-o-normalizare-a-investitiilor-acestea-vor-reprezenta-57-din-pib-4090227": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.g4media.ro/breaking-reuters-aliatii-nato-au-trimis-echipamente-anti-drona-in-romania-pe-fondul-intensificarii-atacurilor-din-marea-neagra.html": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.mediafax.ro/externe/comisia-europeana-profund-ingrijorata-ca-rusia-s-ar-afla-in-spatele-exploziilor-din-serbia-vom-urmari-totul-cu-mare-atentie-23864066": "2026-12-21T18:34:27.456491+00:00",
+    "https://hotnews.ro/creatorul-yellowstone-s-a-intors-in-streaming-cu-un-nou-serial-cu-un-actor-legendar-in-rolul-principal-2438825": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.g4media.ro/video-nazare-bugetul-pe-2027-elimina-taxa-pe-cifra-de-afaceri-si-taxa-de-solidaritate-din-sanatate.html": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.digi24.ro/stiri/actualitate/cnn-scrie-despre-razboiul-hibrid-al-rusiei-in-romania-neptun-deep-posibila-vulnerabilitate-marius-lazurca-nu-intram-in-panica-4090215": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.g4media.ro/bugetul-ministerului-sanatatii-creste-cu-223-miliarde-de-lei-in-2027-rogobete-fonduri-suplimentare-pentru-preventie-si-urgente.html": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.g4media.ro/victorie-pentru-cerealcom-dolj-si-pentru-graul-romanesc-la-londra.html": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.g4media.ro/portavionul-chinez-liaoning-s-a-intors-dintr-o-misiune-record-de-peste-doua-luni-in-pacific.html": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.mediafax.ro/social/salariul-minim-al-ingrijitoarelor-de-varstnici-din-italia-va-creste-de-la-1-ianuarie-cate-romance-vor-primi-mai-multi-bani-23864063": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.mediafax.ro/economic/programe-de-credite-pentru-fermieri-finantate-de-la-bugetul-de-stat-cum-pot-fi-accesate-creditul-fermierului-ii-si-iii-23864046": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.lemonde.fr/international/article/2026/12/21/au-danemark-la-reforme-du-service-militaire-desormais-obligatoire-pour-les-femmes-n-a-pas-fait-ses-preuves_6824123_3210.html": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.lemonde.fr/sciences/article/2026/12/21/en-egypte-decouverte-exceptionnelle-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824119_1650684.html": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.mediafax.ro/economic/victorie-pentru-cerealcom-dolj-si-pentru-graul-romanesc-la-londra-compania-romaneasca-castiga-si-in-apel-cel-mai-mare-litigiu-arbitral-din-istoria-gafta-cu-un-prejudiciu-calculat-de-peste-400-de-23864059": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.cnn.com/audio/podcasts/the-assignment/episodes/42a2f0e2-066a-4675-82ff-afe2016a0bb5": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8": "2026-12-21T18:34:27.456491+00:00",
+    "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss": "2026-12-21T18:34:27.456491+00:00",
+    "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations": "2026-12-21T18:34:27.456491+00:00",
+    "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year": "2026-12-21T18:34:27.456491+00:00",
+    "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2": "2026-12-21T18:34:27.456491+00:00",
+    "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers": "2026-12-21T18:34:27.456491+00:00",
+    "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom": "2026-12-21T18:34:27.456491+00:00",
+    "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/": "2026-12-21T18:34:27.456491+00:00",
+    "https://tass.com/politics/2239023": "2026-12-21T18:34:27.456491+00:00",
+    "https://tass.com/world/2239021": "2026-12-21T18:34:27.456491+00:00",
+    "https://tass.com/politics/2239019": "2026-12-21T18:34:27.456491+00:00",
+    "https://tass.com/economy/2239017": "2026-12-21T18:34:27.456491+00:00",
+    "https://tass.com/economy/2239009": "2026-12-21T18:34:27.456491+00:00",
+    "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html": "2026-12-21T18:34:27.456491+00:00"
   },
   "last_digest_date": "2026-12-21",
   "alerted": {
