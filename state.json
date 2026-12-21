@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:08:47.457974+00:00",
+  "updated": "2026-12-21T18:17:41.705054+00:00",
   "translations": {
     "https://t.me/kpszsu/106683": {
       "title": "🛵 UAV în regiunea Zaporojia, lângă localitatea Novomîkolaivka, îndreptându-se spre vest (Slavhorod)",
@@ -615,6 +615,61 @@
       "title": "Why Asia continues to struggle with deadly mining accidents",
       "text": "Din India și Pakistan până în Indonezia, a fi miner înseamnă adesea a-ți pune viața în pericol. DW analizează problemele legate de siguranță și supraveghere care contribuie la costul uman al extracției resurselor.",
       "date": "2026-12-21T18:08:47.457974+00:00"
+    },
+    "https://t.me/kpszsu/106862": {
+      "title": "🏍 UAV cu propulsie reactivă spre Lozova (regiunea Harkov)",
+      "text": "🏍 UAV cu propulsie reactivă spre Lozova (regiunea Harkov)",
+      "date": "2026-12-21T18:17:41.705054+00:00"
+    },
+    "https://kyivindependent.com/left-to-freeze-last-winter-residents-of-one-kyiv-building-take-survival-into-their-own-hands/": {
+      "title": "Left to freeze last winter, residents of one Kyiv building take survival into their own hands",
+      "text": "Rânduri de balcoane închise și unități de aer condiționat se aliniază pe fațada din beton deschis a unui bloc de locuințe cu 17 etaje din cartierul Rusanivka din Kiev. Susținută de stâlpi de beton, clădirea pare să plutească deasupra solului. Aspectul său distinctiv i-a adus porecla de „casă pe picioare de găină” printre locuitorii din Kiev.",
+      "date": "2026-12-21T18:17:41.705054+00:00"
+    },
+    "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf": {
+      "title": "De ce scad în clasament cele mai bune universități din Iran?",
+      "text": "Activitatea cadrelor universitare iraniene și realizările studenților lor din străinătate au servit multă vreme drept un puternic argument de propagandă pentru regim. Dar, cu viitorul Iranului „în așteptare”, universitățile sale rămân în urmă.",
+      "date": "2026-12-21T18:17:41.705054+00:00"
+    },
+    "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss": {
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "text": "Cântărețul american a devenit celebru în anii ’60 și ’70 și era cunoscut pentru hituri precum Oh What a Night și Can't Take My Eyes Off You.",
+      "date": "2026-12-21T18:17:41.705054+00:00"
+    },
+    "https://www.dw.com/en/germany-women-s-handball-is-on-a-run-but-lack-vital-league-structures/a-80270441?maca=en-rss-en-all-1573-rdf": {
+      "title": "Germany women's handball is on a run but lack vital league structures",
+      "text": "Germania a pierdut finala Campionatului European în fața Franței, dar a sărbătorit în ciuda dezamăgirii. Ajungerea în finală de două ori în douăsprezece luni este un eveniment istoric, însă acest sport se confruntă cu numeroase provocări structurale în Germania.",
+      "date": "2026-12-21T18:17:41.705054+00:00"
+    },
+    "https://www.dw.com/en/pope-leo-urges-action-on-clerical-abuse-in-christmas-speech/a-80270515?maca=en-rss-en-all-1573-rdf": {
+      "title": "Pope Leo urges action on clerical abuse in Christmas speech",
+      "text": "Papa Leo a abordat problema abuzurilor comise de clerici în discursul său de Crăciun adresat înalților lideri ai Vaticanului. Este un subiect care apare rareori în discursurile anuale ale liderului catolic.",
+      "date": "2026-12-21T18:17:41.705054+00:00"
+    },
+    "https://therecord.media/eurostar-cyberattack-europe-trains": {
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "text": "Operatorul european de transport feroviar de mare viteză Eurostar a dezvăluit că este posibil ca informațiile personale și cele privind călătoriile unor clienți să fi fost compromise într-un incident de securitate cibernetică care a implicat un furnizor terț de software.",
+      "date": "2026-12-21T18:17:41.705054+00:00"
+    },
+    "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": {
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "text": "Serviciul de notificare a încălcărilor de securitate Have I Been Pwned (HIBP) afirmă că atacatorii care au compromis sistemele gigantului elvețian din domeniul produselor alimentare și al băuturilor Nestlé au furat adresele de e-mail și alte informații cu caracter personal aferente a peste 1 milion de conturi. [...]",
+      "date": "2026-12-21T18:17:41.705054+00:00"
+    },
+    "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf": {
+      "title": "EU investigators visit Serbia to review blasts at explosives factory",
+      "text": "Președintele interimar Aleksandar Cupic a declarat că a solicitat asistență internațională pentru a stabili cum a fost distrusă fabrica de explozibili. Moscova a negat orice implicare, în ciuda rapoartelor serviciilor de informații americane care susțin contrariul.",
+      "date": "2026-12-21T18:17:41.705054+00:00"
+    },
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": {
+      "title": "European railway operator Eurostar discloses data breach",
+      "text": "Eurostar, operatorul celei mai mari rețele feroviare de mare viteză din Europa de Vest, a dezvăluit o încălcare a securității datelor după ce hackerii au furat informațiile unui număr nedivulgat de clienți. [...]",
+      "date": "2026-12-21T18:17:41.705054+00:00"
+    },
+    "https://t.me/kiber_boroshno/13876": {
+      "title": "Astăzi va fi din nou interesant pe pod, poate cel mai interesant dintre toate 🤨",
+      "text": "Astăzi pe pod va fi din nou interesant, poate cel mai interesant dintre toate evenimentele de până acum 🤨",
+      "date": "2026-12-21T18:17:41.705054+00:00"
     }
   },
   "archived": {
@@ -797,7 +852,32 @@
     "https://kyivindependent.com/zelensky-pledges-to-bolster-air-defenses-in-zaporizhzhia-amid-intensifying-russian-strikes/": "2026-12-21T18:08:47.457974+00:00",
     "https://kyivindependent.com/investigation-how-czech-machine-tools-used-by-russian-arms-makers-kept-flowing-after-eu-ban/": "2026-12-21T18:08:47.457974+00:00",
     "https://t.me/southfronteng/66300": "2026-12-21T18:08:47.457974+00:00",
-    "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf": "2026-12-21T18:08:47.457974+00:00"
+    "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf": "2026-12-21T18:08:47.457974+00:00",
+    "https://hotnews.ro/avertisment-de-la-varful-bancii-centrale-europene-tineti-numerar-in-casa-clientii-bancilor-trebuie-sa-se-pregateasca-pentru-mai-multe-intarzieri-si-blocaje-2439161": "2026-12-21T18:17:41.705054+00:00",
+    "https://t.me/kpszsu/106862": "2026-12-21T18:17:41.705054+00:00",
+    "https://kyivindependent.com/left-to-freeze-last-winter-residents-of-one-kyiv-building-take-survival-into-their-own-hands/": "2026-12-21T18:17:41.705054+00:00",
+    "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf": "2026-12-21T18:17:41.705054+00:00",
+    "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss": "2026-12-21T18:17:41.705054+00:00",
+    "https://www.dw.com/en/germany-women-s-handball-is-on-a-run-but-lack-vital-league-structures/a-80270441?maca=en-rss-en-all-1573-rdf": "2026-12-21T18:17:41.705054+00:00",
+    "https://www.dw.com/en/pope-leo-urges-action-on-clerical-abuse-in-christmas-speech/a-80270515?maca=en-rss-en-all-1573-rdf": "2026-12-21T18:17:41.705054+00:00",
+    "https://therecord.media/eurostar-cyberattack-europe-trains": "2026-12-21T18:17:41.705054+00:00",
+    "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": "2026-12-21T18:17:41.705054+00:00",
+    "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf": "2026-12-21T18:17:41.705054+00:00",
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": "2026-12-21T18:17:41.705054+00:00",
+    "https://t.me/kiber_boroshno/13876": "2026-12-21T18:17:41.705054+00:00"
   },
-  "last_digest_date": "2026-12-21"
+  "last_digest_date": "2026-12-21",
+  "alerted": {
+    "https://t.me/kpszsu/106862": "2026-12-21T18:17:41.705054+00:00",
+    "https://t.me/kpszsu/106861": "2026-12-21T18:17:41.705054+00:00",
+    "https://t.me/kpszsu/106860": "2026-12-21T18:17:41.705054+00:00",
+    "https://www.pravda.com.ua/eng/news/2026/12/21/8068790/": "2026-12-21T18:17:41.705054+00:00",
+    "https://t.me/kpszsu/106859": "2026-12-21T18:17:41.705054+00:00",
+    "https://t.me/kpszsu/106858": "2026-12-21T18:17:41.705054+00:00",
+    "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/": "2026-12-21T18:17:41.705054+00:00",
+    "https://kyivindependent.com/russian-daytime-strike-kills-16-year-old-boy-in-vinnytsia-oblast/": "2026-12-21T18:17:41.705054+00:00",
+    "https://www.pravda.com.ua/eng/news/2026/12/21/8068768/": "2026-12-21T18:17:41.705054+00:00",
+    "https://kyivindependent.com/zelensky-pledges-to-bolster-air-defenses-in-zaporizhzhia-amid-intensifying-russian-strikes/": "2026-12-21T18:17:41.705054+00:00"
+  },
+  "initialized": true
 }

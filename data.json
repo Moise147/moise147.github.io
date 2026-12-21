@@ -1,74 +1,151 @@
 {
   "news": [
     {
-      "title": "US miner strikes deal to buy Ukrainian titanium producer Velta",
-      "summary": "Tranzacția ar aduce un producător ucrainean de titan într-un lanț de aprovizionare care vizează industriile aerospațială și de apărare din SUA și NATO.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T17:41:31+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/us-miner-strikes-deal-to-buy-ukrainian-titanium-producer-velta/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "🏍 Zaporijjea: Drone cu propulsie reactivă deasupra orașului.",
-      "summary": "🏍 Zaporijjea: Drone cu propulsie reactivă deasupra orașului.",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-21T17:38:31+00:00",
+      "title": "Noi atacuri rusești în Ucraina: victime în Zaporijia și Vinnița, pene de curent",
+      "summary": "Atacurile aeriene rusești au provocat moartea mai multor persoane, inclusiv un adolescent în regiunea Vinnița și doi morți în Zaporijia, unde au fost avariate clădiri rezidențiale și universitare. De asemenea, raidurile au generat întreruperi generalizate ale alimentării cu energie electrică în regiunile Sumî și Ternopil.",
+      "category": "război",
+      "importance": 9,
+      "status": "confirmed",
+      "date": "2026-12-21T18:10:40+00:00",
       "sources": [
         {
           "name": "Forțele Aeriene ale Ucrainei",
           "kind": "telegram",
+          "link": "https://t.me/kpszsu/106862"
+        },
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106861"
+        },
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
           "link": "https://t.me/kpszsu/106860"
+        },
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068790/"
         }
       ],
-      "ai": false
+      "ai": true
     },
     {
-      "title": "Zelenski i-ar fi cerut lui Zalujnîi să nu candideze la președinție. Generalul a refuzat și a demisionat din funcția de ambasador în UK",
-      "summary": "Președintele ucrainean Volodimir Zelenski i-ar fi cerut generalului Valeri Zalujnîi, fostul comandant al forțelor armate ucrainene și ambasadorul Kievului în Regatul Unit, să nu candideze la viitoarele alegeri prezidențiale. Generalul ar fi respins solicitarea, ceea ce a dus la o deteriorare suplimentară a relațiilor dintre cei doi, potrivit unor surse citate de Reuters.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
+      "title": "Guvernul României a aprobat bugetul pe 2027 și își va angaja răspunderea în Parlament",
+      "summary": "Executivul a aprobat proiectul bugetului de stat și cel al asigurărilor sociale pe 2027, urmând să își angajeze răspunderea în Parlament. Ministrul Finanțelor a subliniat că bugetul vizează protejarea puterii de cumpărare și reducerea deficitului, în timp ce portofoliul Sănătății beneficiază de o alocare majorată.",
+      "category": "România",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-21T18:12:20+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/guvernul-s-a-reunit-in-sedinta-pentru-aprobarea-bugetului-pe-2027-executivul-ar-urma-sa-isi-asume-raspunderea-in-parlament-marti-4090109"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/anuntul-ministrului-de-finante-dupa-ce-guvernul-a-adoptat-proiectul-de-buget-pe-2027-este-bugetul-recastigarii-increderii-romanilor-2439154"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/buget-mai-mare-pentru-sanatate-in-2027-pe-ce-spune-rogobete-ca-trebuie-sa-se-cheltuie-banii-anul-viitor-4090195"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Tensiuni între Zelenski și generalul Zalujnîi privind o candidatură prezidențială",
+      "summary": "Președintele Volodimir i-ar fi cerut ambasadorului ucrainean în Regatul Unit, Valeri Zalujnîi, să nu candideze la viitoarele alegeri prezidențiale. Refuzul generalului a dus la o deteriorare a relațiilor și la decizia acestuia de a rata o reuniune a diplomaților.",
+      "category": "politică",
+      "importance": 8,
+      "status": "confirmed",
       "date": "2026-12-21T17:23:43+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
           "link": "https://www.digi24.ro/stiri/externe/zelenski-i-ar-fi-cerut-lui-zalujnii-sa-nu-candideze-la-presedintie-generalul-a-refuzat-si-a-demisionat-din-functia-de-ambasador-in-uk-4090167"
+        },
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068775/"
         }
       ],
-      "ai": false
+      "ai": true
     },
     {
-      "title": "US ambassador links Belgium's F-35 purchase to its ability to arm Ukraine",
-      "summary": "„Belgia nu își poate permite să amâne o achiziție care consolidează capacitatea Europei de a se apăra pe fondul amenințărilor tot mai mari la adresa securității, inclusiv războiul din Ucraina”, a scris ambasadorul SUA în Belgia într-o scrisoare adresată prim-ministrului belgian Bart De Wever.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T17:09:54+00:00",
+      "title": "Val de incidente de securitate cibernetică: date compromise la mai multe companii",
+      "summary": "Operatorul feroviar Eurostar, platforma crypto Coinbase, gigantul alimentar Nestlé și furnizorul medical Quest Diagnostics au fost afectate de breșe de securitate și atacuri cibernetice, mii sau milioane de conturi și seturi de date fiind expuse.",
+      "category": "cyber",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-21T16:15:00+00:00",
       "sources": [
         {
-          "name": "Kyiv Independent",
+          "name": "The Record (cyber)",
           "kind": "rss",
-          "link": "https://kyivindependent.com/us-ambassador-links-belgiums-f-35-purchase-to-its-ability-to-arm-ukraine/"
+          "link": "https://therecord.media/quest-cyberattack-data-sec"
+        },
+        {
+          "name": "BleepingComputer",
+          "kind": "rss",
+          "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+        },
+        {
+          "name": "The Record (cyber)",
+          "kind": "rss",
+          "link": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted"
+        },
+        {
+          "name": "The Record (cyber)",
+          "kind": "rss",
+          "link": "https://therecord.media/eurostar-cyberattack-europe-trains"
         }
       ],
-      "ai": false
+      "ai": true
     },
     {
-      "title": "Lovitură pentru planul energetic al lui Putin. Gazul dintr-un zăcământ uriaș din Arctica, pregătit pentru China, rămâne în Rusia",
-      "summary": "Președintele rus Vladimir Putin și-a dat luni acordul pentru începerea producției de gaze naturale dintr-un zăcământ uriaș din Arctica, care urma să alimenteze exporturile către China, dar care va satisface acum nevoile consumatorilor ruși, potrivit Reuters. Moscova și Beijingul poartă de ani de zile discuții cu privire la conducta „Power of Siberia 2”, lungă de …",
-      "category": "altele",
-      "importance": null,
+      "title": "Avertisment BCE: Cetățenii sunt sfătuiți să păstreze numerar din cauza atacurilor cibernetice",
+      "summary": "Un membru al Consiliului de supraveghere al Băncii Centrale Europene a recomandat populației să țină numerar în casă pentru situații de urgență. Măsura vine pe fondul dublării incidentelor cibernetice raportate de bănci, care riscă să blocheze plățile electronice.",
+      "category": "economie",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-21T18:16:47+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/avertisment-de-la-varful-bancii-centrale-europene-tineti-numerar-in-casa-clientii-bancilor-trebuie-sa-se-pregateasca-pentru-mai-multe-intarzieri-si-blocaje-2439161"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "România va transmite la Bruxelles documentația pentru ajutorul de stat la Cernavodă",
+      "summary": "Ministrul Energiei a anunțat că documentația privind ajutorul de stat pentru Unitățile 3 și 4 de la Centrala Nucleară Cernavodă va fi trimisă Comisiei Europene până la sfârșitul lunii ianuarie.",
+      "category": "România",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-21T17:42:22+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/economie/energie/busoi-dosarul-pentru-ajutorul-de-stat-pentru-unitatile-3-si-4-de-la-cernavoda-trebuie-trimis-la-bruxelles-pana-la-finele-lui-ianuarie-4090191"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Rusia redirecționează spre consumul intern gazele dintr-un zăcământ din Arctica destinat Chinei",
+      "summary": "Președintele Vladimir Putin a aprobat începerea producției la un zăcământ uriaș de gaze din Arctica, care inițial trebuia să alimenteze exporturile către China prin conducta Power of Siberia 2. Gazul va fi folosit însă pentru a acoperi nevoile pieței interne ruse.",
+      "category": "externe",
+      "importance": 7,
       "status": "single",
       "date": "2026-12-21T17:09:32+00:00",
       "sources": [
@@ -78,125 +155,34 @@
           "link": "https://hotnews.ro/lovitura-pentru-planul-energetic-al-lui-putin-gazul-dintr-un-zacamant-urias-din-arctica-pregatit-pentru-china-ramane-in-rusia-2439098"
         }
       ],
-      "ai": false
+      "ai": true
     },
     {
-      "title": "Realism about Baltic war risk",
-      "summary": "Ne îndreptăm spre război în apropierea vârfului Europei? Vor testa rușii NATO invadând regiunea Narva din Estonia? Toate semnele indică faptul că Kremlinul este neliniștit în legătură cu situația din regiune, președintele Vladimir Putin sugerând că Rusia este cea care trebuie să își consolideze apărarea în",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T16:51:08+00:00",
+      "title": "Investigații internaționale privind exploziile de la o fabrică din Serbia",
+      "summary": "Anchetatorii UE au vizitat Serbia pentru a examina exploziile produse la o fabrică de explozibili, în timp ce serviciile de informații americane leagă agenția de spionaj militar a Rusiei de acest incident grav.",
+      "category": "securitate",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-21T17:08:05+00:00",
       "sources": [
         {
-          "name": "Kyiv Independent",
+          "name": "Al Jazeera",
           "kind": "rss",
-          "link": "https://kyivindependent.com/realism-about-baltic-war-risk/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Ambassador to UK Zaluzhnyi to skip ambassadors' meeting, sees no point in attending – Ukrainska Pravda source",
-      "summary": "Ambasadorul Ucrainei în Regatul Unit, Valerii Zalujnîi, a decis să nu participe la o reuniune a ambasadorilor ucraineni din 22 decembrie; o sursă menționează demisia sa și planurile de a se întoarce în Ucraina.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T16:22:00+00:00",
-      "sources": [
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
+        },
         {
-          "name": "Ukrainska Pravda (EN)",
+          "name": "Deutsche Welle",
           "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068775/"
+          "link": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf"
         }
       ],
-      "ai": false
-    },
-    {
-      "title": "French pilot Killian Rousseau wins Drone Racing World Cup in Macau",
-      "summary": "International pilots raced neon-lit drones in Macau, where French champion Killian Rousseau won the 2026 Drone Racing World Cup open category.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T16:17:20+00:00",
-      "sources": [
-        {
-          "name": "Euronews",
-          "kind": "rss",
-          "link": "https://www.euronews.com/video/2026/12/21/french-pilot-killian-rousseau-wins-drone-racing-world-cup-in-macau"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-      "summary": "Aproape două milioane și jumătate de persoane au avut date sensibile furate în timpul unui atac cibernetic asupra unui sistem-cheie utilizat de Quest Diagnostics pentru a gestiona rezultatele testelor medicale, a declarat compania Comisiei pentru Valori Mobiliare și Schimb Valutar.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T16:15:00+00:00",
-      "sources": [
-        {
-          "name": "The Record (cyber)",
-          "kind": "rss",
-          "link": "https://therecord.media/quest-cyberattack-data-sec"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Analiștii OSINT creează o vizualizare 3D a daunelor provocate Podului Crimeii în urma atacului cu rachete și drone – fotografii, videoclip",
-      "summary": "Analiștii OSINT de la CyberBoroshno au publicat o aproximare 3D a daunelor suferite de arcul feroviar al Podului Crimeii, arătând găuri într-o grindă de susținere și contravântuiri rupte.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T16:01:00+00:00",
-      "sources": [
-        {
-          "name": "Ukrainska Pravda (EN)",
-          "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068771/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "🏍 Odesa: o dronă cu reacție se îndreaptă spre oraș dinspre Marea Neagră",
-      "summary": "🏍 Odesa: o dronă cu reacție se îndreaptă spre oraș dinspre Marea Neagră",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-21T15:57:46+00:00",
-      "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106856"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Zelensky pledges to bolster air defenses in Zaporizhzhia amid intensifying Russian strikes",
-      "summary": "Președintele Volodimir Zelenski a declarat pe 21 decembrie că l-a trimis pe secretarul Consiliului Național de Securitate și Apărare, Ihor Klimenko, la Zaporijia pentru a evalua nevoile orașului și pentru a coordona eforturile de protejare și sprijinire a locuitorilor.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T14:50:08+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/zelensky-pledges-to-bolster-air-defenses-in-zaporizhzhia-amid-intensifying-russian-strikes/"
-        }
-      ],
-      "ai": false
+      "ai": true
     }
   ],
-  "script_run_time": "2026-12-21T18:08:47.457974+00:00",
-  "ai": false,
-  "model": null,
-  "ai_error": "RuntimeError: Anthropic: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFKUUQT7DE6SADCQZKmZ, path",
+  "script_run_time": "2026-12-21T18:17:41.705054+00:00",
+  "ai": true,
+  "model": "gemini-3.5-flash-lite",
+  "ai_error": null,
   "keys": {
     "anthropic": true,
     "gemini": true
@@ -205,7 +191,7 @@
   "stats": {
     "sources_ok": 14,
     "sources_total": 15,
-    "candidates": 55,
+    "candidates": 64,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -220,7 +206,7 @@
       "South Front": {
         "ok": true,
         "found": 7,
-        "used": 4
+        "used": 5
       },
       "Kiber Boroshno": {
         "ok": true,

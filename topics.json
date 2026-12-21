@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:03:27+00:00",
+  "generated": "2026-12-21T18:17:41.705054+00:00",
   "day": "2026-12-21",
   "count": 60,
   "topics": [
@@ -52,6 +52,30 @@
       "id": "t2"
     },
     {
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "summary": "Operatorul european de transport feroviar de mare viteză Eurostar a dezvăluit că este posibil ca informațiile personale și cele privind călătoriile unor clienți să fi fost compromise într-un incident de securitate cibernetică care a implicat un furnizor terț de software.",
+      "date": "2026-12-21T13:15:00+00:00",
+      "sources": [
+        "BleepingComputer",
+        "The Record (cyber)"
+      ],
+      "items": [
+        {
+          "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+          "link": "https://therecord.media/eurostar-cyberattack-europe-trains",
+          "source": "The Record (cyber)",
+          "date": "2026-12-21T13:15:00+00:00"
+        },
+        {
+          "title": "European railway operator Eurostar discloses data breach",
+          "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+          "source": "BleepingComputer",
+          "date": "2026-12-21T11:38:02+00:00"
+        }
+      ],
+      "id": "t3"
+    },
+    {
       "title": "Realism about Baltic war risk",
       "summary": "Ne îndreptăm spre război în apropierea vârfului Europei? Vor testa rușii NATO invadând regiunea Narva din Estonia? Toate semnele indică faptul că Kremlinul este neliniștit în legătură cu situația din regiune, președintele Vladimir Putin sugerând că Rusia este cea care trebuie să își consolideze apărarea în",
       "date": "2026-12-21T16:51:08+00:00",
@@ -66,7 +90,7 @@
           "date": "2026-12-21T16:51:08+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t4"
     },
     {
       "title": "Analiștii OSINT creează o vizualizare 3D a daunelor provocate Podului Crimeii în urma atacului cu rachete și drone – fotografii, videoclip",
@@ -83,7 +107,7 @@
           "date": "2026-12-21T16:01:00+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t5"
     },
     {
       "title": "Avertismentul pe care Putin i l-a adresat lui Trump înainte de apariția sa la summitul G20: „Totul a decurs destul de decent”",
@@ -98,29 +122,6 @@
           "link": "https://www.digi24.ro/stiri/externe/rusia/avertismentul-pe-care-putin-i-l-a-adresat-lui-trump-inainte-de-aparitia-sa-la-summitul-g20-totul-a-decurs-destul-de-decent-4088977",
           "source": "Digi24",
           "date": "2026-12-21T06:20:20+00:00"
-        }
-      ],
-      "id": "t5"
-    },
-    {
-      "title": "🏍 Zaporijjea: Drone cu propulsie reactivă deasupra orașului.",
-      "summary": "🏍 Zaporijjea: Drone cu propulsie reactivă deasupra orașului.",
-      "date": "2026-12-21T17:38:31+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🏍 Zaporijjea: Drone cu propulsie reactivă deasupra orașului.",
-          "link": "https://t.me/kpszsu/106860",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-21T17:38:31+00:00"
-        },
-        {
-          "title": "🏍 Regiunea Odesa: UAV cu propulsie reactivă în direcția orașului Ciornomorsk.",
-          "link": "https://t.me/kpszsu/106769",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-21T07:18:38+00:00"
         }
       ],
       "id": "t6"
@@ -456,6 +457,69 @@
       "id": "t24"
     },
     {
+      "title": "Avertisment de la vârful Băncii Centrale Europene: Țineți numerar în casă. Clienții băncilor trebuie să se pregătească pentru mai multe întârzieri și blocaje",
+      "summary": "Oamenii ar trebui să păstreze numerar acasă pentru situațiile de urgență, în contextul în care atacurile cibernetice sunt tot mai frecvente și riscă să paralizeze plățile electronice, a atras atenția luni Anneli Tuominen, membră în conducerea Consiliului de supraveghere al Băncii Centrale Europene (BCE).",
+      "date": "2026-12-21T18:16:47+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Avertisment de la vârful Băncii Centrale Europene: Țineți numerar în casă. Clienții băncilor trebuie să se pregătească pentru mai multe întârzieri și blocaje",
+          "link": "https://hotnews.ro/avertisment-de-la-varful-bancii-centrale-europene-tineti-numerar-in-casa-clientii-bancilor-trebuie-sa-se-pregateasca-pentru-mai-multe-intarzieri-si-blocaje-2439161",
+          "source": "HotNews.ro",
+          "date": "2026-12-21T18:16:47+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "🏍 UAV cu propulsie reactivă spre Lozova (regiunea Harkov)",
+      "summary": "🏍 UAV cu propulsie reactivă spre Lozova (regiunea Harkov)",
+      "date": "2026-12-21T18:10:40+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 UAV cu propulsie reactivă spre Lozova (regiunea Harkov)",
+          "link": "https://t.me/kpszsu/106862",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-21T18:10:40+00:00"
+        },
+        {
+          "title": "🏍 Zaporijjea: Drone cu propulsie reactivă deasupra orașului.",
+          "link": "https://t.me/kpszsu/106860",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-21T17:38:31+00:00"
+        },
+        {
+          "title": "🏍 Regiunea Odesa: UAV cu propulsie reactivă în direcția orașului Ciornomorsk.",
+          "link": "https://t.me/kpszsu/106769",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-21T07:18:38+00:00"
+        }
+      ],
+      "id": "t26"
+    },
+    {
+      "title": "Left to freeze last winter, residents of one Kyiv building take survival into their own hands",
+      "summary": "Rânduri de balcoane închise și unități de aer condiționat se aliniază pe fațada din beton deschis a unui bloc de locuințe cu 17 etaje din cartierul Rusanivka din Kiev. Susținută de stâlpi de beton, clădirea pare să plutească deasupra solului.",
+      "date": "2026-12-21T18:04:35+00:00",
+      "sources": [
+        "Kyiv Independent"
+      ],
+      "items": [
+        {
+          "title": "Left to freeze last winter, residents of one Kyiv building take survival into their own hands",
+          "link": "https://kyivindependent.com/left-to-freeze-last-winter-residents-of-one-kyiv-building-take-survival-into-their-own-hands/",
+          "source": "Kyiv Independent",
+          "date": "2026-12-21T18:04:35+00:00"
+        }
+      ],
+      "id": "t27"
+    },
+    {
       "title": "Sfârșitul zilelor: Festivalul de Film de la Cartagina se încheie cu premii pentru „Yunan” din Siria și „Al-Arabi” din Algeria",
       "summary": "Cea de-a 37-a ediție a coincis cu aniversarea a 60 de ani de la înființarea Zilelor Filmului de la Cartagina în 1966 de către regizorul și criticul tunisian Taher Cheriaa, al cărui nume este legat de un festival care a devenit una dintre cele mai mari vitrine din lume pentru producțiile africane și arabe.",
       "date": "2026-12-21T18:03:27+00:00",
@@ -470,7 +534,7 @@
           "date": "2026-12-21T18:03:27+00:00"
         }
       ],
-      "id": "t25"
+      "id": "t28"
     },
     {
       "title": "Anunțul Ministrului de Finanțe, după ce guvernul a adoptat proiectul de buget pe 2027. „Este bugetul recâștigării încrederii românilor”",
@@ -487,7 +551,7 @@
           "date": "2026-12-21T17:59:58+00:00"
         }
       ],
-      "id": "t26"
+      "id": "t29"
     },
     {
       "title": "Buget mai mare pentru sănătate în 2027: pe ce spune Rogobete că trebuie să se cheltuie banii anul viitor",
@@ -504,7 +568,7 @@
           "date": "2026-12-21T17:53:49+00:00"
         }
       ],
-      "id": "t27"
+      "id": "t30"
     },
     {
       "title": "Ca-n filmul „Final Destination”: Momentul în care un buștean se desprinde dintr-un camion încărcat cu lemne",
@@ -521,7 +585,7 @@
           "date": "2026-12-21T17:53:41+00:00"
         }
       ],
-      "id": "t28"
+      "id": "t31"
     },
     {
       "title": "Vedeta din „Emily in Paris” spune că serialul a contribuit la decizia ei de a se muta în Europa",
@@ -538,7 +602,7 @@
           "date": "2026-12-21T17:50:31+00:00"
         }
       ],
-      "id": "t29"
+      "id": "t32"
     },
     {
       "title": "🏍 UAV cu reacție pe direcția Zaporojia dinspre est.",
@@ -555,7 +619,7 @@
           "date": "2026-12-21T17:43:05+00:00"
         }
       ],
-      "id": "t30"
+      "id": "t33"
     },
     {
       "title": "Bușoi: dosarul pentru ajutorul de stat pentru Unitățile 3 și 4 de la Cernavodă trebuie trimis la Bruxelles până la finele lui ianuarie",
@@ -572,7 +636,7 @@
           "date": "2026-12-21T17:42:22+00:00"
         }
       ],
-      "id": "t31"
+      "id": "t34"
     },
     {
       "title": "Un serial lansat discret de Netflix va avea un al doilea sezon",
@@ -589,7 +653,7 @@
           "date": "2026-12-21T17:34:11+00:00"
         }
       ],
-      "id": "t32"
+      "id": "t35"
     },
     {
       "title": "Widespread power cuts hit two Ukrainian oblasts",
@@ -606,7 +670,7 @@
           "date": "2026-12-21T17:34:00+00:00"
         }
       ],
-      "id": "t33"
+      "id": "t36"
     },
     {
       "title": "Sudan gold mine collapse kills at least 30 people",
@@ -623,7 +687,7 @@
           "date": "2026-12-21T17:32:06+00:00"
         }
       ],
-      "id": "t34"
+      "id": "t37"
     },
     {
       "title": "Echivalentul britanic al cazului Pelicot: Philip Young a fost condamnat la cel puțin 24 de ani de închisoare. Tragedia soției-victimă",
@@ -640,7 +704,7 @@
           "date": "2026-12-21T17:25:59+00:00"
         }
       ],
-      "id": "t35"
+      "id": "t38"
     },
     {
       "title": "La aproape un an după ce a mutat Telejurnalul de la ora 20.00 la ora 19.00, TVR anunță schimbarea schimbării: „Ne-am ascultat publicul”",
@@ -657,7 +721,7 @@
           "date": "2026-12-21T17:09:30+00:00"
         }
       ],
-      "id": "t36"
+      "id": "t39"
     },
     {
       "title": "Russia accused of involvement in deadly Serbia factory blasts",
@@ -674,7 +738,7 @@
           "date": "2026-12-21T17:08:05+00:00"
         }
       ],
-      "id": "t37"
+      "id": "t40"
     },
     {
       "title": "💣 Bombă cu submunții pentru Sumî și regiunea Sumî",
@@ -691,7 +755,7 @@
           "date": "2026-12-21T17:00:31+00:00"
         }
       ],
-      "id": "t38"
+      "id": "t41"
     },
     {
       "title": "Latest news bulletin | December 21st, 2026 – Evening",
@@ -708,7 +772,7 @@
           "date": "2026-12-21T17:00:26+00:00"
         }
       ],
-      "id": "t39"
+      "id": "t42"
     },
     {
       "title": "Rory Stewart: The United States may no longer be on our side",
@@ -725,7 +789,7 @@
           "date": "2026-12-21T17:00:00+00:00"
         }
       ],
-      "id": "t40"
+      "id": "t43"
     },
     {
       "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
@@ -742,7 +806,7 @@
           "date": "2026-12-21T16:51:09+00:00"
         }
       ],
-      "id": "t41"
+      "id": "t44"
     },
     {
       "title": "Greenland's PM says plan made in case he was seized by US",
@@ -759,7 +823,7 @@
           "date": "2026-12-21T16:47:35+00:00"
         }
       ],
-      "id": "t42"
+      "id": "t45"
     },
     {
       "title": "Programul „Masă sănătoasă”, extins de Ministerul Educației în proiectul pentru 2027. Câți elevi vor beneficia în plus de alimente",
@@ -776,7 +840,7 @@
           "date": "2026-12-21T16:45:13+00:00"
         }
       ],
-      "id": "t43"
+      "id": "t46"
     },
     {
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -793,7 +857,7 @@
           "date": "2026-12-21T16:45:04+00:00"
         }
       ],
-      "id": "t44"
+      "id": "t47"
     },
     {
       "title": "Kelemen Hunor a solicitat Avocatului Poporului să atace la CCR prevederile din ordonanța „trenuleț” care suspendă plata unor indemnizații",
@@ -810,7 +874,7 @@
           "date": "2026-12-21T16:44:07+00:00"
         }
       ],
-      "id": "t45"
+      "id": "t48"
     },
     {
       "title": "Precizările Arhiepiscopiei Bucureştilor, după ce doi foști clerici au fost excomunicați din Biserica Ortodoxă",
@@ -827,7 +891,7 @@
           "date": "2026-12-21T16:37:16+00:00"
         }
       ],
-      "id": "t46"
+      "id": "t49"
     },
     {
       "title": "Russian strikes on Zaporizhzhia kill two, injure 14: accommodation building and university damaged – photos",
@@ -844,7 +908,7 @@
           "date": "2026-12-21T16:37:00+00:00"
         }
       ],
-      "id": "t47"
+      "id": "t50"
     },
     {
       "title": "Partidul Popular din Spania, câștigătorul legislativelor, colaborează cu extremiștii de la Vox pentru conducerea noului Parlament",
@@ -861,7 +925,7 @@
           "date": "2026-12-21T16:27:49+00:00"
         }
       ],
-      "id": "t48"
+      "id": "t51"
     },
     {
       "title": "Reacția lui Tudor Chirilă după ce Nicușor Dan a fost la troița de la Universitate la 7 dimineața. „Era beznă”",
@@ -878,7 +942,7 @@
           "date": "2026-12-21T16:25:36+00:00"
         }
       ],
-      "id": "t49"
+      "id": "t52"
     },
     {
       "title": "Fostul premier sârb Milos Vucevic, arestat alături de alți opt suspecți, într-un dosar de corupție",
@@ -895,7 +959,7 @@
           "date": "2026-12-21T16:17:14+00:00"
         }
       ],
-      "id": "t50"
+      "id": "t53"
     },
     {
       "title": "Serbian police arrest former PM and eight others over corruption",
@@ -912,7 +976,7 @@
           "date": "2026-12-21T16:08:26+00:00"
         }
       ],
-      "id": "t51"
+      "id": "t54"
     },
     {
       "title": "Netanyahu spune că Israelul trebuie să atace Iranul „cu sau fără SUA”",
@@ -929,7 +993,7 @@
           "date": "2026-12-21T16:08:03+00:00"
         }
       ],
-      "id": "t52"
+      "id": "t55"
     },
     {
       "title": "Is UK PM Andy Burnham on track to end homelessness?",
@@ -946,7 +1010,7 @@
           "date": "2026-12-21T16:04:15+00:00"
         }
       ],
-      "id": "t53"
+      "id": "t56"
     },
     {
       "title": "At least three killed after Israel shells UNRWA building in Gaza",
@@ -963,7 +1027,7 @@
           "date": "2026-12-21T16:01:21+00:00"
         }
       ],
-      "id": "t54"
+      "id": "t57"
     },
     {
       "title": "LastPass warns of new phishing attacks targeting master passwords",
@@ -980,7 +1044,7 @@
           "date": "2026-12-21T16:01:21+00:00"
         }
       ],
-      "id": "t55"
+      "id": "t58"
     },
     {
       "title": "China vows measures against US laws to restrict AI chip exports",
@@ -997,7 +1061,7 @@
           "date": "2026-12-21T15:54:41+00:00"
         }
       ],
-      "id": "t56"
+      "id": "t59"
     },
     {
       "title": "Russian daytime strike kills 16-year-old boy in Vinnytsia Oblast",
@@ -1012,57 +1076,6 @@
           "link": "https://kyivindependent.com/russian-daytime-strike-kills-16-year-old-boy-in-vinnytsia-oblast/",
           "source": "Kyiv Independent",
           "date": "2026-12-21T15:54:33+00:00"
-        }
-      ],
-      "id": "t57"
-    },
-    {
-      "title": "Russians attack Nikopol: three injured, medical facility and shopping centre damaged – photos",
-      "summary": "Un atac rusesc asupra orașului Nikopol din regiunea Dnipropetrovsk, pe 21 decembrie, a rănit trei persoane și a avariat o unitate medicală, un centru comercial și autoturisme.",
-      "date": "2026-12-21T15:28:00+00:00",
-      "sources": [
-        "Ukrainska Pravda (EN)"
-      ],
-      "items": [
-        {
-          "title": "Russians attack Nikopol: three injured, medical facility and shopping centre damaged – photos",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068768/",
-          "source": "Ukrainska Pravda (EN)",
-          "date": "2026-12-21T15:28:00+00:00"
-        }
-      ],
-      "id": "t58"
-    },
-    {
-      "title": "Coinbase data breach exposes customer KYC verification information",
-      "summary": "Coinbase, una dintre cele mai mari platforme de schimb valutar pentru criptomonede din lume, afirmă că atacatorii care au piratat furnizorul de servicii de verificare a identității AU10TIX au furat unele dintre informațiile de verificare KYC (Know Your Customer – Cunoaște-ți clientul) ale clienților săi. [...]",
-      "date": "2026-12-21T15:26:55+00:00",
-      "sources": [
-        "BleepingComputer"
-      ],
-      "items": [
-        {
-          "title": "Coinbase data breach exposes customer KYC verification information",
-          "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-          "source": "BleepingComputer",
-          "date": "2026-12-21T15:26:55+00:00"
-        }
-      ],
-      "id": "t59"
-    },
-    {
-      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-      "summary": "Orașul Rochester și comitatul Monroe afirmă că acest lucru s-a făcut fără autorizație și a afectat turismul canadian.",
-      "date": "2026-12-21T15:23:05+00:00",
-      "sources": [
-        "BBC News – World"
-      ],
-      "items": [
-        {
-          "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-          "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "date": "2026-12-21T15:23:05+00:00"
         }
       ],
       "id": "t60"
