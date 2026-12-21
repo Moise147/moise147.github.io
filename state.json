@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:16:17.416704+00:00",
+  "updated": "2026-12-21T01:22:46.352454+00:00",
   "translations": {
     "https://t.me/kpszsu/106683": {
       "title": "🛵 UAV în regiunea Zaporojia, lângă localitatea Novomîkolaivka, îndreptându-se spre vest (Slavhorod)",
@@ -310,6 +310,11 @@
       "title": "Who is Iran’s new oil minister, Hamid Bovard?",
       "text": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
       "date": "2026-12-20T22:16:17.416704+00:00"
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss": {
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "text": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+      "date": "2026-12-21T01:22:46.352454+00:00"
     }
   },
   "archived": {
@@ -398,6 +403,8 @@
     "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/": "2026-12-20T22:16:17.416704+00:00",
     "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss": "2026-12-20T22:16:17.416704+00:00",
     "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss": "2026-12-20T22:16:17.416704+00:00"
+    "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss": "2026-12-20T22:16:17.416704+00:00",
+    "https://www.digi24.ro/stiri/actualitate/a-murit-fetita-de-6-ani-care-a-fost-lovita-de-o-masina-pe-trecerea-de-pietoni-in-timp-ce-traversa-de-mana-cu-invatatoarea-4088911": "2026-12-21T01:22:46.352454+00:00",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss": "2026-12-21T01:22:46.352454+00:00"
   }
 }

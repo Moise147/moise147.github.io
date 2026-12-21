@@ -1,6 +1,22 @@
 {
   "news": [
     {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Traficul pe pod a fost suspendat, deoarece autoritățile inspectează structura pentru a depista eventualele daune.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T22:19:15+00:00",
+      "sources": [
+        {
+          "name": "BBC News – World",
+          "kind": "rss",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "ai": false
+    },
+    {
       "title": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
       "summary": "Cu câteva ore înainte, Zelenski a dezvăluit, de asemenea, că Uniunea Europeană va plăti încă 9,85 miliarde de euro (10,5 miliarde USD) Ucrainei înainte de sfârșitul anului 2026.",
       "category": "altele",
@@ -17,33 +33,17 @@
       "ai": false
     },
     {
-      "title": "🛵 Regiunea Harkov: un grup de drone se îndreaptă spre Bohoduhiv.",
-      "summary": "🛵 Regiunea Harkov: un grup de drone se îndreaptă spre Bohoduhiv.",
+      "title": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
+      "summary": "În cel mai recent proiect al Senatului privind NDAA 2027, legislatorii au extins și consolidat Inițiativa pentru securitatea Ucrainei. Având ca scop „consolidarea capacității Ucrainei de a-și apăra suveranitatea și integritatea teritorială”, inițiativa a autorizat până la 702,68 milioane de euro (750 de milioane de dolari) pentru ca furnizorii americani din domeniul apărării să achiziționeze arme,",
       "category": "altele",
       "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T21:34:11+00:00",
+      "status": "single",
+      "date": "2026-12-20T20:48:04+00:00",
       "sources": [
         {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106692"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "🛵 Regiunea Sumî: un grup de drone lângă Ohtîrka în direcția regiunii Poltava.",
-      "summary": "🛵 Regiunea Sumî: un grup de drone lângă Ohtîrka în direcția regiunii Poltava.",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T21:13:41+00:00",
-      "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106691"
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/"
         }
       ],
       "ai": false
@@ -65,17 +65,33 @@
       "ai": false
     },
     {
-      "title": "Volodimir Zelenski îl invită pe Trump să facă prima sa vizită la Kiev, după ce Putin „a acceptat un armistițiu de sărbători”",
-      "summary": "Volodimir Zelenski spune că l-a invitat pe Donald Trump să efectueze prima sa vizită în Ucraina în calitate de președinte, „pentru a putea vedea și auzi el însuși ce gândesc cu adevărat ucrainenii”.",
+      "title": "Bolojan: Dacă guvernul păstrează echilibrele, PNL nu va susține o moțiune de cenzură. Asta nu pentru că girăm acest executiv",
+      "summary": "Ilie Bolojan a declarat la Digi24, duminică seara, că Partidul Național Liberal se va comporta responsabil și nu va susține moțiunea de cenzură anunțată de AUR. Dar, subliniază președintele PNL, „nu pentru că am vrea, într-o formă sau alta, să girăm acest guvern”, ci pentru că România are nevoie de guvern în contextul evaluărilor de rating din ianuarie și februarie.",
       "category": "altele",
       "importance": null,
       "status": "single",
-      "date": "2026-12-20T19:56:13+00:00",
+      "date": "2026-12-20T20:02:40+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/volodimir-zelenski-il-invita-pe-trump-sa-faca-prima-sa-vizita-la-kiev-dupa-ce-putin-a-acceptat-un-armistitiu-de-sarbatori-4088855"
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/bolojan-daca-guvernul-pastreaza-echilibrele-pnl-nu-va-sustine-o-motiune-de-cenzura-asta-nu-pentru-ca-giram-acest-executiv-4088835"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Interdicție în Senatul SUA, după mai multe scandaluri: fără relații sexuale între senatori și angajați",
+      "summary": "Senatul Statelor Unite și-a modificat reglementările interne, interzicând relațiile sexuale între senatori și angajați, după mai multe scandaluri legate de comportamente nepotrivite în Congresul american, anunță duminică Reuters. Într-o sesiune începută sâmbătă și prelungită peste noapte până duminică dimineață, noile norme au fost adoptate în unanimitate, relatează Agerpres. La Washington au avut",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-20T20:02:37+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/interdictie-in-senatul-sua-dupa-mai-multe-scandaluri-fara-relatii-sexuale-intre-senatori-si-angajati-2438183"
         }
       ],
       "ai": false
@@ -175,36 +191,20 @@
         }
       ],
       "ai": false
-    },
-    {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Traficul pe pod a fost suspendat, deoarece autoritățile inspectează structura pentru a depista eventualele daune.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T15:50:30+00:00",
-      "sources": [
-        {
-          "name": "BBC News – World",
-          "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ai": false
     }
   ],
-  "script_run_time": "2026-12-20T22:16:17.416704+00:00",
+  "script_run_time": "2026-12-21T01:22:46.352454+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
   "stats": {
     "sources_ok": 14,
     "sources_total": 15,
-    "candidates": 58,
+    "candidates": 48,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 20,
+        "found": 18,
         "used": 6
       },
       "AMK Mapping": {
@@ -220,7 +220,7 @@
       "Kiber Boroshno": {
         "ok": true,
         "found": 15,
-        "used": 6
+        "used": 4
       },
       "BBC News – World": {
         "ok": true,
