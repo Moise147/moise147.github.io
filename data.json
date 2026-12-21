@@ -1,230 +1,230 @@
 {
   "news": [
     {
-      "title": "🏍 Regiunea Vinnița: O dronă cu reacție a trecut pe lângă Vendițani, îndreptându-se spre vest.",
-      "summary": "🏍 Regiunea Vinnița: O dronă cu reacție a trecut pe lângă Vendițani, direcția de zbor spre vest.",
+      "title": "Guvernul s-a reunit în ședință pentru aprobarea bugetului pe 2027. Luca Niculescu: Este echilibrat și realist",
+      "summary": "Guvernul s-a reunit luni seară pentru aprobarea proiectului bugetului de stat pe 2027, după ce documentul a primit aviz negativ din partea Consiliului Economic și Social (CES). Premierul Luca Niculescu a declarat, la începutul ședinței, că bugetul este construit în jurul a trei obiective: protejarea puterii de cumpărare, relansarea economiei și reducerea deficitului bugetar. Potrivit informațiilor",
       "category": "altele",
       "importance": null,
-      "status": "unverified",
-      "date": "2026-12-21T07:27:15+00:00",
+      "status": "single",
+      "date": "2026-12-21T17:14:27+00:00",
       "sources": [
         {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106774"
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/guvernul-s-a-reunit-in-sedinta-pentru-aprobarea-bugetului-pe-2027-executivul-ar-urma-sa-isi-asume-raspunderea-in-parlament-marti-4090109"
         }
       ],
       "ai": false
     },
     {
-      "title": "LUCA aduce pe mesele de Sărbători cozonacul cu Nutella®",
-      "summary": "După cozonacul cu nucă, lansat de Paște, LUCA aduce de Crăciun o nouă rețetă. Pufos, bine crescut, cu 45% umplutură cu nucă și Nutella®, noul cozonac are un gust intens de cacao și alune de pădure, echilibrat de dulce. La finalul unui an în care LUCA a deschis 38 de locații în România și 4 …",
+      "title": "Studenții cer revizuirea bugetului pe 2027, după reducerea cu peste 21% a fondurilor destinate Ministerului Educației",
+      "summary": "Alianța Națională a Organizațiilor Studențești din România (ANOSR) critică reducerea cu 21,08% a bugetului Ministerului Educației și Cercetării pentru 2027 și solicită Guvernului suplimentarea fondurilor. Studenții avertizează că diminuarea finanțării ar putea duce la creșterea taxelor de studiu, a tarifelor de cazare în cămine și a prețurilor la cantine.",
       "category": "altele",
       "importance": null,
       "status": "single",
-      "date": "2026-12-21T07:26:54+00:00",
+      "date": "2026-12-21T17:11:36+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/economie/studentii-cer-revizuirea-bugetului-pe-2027-dupa-reducerea-cu-peste-21-a-fondurilor-destinate-ministerului-educatiei-4090155"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "US ambassador links Belgium's F-35 purchase to its ability to arm Ukraine",
+      "summary": "„Belgia nu își poate permite să amâne o achiziție care consolidează capacitatea Europei de a se apăra pe fondul amenințărilor tot mai mari la adresa securității, inclusiv războiul din Ucraina”, a scris ambasadorul SUA în Belgia într-o scrisoare adresată prim-ministrului belgian Bart De Wever.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T17:09:54+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/us-ambassador-links-belgiums-f-35-purchase-to-its-ability-to-arm-ukraine/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "🏍 Zaporojia: o dronă cu reacție se îndreaptă spre oraș",
+      "summary": "🏍 Zaporojia: o dronă cu reacție se îndreaptă spre oraș",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-21T17:09:44+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106859"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Lovitură pentru planul energetic al lui Putin. Gazul dintr-un zăcământ uriaș din Arctica, pregătit pentru China, rămâne în Rusia",
+      "summary": "Președintele rus Vladimir Putin și-a dat luni acordul pentru începerea producției de gaze naturale dintr-un zăcământ uriaș din Arctica, care urma să alimenteze exporturile către China, dar care va satisface acum nevoile consumatorilor ruși, potrivit Reuters. Moscova și Beijingul poartă de ani de zile discuții cu privire la conducta „Power of Siberia 2”, lungă de …",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T17:09:32+00:00",
       "sources": [
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/luca-aduce-pe-mesele-de-sarbatori-cozonacul-cu-nutella-2438368"
+          "link": "https://hotnews.ro/lovitura-pentru-planul-energetic-al-lui-putin-gazul-dintr-un-zacamant-urias-din-arctica-pregatit-pentru-china-ramane-in-rusia-2439098"
         }
       ],
       "ai": false
     },
     {
-      "title": "🏍 Regiunea Harkov: UAV cu reacție pe direcția Slobozhanske.",
-      "summary": "🏍 Regiunea Harkov: O dronă cu reacție se îndreaptă spre Slobozhanske.",
+      "title": "La aproape un an după ce a mutat Telejurnalul de la ora 20.00 la ora 19.00, TVR anunță schimbarea schimbării: „Ne-am ascultat publicul”",
+      "summary": "Principalul jurnal de știri al TVR 1 se întoarce la ora 20.00 începând din luna februarie a anului viitor. TVR anunță luni revenirea Telejurnalului la ora 20.00. „Ne-am ascultat publicul, ținem cont de ceea ce oamenii ne-au transmis că doresc. Timp de câteva decenii, până în luna martie 2026, telespectatorii TVR 1 au urmărit Telejurnalul …",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T17:09:30+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/la-aproape-un-an-dupa-ce-a-mutat-telejurnalul-de-la-ora-20-00-la-ora-19-00-tvr-anunta-schimbarea-schimbarii-ne-am-ascultat-publicul-2439096"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Realism about Baltic war risk",
+      "summary": "Ne îndreptăm spre război în apropierea vârfului Europei? Vor testa rușii NATO invadând regiunea Narva din Estonia? Toate semnele indică faptul că Kremlinul este neliniștit în legătură cu situația din regiune, președintele Vladimir Putin sugerând că Rusia este cea care trebuie să își consolideze apărarea în",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T16:51:08+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/realism-about-baltic-war-risk/"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "IKEA anunță că a fost ținta unui atac cibernetic. Amploarea scurgerii de informații este în curs de investigare, spune un purtător de cuvânt",
+      "summary": "Gigantul suedez al mobilei, IKEA, a anunțat luni că un atac cibernetic care a vizat unul dintre furnizorii săi de servicii a expus datele personale ale clienților din mai multe țări, transmite AFP, citată de Agerpres. „Am fost recent informați despre un incident de securitate care a implicat un furnizor de servicii terț care gestionează …",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T16:50:09+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/ikea-anunta-ca-a-fost-tinta-unui-atac-cibernetic-amploarea-scurgerii-de-informatii-este-in-curs-de-investigare-spune-un-purtator-de-cuvant-2439089"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "French pilot Killian Rousseau wins Drone Racing World Cup in Macau",
+      "summary": "International pilots raced neon-lit drones in Macau, where French champion Killian Rousseau won the 2026 Drone Racing World Cup open category.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T16:17:20+00:00",
+      "sources": [
+        {
+          "name": "Euronews",
+          "kind": "rss",
+          "link": "https://www.euronews.com/video/2026/12/21/french-pilot-killian-rousseau-wins-drone-racing-world-cup-in-macau"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+      "summary": "Aproape două milioane și jumătate de persoane au avut date sensibile furate în timpul unui atac cibernetic asupra unui sistem-cheie utilizat de Quest Diagnostics pentru a gestiona rezultatele testelor medicale, a declarat compania Comisiei pentru Valori Mobiliare și Schimb Valutar.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T16:15:00+00:00",
+      "sources": [
+        {
+          "name": "The Record (cyber)",
+          "kind": "rss",
+          "link": "https://therecord.media/quest-cyberattack-data-sec"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "🏍 Odesa: o dronă cu reacție se îndreaptă spre oraș dinspre Marea Neagră",
+      "summary": "🏍 Odesa: o dronă cu reacție se îndreaptă spre oraș dinspre Marea Neagră",
       "category": "altele",
       "importance": null,
       "status": "unverified",
-      "date": "2026-12-21T07:26:26+00:00",
+      "date": "2026-12-21T15:57:46+00:00",
       "sources": [
         {
           "name": "Forțele Aeriene ale Ucrainei",
           "kind": "telegram",
-          "link": "https://t.me/kpszsu/106773"
+          "link": "https://t.me/kpszsu/106856"
         }
       ],
       "ai": false
     },
     {
-      "title": "🏍 Regiunea Vinnița: O dronă cu reacție se îndreaptă spre Tomașpil.",
-      "summary": "🏍 Regiunea Vinnița: UAV cu reacție în direcția orașului Tomașpil.",
+      "title": "Military Situation In Ukraine And Ukrainian Attacks On Russian Territory On December 20, 2026 (Maps Update)",
+      "summary": "Military Situation In Ukraine And Ukrainian Attacks On Russian Territory On December 20, 2026 (Maps Update)",
       "category": "altele",
       "importance": null,
       "status": "unverified",
-      "date": "2026-12-21T07:21:27+00:00",
+      "date": "2026-12-20T17:35:35+00:00",
       "sources": [
         {
-          "name": "Forțele Aeriene ale Ucrainei",
+          "name": "South Front",
           "kind": "telegram",
-          "link": "https://t.me/kpszsu/106770"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Luca Niculescu: La 37 de ani de la Revoluţia din decembrie '89, să ne gândim cum putem consolida democrația. Mesaj pentru tineri",
-      "summary": "Premierul Luca Niculescu consideră că, la 37 de ani de la Revoluţia din decembrie 1989, un moment de mare curaj şi solidaritate al poporului român, trebuie să ne gândim la ce putem face fiecare dintre noi pentru a consolida democraţia din România şi pentru a apăra drepturile şi libertăţile pe care le-am recâştigat atunci. Pe tineri îi îndeamnă să înţeleagă această parte a istoriei noastre, să preţ",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T07:20:46+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-la-37-de-ani-de-la-revolutia-din-decembrie-89-sa-ne-gandim-cum-putem-consolida-democratia-mesaj-pentru-tineri-4089045"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Traficul pe pod a fost suspendat, deoarece autoritățile inspectează structura pentru a depista eventualele daune.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T06:32:34+00:00",
-      "sources": [
-        {
-          "name": "BBC News – World",
-          "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "„Tinerii mor”: Dronele care transportă heroină bântuie cerul din Punjab, India",
-      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T06:24:40+00:00",
-      "sources": [
-        {
-          "name": "BBC News – World",
-          "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Avertismentul pe care Putin i l-a adresat lui Trump înainte de apariția sa la summitul G20: „Totul a decurs destul de decent”",
-      "summary": "Liderul rus Vladimir Putin l-a avertizat pe președintele SUA, Donald Trump, că participarea sa la summitul G20 ar putea avea consecințe neplăcute pentru liderul de la Casa Albă, a declarat purtătorul de cuvânt al Kremlinului, Dmitri Peskov, relatează RBC-Ukraine.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T06:20:20+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/rusia/avertismentul-pe-care-putin-i-l-a-adresat-lui-trump-inainte-de-aparitia-sa-la-summitul-g20-totul-a-decurs-destul-de-decent-4088977"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Could David Lisnard derail Le Pen's path to power — and preserve French support for Ukraine?",
-      "summary": "În urmă cu o lună, cursa prezidențială din Franța părea aproape destinată să devină o confruntare între extreme. Pentru cei care sperau că Parisul ar putea urma o traiectorie mai previzibilă, perspectivele erau sumbre. Apoi a apărut David Lisnard. Din toamnă, primarul puțin cunoscut al orașului Cannes a urcat constant în",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T06:09:32+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/could-david-lisnard-derail-le-pens-path-to-power-and-preserve-french-support-for-ukraine/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
-      "summary": "Cu câteva ore înainte, Zelenski a dezvăluit, de asemenea, că Uniunea Europeană va plăti încă 9,85 miliarde de euro (10,5 miliarde USD) Ucrainei înainte de sfârșitul anului 2026.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T21:47:01+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
-      "summary": "În cel mai recent proiect al Senatului privind NDAA 2027, legislatorii au extins și consolidat Inițiativa pentru securitatea Ucrainei. Având ca scop „consolidarea capacității Ucrainei de a-și apăra suveranitatea și integritatea teritorială”, inițiativa a autorizat până la 702,68 milioane de euro (750 de milioane de dolari) pentru ca furnizorii americani din domeniul apărării să achiziționeze arme,",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T20:48:04+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-      "summary": "Au trecut mai bine de 90 de ani de la Holodomorul din Ucraina, o foamete care a ucis aproape 4 milioane de oameni. Mykhailo Rudenko, în vârstă de 102 ani, își poate aminti încă foametea și moartea și cum familia sa abia a supraviețuit.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T19:05:00+00:00",
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "kind": "rss",
-          "link": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf"
+          "link": "https://t.me/southfronteng/66288"
         }
       ],
       "ai": false
     }
   ],
-  "script_run_time": "2026-12-21T07:43:32.751276+00:00",
+  "script_run_time": "2026-12-21T17:17:29.492196+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
   "stats": {
     "sources_ok": 14,
     "sources_total": 15,
-    "candidates": 40,
+    "candidates": 29,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 20,
+        "found": 16,
         "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 14,
+        "found": 17,
         "used": 6
       },
       "South Front": {
         "ok": true,
         "found": 7,
-        "used": 6
+        "used": 5
       },
       "Kiber Boroshno": {
         "ok": true,
         "found": 15,
-        "used": 4
+        "used": 3
       },
       "BBC News – World": {
         "ok": true,
-        "found": 22,
+        "found": 33,
         "used": 6
       },
       "The Guardian – World": {
@@ -270,12 +270,12 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 2
+        "used": 6
       },
       "The Record (cyber)": {
         "ok": true,
         "found": 5,
-        "used": 2
+        "used": 3
       }
     }
   }
