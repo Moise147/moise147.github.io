@@ -1,17 +1,33 @@
 {
   "news": [
     {
-      "title": "Guvernul s-a reunit în ședință pentru aprobarea bugetului pe 2027. Luca Niculescu: Este echilibrat și realist",
-      "summary": "Guvernul s-a reunit luni seară pentru aprobarea proiectului bugetului de stat pe 2027, după ce documentul a primit aviz negativ din partea Consiliului Economic și Social (CES). Premierul Luca Niculescu a declarat, la începutul ședinței, că bugetul este construit în jurul a trei obiective: protejarea puterii de cumpărare, relansarea economiei și reducerea deficitului bugetar. Potrivit informațiilor",
+      "title": "🏍 Zaporijia: Drone cu propulsie cu reacție deasupra orașului.",
+      "summary": "🏍 Zaporojia: Drone cu propulsie cu reacție deasupra orașului.",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-21T17:38:31+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106860"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Zelenski i-ar fi cerut lui Zalujnîi să nu candideze la președinție. Generalul a refuzat și a demisionat din funcția de ambasador în UK",
+      "summary": "Președintele ucrainean Volodimir Zelenski i-ar fi cerut generalului Valeri Zalujnîi, fostul comandant al forțelor armate ucrainene și ambasadorul Kievului în Regatul Unit, să nu candideze la viitoarele alegeri prezidențiale. Generalul ar fi respins solicitarea, ceea ce a dus la o deteriorare suplimentară a relațiilor dintre cei doi, potrivit unor surse citate de Reuters.",
       "category": "altele",
       "importance": null,
       "status": "single",
-      "date": "2026-12-21T17:14:27+00:00",
+      "date": "2026-12-21T17:23:43+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/guvernul-s-a-reunit-in-sedinta-pentru-aprobarea-bugetului-pe-2027-executivul-ar-urma-sa-isi-asume-raspunderea-in-parlament-marti-4090109"
+          "link": "https://www.digi24.ro/stiri/externe/zelenski-i-ar-fi-cerut-lui-zalujnii-sa-nu-candideze-la-presedintie-generalul-a-refuzat-si-a-demisionat-din-functia-de-ambasador-in-uk-4090167"
         }
       ],
       "ai": false
@@ -49,22 +65,6 @@
       "ai": false
     },
     {
-      "title": "🏍 Zaporojia: o dronă cu reacție se îndreaptă spre oraș",
-      "summary": "🏍 Zaporojia: o dronă cu reacție se îndreaptă spre oraș",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-21T17:09:44+00:00",
-      "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/106859"
-        }
-      ],
-      "ai": false
-    },
-    {
       "title": "Lovitură pentru planul energetic al lui Putin. Gazul dintr-un zăcământ uriaș din Arctica, pregătit pentru China, rămâne în Rusia",
       "summary": "Președintele rus Vladimir Putin și-a dat luni acordul pentru începerea producției de gaze naturale dintr-un zăcământ uriaș din Arctica, care urma să alimenteze exporturile către China, dar care va satisface acum nevoile consumatorilor ruși, potrivit Reuters. Moscova și Beijingul poartă de ani de zile discuții cu privire la conducta „Power of Siberia 2”, lungă de …",
       "category": "altele",
@@ -76,22 +76,6 @@
           "name": "HotNews.ro",
           "kind": "rss",
           "link": "https://hotnews.ro/lovitura-pentru-planul-energetic-al-lui-putin-gazul-dintr-un-zacamant-urias-din-arctica-pregatit-pentru-china-ramane-in-rusia-2439098"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "La aproape un an după ce a mutat Telejurnalul de la ora 20.00 la ora 19.00, TVR anunță schimbarea schimbării: „Ne-am ascultat publicul”",
-      "summary": "Principalul jurnal de știri al TVR 1 se întoarce la ora 20.00 începând din luna februarie a anului viitor. TVR anunță luni revenirea Telejurnalului la ora 20.00. „Ne-am ascultat publicul, ținem cont de ceea ce oamenii ne-au transmis că doresc. Timp de câteva decenii, până în luna martie 2026, telespectatorii TVR 1 au urmărit Telejurnalul …",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-21T17:09:30+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/la-aproape-un-an-dupa-ce-a-mutat-telejurnalul-de-la-ora-20-00-la-ora-19-00-tvr-anunta-schimbarea-schimbarii-ne-am-ascultat-publicul-2439096"
         }
       ],
       "ai": false
@@ -129,6 +113,22 @@
       "ai": false
     },
     {
+      "title": "Ambassador to UK Zaluzhnyi to skip ambassadors' meeting, sees no point in attending – Ukrainska Pravda source",
+      "summary": "Ambasadorul Ucrainei în Regatul Unit, Valerii Zalujnîi, a decis să nu participe la o reuniune a ambasadorilor ucraineni din 22 decembrie; o sursă invocă demisia sa și planurile de a se întoarce în Ucraina.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T16:22:00+00:00",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068775/"
+        }
+      ],
+      "ai": false
+    },
+    {
       "title": "French pilot Killian Rousseau wins Drone Racing World Cup in Macau",
       "summary": "International pilots raced neon-lit drones in Macau, where French champion Killian Rousseau won the 2026 Drone Racing World Cup open category.",
       "category": "altele",
@@ -161,6 +161,22 @@
       "ai": false
     },
     {
+      "title": "Analiștii OSINT creează o vizualizare 3D a daunelor aduse Podului Crimeei în urma atacului cu rachete și drone – fotografii, videoclip",
+      "summary": "Analiștii OSINT de la CyberBoroshno au publicat o reprezentare 3D aproximativă a daunelor suferite de arcul feroviar al Podului Crimeii, care prezintă găuri într-o grindă de susținere și contravântuiri rupte.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T16:01:00+00:00",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068771/"
+        }
+      ],
+      "ai": false
+    },
+    {
       "title": "🏍 Odesa: o dronă cu reacție se îndreaptă spre oraș dinspre Marea Neagră",
       "summary": "🏍 Odesa: o dronă cu reacție se îndreaptă spre oraș dinspre Marea Neagră",
       "category": "altele",
@@ -175,32 +191,16 @@
         }
       ],
       "ai": false
-    },
-    {
-      "title": "Military Situation In Ukraine And Ukrainian Attacks On Russian Territory On December 20, 2026 (Maps Update)",
-      "summary": "Military Situation In Ukraine And Ukrainian Attacks On Russian Territory On December 20, 2026 (Maps Update)",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-20T17:35:35+00:00",
-      "sources": [
-        {
-          "name": "South Front",
-          "kind": "telegram",
-          "link": "https://t.me/southfronteng/66288"
-        }
-      ],
-      "ai": false
     }
   ],
-  "script_run_time": "2026-12-21T17:17:29.492196+00:00",
+  "script_run_time": "2026-12-21T17:45:44.011866+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
   "stats": {
     "sources_ok": 14,
     "sources_total": 15,
-    "candidates": 29,
+    "candidates": 41,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -215,7 +215,7 @@
       "South Front": {
         "ok": true,
         "found": 7,
-        "used": 5
+        "used": 4
       },
       "Kiber Boroshno": {
         "ok": true,
