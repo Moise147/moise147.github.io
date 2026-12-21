@@ -1,17 +1,145 @@
 {
   "news": [
     {
+      "title": "🏍 Regiunea Vinnița: O dronă cu reacție a trecut pe lângă Vendițani, îndreptându-se spre vest.",
+      "summary": "🏍 Regiunea Vinnița: O dronă cu reacție a trecut pe lângă Vendițani, direcția de zbor spre vest.",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-21T07:27:15+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106774"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "LUCA aduce pe mesele de Sărbători cozonacul cu Nutella®",
+      "summary": "După cozonacul cu nucă, lansat de Paște, LUCA aduce de Crăciun o nouă rețetă. Pufos, bine crescut, cu 45% umplutură cu nucă și Nutella®, noul cozonac are un gust intens de cacao și alune de pădure, echilibrat de dulce. La finalul unui an în care LUCA a deschis 38 de locații în România și 4 …",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T07:26:54+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/luca-aduce-pe-mesele-de-sarbatori-cozonacul-cu-nutella-2438368"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "🏍 Regiunea Harkov: UAV cu reacție pe direcția Slobozhanske.",
+      "summary": "🏍 Regiunea Harkov: O dronă cu reacție se îndreaptă spre Slobozhanske.",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-21T07:26:26+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106773"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "🏍 Regiunea Vinnița: O dronă cu reacție se îndreaptă spre Tomașpil.",
+      "summary": "🏍 Regiunea Vinnița: UAV cu reacție în direcția orașului Tomașpil.",
+      "category": "altele",
+      "importance": null,
+      "status": "unverified",
+      "date": "2026-12-21T07:21:27+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/106770"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Luca Niculescu: La 37 de ani de la Revoluţia din decembrie '89, să ne gândim cum putem consolida democrația. Mesaj pentru tineri",
+      "summary": "Premierul Luca Niculescu consideră că, la 37 de ani de la Revoluţia din decembrie 1989, un moment de mare curaj şi solidaritate al poporului român, trebuie să ne gândim la ce putem face fiecare dintre noi pentru a consolida democraţia din România şi pentru a apăra drepturile şi libertăţile pe care le-am recâştigat atunci. Pe tineri îi îndeamnă să înţeleagă această parte a istoriei noastre, să preţ",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T07:20:46+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-la-37-de-ani-de-la-revolutia-din-decembrie-89-sa-ne-gandim-cum-putem-consolida-democratia-mesaj-pentru-tineri-4089045"
+        }
+      ],
+      "ai": false
+    },
+    {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "summary": "Traficul pe pod a fost suspendat, deoarece autoritățile inspectează structura pentru a depista eventualele daune.",
       "category": "altele",
       "importance": null,
       "status": "single",
-      "date": "2026-12-20T22:19:15+00:00",
+      "date": "2026-12-21T06:32:34+00:00",
       "sources": [
         {
           "name": "BBC News – World",
           "kind": "rss",
           "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "„Tinerii mor”: Dronele care transportă heroină bântuie cerul din Punjab, India",
+      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T06:24:40+00:00",
+      "sources": [
+        {
+          "name": "BBC News – World",
+          "kind": "rss",
+          "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Avertismentul pe care Putin i l-a adresat lui Trump înainte de apariția sa la summitul G20: „Totul a decurs destul de decent”",
+      "summary": "Liderul rus Vladimir Putin l-a avertizat pe președintele SUA, Donald Trump, că participarea sa la summitul G20 ar putea avea consecințe neplăcute pentru liderul de la Casa Albă, a declarat purtătorul de cuvânt al Kremlinului, Dmitri Peskov, relatează RBC-Ukraine.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T06:20:20+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/rusia/avertismentul-pe-care-putin-i-l-a-adresat-lui-trump-inainte-de-aparitia-sa-la-summitul-g20-totul-a-decurs-destul-de-decent-4088977"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Could David Lisnard derail Le Pen's path to power — and preserve French support for Ukraine?",
+      "summary": "În urmă cu o lună, cursa prezidențială din Franța părea aproape destinată să devină o confruntare între extreme. Pentru cei care sperau că Parisul ar putea urma o traiectorie mai previzibilă, perspectivele erau sumbre. Apoi a apărut David Lisnard. Din toamnă, primarul puțin cunoscut al orașului Cannes a urcat constant în",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-21T06:09:32+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/could-david-lisnard-derail-le-pens-path-to-power-and-preserve-french-support-for-ukraine/"
         }
       ],
       "ai": false
@@ -49,167 +177,39 @@
       "ai": false
     },
     {
-      "title": "Volodimir Zelenski anunță noi fonduri europene pentru Ucraina: aproape 10 miliarde de euro, până la finalul anului",
-      "summary": "Noi tranşe de sprijin financiar pentru apărarea şi bugetul Ucrainei urmează să sosească din partea Uniunii Europene în această săptămână. Kievul se aşteaptă să primească 9 miliarde 850 de milioane de euro, a anunţat preşedintele Volodimir Zelenski, potrivit Ukrinform.",
+      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+      "summary": "Au trecut mai bine de 90 de ani de la Holodomorul din Ucraina, o foamete care a ucis aproape 4 milioane de oameni. Mykhailo Rudenko, în vârstă de 102 ani, își poate aminti încă foametea și moartea și cum familia sa abia a supraviețuit.",
       "category": "altele",
       "importance": null,
       "status": "single",
-      "date": "2026-12-20T20:34:21+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/ue/volodimir-zelenski-anunta-noi-fonduri-europene-pentru-ucraina-aproape-10-miliarde-de-euro-pana-la-finalul-anului-4088867"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Bolojan: Dacă guvernul păstrează echilibrele, PNL nu va susține o moțiune de cenzură. Asta nu pentru că girăm acest executiv",
-      "summary": "Ilie Bolojan a declarat la Digi24, duminică seara, că Partidul Național Liberal se va comporta responsabil și nu va susține moțiunea de cenzură anunțată de AUR. Dar, subliniază președintele PNL, „nu pentru că am vrea, într-o formă sau alta, să girăm acest guvern”, ci pentru că România are nevoie de guvern în contextul evaluărilor de rating din ianuarie și februarie.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T20:02:40+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/bolojan-daca-guvernul-pastreaza-echilibrele-pnl-nu-va-sustine-o-motiune-de-cenzura-asta-nu-pentru-ca-giram-acest-executiv-4088835"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Interdicție în Senatul SUA, după mai multe scandaluri: fără relații sexuale între senatori și angajați",
-      "summary": "Senatul Statelor Unite și-a modificat reglementările interne, interzicând relațiile sexuale între senatori și angajați, după mai multe scandaluri legate de comportamente nepotrivite în Congresul american, anunță duminică Reuters. Într-o sesiune începută sâmbătă și prelungită peste noapte până duminică dimineață, noile norme au fost adoptate în unanimitate, relatează Agerpres. La Washington au avut",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T20:02:37+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/interdictie-in-senatul-sua-dupa-mai-multe-scandaluri-fara-relatii-sexuale-intre-senatori-si-angajati-2438183"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-      "summary": "Ucraina afirmă că cele mai recente atacuri ale sale au contribuit la întreruperea completă a legăturilor de transport între Rusia și Crimeea ocupată de Rusia.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T19:04:00+00:00",
+      "date": "2026-12-20T19:05:00+00:00",
       "sources": [
         {
           "name": "Deutsche Welle",
           "kind": "rss",
-          "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula",
-      "summary": "Key developments on Dec. 19-20: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula Russia's 'hidden' draft: Forced mobilization already underway, monthly losses could reach 100,000 in 2027, drone chief says SBU formally identifies suspect behind Kyiv car",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T18:29:13+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says",
-      "summary": "Anterior, pe 4 decembrie, ministrul german al apărării, Boris Pistorius, a anunțat că Berlinul va accelera livrările de rachete IRIS-T către Ucraina, după ce o dronă rusească a avariat ambasada Germaniei la Kiev.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T17:31:06+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/additional-german-iris-t-air-defense-system-arrive-in-ukraine-zelensky-says/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Germany ratifies convention establishing International Claims Commission for Ukraine",
-      "summary": "Germania a devenit a 15-a țară care a ratificat convenția de înființare a unei Comisii Internaționale pentru Soluționarea Cererilor de Despăgubire pentru Ucraina, fiind necesare încă 10 ratificări.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T16:33:00+00:00",
-      "sources": [
-        {
-          "name": "Ukrainska Pravda (EN)",
-          "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068633/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Russia contradicts itself in reports on Ukrainian drones \"downed\" and drone factories \"hit\"",
-      "summary": "Analiștii OSINT afirmă că Rusia a susținut că a doborât peste 10.000 de drone ucrainene pe lună din iunie până în noiembrie 2026, inclusiv un număr record de 18.109 în august, în ciuda faptului că a raportat în mod regulat atacuri asupra instalațiilor de producție de drone.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T16:25:00+00:00",
-      "sources": [
-        {
-          "name": "Ukrainska Pravda (EN)",
-          "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068632/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Russia 'tormenting' Zaporizhzhia as energy strikes mount, Zelensky says",
-      "summary": "„Rușii pur și simplu chinuie Zaporojia. Există, de asemenea, multe provocări în regiunea Harkov”, a declarat președintele Volodimir Zelenski pe 20 decembrie.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-20T16:11:13+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/russia-tormenting-zaporizhzhia-as-energy-strikes-mount-zelensky-says-2/"
+          "link": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf"
         }
       ],
       "ai": false
     }
   ],
-  "script_run_time": "2026-12-21T01:22:46.352454+00:00",
+  "script_run_time": "2026-12-21T07:43:32.751276+00:00",
   "ai": false,
   "model": null,
   "alert_min_importance": 9,
   "stats": {
     "sources_ok": 14,
     "sources_total": 15,
-    "candidates": 48,
+    "candidates": 40,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 18,
+        "found": 20,
         "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 18,
+        "found": 14,
         "used": 6
       },
       "South Front": {
@@ -270,7 +270,7 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 1
+        "used": 2
       },
       "The Record (cyber)": {
         "ok": true,
