@@ -30,6 +30,9 @@
 <body>
 <main>
   <a class="back" href="index.html">← Înapoi la știri</a>
+  <label class="meta">Maxim în rezumat:
+    <select id="max"><option>10</option><option selected>25</option><option>40</option><option>60</option></select>
+  </label>
   <div id="content">Se încarcă...</div>
 </main>
 <script>
@@ -47,6 +50,21 @@
     try { const p = new URL(u); return (p.protocol === "https:" || p.protocol === "http:") ? p.href : null; }
     catch (e) { return null; }
   }
+  const sel = $("max");
+  try { sel.value = localStorage.getItem("maxTeme") || "25"; } catch (e) {}
+  if (!sel.value) sel.value = "25";
+  let total = 0, day = "";
+  function apply() {
+    const rows = document.querySelectorAll("#content details");
+    rows.forEach((d, i) => d.hidden = i >= Number(sel.value));
+    const h = document.querySelector("#content h1");
+    if (h) h.textContent = Math.min(total, Number(sel.value)) + " teme · " + day;
+  }
+  sel.onchange = () => {
+    try { localStorage.setItem("maxTeme", sel.value); } catch (e) {}
+    apply();
+  };
+
   fetch("topics.json", { cache: "no-store" })
     .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(d => {
@@ -67,6 +85,9 @@
         });
         box.append(topic);
       });
+      total = list.length;
+      day = d.day;
+      apply();
     })
     .catch(err => { $("content").textContent = "Eroare la încărcarea temei."; console.error(err); });
 })();

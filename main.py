@@ -792,7 +792,7 @@ def digest_only(cfg, now):
 
 
 # --------------------------------------------------------------------------
-# Teme fără AI: cele mai importante 25 de teme de azi (ora României), grupate după cuvinte comune (topics.json)
+# Teme fără AI: cele mai importante 60 de teme de azi (ora României), grupate după cuvinte comune (topics.json)
 # --------------------------------------------------------------------------
 
 TOPIC_STOP = set("""acest aceasta această aceste acestea acesta care carei căruia cele după până dacă doar
@@ -870,7 +870,7 @@ def write_topics(feed, now, keywords=()):
         return len(t["sources"]), hits, t["date"]
 
     topics.sort(key=rank, reverse=True)
-    topics = topics[:25]
+    topics = topics[:60]
     for k, t in enumerate(topics, 1):
         t["id"] = f"t{k}"
     write_json("topics.json", {"generated": now.isoformat(), "day": today.isoformat(),

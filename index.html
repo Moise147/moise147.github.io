@@ -149,8 +149,10 @@
     const a = el("a", null, "topic");
     a.href = "tema.html";
     const when = d.day === dayKey(new Date().toISOString()) ? "de azi" : "din " + d.day;
-    a.append(el("span", "Rezumatul " + when + " · " + d.topics.length + " teme (fără AI)", "topic-title"));
-    d.topics.slice(0, 5).forEach(t => a.append(el("span", "• " + t.title, "topic-line")));
+    let max = 25;
+    try { max = Number(localStorage.getItem("maxTeme")) || 25; } catch (e) {}
+    a.append(el("span", "Rezumatul " + when + " · " + Math.min(d.topics.length, max) + " teme (fără AI)", "topic-title"));
+    d.topics.slice(0, Math.min(5, max)).forEach(t => a.append(el("span", "• " + t.title, "topic-line")));
     a.append(el("span", "Deschide toate temele →", "topic-meta"));
     $("topics").replaceChildren(a);
   }
