@@ -24,50 +24,57 @@
     }
   ],
   "rss": [
-    {
-      "name": "BBC News – World",
-      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
-    },
-    {
-      "name": "The Guardian – World",
-      "url": "https://www.theguardian.com/world/rss"
-    },
-    {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/xml/rss/all.xml"
-    },
-    {
-      "name": "Deutsche Welle",
-      "url": "https://rss.dw.com/rdf/rss-en-all"
-    },
-    {
-      "name": "Euronews",
-      "url": "https://www.euronews.com/rss?level=theme&name=news"
-    },
-    {
-      "name": "Kyiv Independent",
-      "url": "https://kyivindependent.com/news-archive/rss/"
-    },
-    {
-      "name": "Ukrainska Pravda (EN)",
-      "url": "https://www.pravda.com.ua/eng/rss/"
-    },
-    {
-      "name": "HotNews.ro",
-      "url": "https://www.hotnews.ro/rss"
-    },
-    {
-      "name": "Digi24",
-      "url": "https://www.digi24.ro/rss"
-    },
-    {
-      "name": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/feed/"
-    },
-    {
-      "name": "The Record (cyber)",
-      "url": "https://therecord.media/feed"
-    }
+    { "name": "BBC News – World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+    { "name": "The Guardian – World", "url": "https://www.theguardian.com/world/rss" },
+    { "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml" },
+    { "name": "Deutsche Welle", "url": "https://rss.dw.com/rdf/rss-en-all" },
+    { "name": "Euronews", "url": "https://www.euronews.com/rss?level=theme&name=news" },
+    { "name": "Kyiv Independent", "url": "https://kyivindependent.com/news-archive/rss/" },
+    { "name": "Ukrainska Pravda (EN)", "url": "https://www.pravda.com.ua/eng/rss/" },
+    { "name": "HotNews.ro", "url": "https://www.hotnews.ro/rss" },
+    { "name": "Digi24", "url": "https://www.digi24.ro/rss" },
+    { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/" },
+    { "name": "The Record (cyber)", "url": "https://therecord.media/feed" },
+
+    { "name": "The Moscow Times", "url": "https://www.themoscowtimes.com/rss/news" },
+    { "name": "Meduza (EN)", "url": "https://meduza.io/rss/en/all" },
+    { "name": "TASS (EN)", "url": "https://tass.com/rss/v2.xml" },
+    { "name": "RBC News", "url": "https://rssexport.rbc.ru/rbcnews/news/30/full" },
+
+    { "name": "France 24 (EN)", "url": "https://www.france24.com/en/rss" },
+    { "name": "Le Monde", "url": "https://www.lemonde.fr/rss/une.xml" },
+    { "name": "Politico Europe", "url": "https://www.politico.eu/feed/" },
+    { "name": "EUobserver", "url": "https://euobserver.com/rss" },
+    { "name": "Tagesschau (DE)", "url": "https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml" },
+    { "name": "ANSA (EN)", "url": "https://www.ansa.it/english/ansi_rss_english.xml" },
+
+    { "name": "G4Media.ro", "url": "https://www.g4media.ro/feed" },
+    { "name": "Europa Liberă România", "url": "https://romania.europalibera.org/rss/" },
+    { "name": "Mediafax", "url": "https://www.mediafax.ro/rss" },
+    { "name": "Euronews România", "url": "https://ro.euronews.com/rss?level=theme&name=news" },
+    { "name": "Știri pe surse", "url": "https://www.stiripesurse.ro/rss/" },
+
+    { "name": "NPR – World", "url": "https://feeds.npr.org/1004/rss.xml" },
+    { "name": "The New York Times – World", "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml" },
+    { "name": "CNN – Top Stories", "url": "http://rss.cnn.com/rss/cnn_topstories.rss" },
+    { "name": "The Hill", "url": "https://thehill.com/feed/" },
+    { "name": "Politico", "url": "https://www.politico.com/rss/politicopicks.xml" },
+    
+    { "name": "Global Times", "url": "https://www.globaltimes.cn/rss/outbrain.xml" },
+    { "name": "China Daily – World", "url": "http://www.chinadaily.com.cn/rss/world_rss.xml" },
+    { "name": "Xinhua (EN)", "url": "http://www.news.cn/english/rss/worldrss.xml" },
+    { "name": "CGTN – World", "url": "https://www.cgtn.com/subscribe/rss/section/world.xml" },
+    { "name": "South China Morning Post – China", "url": "https://www.scmp.com/rss/91/feed" },
+    { "name": "The Diplomat (Asia-Pacific/security)", "url": "https://thediplomat.com/feed/" },
+    { "name": "Asia Times", "url": "https://asiatimes.com/feed/" },
+    { "name": "Nikkei Asia", "url": "https://asia.nikkei.com/rss/feed/nar" },
+
+    { "name": "Yonhap (Coreea de Sud)", "url": "https://en.yna.co.kr/RSS/news.xml" },
+    { "name": "The Times of Israel", "url": "https://www.timesofisrael.com/feed/" },
+    { "name": "Al Arabiya (EN)", "url": "https://english.alarabiya.net/tools/rss" },
+    { "name": "The Hindu – International", "url": "https://www.thehindu.com/news/international/feeder/default.rss" }
+
+    
   ],
   "keywords": [
     "ucraina",
