@@ -47,6 +47,13 @@
     .empty { color: var(--muted); }
     .notice { border: 1px dashed var(--warn); border-radius: 8px; padding: 8px 12px; margin-bottom: 16px;
               font-size: .85rem; color: var(--warn); }
+    .topics-wrap { margin: 0 0 20px; }
+    .sec { font-size: 1rem; margin: 0 0 8px; }
+    .topic { display: block; background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+             padding: 10px 14px; margin: 0 0 8px; color: var(--text); text-decoration: none; }
+    .topic:hover { border-color: var(--accent); }
+    .topic-title { display: block; font-weight: 600; }
+    .topic-meta { display: block; color: var(--muted); font-size: .8rem; margin-top: 2px; }
   </style>
 </head>
 <body>
@@ -58,6 +65,7 @@
   <div class="refresh-hint">Se deschide GitHub Actions. Apasă „Run workflow” (opțiunea „doar rezumat” este deja bifată). Rezumatul apare după ~1 minut: reîncarcă pagina.</div>
   <div id="notice"></div>
   <div id="digest"></div>
+  <section class="topics-wrap"><h2 class="sec">Teme din ultimele 24 h (fără AI)</h2><div id="topics"></div></section>
   <input type="search" id="search" class="search" placeholder="Caută în știrile din ultimele 3 zile..." aria-label="Caută știri">
   <div id="messages"></div>
 </main>
@@ -138,6 +146,26 @@
     $("digest").replaceChildren(box);
   }
 
+  function renderTopics(d) {
+    const box = $("topics");
+    box.replaceChildren();
+    if (!d || !Array.isArray(d.topics) || !d.topics.length) {
+      box.append(el("div", "Nu există teme în ultimele 24 h.", "empty"));
+      return;
+    }
+    if (d.topics.length < 25)
+      box.append(el("div", "Sunt " + d.topics.length + " teme în ultimele 24 h (sub 25: au fost puține știri).", "empty"));
+    d.topics.forEach(t => {
+      const a = el("a", null, "topic");
+      a.href = "tema.html?id=" + encodeURIComponent(t.id);
+      a.append(el("span", t.title, "topic-title"));
+      a.append(el("span", t.items.length + " știri · " + t.sources.length + " surse · " + hm(t.date), "topic-meta"));
+      box.append(a);
+    });
+  }
+  fetch("topics.json", { cache: "no-store" })
+    .then(r => r.ok ? r.json() : null).then(renderTopics).catch(() => {});
+
   // Rezumatul este opțional: dacă lipsește, pagina rămâne funcțională.
   const digestReq = fetch("digest.json", { cache: "no-store" })
     .then(r => r.ok ? r.json() : null).then(renderDigest).catch(() => {});
@@ -159,7 +187,9 @@
       $("status").textContent = parts.join(" · ");
       if (data && data.script_run_time && !data.ai)
         $("notice").append(el("div", "Filtrarea AI nu este activă: se afișează toate știrile, dar fără selecție. " +
-          "Verifică secretele pentru AI din setările repo-ului.", "notice"));
+          "Motiv: " + (data.ai_error || "necunoscut") + ". Chei: Anthropic " +
+          ((data.keys || {}).anthropic ? "prezentă" : "lipsă") + ", Gemini " +
+          ((data.keys || {}).gemini ? "prezentă" : "lipsă") + ".", "notice"));
       $("search").addEventListener("input", e => render(e.target.value));
       render("");
     })

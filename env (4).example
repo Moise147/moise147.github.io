@@ -1,0 +1,13 @@
+# Optional Ollama configuration (used by the original GitHub Actions updater)
+NEWS_MODEL=qwen2.5:3b
+OLLAMA_HOST=http://127.0.0.1:11434
+AI_DISABLED=false
+
+# Optional notification channels
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHAT_ID=
+NTFY_TOPIC=
+
+# Optional manual workflow flags
+FORCE_DIGEST=false
+TEST_ALERT=false

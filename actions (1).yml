@@ -1,0 +1,71 @@
+name: actualizare știri
+
+on:
+  schedule:
+    - cron: '*/10 * * * *' # la fiecare 30 de minute
+  workflow_dispatch:
+    inputs:
+      only_digest:
+        description: 'Doar regenerează rezumatul zilei din știrile deja adunate (debifează pentru a aduce și știri noi)'
+        type: boolean
+        default: true
+      force_digest:
+        description: 'Regenerează acum rezumatul zilei'
+        type: boolean
+        default: false
+      test_alert:
+        description: 'Trimite doar o notificare de test (nu actualizează știrile)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: instalează dependențe Python
+        run: pip install -r requirements.txt
+
+      - name: culege, traduce, filtrează și generează rezumatul
+        run: python main.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NEWS_MODEL: ${{ vars.NEWS_MODEL }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+          LIBRETRANSLATE_URL: ${{ vars.LIBRETRANSLATE_URL }}
+          LIBRETRANSLATE_API_KEY: ${{ secrets.LIBRETRANSLATE_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          DIGEST_ONLY: ${{ inputs.only_digest }}
+          FORCE_DIGEST: ${{ inputs.force_digest }}
+          TEST_ALERT: ${{ inputs.test_alert }}
+
+      - name: salvează rezultatele în repository
+        if: always()
+        run: |
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          for f in data.json digest.json state.json news_feed.json news_archive.txt topics.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          if git diff --cached --quiet; then
+            echo "Nicio modificare de salvat."
+            exit 0
+          fi
+          git commit -m "actualizare știri"
+          git pull --rebase --autostash origin main
+          git push

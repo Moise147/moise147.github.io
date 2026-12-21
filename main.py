@@ -228,6 +228,7 @@ def build_entry(title, summary, category, importance, members, ai):
 
 GEMINI_DEFAULT = "gemini-2.5-flash-lite"  # gratuit în AI Studio
 ACTIVE_MODEL = None      # modelul care a răspuns ultima dată (pentru data.json)
+LAST_AI_ERROR = None  # motivul ultimei erori AI (apare în data.json și pe pagină)
 ANTHROPIC_DOWN = False   # după prima eroare Anthropic (ex. credit epuizat), restul rulării merge pe Gemini
 
 
@@ -289,8 +290,9 @@ def call_gemini(system, prompt, max_tokens):
 
 
 def call_model(system, prompt, max_tokens):
-    """Anthropic întâi; dacă eșuează (de ex. credit epuizat), Gemini."""
-    global ACTIVE_MODEL, ANTHROPIC_DOWN
+    """Anthropic întâi; dacă eșuează (de ex. credit epuizat), Gemini.
+    Motivul fiecărei erori rămâne în LAST_AI_ERROR (apare în data.json și pe pagină)."""
+    global ACTIVE_MODEL, ANTHROPIC_DOWN, LAST_AI_ERROR
     if has_anthropic() and not ANTHROPIC_DOWN:
         try:
             text = call_anthropic(system, prompt, max_tokens)
@@ -298,12 +300,18 @@ def call_model(system, prompt, max_tokens):
             return text
         except Exception as e:
             ANTHROPIC_DOWN = True
+            LAST_AI_ERROR = f"Anthropic: {type(e).__name__}: {str(e)[:200]}"
             print(f"::warning::Anthropic indisponibil ({type(e).__name__}: {e}). Trec pe Gemini.")
     if has_gemini():
-        text = call_gemini(system, prompt, max_tokens)
+        try:
+            text = call_gemini(system, prompt, max_tokens)
+        except Exception as e:
+            prev = (LAST_AI_ERROR + " | ") if LAST_AI_ERROR else ""
+            LAST_AI_ERROR = prev + f"Gemini: {type(e).__name__}: {str(e)[:200]}"
+            raise RuntimeError(LAST_AI_ERROR)
         ACTIVE_MODEL = gemini_model()
         return text
-    raise RuntimeError("niciun furnizor AI disponibil")
+    raise RuntimeError(LAST_AI_ERROR or "niciun furnizor AI disponibil")
 
 
 def call_json(system, prompt, max_tokens, validate):
@@ -783,7 +791,88 @@ def digest_only(cfg, now):
     print(f"Rezumat regenerat din {digest['stories']} știri ale zilei.")
 
 
+# --------------------------------------------------------------------------
+# Teme fără AI: știrile din ultimele 24 h grupate după cuvinte comune (topics.json)
+# --------------------------------------------------------------------------
+
+TOPIC_STOP = set("""acest aceasta această aceste acestea acesta care carei căruia cele după până dacă doar
+dintre fiind fost este fiecare iar încă între într-un către prin pentru printre sunt spre după prin
+dar sau care unde când cum tot toate toată toți alte altă alt mai foarte doar nici numai
+din pe pentru despre cu fără sub asupra ceva cineva ieri azi acum""".split())
+
+
+def topic_tokens(text):
+    return {w for w in re.findall(r"\w+", text.lower()) if len(w) > 3 and w not in TOPIC_STOP}
+
+
+def jaccard(a, b):
+    return len(a & b) / len(a | b) if a and b else 0.0
+
+
+def first_sentences(text, limit=320):
+    t = " ".join((text or "").split())
+    if len(t) <= limit:
+        return t
+    cut = t[:limit]
+    end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    return cut[:end + 1] if end > 80 else cut.rstrip() + "…"
+
+
+def write_topics(feed, now):
+    """Grupează știrile din ultimele 24 h în teme (fără AI). Două titluri cu cel puțin
+    30% cuvinte comune intră în aceeași temă."""
+    cutoff = now - timedelta(hours=24)
+    recent = [f for f in feed if datetime.fromisoformat(f["date"]) >= cutoff]
+    n = len(recent)
+    parent = list(range(n))
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    toks = [topic_tokens(f["title"]) for f in recent]
+    # cuvintele care apar în prea multe titluri (ex. „știre”) nu leagă temele
+    df = {}
+    for t in toks:
+        for w in t:
+            df[w] = df.get(w, 0) + 1
+    limit = max(3, int(0.25 * n))
+    toks = [{w for w in t if df[w] <= limit} for t in toks]
+    for i in range(n):
+        for j in range(i + 1, n):
+            if len(toks[i] & toks[j]) >= 2 and jaccard(toks[i], toks[j]) >= 0.3:
+                parent[find(j)] = find(i)
+    groups = {}
+    for i in range(n):
+        groups.setdefault(find(i), []).append(recent[i])
+
+    topics = []
+    for members in groups.values():
+        members.sort(key=lambda f: f["date"], reverse=True)
+        rep = members[0]
+        topics.append({
+            "title": rep["title"],
+            "summary": first_sentences(rep["text"] or rep["title"]),  # text extras, nu generat de AI
+            "date": rep["date"],
+            "sources": sorted({m["source"] for m in members}),
+            "items": [{"title": m["title"], "link": m["link"], "source": m["source"], "date": m["date"]}
+                      for m in members],
+        })
+    topics.sort(key=lambda t: t["date"], reverse=True)
+    topics.sort(key=lambda t: len(t["items"]), reverse=True)  # cele cu mai multe surse, apoi cele mai noi
+    topics = topics[:60]
+    for k, t in enumerate(topics, 1):
+        t["id"] = f"t{k}"
+    write_json("topics.json", {"generated": now.isoformat(), "window_hours": 24,
+                               "count": len(topics), "topics": topics})
+    print(f"Teme (fără AI) din ultimele 24 h: {len(topics)}")
+    return topics
+
+
 def main():
+    global LAST_AI_ERROR
     cfg = load_config()
     now = datetime.now(timezone.utc)
 
@@ -812,6 +901,7 @@ def main():
     items = translate_candidates(items, state, now)
     archive_new(items, state, now)
     feed = update_feed(items, state, now)
+    write_topics(feed, now)
     if not items:
         save_state(state)
         return
@@ -822,9 +912,11 @@ def main():
         try:
             news, model = ai_select(items, cfg)
         except Exception as e:
+            LAST_AI_ERROR = f"{type(e).__name__}: {str(e)[:200]}"
             print(f"::warning::Filtrarea AI a eșuat ({type(e).__name__}: {e}); "
                   "folosesc selecția simplă.")
     else:
+        LAST_AI_ERROR = "nicio cheie AI (GEMINI_API_KEY / ANTHROPIC_API_KEY) în secrete"
         print("::warning::Nicio cheie AI (GEMINI_API_KEY / ANTHROPIC_API_KEY); folosesc selecția simplă.")
     if news is None:
         news = heuristic_select(items, cfg, now)
@@ -832,18 +924,27 @@ def main():
     first_run = not state.get("initialized")
     sent = 0
     if model is not None:  # alertele au sens doar cu scoruri AI
-        sent = process_alerts(news, cfg, state, now, first_run)
+        try:
+            sent = process_alerts(news, cfg, state, now, first_run)
+        except Exception as e:
+            print(f"::warning::Alertele au eșuat ({type(e).__name__}: {e}).")
         if first_run:
             print("Prima rulare cu AI: știrile importante existente au fost memorate fără alertă.")
         state["initialized"] = True
-    digest = process_digest(feed, cfg, state, now, truthy("FORCE_DIGEST"))
+    try:
+        digest = process_digest(feed, cfg, state, now, truthy("FORCE_DIGEST"))
+    except Exception as e:
+        digest = None
+        print(f"::warning::Rezumatul zilei a eșuat ({type(e).__name__}: {e}).")
     state["updated"] = now.isoformat()
 
     threshold = cfg.get("alerts", {}).get("min_importance", 9)
     public_news = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news]
     write_json("data.json", {
         "news": public_news, "script_run_time": now.isoformat(),
-        "ai": model is not None, "model": model, "alert_min_importance": threshold,
+        "ai": model is not None, "model": model, "ai_error": None if model else LAST_AI_ERROR,
+        "keys": {"anthropic": has_anthropic(), "gemini": has_gemini()},
+        "alert_min_importance": threshold,
         "stats": {"sources_ok": ok, "sources_total": len(stats),
                   "candidates": len(items), "sources": stats}})
     if digest:
