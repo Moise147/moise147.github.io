@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tema</title>
+  <title>Temele zilei</title>
   <style>
     :root { --bg: #f5f6f8; --card: #ffffff; --text: #1b1f24; --muted: #6a737d; --accent: #007acc; --border: #e1e4e8; }
     @media (prefers-color-scheme: dark) {
@@ -18,6 +18,8 @@
     .meta { color: var(--muted); font-size: .85rem; margin-bottom: 14px; }
     .summary { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; margin-bottom: 18px; }
     .summary p { margin: 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    .summary p { margin: 8px 0; }
     .note { color: var(--muted); font-size: .75rem; margin-top: 6px; }
     .item { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; }
     .item a { font-weight: 600; text-decoration: none; }
@@ -45,29 +47,25 @@
     try { const p = new URL(u); return (p.protocol === "https:" || p.protocol === "http:") ? p.href : null; }
     catch (e) { return null; }
   }
-  const id = new URLSearchParams(location.search).get("id");
   fetch("topics.json", { cache: "no-store" })
     .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(d => {
-      const t = (d.topics || []).find(x => x.id === id);
       const box = $("content");
-      box.replaceChildren();
-      if (!t) { box.append(el("div", "Tema nu mai există (au trecut mai mult de 24 h sau s-a reîmprospătat lista).")); return; }
-      document.title = t.title;
-      box.append(el("h1", t.title));
-      box.append(el("div", t.items.length + " știri · surse: " + t.sources.join(", ") + " · " + stamp(t.date), "meta"));
-      const sum = el("div", null, "summary");
-      sum.append(el("p", t.summary));
-      sum.append(el("div", "Rezumat extras din text, fără AI.", "note"));
-      box.append(sum);
-      t.items.forEach(it => {
-        const card = el("div", null, "item");
-        const href = safeUrl(it.link);
-        const a = el("a", it.title);
-        if (href) { a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer"; }
-        card.append(a);
-        card.append(el("div", it.source + " · " + stamp(it.date), "src"));
-        box.append(card);
+      const list = d.topics || [];
+      box.replaceChildren(el("h1", list.length + " teme · " + d.day),
+        el("div", "Actualizat " + stamp(d.generated) + " · text extras din știri, fără AI. Apasă pe o temă.", "meta"));
+      list.forEach((t, i) => {
+        const topic = el("details", null, "summary");
+        topic.append(el("summary", (i + 1) + ". " + t.title), el("p", t.summary));
+        t.items.forEach(it => {
+          const row = el("div", null, "item");
+          const href = safeUrl(it.link);
+          const a = el("a", "Citește știrea: " + it.source + " ↗");
+          if (href) { a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer"; }
+          row.append(a, el("div", it.title + " · " + stamp(it.date), "src"));
+          topic.append(row);
+        });
+        box.append(topic);
       });
     })
     .catch(err => { $("content").textContent = "Eroare la încărcarea temei."; console.error(err); });

@@ -16,6 +16,9 @@ const PUBLIC_FILES = new Set([
   "/archive.json",
   "/digest.json",
   "/sources.json",
+  "/tema.html",
+  "/topics.json",
+  "/news_feed.json",
   "/news_archive.txt",
 ]);
 

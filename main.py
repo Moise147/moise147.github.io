@@ -226,7 +226,7 @@ def build_entry(title, summary, category, importance, members, ai):
             "_links": [m["link"] for m in members]}  # cheie internă, nu ajunge în data.json
 
 
-GEMINI_DEFAULT = "gemini-2.5-flash-lite"  # gratuit în AI Studio
+GEMINI_DEFAULT = "gemini-3.5-flash-lite"
 ACTIVE_MODEL = None      # modelul care a răspuns ultima dată (pentru data.json)
 LAST_AI_ERROR = None  # motivul ultimei erori AI (apare în data.json și pe pagină)
 ANTHROPIC_DOWN = False   # după prima eroare Anthropic (ex. credit epuizat), restul rulării merge pe Gemini
@@ -273,7 +273,7 @@ def call_gemini(system, prompt, max_tokens):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{gemini_model()}:generateContent"
     body = {"systemInstruction": {"parts": [{"text": system}]},
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0.1, "maxOutputTokens": max_tokens,
+            "generationConfig": {"maxOutputTokens": max_tokens,
                                  "responseMimeType": "application/json"}}
     headers = {"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip(),
                "Content-Type": "application/json"}
@@ -792,7 +792,7 @@ def digest_only(cfg, now):
 
 
 # --------------------------------------------------------------------------
-# Teme fără AI: știrile din ultimele 24 h grupate după cuvinte comune (topics.json)
+# Teme fără AI: cele mai importante 25 de teme de azi (ora României), grupate după cuvinte comune (topics.json)
 # --------------------------------------------------------------------------
 
 TOPIC_STOP = set("""acest aceasta această aceste acestea acesta care carei căruia cele după până dacă doar
@@ -818,11 +818,14 @@ def first_sentences(text, limit=320):
     return cut[:end + 1] if end > 80 else cut.rstrip() + "…"
 
 
-def write_topics(feed, now):
-    """Grupează știrile din ultimele 24 h în teme (fără AI). Două titluri cu cel puțin
+def write_topics(feed, now, keywords=()):
+    """Grupează știrile de azi în teme (fără AI). Două titluri cu cel puțin
     30% cuvinte comune intră în aceeași temă."""
-    cutoff = now - timedelta(hours=24)
-    recent = [f for f in feed if datetime.fromisoformat(f["date"]) >= cutoff]
+    tz = ZoneInfo("Europe/Bucharest")
+    today = now.astimezone(tz).date()
+    recent = [f for f in feed
+              if datetime.fromisoformat(f["date"]).astimezone(tz).date() == today
+              and "/sport" not in f["link"]]
     n = len(recent)
     parent = list(range(n))
 
@@ -861,13 +864,18 @@ def write_topics(feed, now):
                       for m in members],
         })
     topics.sort(key=lambda t: t["date"], reverse=True)
-    topics.sort(key=lambda t: len(t["items"]), reverse=True)  # cele cu mai multe surse, apoi cele mai noi
-    topics = topics[:60]
+    def rank(t):  # întâi mai multe surse, apoi cuvintele tale cheie, apoi noutatea
+        hay = (t["title"] + " " + t["summary"]).lower()
+        hits = sum(bool(re.search(r"\b" + re.escape(k.strip().lower()), hay)) for k in keywords)
+        return len(t["sources"]), hits, t["date"]
+
+    topics.sort(key=rank, reverse=True)
+    topics = topics[:25]
     for k, t in enumerate(topics, 1):
         t["id"] = f"t{k}"
-    write_json("topics.json", {"generated": now.isoformat(), "window_hours": 24,
+    write_json("topics.json", {"generated": now.isoformat(), "day": today.isoformat(),
                                "count": len(topics), "topics": topics})
-    print(f"Teme (fără AI) din ultimele 24 h: {len(topics)}")
+    print(f"Teme (fără AI) de azi: {len(topics)}")
     return topics
 
 
@@ -901,7 +909,7 @@ def main():
     items = translate_candidates(items, state, now)
     archive_new(items, state, now)
     feed = update_feed(items, state, now)
-    write_topics(feed, now)
+    write_topics(feed, now, cfg.get("keywords", []))
     if not items:
         save_state(state)
         return
