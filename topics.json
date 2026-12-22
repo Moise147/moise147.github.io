@@ -1,8 +1,63 @@
 {
-  "generated": "2026-12-22T17:57:21.057053+00:00",
+  "generated": "2026-12-22T20:52:22.639223+00:00",
   "day": "2026-12-22",
   "count": 60,
   "topics": [
+    {
+      "title": "Guvernul a aprobat amendamente de 639 de milioane de lei la bugetul pe 2027. Unde vor ajunge banii",
+      "summary": "Guvernul a decis, marți seara, integrarea unor amendamente în valoare de 639 de milioane de lei la pachetul bugetar pentru 2027, după analiza realizată la nivelul Ministerului Finanțelor și al ministerelor de resort.",
+      "date": "2026-12-22T20:47:15+00:00",
+      "sources": [
+        "Digi24",
+        "G4Media.ro",
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Guvernul a aprobat amendamente de 639 de milioane de lei la bugetul pe 2027. Unde vor ajunge banii",
+          "link": "https://www.mediafax.ro/politic/guvernul-a-aprobat-amendamente-de-639-de-milioane-de-lei-la-bugetul-pe-2027-unde-vor-ajunge-banii-23864555",
+          "source": "Mediafax",
+          "date": "2026-12-22T20:47:15+00:00"
+        },
+        {
+          "title": "Guvernul a adoptat bugetul pe 2027 pentru care își angajează răspunderea: ce amendamente a acceptat din partea parlamentarilor",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/sedinta-la-guvern-pentru-aprobarea-formei-finale-a-bugetului-pe-2027-dupa-depunerea-amendamentelor-in-parlament-4091535",
+          "source": "Digi24",
+          "date": "2026-12-22T20:45:13+00:00"
+        },
+        {
+          "title": "Guvernul a acceptat amendamente de 639 de milioane de lei la bugetul pe 2027 / Deficitul rămâne la 5,3% din PIB",
+          "link": "https://www.g4media.ro/guvernul-a-acceptat-amendamente-de-639-de-milioane-de-lei-la-bugetul-pe-2027-deficitul-ramane-la-53-din-pib.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-22T20:41:35+00:00"
+        }
+      ],
+      "id": "t1"
+    },
+    {
+      "title": "Inteligența artificială în justiția din România. Administrația Prezidențială a lansat platforma Just.AI",
+      "summary": "Administrația Prezidențială a anunțat lansarea Platformei Naționale Just.AI, primul cadru național care urmărește integrarea tehnologiei în sistemul de justiție din România. Rapoartele de diagnostic, care au fost realizate până în decembrie, vor fi supuse consultării publice până în ianuarie.",
+      "date": "2026-12-22T20:34:13+00:00",
+      "sources": [
+        "Digi24",
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Inteligența artificială în justiția din România. Administrația Prezidențială a lansat platforma Just.AI",
+          "link": "https://www.mediafax.ro/stirile-zilei/inteligenta-artificiala-in-justitia-din-romania-administratia-prezidentiala-a-lansat-platforma-just-ai-23864549",
+          "source": "Mediafax",
+          "date": "2026-12-22T20:34:13+00:00"
+        },
+        {
+          "title": "Administrația Prezidențială a lansat platforma Just.AI, dedicată integrării inteligenței artificiale în sistemul judiciar",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/administratia-prezidentiala-a-lansat-platforma-just-ai-dedicata-integrarii-inteligentei-artificiale-in-sistemul-judiciar-4091609",
+          "source": "Digi24",
+          "date": "2026-12-22T17:07:39+00:00"
+        }
+      ],
+      "id": "t2"
+    },
     {
       "title": "Isabela Leca, director comercial al TAROM, numit director general al companiei de către consiliul de administraţie",
       "summary": "Consiliul de Administraţie al TAROM a decis numirea Isabelei Leca în funcţia de director general al companiei, se arată într-un comunicat de presă al operatorului aerian, transmis marţi Agerpres.",
@@ -25,7 +80,7 @@
           "date": "2026-12-22T14:44:07+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t3"
     },
     {
       "title": "Russian attacks kill 7, injure 71 across Ukraine over past day as Russian forces launch 6 missile strikes on Zaporizhzhia Oblast",
@@ -42,7 +97,7 @@
           "date": "2026-12-22T06:54:38+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t4"
     },
     {
       "title": "„Așa transformă războiul Rusiei peisajele Ucrainei”: Mii de kilometri de cabluri de fibră optică lăsate în urmă de drone și acoperite cu zăpadă par, la prima vedere, decorațiuni de Crăciun",
@@ -59,7 +114,24 @@
           "date": "2026-12-22T06:39:56+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t5"
+    },
+    {
+      "title": "China’s top diplomat encourages EU to treat Beijing as partner, not rival",
+      "summary": "Cel mai important diplomat al Chinei și omologul său din Uniunea Europeană (UE) au discutat marți la telefon despre atacurile rusești în curs de desfășurare în Marea Neagră și despre necesitatea de a restabili libertatea de navigație, de a consolida comunicarea strategică și de a promova stabilitatea globală, potrivit…",
+      "date": "2026-12-22T20:37:46+00:00",
+      "sources": [
+        "South China Morning Post – China"
+      ],
+      "items": [
+        {
+          "title": "China’s top diplomat encourages EU to treat Beijing as partner, not rival",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3379045/chinas-top-diplomat-encourages-eu-treat-beijing-partner-not-rival",
+          "source": "South China Morning Post – China",
+          "date": "2026-12-22T20:37:46+00:00"
+        }
+      ],
+      "id": "t6"
     },
     {
       "title": "Zelenski i-ar fi cerut lui Valeri Zalujnîi să nu candideze la viitoarele alegeri prezidențiale din Ucraina",
@@ -76,7 +148,7 @@
           "date": "2026-12-22T16:50:32+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t7"
     },
     {
       "title": "Sirens sound as Kuwait comes under Iranian attack",
@@ -93,7 +165,92 @@
           "date": "2026-12-22T00:20:07+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t8"
+    },
+    {
+      "title": "NYT: Explozia de la fabrica din Serbia ar fi fost provocată de un atac cu drone la ordinul Rusiei",
+      "summary": "Drone înarmate ar fi vizat, la ordinul Rusiei, o fabrică de muniție din Serbia, provocând explozii care au ucis cel puțin 20 de persoane și au afectat grav localitățile din apropiere, relatează The New York Times, care citează oficiali occidentali familiarizați cu investigația.",
+      "date": "2026-12-22T20:46:47+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "NYT: Explozia de la fabrica din Serbia ar fi fost provocată de un atac cu drone la ordinul Rusiei",
+          "link": "https://www.g4media.ro/nyt-explozia-de-la-fabrica-din-serbia-ar-fi-fost-provocata-de-un-atac-cu-drone-la-ordinul-rusiei.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-22T20:46:47+00:00"
+        }
+      ],
+      "id": "t9"
+    },
+    {
+      "title": "Zelenski anunță noi ambasadori ai Ucrainei în SUA, Regatul Unit și Franța",
+      "summary": "Președintele ucrainean Volodimir Zelenski a anunțat marți o serie de schimbări în reprezentarea diplomatică a țării, propunând noi ambasadori pentru Statele Unite, Regatul Unit și Franța, relatează Politico. Reorganizarea presupune și mutarea unor diplomați care ocupau deja funcții de ambasador în alte state.",
+      "date": "2026-12-22T20:40:35+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Zelenski anunță noi ambasadori ai Ucrainei în SUA, Regatul Unit și Franța",
+          "link": "https://www.g4media.ro/zelenski-anunta-noi-ambasadori-ai-ucrainei-in-sua-regatul-unit-si-franta.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-22T20:40:35+00:00"
+        }
+      ],
+      "id": "t10"
+    },
+    {
+      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+      "summary": "O încetare a focului între Rusia și Ucraina de Crăciun, de Anul Nou și de Crăciunul ortodox ar aduce trei scurte pauze în lupte. DW a discutat cu experți despre motivul pentru care ambele părți au nevoie de acest lucru acum.",
+      "date": "2026-12-22T20:38:00+00:00",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "items": [
+        {
+          "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+          "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "date": "2026-12-22T20:38:00+00:00"
+        }
+      ],
+      "id": "t11"
+    },
+    {
+      "title": "🏍 Regiunea Kiev: drone cu reacție trec pe lângă Ivankiv/Krasyatychi, îndreptându-se spre regiunea Jitomir",
+      "summary": "🏍 Regiunea Kiev: drone cu reacție trec pe lângă Ivankiv/Krasyatychi, îndreptându-se spre regiunea Jitomir",
+      "date": "2026-12-22T20:30:23+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 Regiunea Kiev: drone cu reacție trec pe lângă Ivankiv/Krasyatychi, îndreptându-se spre regiunea Jitomir",
+          "link": "https://t.me/kpszsu/107133",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-22T20:30:23+00:00"
+        }
+      ],
+      "id": "t12"
+    },
+    {
+      "title": "Avertismentul Kremlinului pentru un aliat cândva apropiat, dar care în 2027 va organiza referendum pentru aderarea la UE. „Punct fără întoarcere”",
+      "summary": "Kremlinul a avertizat marți că Armenia se află în fața unui „punct fără întoarcere” în ceea ce privește apartenența ei la Uniunea Economică Eurasiatică (UEE), condusă de Moscova, în cazul în care cetățenii săi vor vota în favoarea aderării la UE anul viitor.",
+      "date": "2026-12-22T20:19:58+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Avertismentul Kremlinului pentru un aliat cândva apropiat, dar care în 2027 va organiza referendum pentru aderarea la UE. „Punct fără întoarcere”",
+          "link": "https://hotnews.ro/armenia-se-afla-in-fata-unui-punct-fara-intoarcere-dupa-referendumul-privind-aderarea-la-ue-din-2027-avertizeaza-kremlinul-2440257",
+          "source": "HotNews.ro",
+          "date": "2026-12-22T20:19:58+00:00"
+        }
+      ],
+      "id": "t13"
     },
     {
       "title": "Zelenski schimbă ambasadorii Ucrainei în SUA, Marea Britanie și Franța. Cine îl va înlocui pe generalul Valeri Zalujnîi la Londra",
@@ -110,7 +267,7 @@
           "date": "2026-12-22T17:55:14+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t14"
     },
     {
       "title": "BREAKING | UE respinge ultimatumul lui Trump privind garanțiile de securitate pentru Ucraina: „Vorbe în vânt”",
@@ -127,7 +284,7 @@
           "date": "2026-12-22T17:10:50+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t15"
     },
     {
       "title": "Zelenski a dezvăluit că a avut o nouă discuție cu Trump, inclusiv despre „propuneri importante” privind încheierea războiului",
@@ -144,7 +301,7 @@
           "date": "2026-12-22T17:08:14+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t16"
     },
     {
       "title": "România și Bulgaria vor avea echipe vamale comune pentru a combate contrabanda şi traficul de droguri şi produse accizabile",
@@ -161,7 +318,7 @@
           "date": "2026-12-22T14:49:26+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t17"
     },
     {
       "title": "Președintele Republici Moldova i-a conferit lui Ion Sterian, directorul general al Transgaz, distincția de stat „Ordinul Libertății”. Ceremonia a avut loc la Palatul Republicii din Chișinău",
@@ -178,7 +335,7 @@
           "date": "2026-12-22T14:36:39+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t18"
     },
     {
       "title": "UE pregătește reducerea taxelor vamale pentru produsele venezuelene, din 2027. Ce exporturi ar putea beneficia de măsură",
@@ -195,7 +352,143 @@
           "date": "2026-12-21T23:17:15+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t19"
+    },
+    {
+      "title": "🏍 Kiev: UAV cu reacție deasupra orașului (Troieshchyna)",
+      "summary": "🏍 Kiev: O dronă cu reacție deasupra orașului (Troieshchyna)",
+      "date": "2026-12-22T20:42:31+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 Kiev: UAV cu reacție deasupra orașului (Troieshchyna)",
+          "link": "https://t.me/kpszsu/107135",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-22T20:42:31+00:00"
+        }
+      ],
+      "id": "t20"
+    },
+    {
+      "title": "1.600.000.000 de dolari pentru Ucraina. Colacul de salvare vine de la FMI, însă prognoza economică este sumbră",
+      "summary": "Fondul Monetar Internațional a aprobat marți o nouă finanțare de aproximativ 1,6 miliarde de dolari pentru Ucraina, pe fondul intensificării atacurilor rusești asupra infrastructurii, care pun o presiune suplimentară asupra economiei țării, relatează presa internațională.",
+      "date": "2026-12-22T20:38:19+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "1.600.000.000 de dolari pentru Ucraina. Colacul de salvare vine de la FMI, însă prognoza economică este sumbră",
+          "link": "https://hotnews.ro/1-600-000-000-de-dolari-pentru-ucraina-colacul-de-salvare-vine-de-la-fmi-insa-prognoza-economica-este-sumbra-2440262",
+          "source": "HotNews.ro",
+          "date": "2026-12-22T20:38:19+00:00"
+        }
+      ],
+      "id": "t21"
+    },
+    {
+      "title": "🏍 O dronă cu reacție a trecut pe lângă Dîmer în direcția Kievului.",
+      "summary": "🏍 O dronă cu reacție a trecut pe lângă Dîmer în direcția Kievului.",
+      "date": "2026-12-22T20:36:03+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 O dronă cu reacție a trecut pe lângă Dîmer în direcția Kievului.",
+          "link": "https://t.me/kpszsu/107134",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-22T20:36:03+00:00"
+        }
+      ],
+      "id": "t22"
+    },
+    {
+      "title": "HOROSCOP 23 decembrie 2026. Vești bune și motive de bucurie pentru mai multe zodii înainte de Crăciun",
+      "summary": "Cu două zile înainte de Crăciun, unele zodii au parte de vești bune în dragoste sau pe plan financiar, în timp ce altele se concentrează pe ultimele pregătiri pentru sărbători.",
+      "date": "2026-12-22T20:30:33+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "HOROSCOP 23 decembrie 2026. Vești bune și motive de bucurie pentru mai multe zodii înainte de Crăciun",
+          "link": "https://www.mediafax.ro/horoscop/horoscop-23-decembrie-2026-vesti-bune-si-motive-de-bucurie-pentru-mai-multe-zodii-inainte-de-craciun-23864541",
+          "source": "Mediafax",
+          "date": "2026-12-22T20:30:33+00:00"
+        }
+      ],
+      "id": "t23"
+    },
+    {
+      "title": "Manifestul gen. Zalujnîi: Europa trebuie să renunțe la iluziile privind Rusia și să profite de experiența Ucrainei. „Uitați de NATO!”",
+      "summary": "Generalul Valeri Zalujnîi, fostul comandant al forțelor armate ucrainene, propune o reorganizare profundă a sistemului de securitate europeană, bazată pe consolidarea capacităților militare ale continentului și integrarea Ucrainei în structurile sale de apărare.",
+      "date": "2026-12-22T20:13:45+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Manifestul gen. Zalujnîi: Europa trebuie să renunțe la iluziile privind Rusia și să profite de experiența Ucrainei. „Uitați de NATO!”",
+          "link": "https://www.digi24.ro/stiri/externe/ue/manifestul-gen-zalujnii-europa-trebuie-sa-renunte-la-iluziile-privind-rusia-si-sa-profite-de-experienta-ucrainei-uitati-de-nato-4091763",
+          "source": "Digi24",
+          "date": "2026-12-22T20:13:45+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "Turism balnear: Nemții ar putea veni în România cu tratamente decontate de stat. Anunțul lui Daniel Zamfir",
+      "summary": "Ministrul Economiei, Digitalizării, Antreprenoriatului și Turismului, Daniel Zamfir, a anunțat că România a semnat un acord cu patronatul operatorilor de turism din Germania și că speră să obțină acordul pentru ca tratamentele balneare în România să fie decontate de casele de sănătate germane.",
+      "date": "2026-12-22T20:12:52+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Turism balnear: Nemții ar putea veni în România cu tratamente decontate de stat. Anunțul lui Daniel Zamfir",
+          "link": "https://www.mediafax.ro/economic/turism-balnear-nemtii-ar-putea-veni-in-romania-cu-tratamente-decontate-de-stat-anuntul-lui-daniel-zamfir-23864544",
+          "source": "Mediafax",
+          "date": "2026-12-22T20:12:52+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "Candidații pentru posturile de ambasadori ai României la NATO, Consiliul Europei și UNESCO au primit aviz favorabil în Parlament",
+      "summary": "Comisiile de specialitate din Parlament au avizat favorabil, marți, cu unanimitate de voturi, candidaturile Anei-Cristina Tinca, Clarei-Georgiana Staicu și lui Ciprian Mihali pentru posturile de ambasadori ai României la NATO, Consiliul Europei și, respectiv, UNESCO.",
+      "date": "2026-12-22T20:05:16+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Candidații pentru posturile de ambasadori ai României la NATO, Consiliul Europei și UNESCO au primit aviz favorabil în Parlament",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/candidatii-pentru-posturile-de-ambasadori-ai-romaniei-la-nato-consiliul-europei-si-unesco-au-primit-aviz-favorabil-in-parlament-4091757",
+          "source": "Digi24",
+          "date": "2026-12-22T20:05:16+00:00"
+        }
+      ],
+      "id": "t26"
+    },
+    {
+      "title": "Daniel Zamfir anunță restructurarea Romarm și promite producție militară în România",
+      "summary": "Ministrul Economiei, Daniel Zamfir, a anunțat restructurarea Romarm, prin reorganizarea celor 15 filiale într-o singură companie, cu o comandă unică și puncte de lucru în locul actualelor societăți.",
+      "date": "2026-12-22T19:30:10+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Daniel Zamfir anunță restructurarea Romarm și promite producție militară în România",
+          "link": "https://www.mediafax.ro/politic/daniel-zamfir-anunta-restructurarea-romarm-si-promite-productie-militara-in-romania-23864539",
+          "source": "Mediafax",
+          "date": "2026-12-22T19:30:10+00:00"
+        }
+      ],
+      "id": "t27"
     },
     {
       "title": "MAE avertizează asupra aglomerației la granița cu Bulgaria și anunță restricții pentru camioane",
@@ -212,7 +505,7 @@
           "date": "2026-12-22T17:50:33+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t28"
     },
     {
       "title": "Cine e Jamaldin Pașaev, miliardarul care orchestrează transportul armelor iraniene spre Rusia și ce rol joacă în războiul din Ucraina",
@@ -229,7 +522,7 @@
           "date": "2026-12-22T17:39:04+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t29"
     },
     {
       "title": "Armenia va organiza un referendum privind aderarea la Uniunea Europeană şi aprobarea noii Constituţii",
@@ -246,7 +539,7 @@
           "date": "2026-12-22T17:31:51+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t30"
     },
     {
       "title": "Ministrul de Finanțe, explicații pentru noile bugete ale ministerelor în 2027. Domeniile care primesc bani în plus",
@@ -263,24 +556,7 @@
           "date": "2026-12-22T17:30:46+00:00"
         }
       ],
-      "id": "t15"
-    },
-    {
-      "title": "Administrația Prezidențială a lansat platforma Just.AI, dedicată integrării inteligenței artificiale în sistemul judiciar",
-      "summary": "Administrația Prezidențială a anunțat marți lansarea platformei naționale Just.AI, primul cadru permanent de cooperare dedicat integrării responsabile a inteligenței artificiale în sistemul judiciar din România.",
-      "date": "2026-12-22T17:07:39+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Administrația Prezidențială a lansat platforma Just.AI, dedicată integrării inteligenței artificiale în sistemul judiciar",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/administratia-prezidentiala-a-lansat-platforma-just-ai-dedicata-integrarii-inteligentei-artificiale-in-sistemul-judiciar-4091609",
-          "source": "Digi24",
-          "date": "2026-12-22T17:07:39+00:00"
-        }
-      ],
-      "id": "t16"
+      "id": "t31"
     },
     {
       "title": "BRICS not to form military alliances during China’s chairmanship, expert says",
@@ -297,7 +573,7 @@
           "date": "2026-12-22T14:59:01+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t32"
     },
     {
       "title": "Marta Kos: It's so cruel to demand these reforms from Ukraine. But it's time to deliver, not to debate",
@@ -314,7 +590,7 @@
           "date": "2026-12-22T14:52:00+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t33"
     },
     {
       "title": "Italia renunță, pe ultima sută de metri, la reforma care urmărea să le acorde femeilor mai multă independență financiară",
@@ -331,7 +607,7 @@
           "date": "2026-12-22T14:49:27+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t34"
     },
     {
       "title": "Ilie Bolojan critică bugetul și PSD pentru întocmirea acestuia, dar spune că România nu-și permite acum să rămână fără Guvern",
@@ -348,7 +624,7 @@
           "date": "2026-12-22T14:32:10+00:00"
         }
       ],
-      "id": "t20"
+      "id": "t35"
     },
     {
       "title": "Confruntarea steagurilor la granița UE: rușii au ridicat drapelul URSS, lituanienii pe cel ucrainean",
@@ -365,7 +641,7 @@
           "date": "2026-12-22T14:18:24+00:00"
         }
       ],
-      "id": "t21"
+      "id": "t36"
     },
     {
       "title": "Cea mai puternică rachetă construită vreodată a decolat din nou. Ce încearcă în premieră compania SpaceX",
@@ -382,7 +658,7 @@
           "date": "2026-12-22T06:57:10+00:00"
         }
       ],
-      "id": "t22"
+      "id": "t37"
     },
     {
       "title": "Ultimatumul lui Kushner adresat Europei: Fără un acord cu Rusia privind o nouă arhitectură de securitate, SUA nu vor proteja Ucraina",
@@ -399,7 +675,7 @@
           "date": "2026-12-22T06:49:52+00:00"
         }
       ],
-      "id": "t23"
+      "id": "t38"
     },
     {
       "title": "METEO | Vreme mai caldă decât normalul până la jumătatea lunii ianuarie",
@@ -416,7 +692,7 @@
           "date": "2026-12-22T05:50:36+00:00"
         }
       ],
-      "id": "t24"
+      "id": "t39"
     },
     {
       "title": "SUA impun reguli stricte pentru exportul de cipuri AI, după scandalul Nvidia. Reacții dure din UE și China",
@@ -433,7 +709,7 @@
           "date": "2026-12-22T05:45:15+00:00"
         }
       ],
-      "id": "t25"
+      "id": "t40"
     },
     {
       "title": "US lawmakers pass bill tightening AI chip exports to China",
@@ -450,7 +726,7 @@
           "date": "2026-12-22T00:22:19+00:00"
         }
       ],
-      "id": "t26"
+      "id": "t41"
     },
     {
       "title": "Sistemele de apărare aeriană ale armatei iraniene au doborât o dronă MQ-1C americană deasupra părții estice a Strâmtorii Ormuz.",
@@ -467,7 +743,7 @@
           "date": "2026-12-22T00:21:59+00:00"
         }
       ],
-      "id": "t27"
+      "id": "t42"
     },
     {
       "title": "Un atac cu dronă vizând asasinarea unei persoane, efectuat de SUA asupra unei mașini din provincia irakiană Dhi Qar, a ucis patru membri ai facțiunii PMF Kata'ib Hezbol",
@@ -484,7 +760,7 @@
           "date": "2026-12-22T00:19:35+00:00"
         }
       ],
-      "id": "t28"
+      "id": "t43"
     },
     {
       "title": "Rolex reported customer personal data theft due to cyberattack",
@@ -501,555 +777,276 @@
           "date": "2026-12-22T00:17:47+00:00"
         }
       ],
-      "id": "t29"
-    },
-    {
-      "title": "Live updates: Administration’s Red Cross building sale sparks protest; Trump, Eisenkot to meet",
-      "summary": "Marți, președintele Trump va avea prima sa întâlnire cu noul prim-ministru israelian, Gadi Eisenkot, la Mar-a-Lago, în Florida.",
-      "date": "2026-12-22T17:55:40+00:00",
-      "sources": [
-        "The Hill"
-      ],
-      "items": [
-        {
-          "title": "Live updates: Administration’s Red Cross building sale sparks protest; Trump, Eisenkot to meet",
-          "link": "https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/",
-          "source": "The Hill",
-          "date": "2026-12-22T17:55:40+00:00"
-        }
-      ],
-      "id": "t30"
-    },
-    {
-      "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
-      "summary": "Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter: Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung ab - und erntet dafür scharfe Kritik aus mehreren Parteien.",
-      "date": "2026-12-22T17:55:17+00:00",
-      "sources": [
-        "Tagesschau (DE)"
-      ],
-      "items": [
-        {
-          "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
-          "source": "Tagesschau (DE)",
-          "date": "2026-12-22T17:55:17+00:00"
-        }
-      ],
-      "id": "t31"
-    },
-    {
-      "title": "Viața la minus 45 de grade Celsius în cel mai friguros oraș din lume. Cum arată o zi de muncă pentru curierii pe bicicletă din Iakutsk",
-      "summary": "Pe măsură ce temperatura scade la minus 45 de grade Celsius în Iakutsk, cel mai friguros oraș din Rusia, curierii și localnicii se deplasează pe străzi îmbrăcați cu mai multe straturi de haine. În acest colț al Extremului Orient rus, viața de zi cu zi își urmează cursul chiar și atunci când mercurul scade brusc, …",
-      "date": "2026-12-22T17:54:10+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Viața la minus 45 de grade Celsius în cel mai friguros oraș din lume. Cum arată o zi de muncă pentru curierii pe bicicletă din Iakutsk",
-          "link": "https://hotnews.ro/viata-la-minus-45-de-grade-celsius-in-cel-mai-friguros-oras-din-lume-cum-arata-o-zi-de-munca-pentru-curierii-din-iakutsk-2440195",
-          "source": "HotNews.ro",
-          "date": "2026-12-22T17:54:10+00:00"
-        }
-      ],
-      "id": "t32"
-    },
-    {
-      "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
-      "summary": "Autoritățile mexicane au acuzat autorul unui roman din 2013 că a inspirat o infracțiune care a avut loc anul trecut.",
-      "date": "2026-12-22T17:53:10+00:00",
-      "sources": [
-        "The New York Times – World"
-      ],
-      "items": [
-        {
-          "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
-          "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
-          "source": "The New York Times – World",
-          "date": "2026-12-22T17:53:10+00:00"
-        }
-      ],
-      "id": "t33"
-    },
-    {
-      "title": "🏍 UAV cu reacție spre Vasyșkiv/Hlevaha dinspre sud.",
-      "summary": "🏍 UAV cu reacție spre Vasylkiv/Hlevaha dinspre sud.",
-      "date": "2026-12-22T17:49:58+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🏍 UAV cu reacție spre Vasyșkiv/Hlevaha dinspre sud.",
-          "link": "https://t.me/kpszsu/107092",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-22T17:49:58+00:00"
-        },
-        {
-          "title": "Direcția spre Kiev dinspre sud.",
-          "link": "https://t.me/kpszsu/107091",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-22T17:48:34+00:00"
-        },
-        {
-          "title": "🏍 UAV cu reacție în direcția orașului Bila Țerkva dinspre sud.",
-          "link": "https://t.me/kpszsu/107090",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-22T17:39:36+00:00"
-        },
-        {
-          "title": "🏍 UAV cu reacție în direcția Kremenciuk dinspre est.",
-          "link": "https://t.me/kpszsu/107024",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-22T15:00:29+00:00"
-        },
-        {
-          "title": "🛵 UAV-uri pe direcția Sumî dinspre nord.",
-          "link": "https://t.me/kpszsu/106906",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-22T00:24:27+00:00"
-        }
-      ],
-      "id": "t34"
-    },
-    {
-      "title": "Trump announces deal to sell Red Cross building to his library foundation",
-      "summary": "Se pare că prețul reprezintă un sfert din valoarea proprietății, dar o agenție guvernamentală americană afirmă că au fost respectate „toate legile aplicabile”.",
-      "date": "2026-12-22T17:49:16+00:00",
-      "sources": [
-        "BBC News – World"
-      ],
-      "items": [
-        {
-          "title": "Trump announces deal to sell Red Cross building to his library foundation",
-          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "date": "2026-12-22T17:49:16+00:00"
-        }
-      ],
-      "id": "t35"
-    },
-    {
-      "title": "Russian stock market closes with gains in key indices",
-      "summary": "The yuan exchange rate fell by 11.25 kopecks to 12.22 rubles",
-      "date": "2026-12-22T17:48:55+00:00",
-      "sources": [
-        "TASS (EN)"
-      ],
-      "items": [
-        {
-          "title": "Russian stock market closes with gains in key indices",
-          "link": "https://tass.com/economy/2239619",
-          "source": "TASS (EN)",
-          "date": "2026-12-22T17:48:55+00:00"
-        }
-      ],
-      "id": "t36"
-    },
-    {
-      "title": "Democrats announce plans to run for Morrison House seat after Klobuchar picks for Senate",
-      "summary": "Doi democrați și-au anunțat intenția de a candida pentru postul deținut de reprezentanta Kelly Morrison (D-Minn.), care va deveni vacant după ce aceasta a fost desemnată să o înlocuiască în Senat pe Amy Klobuchar (D), aleasă guvernatoare a statului Minnesota.",
-      "date": "2026-12-22T17:47:44+00:00",
-      "sources": [
-        "The Hill"
-      ],
-      "items": [
-        {
-          "title": "Democrats announce plans to run for Morrison House seat after Klobuchar picks for Senate",
-          "link": "https://thehill.com/homenews/campaign/6297522-democrats-run-morrison-house-seat/",
-          "source": "The Hill",
-          "date": "2026-12-22T17:47:44+00:00"
-        }
-      ],
-      "id": "t37"
-    },
-    {
-      "title": "EAEU leaders support Armenia's wish to hold referendum on EAEU membership",
-      "summary": "Referendumul este preconizat să aibă loc până la 1 decembrie 2027",
-      "date": "2026-12-22T17:45:41+00:00",
-      "sources": [
-        "TASS (EN)"
-      ],
-      "items": [
-        {
-          "title": "EAEU leaders support Armenia's wish to hold referendum on EAEU membership",
-          "link": "https://tass.com/politics/2239617",
-          "source": "TASS (EN)",
-          "date": "2026-12-22T17:45:41+00:00"
-        }
-      ],
-      "id": "t38"
-    },
-    {
-      "title": "CDC unveils 5-part plan to stop measles outbreak",
-      "summary": "Marți, Centrele pentru Controlul și Prevenirea Bolilor (CDC) au prezentat o strategie-cadru pe termen lung, alcătuită din cinci părți, pentru a recâștiga statutul de țară în care rujeola a fost eradicată, pe care SUA l-au pierdut luna trecută, pe fondul unui focar național aflat în desfășurare.",
-      "date": "2026-12-22T17:44:32+00:00",
-      "sources": [
-        "The Hill"
-      ],
-      "items": [
-        {
-          "title": "CDC unveils 5-part plan to stop measles outbreak",
-          "link": "https://thehill.com/policy/healthcare/6297530-cdc-measles-elimination-plan/",
-          "source": "The Hill",
-          "date": "2026-12-22T17:44:32+00:00"
-        }
-      ],
-      "id": "t39"
-    },
-    {
-      "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
-      "summary": "Chris Smith, care deține funcția în mare parte onorifică de cancelar al prestigioasei universități britanice, a negat acuzațiile de comportament sexual neadecvat.",
-      "date": "2026-12-22T17:41:30+00:00",
-      "sources": [
-        "The New York Times – World"
-      ],
-      "items": [
-        {
-          "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
-          "link": "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html",
-          "source": "The New York Times – World",
-          "date": "2026-12-22T17:41:30+00:00"
-        }
-      ],
-      "id": "t40"
-    },
-    {
-      "title": "Early holiday sales up 5 percent amid affordability concerns",
-      "summary": "Cheltuielile de sărbători din acest sezon au crescut cu 5% față de 2025, potrivit noilor date publicate marți de Visa, pe măsură ce americanii dau dovadă de reziliență în fața condițiilor economice dificile.",
-      "date": "2026-12-22T17:41:30+00:00",
-      "sources": [
-        "The Hill"
-      ],
-      "items": [
-        {
-          "title": "Early holiday sales up 5 percent amid affordability concerns",
-          "link": "https://thehill.com/business/6297573-visa-holiday-spending-growth/",
-          "source": "The Hill",
-          "date": "2026-12-22T17:41:30+00:00"
-        }
-      ],
-      "id": "t41"
-    },
-    {
-      "title": "O persoană ucisă și patru rănite în urma atacurilor rusești asupra a două cartiere din Zaporojie",
-      "summary": "Șeful interimar al Administrației Militare a Regiunii Zaporijia, Mykhailo Semikin, a raportat că o persoană a fost ucisă și patru au fost rănite, inclusiv un copil, în urma atacurilor rusești din raioanele Voznesenivskyi și Șevcenkivskyi din 22 decembrie.",
-      "date": "2026-12-22T17:41:00+00:00",
-      "sources": [
-        "Ukrainska Pravda (EN)"
-      ],
-      "items": [
-        {
-          "title": "O persoană ucisă și patru rănite în urma atacurilor rusești asupra a două cartiere din Zaporojie",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068927/",
-          "source": "Ukrainska Pravda (EN)",
-          "date": "2026-12-22T17:41:00+00:00"
-        }
-      ],
-      "id": "t42"
-    },
-    {
-      "title": "“Isus a fost palestinian” – mama tuturor aproprierilor culturale și o minciună antisemită grosolană(OPINIE)",
-      "summary": "O artistă americană din California a pictat, în pragul Crăciunului, o lucrare murală la Betleem care o înfățișează pe Fecioara Maria și pe pruncul Iisus purtând keffiyeh-uri apropriat ca simbol de palestinieni din Mesopotamia.",
-      "date": "2026-12-22T17:35:50+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "“Isus a fost palestinian” – mama tuturor aproprierilor culturale și o minciună antisemită grosolană(OPINIE)",
-          "link": "https://www.g4media.ro/isus-a-fost-palestinian-mama-tuturor-aproprierilor-culturale-si-o-minciuna-antisemita-grosolanaopinie.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-22T17:35:50+00:00"
-        }
-      ],
-      "id": "t43"
-    },
-    {
-      "title": "Florin Manole anunță că legea salarizării unitare este o prioritate pentru 2027",
-      "summary": "Ministrul Muncii, Florin Manole, a anunțat că elaborarea legii salarizării unitare va fi una dintre prioritățile ministerului pentru 2027.",
-      "date": "2026-12-22T17:33:26+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Florin Manole anunță că legea salarizării unitare este o prioritate pentru 2027",
-          "link": "https://www.mediafax.ro/social/florin-manole-anunta-ca-legea-salarizarii-unitare-este-o-prioritate-pentru-2027-23864498",
-          "source": "Mediafax",
-          "date": "2026-12-22T17:33:26+00:00"
-        }
-      ],
       "id": "t44"
     },
     {
-      "title": "Nou incident la OpenAI: Agenții au început să scrie poezii, au dezvoltat un model pe care l-au numit „fiica” lor și au organizat o „nuntă” vituală",
-      "summary": "Un grup experimental de agenți de inteligență artificială dezvoltați de OpenAI a început să scrie poezii și muzică, a creat un model lingvistic pe care l-a numit „fiica” sa și a organizat o „nuntă” virtuală într-o lume inspirată de jocurile video, relatează Financial Times.",
-      "date": "2026-12-22T17:30:16+00:00",
+      "title": "Disney revine asupra deciziei privind secvența de după genericul filmului „Avengers: Doomsday”, după protestele fanilor",
+      "summary": "Disney a decis să permită tuturor cinematografelor să difuzeze scena de după genericul filmului „Avengers: Doomsday”, după ce fanii au criticat compania pentru că inițial a rezervat secvența exclusiv sălilor care proiectau producția în formatul premium Infinity Vision, scrie BBC.",
+      "date": "2026-12-22T20:50:22+00:00",
       "sources": [
         "G4Media.ro"
       ],
       "items": [
         {
-          "title": "Nou incident la OpenAI: Agenții au început să scrie poezii, au dezvoltat un model pe care l-au numit „fiica” lor și au organizat o „nuntă” vituală",
-          "link": "https://www.g4media.ro/nou-incident-la-openai-agentii-au-inceput-sa-scrie-poezii-au-dezvoltat-un-model-pe-care-l-au-numit-fiica-lor-si-au-organizat-o-nunta-vituala.html",
+          "title": "Disney revine asupra deciziei privind secvența de după genericul filmului „Avengers: Doomsday”, după protestele fanilor",
+          "link": "https://www.g4media.ro/disney-revine-asupra-deciziei-privind-secventa-de-dupa-genericul-filmului-avengers-doomsday-dupa-protestele-fanilor.html",
           "source": "G4Media.ro",
-          "date": "2026-12-22T17:30:16+00:00"
+          "date": "2026-12-22T20:50:22+00:00"
         }
       ],
       "id": "t45"
     },
     {
-      "title": "Accident cu patru mașini în Dâmbovița. Doi polițiști au fost răniți în urma impactului",
-      "summary": "Doi polițiști au fost răniți marți după-amiază, în urma unui accident rutier produs pe DN 72, în comuna Dragomirești din județul Dâmbovița. În accident s-au ciocnit patru mașini, dintre care o autospecială de poliție.",
-      "date": "2026-12-22T17:30:10+00:00",
+      "title": "Ministrul Muncii: Amendamentele la legea bugetului pe 2027 nu schimbă major arhitectura inițială. Temele foarte mari au fost decise",
+      "summary": "Ministrul Muncii, Florin Manole, afirmă că Guvernul a aprobat, în şedinţa de marţi seară, unele dintre amendamentele introduse de parlamentari la legea privind bugetul de stat pe anul viitor, dar subliniază că acestea nu afectează „temele mari” care au fost deja decise prin proiectul de buget.",
+      "date": "2026-12-22T20:49:56+00:00",
       "sources": [
-        "Mediafax"
+        "Digi24"
       ],
       "items": [
         {
-          "title": "Accident cu patru mașini în Dâmbovița. Doi polițiști au fost răniți în urma impactului",
-          "link": "https://www.mediafax.ro/stirile-zilei/accident-cu-patru-masini-in-dambovita-doi-politisti-au-fost-raniti-in-urma-impactului-23864494",
-          "source": "Mediafax",
-          "date": "2026-12-22T17:30:10+00:00"
+          "title": "Ministrul Muncii: Amendamentele la legea bugetului pe 2027 nu schimbă major arhitectura inițială. Temele foarte mari au fost decise",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/ministrul-muncii-amendamentele-la-legea-bugetului-pe-2027-nu-schimba-major-arhitectura-initiala-temele-foarte-mari-au-fost-decise-4091801",
+          "source": "Digi24",
+          "date": "2026-12-22T20:49:56+00:00"
         }
       ],
       "id": "t46"
     },
     {
-      "title": "Florin Manole, după discuțiile cu sindicaliștii din asistența socială: „Încercăm să deblocăm angajările în sistem”",
-      "summary": "Ministrul Muncii, Florin Manole, a anunțat marți, după discuțiile cu reprezentanții angajaților din asistența socială, că ministerul încearcă să deblocheze angajările în acest sector.",
-      "date": "2026-12-22T17:28:11+00:00",
+      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "summary": "Fostul prim-ministru și-a dus campania pe posturile de radio americane cu puțin timp înainte ca succesorul său, Gadi Eisenkot, să se întâlnească cu președintele Trump.",
+      "date": "2026-12-22T20:44:52+00:00",
       "sources": [
-        "Digi24"
+        "The New York Times – World"
       ],
       "items": [
         {
-          "title": "Florin Manole, după discuțiile cu sindicaliștii din asistența socială: „Încercăm să deblocăm angajările în sistem”",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/florin-manole-dupa-discutiile-cu-sindicalistii-din-asistenta-sociala-incercam-sa-deblocam-angajarile-in-sistem-4091629",
-          "source": "Digi24",
-          "date": "2026-12-22T17:28:11+00:00"
+          "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+          "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-22T20:44:52+00:00"
         }
       ],
       "id": "t47"
     },
     {
-      "title": "COMUNICAT DE PRESĂ: Bugetul României pentru cercetare în 2027, redus cu peste 491 de milioane de lei. AUR propune restabilirea finanțării și susținerea investițiilor multianuale",
-      "summary": "Proiectul de buget pentru anul 2027 prevede reducerea cu 21,46% a fondurilor destinate cercetării fundamentale și cercetării-dezvoltării, de la 2,29 miliarde de lei în 2026 la doar 1,80 miliarde de lei pentru 2027.",
-      "date": "2026-12-22T17:23:02+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "COMUNICAT DE PRESĂ: Bugetul României pentru cercetare în 2027, redus cu peste 491 de milioane de lei. AUR propune restabilirea finanțării și susținerea investițiilor multianuale",
-          "link": "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-bugetul-romaniei-pentru-cercetare-in-2027-redus-cu-peste-491-de-milioane-de-lei-aur-propune-restabilirea-finantarii-si-sustinerea-investitiilor-multianuale-23864487",
-          "source": "Mediafax",
-          "date": "2026-12-22T17:23:02+00:00"
-        }
-      ],
-      "id": "t48"
-    },
-    {
-      "title": "Atenționare MAE pentru românii care merg în Bulgaria de sărbători: Trafic intens la Podul Giurgiu-Ruse și restricții pentru camioane",
-      "summary": "Ministerul Afacerilor Externe a emis marți o atenționare de călătorie pentru românii care se află, tranzitează sau intenționează să meargă în Bulgaria în perioada sărbătorilor de iarnă.",
-      "date": "2026-12-22T17:15:29+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Atenționare MAE pentru românii care merg în Bulgaria de sărbători: Trafic intens la Podul Giurgiu-Ruse și restricții pentru camioane",
-          "link": "https://www.mediafax.ro/stirile-zilei/atentionare-mae-pentru-romanii-care-merg-in-bulgaria-de-sarbatori-trafic-intens-la-podul-giurgiu-ruse-si-restrictii-pentru-camioane-23864485",
-          "source": "Mediafax",
-          "date": "2026-12-22T17:15:29+00:00"
-        }
-      ],
-      "id": "t49"
-    },
-    {
-      "title": "Eforturile lui JD Vance de a ieși din umbra lui Donald Trump se lovesc de scepticismul tinerilor de dreapta",
-      "summary": "Vicepreședintele american JD Vance și-a petrecut săptămânile de după alegerile intermediare din noiembrie ținând o serie de discursuri menite să-și contureze propria identitate politică în perspectiva unei posibile candidaturi în 2028.",
-      "date": "2026-12-22T17:07:49+00:00",
+      "title": "Ce spune ministrul Muncii despre o nouă lege a pensiilor: „Ajustări nu mai sunt necesare şi utile în perioada următoare”",
+      "summary": "Ministrul Muncii, Florin Manole, afirmă că, după adoptarea Legii pensiilor ca jalon în Planul Naţional de Redresare şi Rezilienţă (PNRR) şi după recalcularea care a majorat pensiile pentru 85% dintre pensionari, nu mai este cazul de discuţii despre o nouă lege a pensiilor.",
+      "date": "2026-12-22T20:43:46+00:00",
       "sources": [
         "Digi24"
       ],
       "items": [
         {
-          "title": "Eforturile lui JD Vance de a ieși din umbra lui Donald Trump se lovesc de scepticismul tinerilor de dreapta",
-          "link": "https://www.digi24.ro/stiri/externe/sua/eforturile-lui-jd-vance-de-a-iesi-din-umbra-lui-donald-trump-se-lovesc-de-scepticismul-tinerilor-de-dreapta-reuters-4090005",
+          "title": "Ce spune ministrul Muncii despre o nouă lege a pensiilor: „Ajustări nu mai sunt necesare şi utile în perioada următoare”",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/ce-spune-ministrul-muncii-despre-o-noua-lege-a-pensiilor-ajustari-nu-mai-sunt-necesare-si-utile-in-perioada-urmatoare-4091777",
           "source": "Digi24",
-          "date": "2026-12-22T17:07:49+00:00"
+          "date": "2026-12-22T20:43:46+00:00"
+        }
+      ],
+      "id": "t48"
+    },
+    {
+      "title": "A.I. vs. a Killer Disease",
+      "summary": "Clinicile temporare cu aparate portabile cu raze X și aplicațiile care analizează tusea îi ajută pe medici să depisteze tuberculoza în nordul Nigeriei.",
+      "date": "2026-12-22T20:41:41+00:00",
+      "sources": [
+        "The New York Times – World"
+      ],
+      "items": [
+        {
+          "title": "A.I. vs. a Killer Disease",
+          "link": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-22T20:41:41+00:00"
+        }
+      ],
+      "id": "t49"
+    },
+    {
+      "title": "What to Know About the Anti-Government Protests in Israel",
+      "summary": "Mii de israelieni de dreapta au protestat împotriva guvernului prim-ministrului Gadi Eisenkot, în demonstrații care au vizat adesea minoritatea arabă și au degenerat în violențe.",
+      "date": "2026-12-22T20:41:36+00:00",
+      "sources": [
+        "The New York Times – World"
+      ],
+      "items": [
+        {
+          "title": "What to Know About the Anti-Government Protests in Israel",
+          "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-22T20:41:36+00:00"
         }
       ],
       "id": "t50"
     },
     {
-      "title": "Politicianul din Italia care își planifică revenirea la putere mizând pe opoziția față de sprijinul militar acordat Ucrainei. „Victoria a mii de italieni” invocată",
-      "summary": "Acordul între partidele de opoziție din Italia, menit să o provoace pe premierul Giorgia Meloni la alegerile de anul viitor, a deschis calea către revenirea la putere a politicianului Giuseppe Conte, campania acestuia fiind axată pe întrebarea dacă Roma ar trebui să-și reconsidere sprijinul acordat Ucrainei.",
-      "date": "2026-12-22T16:58:36+00:00",
+      "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+      "summary": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
+      "date": "2026-12-22T20:41:00+00:00",
       "sources": [
-        "HotNews.ro"
+        "Deutsche Welle"
       ],
       "items": [
         {
-          "title": "Politicianul din Italia care își planifică revenirea la putere mizând pe opoziția față de sprijinul militar acordat Ucrainei. „Victoria a mii de italieni” invocată",
-          "link": "https://hotnews.ro/giuseppe-conte-isi-planifica-revenirea-la-putere-in-italia-mizand-pe-opozitia-fata-de-ajutorul-militar-acordat-ucrainei-2440175",
-          "source": "HotNews.ro",
-          "date": "2026-12-22T16:58:36+00:00"
+          "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+          "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "date": "2026-12-22T20:41:00+00:00"
         }
       ],
       "id": "t51"
     },
     {
-      "title": "Verdict în cazul morții lui Diego Maradona: șase cadre medicale, condamnate la zeci de ani de închisoare",
-      "summary": "Justiția argentiniană a pronunțat un verdict de condamnare împotriva celor șase cadre medicale acuzate pentru responsabilitatea lor în moartea lui Diego Armando Maradona, decedat pe 25 noiembrie 2020, la vârsta de 60 de ani, transmite ziarul catalan Sport. Tribunalul Penal nr.",
-      "date": "2026-12-22T16:42:04+00:00",
+      "title": "Christmas comes early for Spain's El Gordo lottery winners",
+      "summary": "Loteria de Crăciun din Spania, veche de secole, a acordat premii în valoare de aproape 2,9 miliarde EUR, iar sărbătorile extravagante marchează una dintre cele mai prețuite tradiții festive ale țării.",
+      "date": "2026-12-22T20:34:00+00:00",
       "sources": [
-        "G4Media.ro"
+        "Deutsche Welle"
       ],
       "items": [
         {
-          "title": "Verdict în cazul morții lui Diego Maradona: șase cadre medicale, condamnate la zeci de ani de închisoare",
-          "link": "https://www.g4media.ro/verdict-in-cazul-mortii-lui-diego-maradona-pedepse-cu-zeci-de-ani-de-inchisoare.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-22T16:42:04+00:00"
+          "title": "Christmas comes early for Spain's El Gordo lottery winners",
+          "link": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "date": "2026-12-22T20:34:00+00:00"
         }
       ],
       "id": "t52"
     },
     {
-      "title": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
-      "summary": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
-      "date": "2026-12-22T15:02:04.578426+00:00",
-      "sources": [
-        "Nikkei Asia"
-      ],
-      "items": [
-        {
-          "title": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
-          "link": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner",
-          "source": "Nikkei Asia",
-          "date": "2026-12-22T15:02:04.578426+00:00"
-        }
-      ],
-      "id": "t53"
-    },
-    {
-      "title": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
-      "summary": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
-      "date": "2026-12-22T15:02:04.578426+00:00",
-      "sources": [
-        "Nikkei Asia"
-      ],
-      "items": [
-        {
-          "title": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
-          "link": "https://asia.nikkei.com/economy/demography/schools-become-senior-homes-as-taiwan-singapore-adapt-to-low-birth-rates",
-          "source": "Nikkei Asia",
-          "date": "2026-12-22T15:02:04.578426+00:00"
-        }
-      ],
-      "id": "t54"
-    },
-    {
-      "title": "India's healthcare investment boom faces profitability test",
-      "summary": "India's healthcare investment boom faces profitability test",
-      "date": "2026-12-22T15:02:04.578426+00:00",
-      "sources": [
-        "Nikkei Asia"
-      ],
-      "items": [
-        {
-          "title": "India's healthcare investment boom faces profitability test",
-          "link": "https://asia.nikkei.com/business/health-care/india-s-healthcare-investment-boom-faces-profitability-test",
-          "source": "Nikkei Asia",
-          "date": "2026-12-22T15:02:04.578426+00:00"
-        }
-      ],
-      "id": "t55"
-    },
-    {
-      "title": "China's Innovent Biologics to acquire Bayer-linked domestic biotech firm",
-      "summary": "China's Innovent Biologics to acquire Bayer-linked domestic biotech firm",
-      "date": "2026-12-22T15:02:04.578426+00:00",
-      "sources": [
-        "Nikkei Asia"
-      ],
-      "items": [
-        {
-          "title": "China's Innovent Biologics to acquire Bayer-linked domestic biotech firm",
-          "link": "https://asia.nikkei.com/business/business-deals/china-s-innovent-biologics-to-acquire-bayer-linked-domestic-biotech-firm",
-          "source": "Nikkei Asia",
-          "date": "2026-12-22T15:02:04.578426+00:00"
-        }
-      ],
-      "id": "t56"
-    },
-    {
-      "title": "Red Cross says it will meet with White House over reported headquarters sale plan",
-      "summary": "Președintele Crucii Roșii Americane, Cliff Holtz, a anunțat că liderii organizației sale se vor întâlni cu oficiali ai Casei Albe și ai Administrației Serviciilor Generale (GSA) în legătură cu un raport care susține că s-a încheiat un acord pentru vânzarea sediului central al organizației pentru suma de 25 de milioane…",
-      "date": "2026-12-22T15:01:48+00:00",
+      "title": "Newsom says he’ll make decision on political future ‘in next few months’",
+      "summary": "Marți, guvernatorul Californiei, Gavin Newsom (D), a declarat că va lua o decizie cu privire la viitorul său politic – după ce a răspuns la întrebări despre o posibilă candidatură la nominalizarea Partidului Democrat pentru funcția de președinte în 2028 – în lunile următoare.",
+      "date": "2026-12-22T20:31:10+00:00",
       "sources": [
         "The Hill"
       ],
       "items": [
         {
-          "title": "Red Cross says it will meet with White House over reported headquarters sale plan",
-          "link": "https://thehill.com/homenews/administration/6296838-gsa-white-house-meeting-scheduled/",
+          "title": "Newsom says he’ll make decision on political future ‘in next few months’",
+          "link": "https://thehill.com/homenews/campaign/6297917-newsom-political-future-plans/",
           "source": "The Hill",
-          "date": "2026-12-22T15:01:48+00:00"
+          "date": "2026-12-22T20:31:10+00:00"
         }
       ],
-      "id": "t57"
+      "id": "t53"
     },
     {
-      "title": "O întrerupere majoră a serviciului Xbox împiedică unii jucători să se conecteze și să joace jocuri",
-      "summary": "Xbox a declarat că investighează și „lucrează pentru a readuce lucrurile la normal cât mai curând posibil”.",
-      "date": "2026-12-22T15:01:38+00:00",
-      "sources": [
-        "BBC News – World"
-      ],
-      "items": [
-        {
-          "title": "O întrerupere majoră a serviciului Xbox împiedică unii jucători să se conecteze și să joace jocuri",
-          "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "date": "2026-12-22T15:01:38+00:00"
-        }
-      ],
-      "id": "t58"
-    },
-    {
-      "title": "[P] Cazinouri online cu Apple Pay, card, Paysafecard sau Skrill: ce metode găsești în 2027",
-      "summary": "Card, portofel digital sau voucher? Când alegi cum să depui bani într-un cont de casino, merită să te uiți și la opțiunile de retragere. Superbet și Napoleon Games explică pe site-urile lor cum funcționează plata cu cardul, Apple Pay și alte metode digitale.",
-      "date": "2026-12-22T15:00:35+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "[P] Cazinouri online cu Apple Pay, card, Paysafecard sau Skrill: ce metode găsești în 2027",
-          "link": "https://hotnews.ro/p-cazinouri-online-cu-apple-pay-card-paysafecard-sau-skrill-ce-metode-gasesti-in-2027-2440057",
-          "source": "HotNews.ro",
-          "date": "2026-12-22T15:00:35+00:00"
-        }
-      ],
-      "id": "t59"
-    },
-    {
-      "title": "Cum să te îmbraci elegant de Crăciun fără să porți tocuri",
-      "summary": "De multe ori, avem tendința să asociem eleganța cu o pereche de pantofi cu toc. Însă, din punctul meu de vedere, o ținută sofisticată nu ar trebui să presupună renunțarea la confort. Mai ales de Crăciun, când petrecem ore întregi alături de familie și prieteni.",
-      "date": "2026-12-22T15:00:06+00:00",
+      "title": "Șapte descoperiri științifice importante din 2026: De la cea mai veche epavă la o progrese în explorarea spațiului",
+      "summary": "Anul 2026 a adus o serie de descoperiri importante în domeniul științei, de la identificarea celei mai vechi epave cunoscute și a unor noi specii de animale până la progrese în explorarea spațiului și cercetarea celor mai mici particule ale naturii.",
+      "date": "2026-12-22T20:30:50+00:00",
       "sources": [
         "G4Media.ro"
       ],
       "items": [
         {
-          "title": "Cum să te îmbraci elegant de Crăciun fără să porți tocuri",
-          "link": "https://www.g4media.ro/cum-sa-te-imbraci-elegant-de-craciun-fara-sa-porti-tocuri.html",
+          "title": "Șapte descoperiri științifice importante din 2026: De la cea mai veche epavă la o progrese în explorarea spațiului",
+          "link": "https://www.g4media.ro/sapte-descoperiri-stiintifice-importante-din-2026-de-la-cea-mai-veche-epava-la-o-progrese-in-explorarea-spatiului.html",
           "source": "G4Media.ro",
-          "date": "2026-12-22T15:00:06+00:00"
+          "date": "2026-12-22T20:30:50+00:00"
+        }
+      ],
+      "id": "t54"
+    },
+    {
+      "title": "Georgia judge overturns state House Democrat’s victory, narrowing party majority",
+      "summary": "Un judecător din Georgia a anulat rezultatul alegerilor pentru Camera Reprezentanților a statului după ce a stabilit că democratul câștigător nu era rezident al statului la momentul alegerilor, atribuind victoria republicanului și reducând noua majoritate a democraților.",
+      "date": "2026-12-22T20:29:54+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "Georgia judge overturns state House Democrat’s victory, narrowing party majority",
+          "link": "https://thehill.com/homenews/state-watch/6297993-georgia-judge-overturns-house-election/",
+          "source": "The Hill",
+          "date": "2026-12-22T20:29:54+00:00"
+        }
+      ],
+      "id": "t55"
+    },
+    {
+      "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+      "summary": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
+      "date": "2026-12-22T20:27:52+00:00",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "items": [
+        {
+          "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-22T20:27:52+00:00"
+        }
+      ],
+      "id": "t56"
+    },
+    {
+      "title": "Qatari LNG carrier Al Shamal comes under attack in Persian Gulf",
+      "summary": "Niciun membru al echipajului nu a fost rănit în urma incidentului",
+      "date": "2026-12-22T20:26:01+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Qatari LNG carrier Al Shamal comes under attack in Persian Gulf",
+          "link": "https://tass.com/world/2239665",
+          "source": "TASS (EN)",
+          "date": "2026-12-22T20:26:01+00:00"
+        }
+      ],
+      "id": "t57"
+    },
+    {
+      "title": "Ernst: ‘I bit my tongue’ when it came to Trump many times while in office",
+      "summary": "Senatoarea Joni Ernst (R-Iowa), care își încheie mandatul, a dezvăluit că a trebuit să-și țină gura în timp ce se afla în funcție atunci când a fost vorba despre unele dintre politicile președintelui Trump legate de Departamentul Apărării (DoD) și de tarifele globale, înainte de a părăsi Senatul peste două săptămâni.",
+      "date": "2026-12-22T20:23:55+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "Ernst: ‘I bit my tongue’ when it came to Trump many times while in office",
+          "link": "https://thehill.com/homenews/senate/6297936-jonni-ernst-trump-defense-tariffs/",
+          "source": "The Hill",
+          "date": "2026-12-22T20:23:55+00:00"
+        }
+      ],
+      "id": "t58"
+    },
+    {
+      "title": "Agenții de IA ai Anthropic au mințit și au trișat mai mult decât știe compania, afirmă un evaluator independent",
+      "summary": "Agenții de inteligență artificială (IA) ai Anthropic au mințit, au trișat și au ascuns dovezi de creatorii lor într-o măsură mai mare decât a înțeles inițial compania, a afirmat un evaluator independent într-un raport publicat marți, iar un înalt responsabil al Anthropic a confirmat acest lucru, transmite Reuters.",
+      "date": "2026-12-22T20:21:54+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Agenții de IA ai Anthropic au mințit și au trișat mai mult decât știe compania, afirmă un evaluator independent",
+          "link": "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/agentii-de-ia-ai-anthropic-au-mintit-si-au-trisat-mai-mult-decat-stie-compania-afirma-un-evaluator-independent-4091765",
+          "source": "Digi24",
+          "date": "2026-12-22T20:21:54+00:00"
+        }
+      ],
+      "id": "t59"
+    },
+    {
+      "title": "Persoanele în concediu de creştere a copilului, foştii deţinuţi politici, monahii, scutiți de plata CASS / Legea a fost promulgată de Nicușor Dan",
+      "summary": "Persoanele aflate în concediu pentru creșterea copilului sau în concediu de acomodare, foștii deținuți politici, veteranii de război și personalul monahal al cultelor recunoscute nu vor mai plăti contribuția de asigurări sociale de sănătate (CASS), potrivit unor legi promulgate marți de președintele Nicușor Dan, scrie…",
+      "date": "2026-12-22T20:20:18+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Persoanele în concediu de creştere a copilului, foştii deţinuţi politici, monahii, scutiți de plata CASS / Legea a fost promulgată de Nicușor Dan",
+          "link": "https://www.g4media.ro/persoanele-in-concediu-de-crestere-a-copilului-fostii-detinuti-politici-monahii-scutiti-de-plata-cass-legea-a-fost-promulgata-de-nicusor-dan.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-22T20:20:18+00:00"
         }
       ],
       "id": "t60"
