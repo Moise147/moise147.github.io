@@ -35,6 +35,7 @@
   </label>
   <div id="content">Se încarcă...</div>
 </main>
+<script src="fav.js"></script>
 <script>
 (function () {
   const TZ = "Europe/Bucharest";
@@ -65,9 +66,13 @@
     apply();
   };
 
-  fetch("topics.json", { cache: "no-store" })
-    .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-    .then(d => {
+  const texts = {};
+  const feedReq = fetch("news_feed.json", { cache: "no-store" }).then(r => r.ok ? r.json() : [])
+    .then(f => f.forEach(x => { texts[x.link] = x.text || ""; })).catch(() => {});
+
+  Promise.all([fetch("topics.json", { cache: "no-store" })
+      .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }), feedReq])
+    .then(([d]) => {
       const box = $("content");
       const list = d.topics || [];
       box.replaceChildren(el("h1", list.length + " teme · " + d.day),
@@ -80,7 +85,9 @@
           const href = safeUrl(it.link);
           const a = el("a", "Citește știrea: " + it.source + " ↗");
           if (href) { a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer"; }
-          row.append(a, el("div", it.title + " · " + stamp(it.date), "src"));
+          const info = el("div", it.title + " · " + stamp(it.date) + " ", "src");
+          info.append(Fav.button({ title: it.title, text: texts[it.link] || t.summary, source: it.source, date: it.date, link: it.link }));
+          row.append(a, info);
           topic.append(row);
         });
         box.append(topic);

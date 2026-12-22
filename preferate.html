@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Știri preferate</title>
+  <style>
+    :root { --bg: #f5f6f8; --card: #ffffff; --text: #1b1f24; --muted: #6a737d; --accent: #007acc; --border: #e1e4e8; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #12151a; --card: #1b2027; --text: #e6e9ee; --muted: #9aa4af; --accent: #4aa8e8; --border: #2c333c; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+    a { color: var(--accent); }
+    .back { display: inline-block; margin-bottom: 14px; text-decoration: none; }
+    h1 { font-size: 1.5rem; margin: 0 0 4px; }
+    .status { color: var(--muted); font-size: .85rem; margin-bottom: 12px; }
+    .day { margin: 22px 0 8px; font-size: .95rem; font-weight: 600; color: var(--muted); text-transform: capitalize; border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+    .item { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 14px; margin: 0 0 10px; }
+    .item h2 { margin: 0 0 4px; font-size: 1rem; line-height: 1.35; }
+    .item p { margin: 0 0 8px; }
+    .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; color: var(--muted); font-size: .8rem; }
+    .meta a { text-decoration: none; }
+    .empty { color: var(--muted); }
+    .tok { font-size: .8rem; color: var(--muted); margin-top: 24px; }
+    .tok button { font: inherit; font-size: .8rem; margin-right: 8px; }
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">← Înapoi la știri</a>
+  <h1>♥ Știri preferate</h1>
+  <div class="status" id="status">Se încarcă...</div>
+  <div id="list"></div>
+  <div class="tok">
+    <button id="tok">Setează tokenul GitHub</button><button id="untok">Șterge tokenul din acest browser</button>
+  </div>
+</main>
+<script src="fav.js"></script>
+<script>
+(function () {
+  const TZ = "Europe/Bucharest";
+  const $ = id => document.getElementById(id);
+  function el(tag, text, cls) { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; }
+  function safeUrl(u) { try { const p = new URL(u); return (p.protocol === "https:" || p.protocol === "http:") ? p.href : null; } catch (e) { return null; } }
+  const dayKey = iso => new Date(iso).toLocaleDateString("sv-SE", { timeZone: TZ });
+  const dayLabel = iso => new Date(iso).toLocaleDateString("ro-RO", { timeZone: TZ, weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  const hm = iso => new Date(iso).toLocaleTimeString("ro-RO", { timeZone: TZ, hour: "2-digit", minute: "2-digit" });
+
+  let items = [];
+  function render() {
+    const box = $("list");
+    box.replaceChildren();
+    $("status").textContent = (items.length === 1 ? "1 știre preferată" : items.length + " știri preferate") + ", cele mai noi primele";
+    if (!items.length) { box.append(el("div", "Nu ai încă nicio știre preferată. Apasă „♡ Like” la o știre.", "empty")); return; }
+    let last = null;
+    items.forEach(f => {
+      const d = dayKey(f.date);
+      if (d !== last) { box.append(el("h3", dayLabel(f.date), "day")); last = d; }
+      const a = el("article", null, "item");
+      a.append(el("h2", f.title));
+      if (f.text) a.append(el("p", f.text));
+      const meta = el("div", null, "meta");
+      meta.append(el("span", hm(f.date)));
+      const href = safeUrl(f.link);
+      const src = el("a", (f.source || "Sursa") + " ↗");
+      if (href) { src.href = href; src.target = "_blank"; src.rel = "noopener noreferrer"; }
+      meta.append(src);
+      meta.append(Fav.button(f, on => { if (!on) { items = items.filter(i => i.link !== f.link); render(); } }));
+      a.append(meta);
+      box.append(a);
+    });
+  }
+  Fav.read()
+    .then(r => { items = r.items.sort((a, b) => new Date(b.date) - new Date(a.date)); render(); })
+    .catch(e => { $("status").textContent = e.message; });
+  $("tok").onclick = () => { if (Fav.askToken()) location.reload(); };
+  $("untok").onclick = () => { Fav.clearToken(); location.reload(); };
+})();
+</script>
+</body>
+</html>

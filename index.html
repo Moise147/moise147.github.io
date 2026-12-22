@@ -47,6 +47,7 @@
     .empty { color: var(--muted); }
     .notice { border: 1px dashed var(--warn); border-radius: 8px; padding: 8px 12px; margin-bottom: 16px;
               font-size: .85rem; color: var(--warn); }
+    .favlink { display: inline-block; margin: 0 0 10px; padding: 6px 12px; border: 1px solid var(--accent); border-radius: 8px; color: var(--accent); text-decoration: none; font-weight: 600; font-size: .9rem; }
     .topics-wrap { margin: 0 0 20px; }
     .sec { font-size: 1rem; margin: 0 0 8px; }
     .topic { display: block; background: var(--card); border: 1px solid var(--border); border-radius: 8px;
@@ -60,6 +61,7 @@
 <body>
 <main>
   <h1>Știri importante</h1>
+  <a class="favlink" href="preferate.html">♥ Știri preferate</a>
   <div class="status" id="status">Se încarcă...</div>
   <div id="notice"></div>
   <div id="digest"></div>
@@ -68,6 +70,7 @@
   <div id="messages"></div>
 </main>
 
+<script src="fav.js"></script>
 <script>
 (function () {
   const TZ = "Europe/Bucharest";
@@ -110,6 +113,7 @@
     const src = el("a", f.source + (f.kind === "telegram" ? " (Telegram)" : ""));
     if (href) { src.href = href; src.target = "_blank"; src.rel = "noopener noreferrer"; }
     meta.append(src);
+    meta.append(Fav.button(f));
     li.append(meta);
     return li;
   }
