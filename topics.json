@@ -1,8 +1,32 @@
 {
-  "generated": "2026-12-22T07:05:23.114051+00:00",
+  "generated": "2026-12-22T15:02:04.578426+00:00",
   "day": "2026-12-22",
   "count": 60,
   "topics": [
+    {
+      "title": "Isabela Leca, director comercial al TAROM, numit director general al companiei de către consiliul de administraţie",
+      "summary": "Consiliul de Administraţie al TAROM a decis numirea Isabelei Leca în funcţia de director general al companiei, se arată într-un comunicat de presă al operatorului aerian, transmis marţi Agerpres.",
+      "date": "2026-12-22T14:58:34+00:00",
+      "sources": [
+        "Digi24",
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Isabela Leca, director comercial al TAROM, numit director general al companiei de către consiliul de administraţie",
+          "link": "https://www.g4media.ro/isabela-leca-director-comercial-al-tarom-numit-director-general-al-companiei-de-catre-consiliul-de-administratie.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-22T14:58:34+00:00"
+        },
+        {
+          "title": "TAROM are un nou director general: Consiliul de Administrație a numit-o în funcție pe Isabela Leca, fost director comercial",
+          "link": "https://www.digi24.ro/stiri/economie/companii/tarom-are-un-nou-director-general-consiliul-de-administratie-a-numit-o-in-functie-pe-isabela-leca-fost-director-comercial-4091397",
+          "source": "Digi24",
+          "date": "2026-12-22T14:44:07+00:00"
+        }
+      ],
+      "id": "t1"
+    },
     {
       "title": "Russian attacks kill 7, injure 71 across Ukraine over past day as Russian forces launch 6 missile strikes on Zaporizhzhia Oblast",
       "summary": "Russian forces also launched 154 drones at Ukraine overnight on Dec. 22, including 112 jet-powered ones, the Air Force reported.",
@@ -18,7 +42,7 @@
           "date": "2026-12-22T06:54:38+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t2"
     },
     {
       "title": "„Așa transformă războiul Rusiei peisajele Ucrainei”: Mii de kilometri de cabluri de fibră optică lăsate în urmă de drone și acoperite cu zăpadă par, la prima vedere, decorațiuni de Crăciun",
@@ -35,7 +59,7 @@
           "date": "2026-12-22T06:39:56+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t3"
     },
     {
       "title": "Sirens sound as Kuwait comes under Iranian attack",
@@ -52,7 +76,41 @@
           "date": "2026-12-22T00:20:07+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t4"
+    },
+    {
+      "title": "România și Bulgaria vor avea echipe vamale comune pentru a combate contrabanda şi traficul de droguri şi produse accizabile",
+      "summary": "Bulgaria şi Romania vor consolida cooperarea între administraţiile lor vamale pentru a combate contrabanda şi traficul de droguri şi produse accizabile, a anunţat marţi Agenţia Vamală Bulgară, scrie Agerpres.",
+      "date": "2026-12-22T14:49:26+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "România și Bulgaria vor avea echipe vamale comune pentru a combate contrabanda şi traficul de droguri şi produse accizabile",
+          "link": "https://www.g4media.ro/romania-si-bulgaria-vor-avea-echipe-vamale-comune-pentru-a-combate-contrabanda-si-traficul-de-droguri-si-produse-accizabile.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-22T14:49:26+00:00"
+        }
+      ],
+      "id": "t5"
+    },
+    {
+      "title": "Președintele Republici Moldova i-a conferit lui Ion Sterian, directorul general al Transgaz, distincția de stat „Ordinul Libertății”. Ceremonia a avut loc la Palatul Republicii din Chișinău",
+      "summary": "Șeful operatorul național de sistem și transport al gazelor naturale atât din România, cât și din Republica Moldova, Ion Sterian, a primit marți distincția de stat „Ordinul Libertății” de la Maia Sandu, în cadrul unui eveniment festiv, Palatul Republicii din Chișinău.",
+      "date": "2026-12-22T14:36:39+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Președintele Republici Moldova i-a conferit lui Ion Sterian, directorul general al Transgaz, distincția de stat „Ordinul Libertății”. Ceremonia a avut loc la Palatul Republicii din Chișinău",
+          "link": "https://www.mediafax.ro/economic/presedintele-republici-moldova-i-a-conferit-lui-ion-sterian-directorul-general-al-transgaz-distinctia-de-stat-ordinul-libertatii-ceremonia-a-avut-loc-la-palatul-republicii-din-chi-23864423",
+          "source": "Mediafax",
+          "date": "2026-12-22T14:36:39+00:00"
+        }
+      ],
+      "id": "t6"
     },
     {
       "title": "UE pregătește reducerea taxelor vamale pentru produsele venezuelene, din 2027. Ce exporturi ar putea beneficia de măsură",
@@ -69,7 +127,58 @@
           "date": "2026-12-21T23:17:15+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t7"
+    },
+    {
+      "title": "Marta Kos: It's so cruel to demand these reforms from Ukraine. But it's time to deliver, not to debate",
+      "summary": "Marta Kos: „Sergiy, nu pot să-ți spun cât de crud este faptul că trebuie să te ocupi de aceste reforme sângeroase; altfel, nu poți merge mai departe.”",
+      "date": "2026-12-22T14:52:00+00:00",
+      "sources": [
+        "Ukrainska Pravda (EN)"
+      ],
+      "items": [
+        {
+          "title": "Marta Kos: It's so cruel to demand these reforms from Ukraine. But it's time to deliver, not to debate",
+          "link": "https://www.pravda.com.ua/eng/articles/2026/12/22/8068941/",
+          "source": "Ukrainska Pravda (EN)",
+          "date": "2026-12-22T14:52:00+00:00"
+        }
+      ],
+      "id": "t8"
+    },
+    {
+      "title": "Ilie Bolojan critică bugetul și PSD pentru întocmirea acestuia, dar spune că România nu-și permite acum să rămână fără Guvern",
+      "summary": "Preşedintele PNL, Ilie Bolojan, a declarat marţi, că liberalii vor urmări atent fiecare execuţie bugetară şi vor taxa orice derapaj, însă acum, cel mai grav lucru pentru România ar fi să rămână fără guvern şi fără buget în prag de iarnă.",
+      "date": "2026-12-22T14:32:10+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Ilie Bolojan critică bugetul și PSD pentru întocmirea acestuia, dar spune că România nu-și permite acum să rămână fără Guvern",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/ilie-bolojan-critica-bugetul-si-psd-pentru-intocmirea-acestuia-dar-spune-ca-romania-nu-si-permite-acum-sa-ramana-acum-fara-guvern-4091381",
+          "source": "Digi24",
+          "date": "2026-12-22T14:32:10+00:00"
+        }
+      ],
+      "id": "t9"
+    },
+    {
+      "title": "Confruntarea steagurilor la granița UE: rușii au ridicat drapelul URSS, lituanienii pe cel ucrainean",
+      "summary": "O confruntare a steagurilor are loc la granița dintre Lituania și teritoriul rusesc Kaliningrad. Pe teritoriul lor, rușii au ridicat drapelul URSS. În replică, lituanienii au înălțat steagul ucrainean.",
+      "date": "2026-12-22T14:18:24+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Confruntarea steagurilor la granița UE: rușii au ridicat drapelul URSS, lituanienii pe cel ucrainean",
+          "link": "https://www.mediafax.ro/politic/confruntarea-steagurilor-la-granita-ue-rusii-au-ridicat-drapelul-urss-lituanienii-pe-cel-ucrainean-23864407",
+          "source": "Mediafax",
+          "date": "2026-12-22T14:18:24+00:00"
+        }
+      ],
+      "id": "t10"
     },
     {
       "title": "Cea mai puternică rachetă construită vreodată a decolat din nou. Ce încearcă în premieră compania SpaceX",
@@ -86,7 +195,7 @@
           "date": "2026-12-22T06:57:10+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t11"
     },
     {
       "title": "Ultimatumul lui Kushner adresat Europei: Fără un acord cu Rusia privind o nouă arhitectură de securitate, SUA nu vor proteja Ucraina",
@@ -103,7 +212,7 @@
           "date": "2026-12-22T06:49:52+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t12"
     },
     {
       "title": "METEO | Vreme mai caldă decât normalul până la jumătatea lunii ianuarie",
@@ -120,7 +229,7 @@
           "date": "2026-12-22T05:50:36+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t13"
     },
     {
       "title": "SUA impun reguli stricte pentru exportul de cipuri AI, după scandalul Nvidia. Reacții dure din UE și China",
@@ -137,7 +246,7 @@
           "date": "2026-12-22T05:45:15+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t14"
     },
     {
       "title": "US lawmakers pass bill tightening AI chip exports to China",
@@ -154,7 +263,7 @@
           "date": "2026-12-22T00:22:19+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t15"
     },
     {
       "title": "Sistemele de apărare aeriană ale armatei iraniene au doborât o dronă MQ-1C americană deasupra părții estice a Strâmtorii Ormuz.",
@@ -171,7 +280,7 @@
           "date": "2026-12-22T00:21:59+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t16"
     },
     {
       "title": "Un atac cu dronă vizând asasinarea unei persoane, efectuat de SUA asupra unei mașini din provincia irakiană Dhi Qar, a ucis patru membri ai facțiunii PMF Kata'ib Hezbol",
@@ -188,7 +297,7 @@
           "date": "2026-12-22T00:19:35+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t17"
     },
     {
       "title": "Rolex reported customer personal data theft due to cyberattack",
@@ -205,7 +314,557 @@
           "date": "2026-12-22T00:17:47+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t18"
+    },
+    {
+      "title": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
+      "summary": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
+      "date": "2026-12-22T15:02:04.578426+00:00",
+      "sources": [
+        "Nikkei Asia"
+      ],
+      "items": [
+        {
+          "title": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
+          "link": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner",
+          "source": "Nikkei Asia",
+          "date": "2026-12-22T15:02:04.578426+00:00"
+        }
+      ],
+      "id": "t19"
+    },
+    {
+      "title": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
+      "summary": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
+      "date": "2026-12-22T15:02:04.578426+00:00",
+      "sources": [
+        "Nikkei Asia"
+      ],
+      "items": [
+        {
+          "title": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
+          "link": "https://asia.nikkei.com/economy/demography/schools-become-senior-homes-as-taiwan-singapore-adapt-to-low-birth-rates",
+          "source": "Nikkei Asia",
+          "date": "2026-12-22T15:02:04.578426+00:00"
+        }
+      ],
+      "id": "t20"
+    },
+    {
+      "title": "India's healthcare investment boom faces profitability test",
+      "summary": "India's healthcare investment boom faces profitability test",
+      "date": "2026-12-22T15:02:04.578426+00:00",
+      "sources": [
+        "Nikkei Asia"
+      ],
+      "items": [
+        {
+          "title": "India's healthcare investment boom faces profitability test",
+          "link": "https://asia.nikkei.com/business/health-care/india-s-healthcare-investment-boom-faces-profitability-test",
+          "source": "Nikkei Asia",
+          "date": "2026-12-22T15:02:04.578426+00:00"
+        }
+      ],
+      "id": "t21"
+    },
+    {
+      "title": "China's Innovent Biologics to acquire Bayer-linked domestic biotech firm",
+      "summary": "China's Innovent Biologics to acquire Bayer-linked domestic biotech firm",
+      "date": "2026-12-22T15:02:04.578426+00:00",
+      "sources": [
+        "Nikkei Asia"
+      ],
+      "items": [
+        {
+          "title": "China's Innovent Biologics to acquire Bayer-linked domestic biotech firm",
+          "link": "https://asia.nikkei.com/business/business-deals/china-s-innovent-biologics-to-acquire-bayer-linked-domestic-biotech-firm",
+          "source": "Nikkei Asia",
+          "date": "2026-12-22T15:02:04.578426+00:00"
+        }
+      ],
+      "id": "t22"
+    },
+    {
+      "title": "Red Cross says it will meet with White House over reported headquarters sale plan",
+      "summary": "Președintele Crucii Roșii Americane, Cliff Holtz, a anunțat că liderii organizației sale se vor întâlni cu oficiali ai Casei Albe și ai Administrației Serviciilor Generale (GSA) în legătură cu un raport care susține că s-a încheiat un acord pentru vânzarea sediului central al organizației pentru suma de 25 de milioane…",
+      "date": "2026-12-22T15:01:48+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "Red Cross says it will meet with White House over reported headquarters sale plan",
+          "link": "https://thehill.com/homenews/administration/6296838-gsa-white-house-meeting-scheduled/",
+          "source": "The Hill",
+          "date": "2026-12-22T15:01:48+00:00"
+        }
+      ],
+      "id": "t23"
+    },
+    {
+      "title": "O întrerupere majoră a serviciului Xbox împiedică unii jucători să se conecteze și să joace jocuri",
+      "summary": "Xbox a declarat că investighează și „lucrează pentru a readuce lucrurile la normal cât mai curând posibil”.",
+      "date": "2026-12-22T15:01:38+00:00",
+      "sources": [
+        "BBC News – World"
+      ],
+      "items": [
+        {
+          "title": "O întrerupere majoră a serviciului Xbox împiedică unii jucători să se conecteze și să joace jocuri",
+          "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2026-12-22T15:01:38+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "[P] Cazinouri online cu Apple Pay, card, Paysafecard sau Skrill: ce metode găsești în 2027",
+      "summary": "Card, portofel digital sau voucher? Când alegi cum să depui bani într-un cont de casino, merită să te uiți și la opțiunile de retragere. Superbet și Napoleon Games explică pe site-urile lor cum funcționează plata cu cardul, Apple Pay și alte metode digitale.",
+      "date": "2026-12-22T15:00:35+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "[P] Cazinouri online cu Apple Pay, card, Paysafecard sau Skrill: ce metode găsești în 2027",
+          "link": "https://hotnews.ro/p-cazinouri-online-cu-apple-pay-card-paysafecard-sau-skrill-ce-metode-gasesti-in-2027-2440057",
+          "source": "HotNews.ro",
+          "date": "2026-12-22T15:00:35+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "🏍 UAV cu reacție în direcția Kremenciuk dinspre est.",
+      "summary": "🏍 UAV cu reacție în direcția Kremenciuk dinspre est.",
+      "date": "2026-12-22T15:00:29+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 UAV cu reacție în direcția Kremenciuk dinspre est.",
+          "link": "https://t.me/kpszsu/107024",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-22T15:00:29+00:00"
+        },
+        {
+          "title": "🛵 UAV-uri pe direcția Sumî dinspre nord.",
+          "link": "https://t.me/kpszsu/106906",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-22T00:24:27+00:00"
+        }
+      ],
+      "id": "t26"
+    },
+    {
+      "title": "Cum să te îmbraci elegant de Crăciun fără să porți tocuri",
+      "summary": "De multe ori, avem tendința să asociem eleganța cu o pereche de pantofi cu toc. Însă, din punctul meu de vedere, o ținută sofisticată nu ar trebui să presupună renunțarea la confort. Mai ales de Crăciun, când petrecem ore întregi alături de familie și prieteni.",
+      "date": "2026-12-22T15:00:06+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Cum să te îmbraci elegant de Crăciun fără să porți tocuri",
+          "link": "https://www.g4media.ro/cum-sa-te-imbraci-elegant-de-craciun-fara-sa-porti-tocuri.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-22T15:00:06+00:00"
+        }
+      ],
+      "id": "t27"
+    },
+    {
+      "title": "What the Milken case can teach a Congress impatient to investigate",
+      "summary": "Am mai văzut filmul ăsta. Procesul este pedeapsa.",
+      "date": "2026-12-22T15:00:00+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "What the Milken case can teach a Congress impatient to investigate",
+          "link": "https://thehill.com/opinion/congress-blog/6286687-trump-investigations-risk/",
+          "source": "The Hill",
+          "date": "2026-12-22T15:00:00+00:00"
+        }
+      ],
+      "id": "t28"
+    },
+    {
+      "title": "💣 Bombe aeriene ghidate în regiunea Harkov.",
+      "summary": "💣 Bombe aeriene ghidate în regiunea Harkov.",
+      "date": "2026-12-22T14:59:51+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "💣 Bombe aeriene ghidate în regiunea Harkov.",
+          "link": "https://t.me/kpszsu/107023",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-22T14:59:51+00:00"
+        }
+      ],
+      "id": "t29"
+    },
+    {
+      "title": "BRICS not to form military alliances during China’s chairmanship, expert says",
+      "summary": "BRICS poate răspunde diferitelor provocări de securitate fără a interveni în conflicte, a declarat decanul Institutului Chongyang pentru Studii Financiare de la Universitatea Renmin din China, Wang Wen",
+      "date": "2026-12-22T14:59:01+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "BRICS not to form military alliances during China’s chairmanship, expert says",
+          "link": "https://tass.com/world/2239477",
+          "source": "TASS (EN)",
+          "date": "2026-12-22T14:59:01+00:00"
+        }
+      ],
+      "id": "t30"
+    },
+    {
+      "title": "Ex-Ukrainian army chief sues Durov over posts on Telegram channels",
+      "summary": "Valery Zaluzhny solicită instanței să declare false informațiile despre el publicate de mai multe canale Telegram ucrainene, să dispună retragerea și eliminarea acestora și să interzică publicarea lor ulterioară",
+      "date": "2026-12-22T14:56:27+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Ex-Ukrainian army chief sues Durov over posts on Telegram channels",
+          "link": "https://tass.com/world/2239475",
+          "source": "TASS (EN)",
+          "date": "2026-12-22T14:56:27+00:00"
+        }
+      ],
+      "id": "t31"
+    },
+    {
+      "title": "Trump imposes 100 percent tariff on coal used in steelmaking",
+      "summary": "Luni, președintele Trump a anunțat un tarif de 100% la importurile unui anumit tip de cărbune utilizat în siderurgie.",
+      "date": "2026-12-22T14:55:28+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "Trump imposes 100 percent tariff on coal used in steelmaking",
+          "link": "https://thehill.com/policy/energy-environment/6296842-trump-announces-anthracite-coal-tariffs/",
+          "source": "The Hill",
+          "date": "2026-12-22T14:55:28+00:00"
+        }
+      ],
+      "id": "t32"
+    },
+    {
+      "title": "Amendamente PNL și USR la bugetul pe 2027: salarii și angajări limitate la companiile de stat, taxa pe stâlp eliminată",
+      "summary": "PNL și USR au anunțat un pachet de amendamente la bugetul de stat pe 2027, care vizează limitarea salariilor și angajărilor în companiile de stat, restricționarea cumulului pensiei de serviciu cu salariul, eliminarea taxei pe stâlp, majorarea de la 300 la 1.000 de lei a primelor acordate angajaților din mediul privat ș…",
+      "date": "2026-12-22T14:55:02+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Amendamente PNL și USR la bugetul pe 2027: salarii și angajări limitate la companiile de stat, taxa pe stâlp eliminată",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/amendamente-pnl-si-usr-la-bugetul-pe-2027-salarii-si-angajari-limitate-la-companiile-de-stat-taxa-pe-stalp-eliminata-4091263",
+          "source": "Digi24",
+          "date": "2026-12-22T14:55:02+00:00"
+        }
+      ],
+      "id": "t33"
+    },
+    {
+      "title": "Ungaria va decide cu privire la viitorul centralei nucleare Paks 2 după consultări cu Rusia — Magyar",
+      "summary": "Peter Magyar a precizat că viitorul noii centrale nucleare rămâne incert",
+      "date": "2026-12-22T14:54:49+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Ungaria va decide cu privire la viitorul centralei nucleare Paks 2 după consultări cu Rusia — Magyar",
+          "link": "https://tass.com/world/2239471",
+          "source": "TASS (EN)",
+          "date": "2026-12-22T14:54:49+00:00"
+        }
+      ],
+      "id": "t34"
+    },
+    {
+      "title": "Jasmine Paolini va participa la Transylvania Open 2027",
+      "summary": "Fostă ocupantă a locului 4 mondial, Jasmine Paolini va participa la turneul de simplu al Transylvania Open 2027, alăturându-se Soranei Cîrstea, campioana în exercițiu, și Paulei Badosa.",
+      "date": "2026-12-22T14:54:09+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Jasmine Paolini va participa la Transylvania Open 2027",
+          "link": "https://www.g4media.ro/jasmine-paolini-va-participa-la-transylvania-open-2027.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-22T14:54:09+00:00"
+        }
+      ],
+      "id": "t35"
+    },
+    {
+      "title": "[P] Sloturi Pragmatic Play populare în 2027: unde poți juca demo Gates of Olympus, Sweet Bonanza și Big Bass Bonanza?",
+      "summary": "Gates of Olympus, Sweet Bonanza și Big Bass Bonanza sunt trei sloturi Pragmatic Play cu mecanici diferite, pe care le poți încerca în modul demo înainte de a decide dacă vrei să joci pe bani reali.",
+      "date": "2026-12-22T14:53:38+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "[P] Sloturi Pragmatic Play populare în 2027: unde poți juca demo Gates of Olympus, Sweet Bonanza și Big Bass Bonanza?",
+          "link": "https://hotnews.ro/p-sloturi-pragmatic-play-populare-in-2027-unde-poti-juca-demo-gates-of-olympus-sweet-bonanza-si-big-bass-bonanza-2440039",
+          "source": "HotNews.ro",
+          "date": "2026-12-22T14:53:38+00:00"
+        }
+      ],
+      "id": "t36"
+    },
+    {
+      "title": "Ministerul Apărării din Estonia propune reducerea vârstei de recrutare pentru serviciul militar de la 18 ani la 16 ani şi extinderea lui la femei",
+      "summary": "Ministerul Apărării din Estonia a propus reducerea vârstei de recrutare pentru serviciul militar de la 18 ani la 16 ani şi extinderea lui la femei, care în prezent sunt scutite, a declarat ministrul apărării Martin Herem, potrivit afirmaţiilor preluate de postul public ERR, transmite marţi agenția de știri EFE, citată…",
+      "date": "2026-12-22T14:53:19+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Ministerul Apărării din Estonia propune reducerea vârstei de recrutare pentru serviciul militar de la 18 ani la 16 ani şi extinderea lui la femei",
+          "link": "https://www.g4media.ro/ministerul-apararii-din-estonia-propune-reducerea-varstei-de-recrutare-pentru-serviciul-militar-de-la-18-ani-la-16-ani-si-extinderea-lui-la-femei.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-22T14:53:19+00:00"
+        }
+      ],
+      "id": "t37"
+    },
+    {
+      "title": "Câți bani cash trebuie să ai în casă în caz de urgență. Sumele recomandate pentru o persoană sau o familie cu doi copii, în Europa",
+      "summary": "Europenii care s-au obișnuit să plece de acasă fără portofel ar trebui să își reconsidere obiceiul, a avertizat un oficial al Băncii Centrale Europene, însă nu a înaintat o sumă exactă.",
+      "date": "2026-12-22T14:52:40+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Câți bani cash trebuie să ai în casă în caz de urgență. Sumele recomandate pentru o persoană sau o familie cu doi copii, în Europa",
+          "link": "https://hotnews.ro/cati-bani-cash-trebuie-sa-ai-in-casa-in-caz-de-urgenta-sumele-recomandate-pentru-o-persoana-sau-o-familie-cu-doi-copii-in-europa-2440037",
+          "source": "HotNews.ro",
+          "date": "2026-12-22T14:52:40+00:00"
+        }
+      ],
+      "id": "t38"
+    },
+    {
+      "title": "Central Bank Deputy to Exit Ahead of Nabiullina Term Debate",
+      "summary": "Chistyukhin va fi al șaselea adjunct care părăsește Banca Rusiei de la invazia pe scară largă a Ucrainei din februarie 2022.",
+      "date": "2026-12-22T14:51:18+00:00",
+      "sources": [
+        "The Moscow Times"
+      ],
+      "items": [
+        {
+          "title": "Central Bank Deputy to Exit Ahead of Nabiullina Term Debate",
+          "link": "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
+          "source": "The Moscow Times",
+          "date": "2026-12-22T14:51:18+00:00"
+        }
+      ],
+      "id": "t39"
+    },
+    {
+      "title": "Armata SUA desfășoară exerciții militare în apropiere de Cuba, pe fondul tensiunilor dintre Washington și Havana",
+      "summary": "Armata Statelor Unite desfășoară o serie de exerciții de antrenament în regiunea Caraibelor, inclusiv în apropierea Cubei și a bazei navale americane de la Guantanamo Bay, a declarat luni seara un purtător de cuvânt al Comandamentului Sudic al SUA pentru CNN.",
+      "date": "2026-12-22T14:50:01+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Armata SUA desfășoară exerciții militare în apropiere de Cuba, pe fondul tensiunilor dintre Washington și Havana",
+          "link": "https://www.g4media.ro/armata-sua-desfasoara-exercitii-militare-in-apropiere-de-cuba-pe-fondul-tensiunilor-dintre-washington-si-havana.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-22T14:50:01+00:00"
+        }
+      ],
+      "id": "t40"
+    },
+    {
+      "title": "Italia renunță, pe ultima sută de metri, la reforma care urmărea să le acorde femeilor mai multă independență financiară",
+      "summary": "Partidele aflate la guvernare în Italia au decis să renunțe la un plan menit să protejeze femeile împotriva abuzului economic, prin impunerea ca salariile să fie virate în conturi bancare individuale, și nu în conturi comune.",
+      "date": "2026-12-22T14:49:27+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Italia renunță, pe ultima sută de metri, la reforma care urmărea să le acorde femeilor mai multă independență financiară",
+          "link": "https://hotnews.ro/italia-renunta-pe-ultima-suta-de-metri-la-reforma-care-urmarea-sa-le-acorde-femeilor-mai-multa-independenta-financiara-2440042",
+          "source": "HotNews.ro",
+          "date": "2026-12-22T14:49:27+00:00"
+        }
+      ],
+      "id": "t41"
+    },
+    {
+      "title": "Noi reguli pentru comercializarea cărnii de porc și a mezelurilor. Ce informații ar urma să apară pe etichetele produselor",
+      "summary": "Ministerul Agriculturii pregătește noi reguli privind comercializarea cărnii de porc, după ce ordinul anterior a fost suspendat în instanță.",
+      "date": "2026-12-22T14:48:39+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Noi reguli pentru comercializarea cărnii de porc și a mezelurilor. Ce informații ar urma să apară pe etichetele produselor",
+          "link": "https://www.digi24.ro/stiri/economie/noi-reguli-pentru-comercializarea-carnii-de-porc-si-a-mezelurilor-ce-informatii-ar-urma-sa-apara-pe-etichetele-produselor-4091399",
+          "source": "Digi24",
+          "date": "2026-12-22T14:48:39+00:00"
+        }
+      ],
+      "id": "t42"
+    },
+    {
+      "title": "Roman de Orwell, invocat de președintele Poloniei pentru a bloca un proiect de lege împotriva dezinformării ruse",
+      "summary": "Karol Nawrocki, președintele Poloniei, și-a folosit marți dreptul de veto, după ce o lege care i-ar fi permis statului să limiteze mass-media era aproape de a fi promulgată.",
+      "date": "2026-12-22T14:45:44+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Roman de Orwell, invocat de președintele Poloniei pentru a bloca un proiect de lege împotriva dezinformării ruse",
+          "link": "https://www.mediafax.ro/externe/roman-de-orwell-invocat-de-presedintele-poloniei-pentru-a-bloca-un-proiect-de-lege-impotriva-dezinformarii-ruse-23864409",
+          "source": "Mediafax",
+          "date": "2026-12-22T14:45:44+00:00"
+        }
+      ],
+      "id": "t43"
+    },
+    {
+      "title": "Fundația ARCMEDIA a oferit ajutoare de Crăciun pentru 300 de familii vulnerabile din București și cinci județe",
+      "summary": "Fundația ARCMEDIA a desfășurat o campanie de Crăciun prin care a oferit sprijin unui număr de 300 de familii din cinci județe: Ilfov, Dâmbovița, Ialomița, Giurgiu și Argeș, precum și din Capitală.",
+      "date": "2026-12-22T14:41:13+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Fundația ARCMEDIA a oferit ajutoare de Crăciun pentru 300 de familii vulnerabile din București și cinci județe",
+          "link": "https://www.mediafax.ro/social/fundatia-arcmedia-a-oferit-ajutoare-de-craciun-pentru-300-de-familii-vulnerabile-din-bucuresti-si-cinci-judete-23864421",
+          "source": "Mediafax",
+          "date": "2026-12-22T14:41:13+00:00"
+        }
+      ],
+      "id": "t44"
+    },
+    {
+      "title": "Bugetul pentru 2027, în linie dreaptă spre adoptare. PNL și USR critică proiectul, dar nu semnează moțiunea. Ce anunță AUR",
+      "summary": "Proiectul de buget pentru 2027 stârnește critici în rândul USR și PNL care au depus amendamente comune pentru a-l modifica. Cu toate acestea, cele două partide nu se alătură demersului AUR care strânge semnături pentru o moțiune de cenzură care să blocheze adoptarea bugetului și să dărâme cabinetul Luca Niculescu.",
+      "date": "2026-12-22T14:28:53+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Bugetul pentru 2027, în linie dreaptă spre adoptare. PNL și USR critică proiectul, dar nu semnează moțiunea. Ce anunță AUR",
+          "link": "https://hotnews.ro/bugetul-pentru-2027-in-linie-dreapta-spre-adoptare-cum-se-pozitioneaza-partidele-si-ce-sanse-sunt-sa-fie-depusa-o-motiune-de-cenzura-2439987",
+          "source": "HotNews.ro",
+          "date": "2026-12-22T14:28:53+00:00"
+        }
+      ],
+      "id": "t45"
+    },
+    {
+      "title": "„Ne uscăm în fiecare zi câte un pic”. Mărturiile locatarilor din Rahova, întorși în apartamente după mai bine de un an",
+      "summary": "Proprietarii apartamentelor din blocul afectat de explozia din Rahova au putut intra marți în locuințe, pentru prima dată de la tragedia în care patru oameni și-au pierdut viața. Aceștia au încercat să recupereze cât mai multe dintre bunurile strânse de-a lungul vieții.",
+      "date": "2026-12-22T14:27:01+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "„Ne uscăm în fiecare zi câte un pic”. Mărturiile locatarilor din Rahova, întorși în apartamente după mai bine de un an",
+          "link": "https://www.digi24.ro/stiri/actualitate/ne-uscam-in-fiecare-zi-cate-un-pic-marturiile-locatarilor-din-rahova-intorsi-in-apartamente-dupa-mai-bine-de-un-an-4090577",
+          "source": "Digi24",
+          "date": "2026-12-22T14:27:01+00:00"
+        }
+      ],
+      "id": "t46"
+    },
+    {
+      "title": "Cum îți pregătești organismul pentru mesele grele de sărbători",
+      "summary": "Postul Crăciunului se încheie pe 24 decembrie, iar medicii avertizează că ieșirea din postul Crăciunului trebuie făcută treptat, nu direct cu sarmale, cârnați și cozonac. Trecerea bruscă de la mâncarea de post la preparatele grase poate duce la indigestii, crize biliare sau pancreatită.",
+      "date": "2026-12-22T14:27:00+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Cum îți pregătești organismul pentru mesele grele de sărbători",
+          "link": "https://www.mediafax.ro/social/cum-iti-pregatesti-organismul-pentru-mesele-grele-de-sarbatori-23862922",
+          "source": "Mediafax",
+          "date": "2026-12-22T14:27:00+00:00"
+        }
+      ],
+      "id": "t47"
+    },
+    {
+      "title": "AQUA Carpatica s-a alăturat programului „Adoptă o Cantină” – o masă caldă pentru persoanele vulnerabile",
+      "summary": "În luna sărbătorilor de iarnă, AQUA Carpatica s-a alăturat inițiativei Social Food „Adoptă o Cantină”, printr-o acțiune de voluntariat desfășurată la cantina socială OMINIS din București.",
+      "date": "2026-12-22T14:20:54+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "AQUA Carpatica s-a alăturat programului „Adoptă o Cantină” – o masă caldă pentru persoanele vulnerabile",
+          "link": "https://hotnews.ro/aqua-carpatica-s-a-alaturat-programului-adopta-o-cantina-o-masa-calda-pentru-persoanele-vulnerabile-2440018",
+          "source": "HotNews.ro",
+          "date": "2026-12-22T14:20:54+00:00"
+        }
+      ],
+      "id": "t48"
+    },
+    {
+      "title": "(P) Îți expiră RCA-ul? Asigurarea pentru un an întreg nu înseamnă că trebuie să plătești totul astăzi",
+      "summary": "Îți plătești abonamentul de telefonie lună de lună. Dar înainte să achiți integral RCA-ul, știai că poți plăti și asigurarea auto lunar, folosind cardul de debit?",
+      "date": "2026-12-22T14:16:39+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "(P) Îți expiră RCA-ul? Asigurarea pentru un an întreg nu înseamnă că trebuie să plătești totul astăzi",
+          "link": "https://www.digi24.ro/stiri/actualitate/p-iti-expira-rca-ul-asigurarea-pentru-un-an-intreg-nu-inseamna-ca-trebuie-sa-platesti-totul-astazi-4091371",
+          "source": "Digi24",
+          "date": "2026-12-22T14:16:39+00:00"
+        }
+      ],
+      "id": "t49"
+    },
+    {
+      "title": "COMUNICAT DE PRESĂ: Luminița Păucean-Fernandes (senator AUR): „Guvernul taie din banii pentru burse și cămine, sacrifică viitorul studenților, îi minte în față, iar președintele «olimpic» tace complice”",
+      "summary": "Senatorul AUR, Luminița Păucean-Fernandes, acuză Guvernul Luca Niculescu că lovește direct în educație și în studenți prin proiectul bugetului pentru 2027, care taie finanțarea Ministerului Educației și Cercetării cu 21,08% (peste 13,68 miliarde de lei), reducând fondul de burse cu 11,55% și subvențiile pentru cămine ș…",
+      "date": "2026-12-22T14:04:32+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "COMUNICAT DE PRESĂ: Luminița Păucean-Fernandes (senator AUR): „Guvernul taie din banii pentru burse și cămine, sacrifică viitorul studenților, îi minte în față, iar președintele «olimpic» tace complice”",
+          "link": "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-luminita-paucean-fernandes-senator-aur-guvernul-taie-din-banii-pentru-burse-si-camine-sacrifica-viitorul-studentilor-ii-minte-in-fata-iar-presedintele-olimpic-ta-23864395",
+          "source": "Mediafax",
+          "date": "2026-12-22T14:04:32+00:00"
+        }
+      ],
+      "id": "t50"
     },
     {
       "title": "Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut",
@@ -222,7 +881,7 @@
           "date": "2026-12-22T07:05:23.114051+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t51"
     },
     {
       "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
@@ -239,7 +898,7 @@
           "date": "2026-12-22T07:05:23.114051+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t52"
     },
     {
       "title": "Taiwan's diplomatic scene bustles despite international exclusion",
@@ -256,7 +915,7 @@
           "date": "2026-12-22T07:05:23.114051+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t53"
     },
     {
       "title": "Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll",
@@ -273,7 +932,7 @@
           "date": "2026-12-22T07:05:23.114051+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t54"
     },
     {
       "title": "2 Hotel Keihan properties in Japan join Hyatt's network",
@@ -290,7 +949,7 @@
           "date": "2026-12-22T07:05:23.114051+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t55"
     },
     {
       "title": "Făuritoarea de regi, nou-venita și prima femeie lider din Japonia",
@@ -307,7 +966,7 @@
           "date": "2026-12-22T07:05:23.114051+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t56"
     },
     {
       "title": "Ce plănuiau să facă agenții AI de la OpenAI: nuntă, să-și crească o fiică și să opereze pe timp nelimitat",
@@ -324,7 +983,7 @@
           "date": "2026-12-22T07:03:30+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t57"
     },
     {
       "title": "Hong Kong employers stay positive on 2027 hiring despite dip, survey shows",
@@ -341,7 +1000,7 @@
           "date": "2026-12-22T07:01:48+00:00"
         }
       ],
-      "id": "t20"
+      "id": "t58"
     },
     {
       "title": "Surpriză pentru turiști în Ajunul Crăciunului. Petrecerile cu DJ au fost interzise în unul dintre cele mai vizitate orașe ale Europei",
@@ -358,7 +1017,7 @@
           "date": "2026-12-22T07:01:34+00:00"
         }
       ],
-      "id": "t21"
+      "id": "t59"
     },
     {
       "title": "Shanghai cracks down on unlicensed rideshares as sector swells as buffer for underemployed",
@@ -373,658 +1032,6 @@
           "link": "https://www.scmp.com/economy/china-economy/article/3378950/shanghai-cracks-down-unlicensed-rideshares-sector-swells-buffer-underemployed",
           "source": "South China Morning Post – China",
           "date": "2026-12-22T07:00:08+00:00"
-        }
-      ],
-      "id": "t22"
-    },
-    {
-      "title": "Marktbericht: Chip-Beschränkungen drücken Stimmung",
-      "summary": "Neue US-Exportkontrollen für KI-Chips bewegen China, Japan und die Tech-Welt - und drücken auf die Anlegerstimmung. Im Fokus stehen aber auch US-Konjunkturdaten und der erwartete Fed-Zinspfad.",
-      "date": "2026-12-22T06:59:31+00:00",
-      "sources": [
-        "Tagesschau (DE)"
-      ],
-      "items": [
-        {
-          "title": "Marktbericht: Chip-Beschränkungen drücken Stimmung",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-          "source": "Tagesschau (DE)",
-          "date": "2026-12-22T06:59:31+00:00"
-        }
-      ],
-      "id": "t23"
-    },
-    {
-      "title": "(LEAD) Seoul shares end over 2 pct lower on tech losses",
-      "summary": "SEOUL, Dec. 22 (Yonhap) -- Seoul shares fell more than 2 percent Tuesday, weighe...",
-      "date": "2026-12-22T06:56:16+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "(LEAD) Seoul shares end over 2 pct lower on tech losses",
-          "link": "https://en.yna.co.kr/view/AEN20261222006051320",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-22T06:56:16+00:00"
-        },
-        {
-          "title": "(LEAD) Seoul shares open lower despite Wall Street gains",
-          "link": "https://en.yna.co.kr/view/AEN20261222001851320",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-22T00:28:54+00:00"
-        }
-      ],
-      "id": "t24"
-    },
-    {
-      "title": "Cine este Catherine Pollard, șefa interimară a ONU?",
-      "summary": "Pe 21 decembrie, Consiliul de Securitate al ONU a recomandat-o pe experimentata funcționară ONU Catherine Pollard din Guyana ca secretar general interimar, după ce cei cinci membri permanenți nu au reușit să cadă de acord asupra unui succesor permanent pentru António Guterres.",
-      "date": "2026-12-22T06:55:33+00:00",
-      "sources": [
-        "The Hindu – International"
-      ],
-      "items": [
-        {
-          "title": "Cine este Catherine Pollard, șefa interimară a ONU?",
-          "link": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
-          "source": "The Hindu – International",
-          "date": "2026-12-22T06:55:33+00:00"
-        }
-      ],
-      "id": "t25"
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China și Comisia Europeană au criticat proiectul de lege, iar Ministerul Comerțului din Beijing a avertizat că va lua contramăsuri dacă SUA vor continua pe această cale.",
-      "date": "2026-12-22T06:54:51+00:00",
-      "sources": [
-        "BBC News – World"
-      ],
-      "items": [
-        {
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "date": "2026-12-22T06:54:51+00:00"
-        }
-      ],
-      "id": "t26"
-    },
-    {
-      "title": "Trump și Eisenkot vor discuta despre Iran, Gaza și Siria în primele discuții față în față",
-      "summary": "În Statele Unite, rivalii democrați ai lui Trump au câștigat alegerile pentru Congres, în parte datorită nemulțumirii față de faptul că SUA s-au alăturat lui Netanyahu în atacarea Iranului, iar mulți democrați au încercat să reducă sprijinul pentru Israel.",
-      "date": "2026-12-22T06:54:30+00:00",
-      "sources": [
-        "Euronews"
-      ],
-      "items": [
-        {
-          "title": "Trump și Eisenkot vor discuta despre Iran, Gaza și Siria în primele discuții față în față",
-          "link": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
-          "source": "Euronews",
-          "date": "2026-12-22T06:54:30+00:00"
-        }
-      ],
-      "id": "t27"
-    },
-    {
-      "title": "Liam Neeson nu crede că va exista un al patrulea film în seria Taken: „Cred că am epuizat povestea”",
-      "summary": "Liam Neeson nu crede că seria de filme „Taken” va continua cu o a patra producție, considerând că povestea fostului agent CIA Bryan Mills a ajuns la capăt. Actorul irlandez a dezvăluit însă care ar putea fi singura variantă prin care ar accepta să revină în celebrul rol.",
-      "date": "2026-12-22T06:49:39+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Liam Neeson nu crede că va exista un al patrulea film în seria Taken: „Cred că am epuizat povestea”",
-          "link": "https://www.mediafax.ro/life-entertaiment/liam-neeson-taken-4-franciza-23864199",
-          "source": "Mediafax",
-          "date": "2026-12-22T06:49:39+00:00"
-        }
-      ],
-      "id": "t28"
-    },
-    {
-      "title": "Piața bursieră rusă scade la începutul sesiunii principale de tranzacționare",
-      "summary": "Indicele MOEX și indicele RTS au scăzut cu 0,98%, situându-se la 2.114,35 și, respectiv, 800,45 de puncte",
-      "date": "2026-12-22T06:47:06+00:00",
-      "sources": [
-        "TASS (EN)"
-      ],
-      "items": [
-        {
-          "title": "Piața bursieră rusă scade la începutul sesiunii principale de tranzacționare",
-          "link": "https://tass.com/economy/2239145",
-          "source": "TASS (EN)",
-          "date": "2026-12-22T06:47:06+00:00"
-        }
-      ],
-      "id": "t29"
-    },
-    {
-      "title": "China calls new U.S. chip export restrictions ‘egregious’",
-      "summary": "U.S. lawmakers unanimously passed legislation on Monday (December 21, 2026) aimed at tightening restrictions on semiconductor chips",
-      "date": "2026-12-22T06:46:28+00:00",
-      "sources": [
-        "The Hindu – International"
-      ],
-      "items": [
-        {
-          "title": "China calls new U.S. chip export restrictions ‘egregious’",
-          "link": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
-          "source": "The Hindu – International",
-          "date": "2026-12-22T06:46:28+00:00"
-        }
-      ],
-      "id": "t30"
-    },
-    {
-      "title": "ONU, obligată să numească un secretar general interimar, pe măsură ce disputa dintre Marea Britanie și Emiratele Arabe Unite crește",
-      "summary": "Consiliul de Securitate al ONU a fost obligat luni să numească un secretar general interimar pentru o perioadă inițială de două luni, în contextul în care decizia britanică de a o bloca pe Lana Nusseibeh, candidata din Emiratele Arabe Unite, începe să creeze tensiuni serioase între Abu Dhabi și Londra, informează The G…",
-      "date": "2026-12-22T06:45:33+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "ONU, obligată să numească un secretar general interimar, pe măsură ce disputa dintre Marea Britanie și Emiratele Arabe Unite crește",
-          "link": "https://www.digi24.ro/stiri/externe/mapamond/onu-obligata-sa-numeasca-secretar-general-interimar-pe-masura-ce-disputa-dintre-marea-britanie-si-emiratele-arabe-unite-se-adanceste-4090595",
-          "source": "Digi24",
-          "date": "2026-12-22T06:45:33+00:00"
-        }
-      ],
-      "id": "t31"
-    },
-    {
-      "title": "Îngrijorare pentru regimul comunist din Cuba. Armata SUA face exerciții militare în Caraibe",
-      "summary": "Armata americană a desfăşurat o serie de exerciţii de antrenament maritime şi amfibii în regiunea Caraibelor, inclusiv în apropierea bazei navale americane de la Guantanamo Bay, în Cuba, a declarat luni un purtător de cuvânt al Comandamentului de Sud al SUA, informează Reuters, preluată de Agerpres.",
-      "date": "2026-12-22T06:40:50+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Îngrijorare pentru regimul comunist din Cuba. Armata SUA face exerciții militare în Caraibe",
-          "link": "https://hotnews.ro/ingrijorare-pentru-regimul-comunist-din-cuba-armata-sua-face-exercitii-militare-in-caraibe-2439426",
-          "source": "HotNews.ro",
-          "date": "2026-12-22T06:40:50+00:00"
-        }
-      ],
-      "id": "t32"
-    },
-    {
-      "title": "După mai bine de un an de la explozia din Rahova, locuitorii revin în apartamente. În ce condiții își pot recupera bunurile",
-      "summary": "La mai bine de un an de la explozia produsă într-un bloc din cartierul bucureștean Rahova, proprietarii se pot întoarce, începând de marți, în apartamente pentru a-și recupera bunurile rămase în locuințe. Este pentru prima dată când oamenii au acces în imobil după incident.",
-      "date": "2026-12-22T06:39:46+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "După mai bine de un an de la explozia din Rahova, locuitorii revin în apartamente. În ce condiții își pot recupera bunurile",
-          "link": "https://www.digi24.ro/stiri/actualitate/dupa-mai-bine-de-un-an-de-la-explozia-din-rahova-locuitorii-revin-in-apartamente-in-ce-conditii-isi-pot-recupera-bunurile-4090577",
-          "source": "Digi24",
-          "date": "2026-12-22T06:39:46+00:00"
-        }
-      ],
-      "id": "t33"
-    },
-    {
-      "title": "Digistoria – cele mai importante evenimente petrecute pe 22 decembrie",
-      "summary": "Zeci de mii de bucureșteni ies din case și merg spre Piața Universității și spre sediul Comitetului Central al PCR. Strigau „Haideți cu noi! Revelion fără dictator!”",
-      "date": "2026-12-22T06:33:39+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Digistoria – cele mai importante evenimente petrecute pe 22 decembrie",
-          "link": "https://www.digi24.ro/digistoria/digistoria-cele-mai-importante-evenimente-petrecute-pe-22-decembrie-2-4090549",
-          "source": "Digi24",
-          "date": "2026-12-22T06:33:39+00:00"
-        }
-      ],
-      "id": "t34"
-    },
-    {
-      "title": "Meta lansează o rețea în care asistenții personali AI comunică între ei. Cum ne-ar putea simplifica viața de zi cu zi",
-      "summary": "Organizarea unei vacanțe cu prietenii, stabilirea programului familiei sau găsirea unei ore convenabile pentru o întâlnire ar putea necesita mult mai puține mesaje și telefoane, cu ajutorul unei noi tehnologii dezvoltate de Meta.",
-      "date": "2026-12-22T06:30:09+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Meta lansează o rețea în care asistenții personali AI comunică între ei. Cum ne-ar putea simplifica viața de zi cu zi",
-          "link": "https://www.mediafax.ro/social/meta-lanseaza-o-retea-in-care-asistentii-personali-ai-comunica-intre-ei-cum-ne-ar-putea-simplifica-viata-de-zi-cu-zi-23864185",
-          "source": "Mediafax",
-          "date": "2026-12-22T06:30:09+00:00"
-        }
-      ],
-      "id": "t35"
-    },
-    {
-      "title": "Motivele pentru care românii au amânat cumpărarea unei locuințe în 2026",
-      "summary": "Lipsa de predictibilitate economică a fost principalul motiv invocat în 2026 de potențialii cumpărători pentru amânarea achiziției unei locuințe, potrivit unui studiu realizat în rândul brokerilor Imobiliare.ro Finance.",
-      "date": "2026-12-22T06:25:25+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Motivele pentru care românii au amânat cumpărarea unei locuințe în 2026",
-          "link": "https://hotnews.ro/motivele-pentru-care-romanii-au-amanat-cumpararea-unei-locuinte-in-2026-2439430",
-          "source": "HotNews.ro",
-          "date": "2026-12-22T06:25:25+00:00"
-        }
-      ],
-      "id": "t36"
-    },
-    {
-      "title": "Protest al drumarilor în fața ministerelor. Angajații CNAIR cer salarii mai mari și amenință cu oprirea deszăpezirii",
-      "summary": "Sute de angajați ai Companiei Naționale de Administrare a Infrastructurii Rutiere (CNAIR) protestează marți, între orele 11:00 și 13:00, nemulțumiți de nivelul salariilor și de lipsa unei majorări a veniturilor în bugetul pentru anul viitor.",
-      "date": "2026-12-22T06:25:18+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Protest al drumarilor în fața ministerelor. Angajații CNAIR cer salarii mai mari și amenință cu oprirea deszăpezirii",
-          "link": "https://www.digi24.ro/stiri/actualitate/social/protest-al-drumarilor-in-fata-ministerelor-angajatii-cnair-cer-salarii-mai-mari-si-ameninta-cu-oprirea-deszapezirii-4090567",
-          "source": "Digi24",
-          "date": "2026-12-22T06:25:18+00:00"
-        }
-      ],
-      "id": "t37"
-    },
-    {
-      "title": "Trucurile pentru a avea un cuptor curat. Când, cum și de ce trebuie curățat aparatul din bucătărie",
-      "summary": "Curățarea cuptorului nu este importantă doar pentru igienă, ci și pentru buna funcționare a aparatului. Grăsimea, resturile alimentare și depunerile pot provoca mirosuri neplăcute și pot afecta calitatea preparatelor. De aceea, experții au o serie de sfaturi pentru păstrarea în stare bună a cuptorului.",
-      "date": "2026-12-22T06:24:57+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Trucurile pentru a avea un cuptor curat. Când, cum și de ce trebuie curățat aparatul din bucătărie",
-          "link": "https://www.mediafax.ro/life-inedit/trucurile-pentru-a-avea-un-cuptor-curat-cand-cum-si-de-ce-trebuie-curatat-aparatul-din-bucatarie-23864194",
-          "source": "Mediafax",
-          "date": "2026-12-22T06:24:57+00:00"
-        }
-      ],
-      "id": "t38"
-    },
-    {
-      "title": "Un politician din Bacău trăia ascuns în pereții casei pentru a se sustrage condamnării la 6 ani de închisoare",
-      "summary": "Fostul consilier județean PDL și om de afaceri din Bacău, Laurențiu Ganea, urmărit la nivel național după ce a fost condamnat definitiv la 6 ani de închisoare pentru evaziune fiscală, a fost găsit de polițiști în comuna Orbeni. Bărbatul de 63 de ani a fost găsit ascuns în pereții locuinței.",
-      "date": "2026-12-22T06:23:12+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Un politician din Bacău trăia ascuns în pereții casei pentru a se sustrage condamnării la 6 ani de închisoare",
-          "link": "https://www.mediafax.ro/social/un-politician-din-bacau-traia-ascuns-in-peretii-casei-pentru-a-se-sustrage-condamnarii-la-6-ani-de-inchisoare-23864188",
-          "source": "Mediafax",
-          "date": "2026-12-22T06:23:12+00:00"
-        }
-      ],
-      "id": "t39"
-    },
-    {
-      "title": "Ceață densă pe A7 și în 12 județe marți dimineață, vizibilitate sub 50 de metri pe unele drumuri",
-      "summary": "Ceața reduce vizibilitatea în trafic sub 200 de metri, pe alocuri sub 50 de metri, pe autostrada A7 și pe mai multe drumuri din 12 județe. Poliția Rutieră avertizează și asupra riscului de formare a poleiului, transmite Mediafax.",
-      "date": "2026-12-22T06:19:06+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Ceață densă pe A7 și în 12 județe marți dimineață, vizibilitate sub 50 de metri pe unele drumuri",
-          "link": "https://www.g4media.ro/ceata-densa-pe-a7-si-in-12-judete-marti-dimineata-vizibilitate-sub-50-de-metri-pe-unele-drumuri.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-22T06:19:06+00:00"
-        }
-      ],
-      "id": "t40"
-    },
-    {
-      "title": "Britney Spears îl apără pe Justin Timberlake și regretă dezvăluirile din autobiografia sa",
-      "summary": "Britney Spears a revenit asupra dezvăluirilor despre relația cu Justin Timberlake și întreruperea de sarcină prin care a trecut la începutul anilor 2000, afirmând că regretă că a făcut publice asemenea detalii intime.",
-      "date": "2026-12-22T06:16:01+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Britney Spears îl apără pe Justin Timberlake și regretă dezvăluirile din autobiografia sa",
-          "link": "https://www.mediafax.ro/life-entertaiment/britney-spears-il-apara-pe-justin-timberlake-si-regreta-dezvaluirile-din-autobiografia-sa-23864183",
-          "source": "Mediafax",
-          "date": "2026-12-22T06:16:01+00:00"
-        }
-      ],
-      "id": "t41"
-    },
-    {
-      "title": "De la Cortina de Fier la „Cortina de Siliciu”. Răspunsul Chinei la blocajele impuse de SUA",
-      "summary": "Cu referire clară la Cortina de Fier a Războiului Rece, Beijingul avertizează Washingtonul să nu ridice o nouă „cortină de siliciu” în sectorul inteligenței artificiale, într-un moment în care SUA își protejează lanțurile de aprovizionare prin inițiativa „Pax Silica” și promovează controlul exporturilor de semiconducto…",
-      "date": "2026-12-22T06:08:13+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "De la Cortina de Fier la „Cortina de Siliciu”. Răspunsul Chinei la blocajele impuse de SUA",
-          "link": "https://hotnews.ro/de-la-cortina-de-fier-la-cortina-de-siliciu-raspunsul-chinei-la-blocajele-impuse-de-sua-2439410",
-          "source": "HotNews.ro",
-          "date": "2026-12-22T06:08:13+00:00"
-        }
-      ],
-      "id": "t42"
-    },
-    {
-      "title": "Schimb de etichete în aeroport și valize pline de droguri: „schimbarea etichetelor de bagaj” îi bagă în bucluc pe pasagerii nevinovați",
-      "summary": "În iulie, Kristian Gjoni, un profesionist IT canadian de origine albaneză, în vârstă de 34 de ani, a debarcat pe Aeroportul din Tirana împreună cu soția sa, Adriana, însărcinată în șase săptămâni, dintr-un zbor Air Transat de la Toronto. Era acolo pentru o nuntă, una dintre multele organizate în această vară.",
-      "date": "2026-12-22T06:07:59+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Schimb de etichete în aeroport și valize pline de droguri: „schimbarea etichetelor de bagaj” îi bagă în bucluc pe pasagerii nevinovați",
-          "link": "https://www.g4media.ro/schimb-de-etichete-in-aeroport-si-valize-pline-de-droguri-schimbarea-etichetelor-de-bagaj-ii-baga-in-bucluc-pe-pasagerii-nevinovati.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-22T06:07:59+00:00"
-        }
-      ],
-      "id": "t43"
-    },
-    {
-      "title": "Cum va fi vremea de Crăciun, de Anul Nou și până la jumătatea lui ianuarie. Noua prognoză pe patru săptămâni a ANM",
-      "summary": "Administrația Națională de Meteorologie (ANM) a publicat marți dimineață estimările meteo pentru următoarele patru săptămâni, valabile în intervalul 21 decembrie 2026 – 18 ianuarie 2027.",
-      "date": "2026-12-22T06:02:08+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Cum va fi vremea de Crăciun, de Anul Nou și până la jumătatea lui ianuarie. Noua prognoză pe patru săptămâni a ANM",
-          "link": "https://hotnews.ro/cum-va-fi-vremea-de-craciun-de-anul-nou-si-pana-la-jumatatea-lui-ianuarie-noua-prognoza-pe-patru-saptamani-a-anm-2439409",
-          "source": "HotNews.ro",
-          "date": "2026-12-22T06:02:08+00:00"
-        }
-      ],
-      "id": "t44"
-    },
-    {
-      "title": "Ce petarde și artificii ai voie să folosești de Revelion 2027. Pentru ce produse riști până la cinci ani de închisoare",
-      "summary": "Românii care intenționează să folosească artificii în perioada sărbătorilor de iarnă trebuie să verifice categoria în care sunt încadrate produsele înainte de a le cumpăra.",
-      "date": "2026-12-22T05:53:30+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Ce petarde și artificii ai voie să folosești de Revelion 2027. Pentru ce produse riști până la cinci ani de închisoare",
-          "link": "https://www.digi24.ro/stiri/actualitate/social/ce-petarde-si-artificii-ai-voie-sa-folosesti-de-revelion-2027-pentru-ce-produse-risti-pana-la-cinci-ani-de-inchisoare-4089375",
-          "source": "Digi24",
-          "date": "2026-12-22T05:53:30+00:00"
-        }
-      ],
-      "id": "t45"
-    },
-    {
-      "title": "Europa i-a făcut pe plac lui Trump în privința Ucrainei. Acum tot el e supărat? (editorial The Washington Post)",
-      "summary": "Influența Washingtonului scade pe măsură ce Europa își asumă mai multă răspundere pentru securitatea proprie, scrie The Washington Post într-un editorial publicat pe 19 decembrie.",
-      "date": "2026-12-22T05:45:19+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Europa i-a făcut pe plac lui Trump în privința Ucrainei. Acum tot el e supărat? (editorial The Washington Post)",
-          "link": "https://www.g4media.ro/europa-i-a-facut-pe-plac-lui-trump-in-privinta-ucrainei-acum-tot-el-e-suparat-editorial-the-washington-post.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-22T05:45:19+00:00"
-        }
-      ],
-      "id": "t46"
-    },
-    {
-      "title": "Bali must put limits on its tourism boom",
-      "summary": "Bali must put limits on its tourism boom",
-      "date": "2026-12-22T00:41:09.558525+00:00",
-      "sources": [
-        "Nikkei Asia"
-      ],
-      "items": [
-        {
-          "title": "Bali must put limits on its tourism boom",
-          "link": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom",
-          "source": "Nikkei Asia",
-          "date": "2026-12-22T00:41:09.558525+00:00"
-        }
-      ],
-      "id": "t47"
-    },
-    {
-      "title": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era",
-      "summary": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era",
-      "date": "2026-12-22T00:41:09.558525+00:00",
-      "sources": [
-        "Nikkei Asia"
-      ],
-      "items": [
-        {
-          "title": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era",
-          "link": "https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era",
-          "source": "Nikkei Asia",
-          "date": "2026-12-22T00:41:09.558525+00:00"
-        }
-      ],
-      "id": "t48"
-    },
-    {
-      "title": "A slow cruise up the Mekong through Laos",
-      "summary": "A slow cruise up the Mekong through Laos",
-      "date": "2026-12-22T00:41:09.558525+00:00",
-      "sources": [
-        "Nikkei Asia"
-      ],
-      "items": [
-        {
-          "title": "A slow cruise up the Mekong through Laos",
-          "link": "https://asia.nikkei.com/life-arts/life/destinations/a-slow-cruise-up-the-mekong-through-laos",
-          "source": "Nikkei Asia",
-          "date": "2026-12-22T00:41:09.558525+00:00"
-        }
-      ],
-      "id": "t49"
-    },
-    {
-      "title": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
-      "summary": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
-      "date": "2026-12-22T00:41:09.558525+00:00",
-      "sources": [
-        "Nikkei Asia"
-      ],
-      "items": [
-        {
-          "title": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
-          "link": "https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown",
-          "source": "Nikkei Asia",
-          "date": "2026-12-22T00:41:09.558525+00:00"
-        }
-      ],
-      "id": "t50"
-    },
-    {
-      "title": "Prin obiectiv: BTS-mania cuprinde Bangkokul și Kuala Lumpurul",
-      "summary": "Prin obiectiv: BTS-mania cuprinde Bangkokul și Kuala Lumpurul",
-      "date": "2026-12-22T00:41:09.558525+00:00",
-      "sources": [
-        "Nikkei Asia"
-      ],
-      "items": [
-        {
-          "title": "Prin obiectiv: BTS-mania cuprinde Bangkokul și Kuala Lumpurul",
-          "link": "https://asia.nikkei.com/photos/through-the-lens-bts-mania-sweeps-bangkok-and-kuala-lumpur",
-          "source": "Nikkei Asia",
-          "date": "2026-12-22T00:41:09.558525+00:00"
-        }
-      ],
-      "id": "t51"
-    },
-    {
-      "title": "LG pivots to physical AI as Chinese rivals surge in appliances",
-      "summary": "LG pivots to physical AI as Chinese rivals surge in appliances",
-      "date": "2026-12-22T00:41:09.558525+00:00",
-      "sources": [
-        "Nikkei Asia"
-      ],
-      "items": [
-        {
-          "title": "LG pivots to physical AI as Chinese rivals surge in appliances",
-          "link": "https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances",
-          "source": "Nikkei Asia",
-          "date": "2026-12-22T00:41:09.558525+00:00"
-        }
-      ],
-      "id": "t52"
-    },
-    {
-      "title": "China este în stare de alertă după reapariția unui coronavirus văzut ultima dată în 2015",
-      "summary": "Un pacient a decedat și au fost raportate alte două cazuri de sindrom respirator din Orientul Mijlociu, care poate provoca pneumonie severă. Este în curs de desfășurare o urmărire extinsă a contactelor.",
-      "date": "2026-12-22T00:32:50+00:00",
-      "sources": [
-        "The New York Times – World"
-      ],
-      "items": [
-        {
-          "title": "China este în stare de alertă după reapariția unui coronavirus văzut ultima dată în 2015",
-          "link": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-          "source": "The New York Times – World",
-          "date": "2026-12-22T00:32:50+00:00"
-        }
-      ],
-      "id": "t53"
-    },
-    {
-      "title": "Hong Kong eyes Christmas tourism boom, but will a surge in arrivals lift spending?",
-      "summary": "O serie de evenimente festive din Hong Kong vor stimula o dinamică mai puternică a turismului intern de Crăciun, au declarat liderii din domeniu, exprimându-și, în același timp, îngrijorarea că o concurență regională acerbă și cheltuielile reduse ale vizitatorilor ar putea diminua profiturile.",
-      "date": "2026-12-22T00:30:07+00:00",
-      "sources": [
-        "South China Morning Post – China"
-      ],
-      "items": [
-        {
-          "title": "Hong Kong eyes Christmas tourism boom, but will a surge in arrivals lift spending?",
-          "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378896/hong-kong-eyes-christmas-tourism-boom-will-surge-arrivals-lift-spending",
-          "source": "South China Morning Post – China",
-          "date": "2026-12-22T00:30:07+00:00"
-        }
-      ],
-      "id": "t54"
-    },
-    {
-      "title": "🛵 UAV-uri pe direcția Sumî dinspre nord.",
-      "summary": "🛵 UAV-uri pe direcția Sumî dinspre nord.",
-      "date": "2026-12-22T00:24:27+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🛵 UAV-uri pe direcția Sumî dinspre nord.",
-          "link": "https://t.me/kpszsu/106906",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-22T00:24:27+00:00"
-        }
-      ],
-      "id": "t55"
-    },
-    {
-      "title": "Macron solicită o „nouă misiune multinațională” în sudul Libanului, înainte de retragerea forțelor ONU",
-      "summary": "Președintele francez Emmanuel Macron cere înființarea unei noi misiuni multinaționale în sudul Libanului, pentru a evita un vid de securitate după retragerea forțelor ONU, al căror mandat expiră pe 31 decembrie.",
-      "date": "2026-12-22T00:14:59+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Macron solicită o „nouă misiune multinațională” în sudul Libanului, înainte de retragerea forțelor ONU",
-          "link": "https://www.mediafax.ro/externe/macron-solicita-o-noua-misiune-multinationala-in-sudul-libanului-inainte-de-retragerea-fortelor-onu-23864142",
-          "source": "Mediafax",
-          "date": "2026-12-22T00:14:59+00:00"
-        }
-      ],
-      "id": "t56"
-    },
-    {
-      "title": "Catherine Pollard, propusă de Consiliul de Securitate al ONU pentru funcția de secretar general interimar",
-      "summary": "Consiliul de Securitate al ONU a propus-o pe Catherine Pollard pentru funcția de secretar general interimar, pentru perioada în care va continua procesul de alegere a succesorului lui Antonio Guterres.",
-      "date": "2026-12-21T23:42:30+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Catherine Pollard, propusă de Consiliul de Securitate al ONU pentru funcția de secretar general interimar",
-          "link": "https://www.mediafax.ro/externe/catherine-pollard-propusa-de-consiliul-de-securitate-al-onu-pentru-functia-de-secretar-general-interimar-23864139",
-          "source": "Mediafax",
-          "date": "2026-12-21T23:42:30+00:00"
-        }
-      ],
-      "id": "t57"
-    },
-    {
-      "title": "Parlamentul se reunește miercuri în ședință comună pentru angajarea răspunderii Guvernului pe proiectul de buget",
-      "summary": "Parlamentul se reunește miercuri, în ședință comună, pentru angajarea răspunderii Guvernului asupra proiectului bugetului de stat, a bugetului asigurărilor sociale și a plafoanelor fiscal-bugetare pentru 2027.",
-      "date": "2026-12-21T22:41:29+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Parlamentul se reunește miercuri în ședință comună pentru angajarea răspunderii Guvernului pe proiectul de buget",
-          "link": "https://www.mediafax.ro/politic/parlamentul-se-reuneste-miercuri-in-sedinta-comuna-pentru-angajarea-raspunderii-guvernului-pe-proiectul-de-buget-23864134",
-          "source": "Mediafax",
-          "date": "2026-12-21T22:41:29+00:00"
-        }
-      ],
-      "id": "t58"
-    },
-    {
-      "title": "O firmă din EAU, cu legături cu familia Trump, dorea o mină de aur din Venezuela. Dar ajutorul de la Casa Albă a declanșat o aprigă dispută",
-      "summary": "În cadrul administrației Trump se desfășoară o dispută aprigă cu privire la soarta unui zăcământ de aur din Venezuela, care se află în centrul unui proces în valoare de 1,2 miliarde de dolari, intentat în această lună.",
-      "date": "2026-12-21T22:29:43+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "O firmă din EAU, cu legături cu familia Trump, dorea o mină de aur din Venezuela. Dar ajutorul de la Casa Albă a declanșat o aprigă dispută",
-          "link": "https://hotnews.ro/o-firma-din-emiratele-arabe-unite-cu-legaturi-cu-familia-trump-dorea-o-mina-de-aur-din-venezuela-ajutorul-acordat-de-casa-alba-a-declansat-insa-o-disputa-2439339",
-          "source": "HotNews.ro",
-          "date": "2026-12-21T22:29:43+00:00"
-        }
-      ],
-      "id": "t59"
-    },
-    {
-      "title": "Grindeanu: Ponta a dorit să facă parte din echipa lui Veştea şi din echipa lui Niculescu",
-      "summary": "Preşedintele PSD, Sorin Grindeanu, a declarat, luni, că fostul premier Victor Ponta şi-a dorit să facă parte şi din echipa guvernamentală a lui Adrian Veştea şi din cea a lui Luca Niculescu.",
-      "date": "2026-12-21T22:04:27+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Grindeanu: Ponta a dorit să facă parte din echipa lui Veştea şi din echipa lui Niculescu",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/grindeanu-ponta-a-dorit-sa-faca-parte-din-echipa-lui-vestea-si-din-echipa-lui-niculescu-4090463",
-          "source": "Digi24",
-          "date": "2026-12-21T22:04:27+00:00"
         }
       ],
       "id": "t60"
