@@ -1,215 +1,166 @@
 {
   "news": [
     {
-      "title": "Rusia „regresează” în ceea ce privește echipamentele și desfășoară tancuri din perioada de după al Doilea Război Mondial, potrivit oficialil",
-      "summary": "• Jailed Wall Street Journal reporter Evan Gershkovich denied detention appeal in Moscow\n• Putin visits Russian troops at military headquarters in Kherson\n• Watch moment WSJ journalist appears in Russian court",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-22T15:02:04.578426+00:00",
-      "sources": [
-        {
-          "name": "CNN – Top Stories",
-          "kind": "rss",
-          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Podcast: One country musician is calling for other artists to oppose assault rifles",
-      "summary": "Podcast: One country musician is calling for other artists to oppose assault rifles",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-22T15:02:04.578426+00:00",
-      "sources": [
-        {
-          "name": "CNN – Top Stories",
-          "kind": "rss",
-          "link": "https://www.cnn.com/audio/podcasts/the-assignment/episodes/42a2f0e2-066a-4675-82ff-afe2016a0bb5"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
-      "summary": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-22T15:02:04.578426+00:00",
-      "sources": [
-        {
-          "name": "CNN – Top Stories",
-          "kind": "rss",
-          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "2 Hotel Keihan properties in Japan join Hyatt's network",
-      "summary": "2 Hotel Keihan properties in Japan join Hyatt's network",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-22T15:02:04.578426+00:00",
-      "sources": [
-        {
-          "name": "Nikkei Asia",
-          "kind": "rss",
-          "link": "https://asia.nikkei.com/business/travel-leisure/2-hotel-keihan-properties-in-japan-join-hyatt-s-network"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Făuritoarea de regi, nou-venita și prima femeie lider din Japonia",
-      "summary": "Făuritoarea de regi, nou-venita și prima femeie lider din Japonia",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-22T15:02:04.578426+00:00",
-      "sources": [
-        {
-          "name": "Nikkei Asia",
-          "kind": "rss",
-          "link": "https://asia.nikkei.com/opinion/the-kingmaker-the-upstart-and-japan-s-first-female-leader"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
-      "summary": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-22T15:02:04.578426+00:00",
-      "sources": [
-        {
-          "name": "Nikkei Asia",
-          "kind": "rss",
-          "link": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
-      "summary": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-22T15:02:04.578426+00:00",
-      "sources": [
-        {
-          "name": "Nikkei Asia",
-          "kind": "rss",
-          "link": "https://asia.nikkei.com/economy/demography/schools-become-senior-homes-as-taiwan-singapore-adapt-to-low-birth-rates"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Marta Kos: It's so cruel to demand these reforms from Ukraine. But it's time to deliver, not to debate",
-      "summary": "Marta Kos: „Sergiy, nu pot să-ți spun cât de crud este faptul că trebuie să te ocupi de aceste reforme sângeroase; altfel, nu poți merge mai departe.”",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-22T14:52:00+00:00",
-      "sources": [
-        {
-          "name": "Ukrainska Pravda (EN)",
-          "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/articles/2026/12/22/8068941/"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "România și Bulgaria vor avea echipe vamale comune pentru a combate contrabanda şi traficul de droguri şi produse accizabile",
-      "summary": "Bulgaria şi Romania vor consolida cooperarea între administraţiile lor vamale pentru a combate contrabanda şi traficul de droguri şi produse accizabile, a anunţat marţi Agenţia Vamală Bulgară, scrie Agerpres. Acordul a fost discutat la o întâlnire la Ruse între directorul Agenţiei Vamale Bulgare, Nikolay Shushkov, şi omologul român, preşedintele Autorităţii Vamale Române, Ioana Bădescu. Planurile ",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-22T14:49:26+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/romania-si-bulgaria-vor-avea-echipe-vamale-comune-pentru-a-combate-contrabanda-si-traficul-de-droguri-si-produse-accizabile.html"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Președintele Republici Moldova i-a conferit lui Ion Sterian, directorul general al Transgaz, distincția de stat „Ordinul Libertății”. Ceremo",
-      "summary": "Șeful operatorul național de sistem și transport al gazelor naturale atât din România, cât și din Republica Moldova, Ion Sterian, a primit marți distincția de stat „Ordinul Libertății”  de la Maia Sandu, în cadrul unui eveniment festiv, Palatul Republicii din Chișinău. Anunțul privind acordarea distincției a fost făcut în luna august, cu prilejul Zilei Independenței.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-22T14:36:39+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/economic/presedintele-republici-moldova-i-a-conferit-lui-ion-sterian-directorul-general-al-transgaz-distinctia-de-stat-ordinul-libertatii-ceremonia-a-avut-loc-la-palatul-republicii-din-chi-23864423"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Ilie Bolojan critică bugetul și PSD pentru întocmirea acestuia, dar spune că România nu-și permite acum să rămână fără Guvern",
-      "summary": "Preşedintele PNL, Ilie Bolojan, a declarat marţi, că liberalii vor urmări atent fiecare execuţie bugetară şi vor taxa orice derapaj, însă acum, cel mai grav lucru pentru România ar fi să rămână fără guvern şi fără buget în prag de iarnă. El menţionează că o nouă criză politică ar genera probleme şi costuri uriaşe, iar retrogradarea României la categoria junk ar deveni practic inevitabilă, iar PNL ",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-22T14:32:10+00:00",
+      "title": "Zelenski anunță o remaniere diplomatică majoră și respinge posibile rivalități politice",
+      "summary": "Președintele ucrainean Volodimir Zelenski a propus noi ambasadori în Statele Unite, Marea Britanie și Franța, înlocuindu-l la Londra pe fostul comandant militar Valeri Zalujnîi. Potrivit presei internaționale, mutarea vine pe fondul unor tensiuni legate de viitoarele ambiții electorale ale fostului general.",
+      "category": "război",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-22T17:55:14+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/ilie-bolojan-critica-bugetul-si-psd-pentru-intocmirea-acestuia-dar-spune-ca-romania-nu-si-permite-acum-sa-ramana-acum-fara-guvern-4091381"
+          "link": "https://www.digi24.ro/stiri/externe/zelenski-schimba-ambasadorii-ucrainei-in-sua-marea-britanie-si-franta-cine-il-va-inlocui-pe-generalul-valeri-zalujnii-la-londra-4091659"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/zelenski-i-ar-fi-cerut-lui-valeri-zalujnii-sa-nu-candideze-la-viitoarele-alegeri-prezidentiale-din-ucraina.html"
         }
       ],
-      "ai": false
+      "ai": true
     },
     {
-      "title": "COMUNICAT DE PRESĂ: Luminița Păucean-Fernandes (senator AUR): „Guvernul taie din banii pentru burse și cămine, sacrifică viitorul studențilo",
-      "summary": "Senatorul AUR, Luminița Păucean-Fernandes, acuză Guvernul Luca Niculescu că lovește direct în educație și în studenți prin proiectul bugetului pentru 2027, care taie finanțarea Ministerului Educației și Cercetării cu 21,08% (peste 13,68 miliarde de lei), reducând fondul de burse cu 11,55% și subvențiile pentru cămine și cantine cu 6,32%. Senatorul susține că ministerul prezintă cifre cosmetizate p",
-      "category": "altele",
-      "importance": null,
+      "title": "UE respinge ultimatumul privind garanțiile de securitate pentru Ucraina",
+      "summary": "Oficiali europeni de rang înalt au criticat declarațiile reprezentanților americani potrivit cărora garanțiile de securitate pentru Ucraina depind de un acord mai amplu între Europa și Rusia, calificându le drept inacceptabile.",
+      "category": "război",
+      "importance": 8,
       "status": "single",
-      "date": "2026-12-22T14:04:32+00:00",
+      "date": "2026-12-22T17:10:50+00:00",
       "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/breaking-ue-respinge-ultimatumul-lui-trump-privind-garantiile-de-securitate-pentru-ucraina-vorbe-in-vant.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Volodimir Zelenski a discutat cu Donald Trump despre livrarea de muniție și propuneri de pace",
+      "summary": "Președintele ucrainean a anunțat o nouă convorbire telefonică cu omologul său american, Donald Trump, axată pe furnizarea de rachete interceptoare pentru apărarea aeriană și pe propuneri importante privind încheierea războiului.",
+      "category": "război",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-22T17:08:14+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/zelenski-a-dezvaluit-ca-a-avut-o-noua-discutie-cu-trump-inclusiv-despre-propuneri-importante-privind-incheierea-razboiului-2440180"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Armenia va organiza în 2027 un referendum privind aderarea la Uniunea Europeană și noua Constituție",
+      "summary": "Premierul armean Nikol Pașinian a anunțat că Armenia va organiza în 2027 un referendum privind aderarea la UE și aprobarea noii Constituții, condiție esențială pentru pacea cu Azerbaidjanul. Liderii EAEU au susținut inițiativa erevanului.",
+      "category": "externe",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-22T17:45:41+00:00",
+      "sources": [
+        {
+          "name": "TASS (EN)",
+          "kind": "rss",
+          "link": "https://tass.com/politics/2239617"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/ue/armenia-va-organiza-un-referendum-privind-aderarea-la-uniunea-europeana-si-aprobarea-noii-constitutii-4091633"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Atacuri rusești asupra regiunii Zaporojie: o persoană ucisă și patru rănite",
+      "summary": "Forțele ruse au atacat mai multe cartiere din Zaporojie, ucigând o persoană și rănind alte patru, inclusiv un copil, potrivit administrației militare regionale.",
+      "category": "război",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-22T17:41:00+00:00",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068927/"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Un miliardar rus, acuzat că orchestrează transportul de arme iraniene destinate Rusiei",
+      "summary": "Miliardarul rus Jamaldin Pașaev și-a folosit navele pentru a asigura transferul armamentului și tehnologiei livrate de Teheran către Moscova, sprijinind efortul de război din Ucraina.",
+      "category": "război",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-22T17:39:04+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/rusia/cine-e-jamaldin-pasaev-miliardarul-care-orchestreaza-transportul-armelor-iraniene-spre-rusia-si-ce-rol-joaca-in-razboiul-din-ucraina-4091627"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "MAE avertizează asupra aglomerației la granița cu Bulgaria și a restricțiilor pentru camioane",
+      "summary": "Ministerul Afacerilor Externe a emis o atenționare de călătorie privind traficul intens la frontiera cu Bulgaria, în special la Podul Giurgiu-Ruse, unde autoritățile bulgare introduc restricții pentru vehiculele de mare tonaj.",
+      "category": "România",
+      "importance": 6,
+      "status": "confirmed",
+      "date": "2026-12-22T17:50:33+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/mae-avertizeaza-asupra-aglomeratiei-la-granita-cu-bulgaria-si-anunta-restrictii-pentru-camioane.html"
+        },
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-luminita-paucean-fernandes-senator-aur-guvernul-taie-din-banii-pentru-burse-si-camine-sacrifica-viitorul-studentilor-ii-minte-in-fata-iar-presedintele-olimpic-ta-23864395"
+          "link": "https://www.mediafax.ro/stirile-zilei/atentionare-mae-pentru-romanii-care-merg-in-bulgaria-de-sarbatori-trafic-intens-la-podul-giurgiu-ruse-si-restrictii-pentru-camioane-23864485"
         }
       ],
-      "ai": false
+      "ai": true
+    },
+    {
+      "title": "Administrația Prezidențială a lansat platforma Just.AI pentru inteligența artificială în justiție",
+      "summary": "Administrația Prezidențială a lansat platforma națională Just.AI, un cadru permanent dedicat integrării responsabile a inteligenței artificiale în sistemul judiciar din România pentru eficientizarea procedurilor.",
+      "category": "România",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-22T17:07:39+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/administratia-prezidentiala-a-lansat-platforma-just-ai-dedicata-integrarii-inteligentei-artificiale-in-sistemul-judiciar-4091609"
+        }
+      ],
+      "ai": true
     }
   ],
-  "script_run_time": "2026-12-22T15:02:04.578426+00:00",
-  "ai": false,
-  "model": null,
-  "ai_error": "RuntimeError: Anthropic: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiGy3XfPmsdbq7UgCGsvo, path",
+  "script_run_time": "2026-12-22T17:57:21.057053+00:00",
+  "ai": true,
+  "model": "gemini-3.5-flash-lite",
+  "ai_error": null,
   "keys": {
     "anthropic": true,
     "gemini": true
   },
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 37,
-    "sources_total": 47,
-    "candidates": 46,
+    "sources_ok": 36,
+    "sources_total": 46,
+    "candidates": 40,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 19,
+        "found": 13,
         "used": 6
       },
       "AMK Mapping": {
@@ -219,13 +170,13 @@
       },
       "South Front": {
         "ok": true,
-        "found": 8,
+        "found": 10,
         "used": 6
       },
       "Kiber Boroshno": {
         "ok": true,
-        "found": 15,
-        "used": 4
+        "found": 16,
+        "used": 5
       },
       "BBC News – World": {
         "ok": true,
@@ -410,16 +361,11 @@
       "The Diplomat (Asia-Pacific/security)": {
         "ok": true,
         "found": 40,
-        "used": 5
+        "used": 2
       },
       "Asia Times": {
         "ok": true,
         "found": 20,
-        "used": 6
-      },
-      "Nikkei Asia": {
-        "ok": true,
-        "found": 40,
         "used": 6
       },
       "Yonhap (Coreea de Sud)": {
