@@ -1,91 +1,6 @@
 {
-  "updated": "2026-12-22T20:52:22.639223+00:00",
+  "updated": "2026-12-23T01:26:26.111804+00:00",
   "translations": {
-    "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight": {
-      "title": "SpaceX postpones Starship launch after leak derails latest test flight",
-      "text": "SpaceX a oprit numărătoarea inversă cu puțin peste 20 de minute înainte de decolare, după ce a detectat o problemă la sistemul de combustibil de la sol.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://t.me/AMK_Mapping/42238": {
-      "title": "Great replacement theory",
-      "text": "Great replacement theory",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/": {
-      "title": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
-      "text": "Cu câteva ore înainte, Zelenski a dezvăluit, de asemenea, că Uniunea Europeană va plăti încă 9,85 miliarde de euro (10,5 miliarde USD) Ucrainei înainte de sfârșitul anului 2026.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal": {
-      "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
-      "text": "Restricțiile propuse au scos la iveală diviziunile din Washington, legislatorii pledând pentru controale mai stricte, în ciuda sprijinului acordat de președintele Donald Trump președintelui Nvidia, Jensen Huang.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://t.me/kpszsu/106693": {
-      "title": "🛵 UAV în direcția Dnipro dinspre sud.",
-      "text": "🛵 UAV în direcția Dnipro dinspre sud.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://t.me/kpszsu/106692": {
-      "title": "🛵 Regiunea Harkov: un grup de drone se îndreaptă spre Bohoduhiv.",
-      "text": "🛵 Regiunea Harkov: un grup de drone se îndreaptă spre Bohoduhiv.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf": {
-      "title": "Serbia to seek international help over arms factory blast",
-      "text": "Consiliul Național de Securitate al Serbiei a fost de acord să „internaționalizeze” ancheta privind o explozie soldată cu victime la o fabrică de explozivi, pe fondul informațiilor potrivit cărora serviciile de informații americane suspectează un sabotaj rusesc.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss": {
-      "title": "Ce va însemna sfârșitul misiunii ONU în Liban?",
-      "text": "Forțele de menținere a păcii ale Organizației Națiunilor Unite urmează să părăsească Libanul într-un proces de retragere treptată, dar misiunea ONU din Siria a fost prelungită.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://t.me/kpszsu/106691": {
-      "title": "🛵 Regiunea Sumî: un grup de drone lângă Ohtîrka în direcția regiunii Poltava.",
-      "text": "🛵 Regiunea Sumî: un grup de drone lângă Ohtîrka în direcția regiunii Poltava.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://t.me/kpszsu/106690": {
-      "title": "🏍 Regiunea Cernihiv: UAV cu reacție în direcția Nijin.",
-      "text": "🏍 Regiunea Cernihiv: UAV cu reacție în direcția Nijîn.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://t.me/kpszsu/106689": {
-      "title": "💣 Bombe ghidate aerian în regiunea Dnipropetrovsk.",
-      "text": "💣 Bombe aeriene ghidate în regiunea Dnipropetrovsk.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://t.me/kpszsu/106688": {
-      "title": "🏍 Regiunea Sumî: o dronă cu reacție a trecut pe lângă Konotop, îndreptându-se spre regiunea Cernihiv.",
-      "text": "🏍 Regiunea Sumî: o dronă cu reacție a trecut pe lângă Konotop, îndreptându-se spre regiunea Cernihiv.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/": {
-      "title": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
-      "text": "În cel mai recent proiect al Senatului privind NDAA 2027, legislatorii au extins și consolidat Inițiativa pentru securitatea Ucrainei. Având ca scop „consolidarea capacității Ucrainei de a-și apăra suveranitatea și integritatea teritorială”, inițiativa a autorizat până la 702,68 milioane de euro (750 de milioane de dolari) pentru ca furnizorii americani din domeniul apărării să achiziționeze arme, echipamente, instruire și ajutor militar pentru Kiev.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss": {
-      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-      "text": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss": {
-      "title": "Local New York governments sue Trump over Lake Ontario name change",
-      "text": "Lacul se află de-a lungul graniței dintre SUA și Canada, iar numele său indigen este mai vechi decât ambele țări cu mai bine de un secol.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss": {
-      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-      "text": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-      "date": "2026-12-20T22:16:17.416704+00:00"
-    },
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss": {
-      "title": "Students narrowly escape university fire in Hama, Syria",
-      "text": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
-      "date": "2026-12-21T01:22:46.352454+00:00"
-    },
     "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf": {
       "title": "India news: Opposition demands debate on SIR in Parliament",
       "text": "Sesiunea de iarnă este programată să aibă doar șapte ședințe, ceea ce o face una dintre cele mai scurte sesiuni parlamentare din ultimii ani. Opoziția a criticat durata scurtă.",
@@ -900,6 +815,81 @@
       "title": "Ernst: ‘I bit my tongue’ when it came to Trump many times while in office",
       "text": "Senatoarea Joni Ernst (R-Iowa), care își încheie mandatul, a dezvăluit că a trebuit să-și țină gura în timp ce se afla în funcție atunci când a fost vorba despre unele dintre politicile președintelui Trump legate de Departamentul Apărării (DoD) și de tarifele globale, înainte de a părăsi Senatul peste două săptămâni. „Sunt zile în care [Trump] este foarte frustrat din cauza mea”, a spus ea...",
       "date": "2026-12-22T20:52:22.639223+00:00"
+    },
+    "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot": {
+      "title": "„Nu există un plan imediat” pentru o nouă acțiune împotriva Iranului, declară Trump după discuțiile cu Eisenkot",
+      "text": "Marți, președintele american Donald Trump a minimizat șansele unei noi ofensive americano-israeliene împotriva Iranului, după ce a avut prima sa întâlnire cu noul prim-ministru israelian Gadi Eisenkot.\nCei doi lideri și-au subliniat relațiile excelente după discuții, în cadrul cărora Eisenkot a încercat să câștige respectul lui Trump și să inverseze sprijinul în scădere al SUA pentru Israel pe fondul războaielor din Iran și Gaza.\nÎnsă Trump a declarat că „nu există niciun plan imediat” privind Iranul în urma discuțiilor de la stațiunea sa Mar-a-Lago, sugerând că...",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html": {
+      "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+      "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://t.me/kpszsu/107186": {
+      "title": "📢 Anularea alertei de pericol de utilizare a armelor balistice.",
+      "text": "📢 Anularea alertei de pericol de utilizare a armelor balistice.",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261223002600315": {
+      "title": "Top women's tennis stars flocking to S. Korea for Christmas weekend exhibition",
+      "text": "SEUL, 23 decembrie (Yonhap) -- Șase dintre cele mai bune jucătoare de tenis din lume vor...",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece": {
+      "title": "Trump meets Israel’s PM Eisenkot, says they have no immediate plan' for new military action against Iran",
+      "text": "Liderul american l-a susținut pe Netanyahu la alegerile din Israel din octombrie, dar a declarat că este pe „aceeași lungime de undă” cu Eisenkot atunci când vine vorba de abordarea lor față de Iran.",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261223002200315": {
+      "title": "FM Lim expresses hope to strengthen ties with Ukraine amid diplomatic row",
+      "text": "SEOUL, Dec. 23 (Yonhap) -- South Korea's new Foreign Minister Lim Woongsoon has ...",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://t.me/kpszsu/107185": {
+      "title": "🏍 UAV cu reacție la nord de Nipru, îndreptat spre vest.",
+      "text": "🏍 UAV cu reacție la nord de Dnipro, îndreptat spre vest.\n🏍 Dronă cu reacție la vest de Nikolaev, îndreptată spre nord.",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261223001251315": {
+      "title": "(ȘTIRE PRINCIPALĂ) Banca Coreei va fi mutată la Sejong, ca parte a relocării a 174 de instituții publice",
+      "text": "SEUL, 23 decembrie (Yonhap) -- Banca Coreei (BOK) se va muta în zona administrativă centrală...",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261223002000315": {
+      "title": "Arms agency signs deal with Korean Air to upgrade naval communications systems",
+      "text": "SEUL, 23 decembrie (Yonhap) -- Agenția de stat pentru armament a declarat miercuri că a semnat un ...",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss": {
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "text": "Explozia din 4 august 2020 a ucis peste 220 de persoane, a rănit mii de oameni și a distrus zone întregi din capitala libaneză.",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://thehill.com/regulation/court-battles/6298547-santacon-organizer-pleads-guilty/": {
+      "title": "Organizatorul SantaCon pledează vinovat la acuzația de evaziune fiscală după ce a fost acuzat că a încasat 1,4 milioane USD",
+      "text": "Stefan Pildes, fostul organizator al turului anual al barurilor SantaCon, a pledat marți vinovat de depunerea unei declarații fiscale false, după ce a fost acuzat că a sustras peste 1,4 milioane USD strânși în scopuri caritabile între 2019 și 2024. Pildes a încheiat un acord de recunoaștere a vinovăției prin care se obligă să depună noi declarații fiscale pentru anii 2020-2024, precum și...",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261223002100315": {
+      "title": "(URGENT) BOK urmează să se mute la Sejong în cadrul procesului de relocare a 174 de instituții publice",
+      "text": "(END)",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://t.me/kpszsu/107184": {
+      "title": "☄️ Amenințarea utilizării armelor balistice din Kursk",
+      "text": "☄️ Amenințarea utilizării armelor balistice din Kursk",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://tass.com/politics/2239691": {
+      "title": "Russia’s emergency chief reveals staff death toll from Ukrainian attacks since 2022",
+      "text": "Ministerul Situațiilor de Urgență al Rusiei a sporit protecția unităților sale din zonele de frontieră din Donbas și Novorossia, echipându-le cu detectoare de drone, echipamente blindate și plase anti-drone, a declarat Alexander Kurenkov.",
+      "date": "2026-12-23T01:26:26.111804+00:00"
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss": {
+      "title": "SpaceX completes historic double-catch of orbital rocket",
+      "text": "SpaceX a reușit o captură istorică dublă a navei sale spațiale Starship.",
+      "date": "2026-12-23T01:26:26.111804+00:00"
     }
   },
   "archived": {
@@ -1313,7 +1303,38 @@
     "https://thehill.com/homenews/state-watch/6297993-georgia-judge-overturns-house-election/": "2026-12-22T20:52:22.639223+00:00",
     "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss": "2026-12-22T20:52:22.639223+00:00",
     "https://tass.com/world/2239665": "2026-12-22T20:52:22.639223+00:00",
-    "https://thehill.com/homenews/senate/6297936-jonni-ernst-trump-defense-tariffs/": "2026-12-22T20:52:22.639223+00:00"
+    "https://thehill.com/homenews/senate/6297936-jonni-ernst-trump-defense-tariffs/": "2026-12-22T20:52:22.639223+00:00",
+    "https://www.mediafax.ro/externe/trump-s-a-intalnit-cu-noul-premier-al-israelului-presedintele-sua-afirma-ca-nu-exista-planuri-imediate-pentru-noi-atacuri-asupra-iranului-23864588": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.mediafax.ro/sport/nba-se-extinde-cu-o-noua-echipa-in-las-vegas-investitia-este-estimata-la-13-miliarde-de-dolari-23864585": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.mediafax.ro/externe/scandalul-de-spionaj-din-grecia-pune-din-nou-presiune-pe-guvern-opozitia-cere-demisia-premierului-kyriakos-mitsotakis-si-alegeri-anticipate-23864582": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.g4media.ro/lazio-roma-castiga-supercupa-italiei-dupa-victoria-impotriva-interului-in-finala-2-1.html": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.mediafax.ro/cultura-media/descoperire-arheologica-de-exceptie-in-grecia-in-locul-in-care-aristotel-l-a-educat-pe-alexandru-cel-mare-23864572": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.digi24.ro/stiri/actualitate/evenimente/istoricul-madalin-hodor-daca-nicolae-ceausescu-nu-ar-fi-inghetat-la-intrarea-oamenilor-in-piata-el-n-ar-fi-plecat-din-sediul-cc-4091859": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.digi24.ro/stiri/complicele-amianei-pastina-acuzate-de-sprijin-in-uciderea-mamei-pentru-avere-raman-in-arest-preventiv-4091889": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.mediafax.ro/sport/cristi-chivu-a-pierdut-duelul-cu-gattuso-lazio-a-castigat-supercupa-italiei-dupa-2-1-cu-inter-23864568": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.digi24.ro/stiri/doi-morti-si-trei-raniti-intr-un-accident-produs-in-judetul-braila-dupa-ce-o-masina-s-a-rasturnat-pe-un-drum-comunal-4091883": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.digi24.ro/stiri/trei-romani-acuzati-de-furturi-de-milioane-de-lire-sterline-din-locuintele-unor-persoane-bogate-din-marea-britanie-4091863": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.digi24.ro/stiri/externe/cel-putin-sase-oameni-au-murit-in-urma-atacurilor-rusesti-de-marti-asupra-orasului-ucrainean-zaporojie-noua-raniti-inclusiv-un-copil-4091865": "2026-12-23T01:26:26.111804+00:00",
+    "https://hotnews.ro/predictia-lui-merz-dupa-iarna-brutala-din-ucraina-ce-dovezi-incontestabile-i-a-trimis-moscova-intre-timp-2440013": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.mediafax.ro/tehnologie/premiera-in-industria-spatiala-spacex-a-recuperat-ambele-trepte-ale-rachetei-starship-in-cadrul-aceleiasi-misiuni-23864564": "2026-12-23T01:26:26.111804+00:00",
+    "https://hotnews.ro/donald-trump-a-facut-o-numire-cheie-la-casa-alba-cine-va-fi-noul-om-din-umbra-al-liderului-american-2440272": "2026-12-23T01:26:26.111804+00:00",
+    "https://hotnews.ro/decizia-guvernului-ce-amendamente-a-acceptat-la-bugetul-pe-2027-pe-care-isi-asuma-raspunderea-unde-merg-banii-2440278": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.g4media.ro/accident-grav-intre-viziru-si-tufesti-in-judetul-braila-o-persoana-a-murit-alte-patru-sunt-ranite.html": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html": "2026-12-23T01:26:26.111804+00:00",
+    "https://t.me/kpszsu/107186": "2026-12-23T01:26:26.111804+00:00",
+    "https://en.yna.co.kr/view/AEN20261223002600315": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece": "2026-12-23T01:26:26.111804+00:00",
+    "https://en.yna.co.kr/view/AEN20261223002200315": "2026-12-23T01:26:26.111804+00:00",
+    "https://t.me/kpszsu/107185": "2026-12-23T01:26:26.111804+00:00",
+    "https://en.yna.co.kr/view/AEN20261223001251315": "2026-12-23T01:26:26.111804+00:00",
+    "https://en.yna.co.kr/view/AEN20261223002000315": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss": "2026-12-23T01:26:26.111804+00:00",
+    "https://thehill.com/regulation/court-battles/6298547-santacon-organizer-pleads-guilty/": "2026-12-23T01:26:26.111804+00:00",
+    "https://en.yna.co.kr/view/AEN20261223002100315": "2026-12-23T01:26:26.111804+00:00",
+    "https://t.me/kpszsu/107184": "2026-12-23T01:26:26.111804+00:00",
+    "https://tass.com/politics/2239691": "2026-12-23T01:26:26.111804+00:00",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss": "2026-12-23T01:26:26.111804+00:00"
   },
   "last_digest_date": "2026-12-22",
   "alerted": {
