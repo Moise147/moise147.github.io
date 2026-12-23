@@ -1,207 +1,165 @@
 {
   "news": [
     {
-      "title": "Intensificarea atacurilor rusești în Ucraina și discuții despre armistițiu",
-      "summary": "Atacurile rusești cu drone și rachete s-au intensificat în regiuni precum Zaporojie și Kiev înaintea unor posibile pauze de Crăciun. Între timp, experții analizează dacă scurte armistiții festive ar putea conduce la o încetare mai lungă a focului.",
+      "title": "Atacuri rusești masive asupra Ucrainei: Avarii la Kiev și amenințări la barajul hidrocentralei",
+      "summary": "Aproximativ 360.000 de locuințe din Kiev au rămas fără electricitate în urma unor bombardamente nocturne care au vizat infrastructura esențială. De asemenea, Ucraina acuză forțele ruse că au încercat să avarieze barajul hidrocentralei din capitală.",
       "category": "război",
-      "importance": 8,
+      "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-23T07:50:51+00:00",
+      "date": "2026-12-23T15:36:37+00:00",
       "sources": [
         {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/107269"
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/aproape-360-000-de-locuinte-din-kiev-fara-electricitate-dupa-bombardamentele-rusesti-zelenski-o-cruzime-irationala-4092495"
         },
         {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/107268"
-        },
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/107267"
-        },
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/107266"
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/ucraina-acuza-rusia-ca-a-incercat-sa-avarieze-barajul-hidrocentralei-de-la-kiev.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Guvernul își angajează răspunderea în Parlament pe bugetul pentru 2027",
-      "summary": "Executivul își angajează răspunderea în plenul reunit al Parlamentului asupra proiectului legii bugetului de stat și a bugetului asigurărilor sociale pentru anul 2027. Opoziția, prin vocea AUR, critică decizia ca fiind un derapaj democratic și analizează posibilitatea contestării la Curtea Constituțională.",
-      "category": "politică",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-23T07:48:02+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/guvernul-isi-angajeaza-astazi-raspunderea-in-parlament-pe-legea-bugetului-pentru-2027-4091345"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-petrisor-peiu-aur-angajarea-raspunderii-pe-buget-reprezinta-un-nou-derapaj-democratic-pnl-si-usr-sunt-complicii-psd-23864664"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Explozii la o fabrică de armament din Serbia: anchetă privind un atac rus cu drone",
-      "summary": "Potrivit unor oficiali occidentali și investigații recente citate de presă, o serie de explozii devastatoare la o fabrică de muniție din Serbia ar fi fost provocate de drone înarmate, la ordinul Rusiei. Incidentul s-a soldat cu numeroase victime.",
+      "title": "Ucraina a aprobat un buget de stat record pentru apărare în 2027",
+      "summary": "Președintele Volodimir Zelenski a aprobat bugetul de stat pentru anul 2027, care alocă o sumă record de 100 de miliarde de euro pentru apărare, cel mai mare nivel din lume raportat la PIB.",
       "category": "război",
       "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-23T07:42:05+00:00",
+      "status": "single",
+      "date": "2026-12-23T15:15:29+00:00",
       "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/ue/urca-treptat-pe-scara-escaladarii-exploziile-de-la-fabrica-din-serbia-uzina-ar-fi-fost-atacata-cu-drone-la-ordinul-rusiei-nyt-4092013"
-        },
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/drone-inarmate-lansate-la-ordinul-rusiei-principala-ipoteza-pentru-exploziile-din-serbia-soldate-cu-20-de-morti-2440413"
+          "link": "https://hotnews.ro/buget-record-de-razboi-aprobat-de-zelenski-100-000-000-000-de-euro-cel-mai-mare-din-lume-raportat-la-pib-cat-aloca-rusii-2440875"
         }
       ],
       "ai": true
     },
     {
-      "title": "Se deschide circulația pe tronsonul Bacău-Roman Sud al Autostrăzii Moldovei",
-      "summary": "Un nou sector de peste 30 de kilometri de pe Autostrada Moldovei (A7), între Bacău și Roman Sud, este deschis circulației rurose. Astfel, șoferii pot circula în regim de autostradă în mod continuu de la București până la Roman.",
-      "category": "România",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-23T07:12:19+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/astazi-se-deschide-circulatia-pe-inca-un-tronson-de-pe-autostrada-moldovei-intre-bacau-si-roman.html"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/economic/astazi-se-deschide-circulatia-pe-inca-un-tronson-de-pe-autostrada-moldovei-a7-intre-bacau-si-roman-sud-23864647"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Cel puțin 12 morți în urma unor atacuri aeriene pakistaneze în Afganistan",
-      "summary": "Cel puțin 12 persoane, majoritatea femei și copii, au murit în urma unor lovituri aeriene efectuate de Pakistan pe teritoriul afgan. Atacurile vin pe fondul unor tensiuni amplificate de un incident recent la o exploatare minieră.",
-      "category": "externe",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-23T07:47:55+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/cel-putin-12-morti-si-20-de-raniti-in-urma-unor-atacuri-aeriene-pakistaneze-in-afganistan-majoritatea-victimelor-sunt-femei-si-copii.html"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/cel-putin-12-morti-si-20-de-raniti-in-urma-unor-atacuri-aeriene-pakistaneze-in-afganistan-anunta-guvernul-taliban-23864646"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Donald Trump s-a întâlnit cu noul premier israelian, Gadi Eisenkot",
-      "summary": "Președintele american Donald Trump l-a primit pe noul premier al Israelului, discuțiile incluzând perspectivele unor ofensive regionale și viitorul asistenței militare. Trump a minimizat șansele unei noi acțiuni majore împotriva Iranului.",
-      "category": "externe",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-23T07:39:06+00:00",
-      "sources": [
-        {
-          "name": "Tagesschau (DE)",
-          "kind": "rss",
-          "link": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/sua/donald-trump-si-noul-premier-israelian-intalnire-de-peste-o-ora-ce-a-spus-liderul-sua-despre-o-ofensiva-impotriva-iranului-4091985"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Eurobarometru: Încrederea românilor în UE a crescut la 55%",
-      "summary": "Încrederea populației din România în Uniunea Europeană a urcat la 55%, plasându-se peste media comunitară. Cu toate acestea, creșterea prețurilor rămâne o îngrijorare majoră, iar 59% dintre cetățeni se declară nemulțumiți de funcționarea democrației interne.",
+      "title": "Franța a devansat alegerile prezidențiale din 2027 pentru datele de 11 și 25 aprilie",
+      "summary": "Palatul Élysée a anunțat că primul și al doilea tur al alegerilor prezidențiale din Franța din 2027 vor avea loc pe 11 și 25 aprilie, cu o săptămână mai devreme decât se plănuise inițial, pentru a evita un vot programat imediat după mitingurile de 1 Mai.",
       "category": "politică",
       "importance": 7,
-      "status": "single",
-      "date": "2026-12-23T07:26:59+00:00",
+      "status": "confirmed",
+      "date": "2026-12-23T15:41:17+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
+          "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/increderea-romanilor-in-ue-a-crescut-la-55-dar-59-sunt-nemultumiti-de-modul-in-care-functioneaza-democratia-eurobarometru.html"
+          "link": "https://hotnews.ro/decizie-de-ultim-moment-in-franta-data-alegerilor-prezidentiale-a-fost-schimbata-2440910"
+        },
+        {
+          "name": "France 24 (EN)",
+          "kind": "rss",
+          "link": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote"
         }
       ],
       "ai": true
     },
     {
-      "title": "Federația Internațională de Scrimă mută competițiile în afara UE pentru sportivii ruși",
-      "summary": "Pentru a permite participarea sportivilor ruși și belaruși în pofida sancțiunilor europene, Federația Internațională de Scrimă a decis să mute competițiile programate în primele luni ale lui 2027 în afara Uniunii Europene.",
-      "category": "externe",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-23T06:25:25+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/federatia-internationala-de-scrima-muta-competitiile-in-afara-ue-pentru-a-permite-participarea-sportivilor-rusi.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Accident rutier cu nouă mașini pe autostrada A7, sensul spre București",
-      "summary": "Nouă autovehicule au fost implicate într-un carambol pe autostrada A7, în județul Vrancea, soldat cu rănirea unui bărbat de 33 de ani. Traficul rutier pe sensul spre Capitală a fost temporar blocat.",
+      "title": "Guvernul a suplimentat bugetul Sănătății cu un miliard de lei din Fondul de rezervă",
+      "summary": "Executivul a aprobat suplimentarea bugetului Casei Naționale de Asigurări de Sănătate cu un miliard de lei pentru plata medicamentelor compensate și gratuite, a serviciilor medicale și a concediilor medicale.",
       "category": "România",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-23T07:47:50+00:00",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-23T15:28:30+00:00",
       "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/bugetul-casei-nationale-de-asigurari-de-sanatate-va-fi-suplimentat-cu-1-miliard-de-lei-pentru-plata-medicamentelor-compensate-si-gratuite-si-a-concediilor-medicale.html"
+        },
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/evenimente/accident-cu-noua-masini-pe-a7-sensul-spre-bucuresti-un-barbat-a-fost-ranit-traficul-este-blocat-4092005"
+          "link": "https://www.digi24.ro/stiri/economie/alexandru-nazare-anunta-suplimentarea-cu-un-miliard-de-lei-a-bugetului-pentru-sanatate-inainte-de-finalul-anului-4092793"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/sanatate/inca-un-miliard-de-lei-pentru-medicamente-compensate-si-concedii-medicale-rogobete-sanatatea-nu-se-conduce-cu-foarfeca-bugetara-23864991"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/economic/guvernul-aloca-peste-115-miliarde-de-lei-pentru-agricultura-sanatate-interne-si-justitie-23864992"
         }
       ],
       "ai": true
     },
     {
-      "title": "Brandul „ZECE” va înlocui rețeaua Carrefour în România",
-      "summary": "După preluarea operațiunilor de către Pavăl Holding, magazinele Carrefour din România vor fi rebranduite treptat sub denumirea „ZECE”, fiind prezentat deja noul logo care va marca această tranziție.",
+      "title": "Guvernul extinde atribuțiile Băncii de Investiții și Dezvoltare și pregătește fondul ROBoost",
+      "summary": "A fost aprobată o ordonanță de urgență pentru extinderea atribuțiilor Băncii de Investiții și Dezvoltare în vederea mobilizării de capital privat, fiind vizată lansarea fondului ROBoost în primul trimestru din 2027.",
       "category": "economie",
       "importance": 6,
       "status": "single",
-      "date": "2026-12-23T07:24:31+00:00",
+      "date": "2026-12-23T15:48:19+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/economic/guvernul-extinde-rolul-bid-pentru-finantarea-companiilor-fondul-roboost-ar-putea-fi-lansat-in-2027-23865002"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Relații internaționale și boicoturi legate de Eurovision 2027 pe fondul situației din Orientul Mijlociu",
+      "summary": "Comisia Europeană și Israelul au convenit asupra unei foi de parcurs privind cooperarea bilaterală și situația din Fâșia Gaza. În paralel, mai multe state, printre care Spania, Olanda și Slovenia, au anunțat că nu vor participa la Eurovision 2027 din cauza prezenței Israelului în concurs.",
+      "category": "externe",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-23T15:24:31+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/foaie-de-parcurs-stabilita-de-comisia-europeana-si-israel-privind-cooperarea-bilaterala-fasia-gaza-si-autoritatea-palestiniana.html"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/spania-nu-va-participa-la-concursul-eurovision-2027-in-semn-de-protest-fata-de-prezenta-israelului-in-concurs-olanda-si-slovenia-au-declarat-deja-ca-nu-vor-participa-la-evenimentul-de-anul-viitor-d.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Controverse politice după ce PSD a atacat la CCR legea privind eliminarea supraimpozitării part-time",
+      "summary": "Reprezentanți ai PNL au criticat decizia social-democraților de a ataca la Curtea Constituțională legea care elimină supraimpozitarea contractelor de muncă part-time, acuzând o tentativă de blocare a măsurii.",
+      "category": "politică",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-23T15:17:13+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/deputata-raluca-turcan-pnl-dupa-ce-social-democratii-au-atacat-la-ccr-legea-privind-eliminarea-supraimpozitarii-contractelor-part-time-daca-muncesti-doua-ore-psd-te-pune-sa-platesti-pent.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Tesla Model Y depășește Dacia Sandero în topul vânzărilor auto din Europa",
+      "summary": "Datele de pe piața auto europeană arată că Dacia Sandero a fost depășită pe final de an de Tesla Model Y, care a devenit cel mai înmatriculat autoturism din Europa în 2026, cu putin peste 200.000 de unități pentru modelul românesc.",
+      "category": "economie",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-23T14:40:42+00:00",
       "sources": [
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/foto-cum-arata-viitorul-logo-al-magazinelor-dupa-disparitia-carrefour-din-romania-2440421"
+          "link": "https://hotnews.ro/dacia-sandero-depasita-pe-final-de-an-europa-are-un-nou-lider-pe-piata-auto-2440862"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-23T07:53:38.541376+00:00",
+  "script_run_time": "2026-12-23T15:49:37.967964+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -211,33 +169,33 @@
   },
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 36,
+    "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 45,
+    "candidates": 42,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
-        "ok": true,
-        "found": 20,
-        "used": 6
-      },
-      "AMK Mapping": {
         "ok": true,
         "found": 17,
         "used": 6
       },
+      "AMK Mapping": {
+        "ok": true,
+        "found": 20,
+        "used": 6
+      },
       "South Front": {
         "ok": true,
-        "found": 8,
+        "found": 7,
         "used": 6
       },
       "Kiber Boroshno": {
         "ok": true,
         "found": 18,
-        "used": 6
+        "used": 5
       },
       "BBC News – World": {
         "ok": true,
-        "found": 35,
+        "found": 29,
         "used": 6
       },
       "The Guardian – World": {
@@ -321,9 +279,9 @@
         "used": 6
       },
       "Politico Europe": {
-        "ok": true,
-        "found": 10,
-        "used": 6
+        "ok": false,
+        "found": 0,
+        "used": 0
       },
       "EUobserver": {
         "ok": true,
@@ -368,7 +326,7 @@
       "NPR – World": {
         "ok": true,
         "found": 10,
-        "used": 6
+        "used": 3
       },
       "The New York Times – World": {
         "ok": true,
