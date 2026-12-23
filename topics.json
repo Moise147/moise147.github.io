@@ -1,8 +1,209 @@
 {
-  "generated": "2026-12-23T01:26:26.111804+00:00",
+  "generated": "2026-12-23T07:53:38.541376+00:00",
   "day": "2026-12-23",
-  "count": 25,
+  "count": 60,
   "topics": [
+    {
+      "title": "Cel puțin 12 morți și 20 de răniți în urma unor atacuri aeriene pakistaneze în Afganistan / Majoritatea victimelor sunt femei și copii",
+      "summary": "Majoritatea victimelor sunt femei și copii, potrivit autorităților de la Kabul. Atacurile au loc pe fondul unor noi tensiuni între cele două țări vecine, după un incident soldat cu victime la una dintre cele mai importante exploatări miniere din Pakistan, transmite Mediafax.",
+      "date": "2026-12-23T07:47:55+00:00",
+      "sources": [
+        "G4Media.ro",
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Cel puțin 12 morți și 20 de răniți în urma unor atacuri aeriene pakistaneze în Afganistan / Majoritatea victimelor sunt femei și copii",
+          "link": "https://www.g4media.ro/cel-putin-12-morti-si-20-de-raniti-in-urma-unor-atacuri-aeriene-pakistaneze-in-afganistan-majoritatea-victimelor-sunt-femei-si-copii.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-23T07:47:55+00:00"
+        },
+        {
+          "title": "Cel puțin 12 morți și 20 de răniți în urma unor atacuri aeriene pakistaneze în Afganistan, anunță guvernul taliban",
+          "link": "https://www.mediafax.ro/externe/cel-putin-12-morti-si-20-de-raniti-in-urma-unor-atacuri-aeriene-pakistaneze-in-afganistan-anunta-guvernul-taliban-23864646",
+          "source": "Mediafax",
+          "date": "2026-12-23T07:01:40+00:00"
+        }
+      ],
+      "id": "t1"
+    },
+    {
+      "title": "Astăzi se deschide circulația pe încă un tronson de pe Autostrada Moldovei, între Bacău și Roman",
+      "summary": "Miercuri, 23 decembrie, se deschide circulația pe tronsonul Bacău-Roman Sud al Autostrăzii Moldovei (A7). Este vorba despre 30,3 kilometri. În aceste condiții, se va putea circula neîntrerupt în regim de autostradă de la București la Roman, potrivit Mediafax.",
+      "date": "2026-12-23T07:12:19+00:00",
+      "sources": [
+        "G4Media.ro",
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Astăzi se deschide circulația pe încă un tronson de pe Autostrada Moldovei, între Bacău și Roman",
+          "link": "https://www.g4media.ro/astazi-se-deschide-circulatia-pe-inca-un-tronson-de-pe-autostrada-moldovei-intre-bacau-si-roman.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-23T07:12:19+00:00"
+        },
+        {
+          "title": "Astăzi se deschide circulația pe încă un tronson de pe Autostrada Moldovei (A7), între Bacău și Roman Sud",
+          "link": "https://www.mediafax.ro/economic/astazi-se-deschide-circulatia-pe-inca-un-tronson-de-pe-autostrada-moldovei-a7-intre-bacau-si-roman-sud-23864647",
+          "source": "Mediafax",
+          "date": "2026-12-23T06:56:16+00:00"
+        }
+      ],
+      "id": "t2"
+    },
+    {
+      "title": "Russian Defense Ministry increases equipment reserves in special op area",
+      "summary": "Generalul Alexander Sanchik, ministrul adjunct al Apărării, a subliniat că inamicul folosește în mod activ drone, rachete și arme ghidate de precizie de fabricație occidentală",
+      "date": "2026-12-23T07:50:09+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Russian Defense Ministry increases equipment reserves in special op area",
+          "link": "https://tass.com/defense/2239771",
+          "source": "TASS (EN)",
+          "date": "2026-12-23T07:50:09+00:00"
+        }
+      ],
+      "id": "t3"
+    },
+    {
+      "title": "🏍🛵 Drone în Zaporojia dinspre est și sud.",
+      "summary": "🏍🛵 Drone în Zaporojie din est și sud.",
+      "date": "2026-12-23T07:50:51+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍🛵 Drone în Zaporojia dinspre est și sud.",
+          "link": "https://t.me/kpszsu/107269",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-23T07:50:51+00:00"
+        }
+      ],
+      "id": "t4"
+    },
+    {
+      "title": "Number of drones downed en route to Moscow reaches 72",
+      "summary": "Zece drone au fost distruse de sistemul de apărare aeriană al Ministerului Apărării",
+      "date": "2026-12-23T07:42:11+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Number of drones downed en route to Moscow reaches 72",
+          "link": "https://tass.com/emergencies/2239769",
+          "source": "TASS (EN)",
+          "date": "2026-12-23T07:42:11+00:00"
+        }
+      ],
+      "id": "t5"
+    },
+    {
+      "title": "„Urcă treptat pe scara escaladării”. Exploziile de la fabrica din Serbia: uzina ar fi fost atacată cu drone la ordinul Rusiei (NYT)",
+      "summary": "La ordinul Rusiei, se pare că, în această lună, drone înarmate au atacat o fabrică de muniție sârbă, provocând explozii care au ucis cel puțin 20 de persoane și au devastat o mare parte din orașul din apropiere, potrivit unor oficiali occidentali care au cunoștințe despre anchetă.",
+      "date": "2026-12-23T07:42:05+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "„Urcă treptat pe scara escaladării”. Exploziile de la fabrica din Serbia: uzina ar fi fost atacată cu drone la ordinul Rusiei (NYT)",
+          "link": "https://www.digi24.ro/stiri/externe/ue/urca-treptat-pe-scara-escaladarii-exploziile-de-la-fabrica-din-serbia-uzina-ar-fi-fost-atacata-cu-drone-la-ordinul-rusiei-nyt-4092013",
+          "source": "Digi24",
+          "date": "2026-12-23T07:42:05+00:00"
+        }
+      ],
+      "id": "t6"
+    },
+    {
+      "title": "Regiunea Kiev:",
+      "summary": "Regiunea Kiev: 🏍 Drone cu reacție asupra orașelor Brovary, Irpin, Bucea, Kiev.",
+      "date": "2026-12-23T07:40:21+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "Regiunea Kiev:",
+          "link": "https://t.me/kpszsu/107267",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-23T07:40:21+00:00"
+        }
+      ],
+      "id": "t7"
+    },
+    {
+      "title": "🏍 Un grup de drone cu reacție din regiunea Sumî – spre regiunea Cernigov, îndreptându-se spre Mena, Cernigov.",
+      "summary": "🏍 Un grup de drone cu reacție din regiunea Sumî - spre regiunea Cernigău, îndreptându-se spre Mena, Cernigău.",
+      "date": "2026-12-23T07:39:35+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 Un grup de drone cu reacție din regiunea Sumî – spre regiunea Cernigov, îndreptându-se spre Mena, Cernigov.",
+          "link": "https://t.me/kpszsu/107266",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-23T07:39:35+00:00"
+        }
+      ],
+      "id": "t8"
+    },
+    {
+      "title": "Încrederea românilor în UE a crescut la 55%, dar 59% sunt nemulţumiţi de modul în care funcţionează democraţia (Eurobarometru)",
+      "summary": "Încrederea românilor în Uniunea Europeană a crescut cu şapte puncte procentuale faţă de primăvara anului 2026, ajungând la 55%, peste media europeană de 49%.",
+      "date": "2026-12-23T07:26:59+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Încrederea românilor în UE a crescut la 55%, dar 59% sunt nemulţumiţi de modul în care funcţionează democraţia (Eurobarometru)",
+          "link": "https://www.g4media.ro/increderea-romanilor-in-ue-a-crescut-la-55-dar-59-sunt-nemultumiti-de-modul-in-care-functioneaza-democratia-eurobarometru.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-23T07:26:59+00:00"
+        }
+      ],
+      "id": "t9"
+    },
+    {
+      "title": "Cum a provocat Rusia explozia de la fabrica de armament din Serbia. Dezvăluiri despre catastrofa cu 20 de morți și 1.700 de răniți",
+      "summary": "La ordinul Rusiei, drone înarmate au atacat uzina Prva Iskra dikn Serbia, provocând explozia devastatoare, care a distrus satul în care se afla, dezvăluie New York Times.",
+      "date": "2026-12-23T07:24:00+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Cum a provocat Rusia explozia de la fabrica de armament din Serbia. Dezvăluiri despre catastrofa cu 20 de morți și 1.700 de răniți",
+          "link": "https://hotnews.ro/drone-inarmate-lansate-la-ordinul-rusiei-principala-ipoteza-pentru-exploziile-din-serbia-soldate-cu-20-de-morti-2440413",
+          "source": "HotNews.ro",
+          "date": "2026-12-23T07:24:00+00:00"
+        }
+      ],
+      "id": "t10"
+    },
+    {
+      "title": "Un viitor mai sănătos poate începe la școală: cum modelează Programul pentru școli al Uniunii Europene obiceiurile alimentare sănătoase pe tot parcursul vieții",
+      "summary": "În timp ce Uniunea Europeană negociază viitorul Programului pentru școli după 2027, România își pregătește Planul de parteneriat național și regional pentru perioada 2028–2034.",
+      "date": "2026-12-23T07:21:00+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Un viitor mai sănătos poate începe la școală: cum modelează Programul pentru școli al Uniunii Europene obiceiurile alimentare sănătoase pe tot parcursul vieții",
+          "link": "https://hotnews.ro/un-viitor-mai-sanatos-poate-incepe-la-scoala-2440418",
+          "source": "HotNews.ro",
+          "date": "2026-12-23T07:21:00+00:00"
+        }
+      ],
+      "id": "t11"
+    },
     {
       "title": "Russia’s emergency chief reveals staff death toll from Ukrainian attacks since 2022",
       "summary": "Ministerul Situațiilor de Urgență al Rusiei a sporit protecția unităților sale din zonele de frontieră din Donbas și Novorossia, echipându-le cu detectoare de drone, echipamente blindate și plase anti-drone, a declarat Alexander Kurenkov.",
@@ -18,7 +219,75 @@
           "date": "2026-12-23T00:51:00+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t12"
+    },
+    {
+      "title": "Se vede fum ridicându-se deasupra podului „Nord” din Kiev, în urma impactului a două rachete balistice rusești Iskander-M.",
+      "summary": "Se vede fum ridicându-se deasupra podului „Nord” din Kiev, în urma impactului a două rachete balistice rusești Iskander-M.",
+      "date": "2026-12-23T07:34:28+00:00",
+      "sources": [
+        "AMK Mapping"
+      ],
+      "items": [
+        {
+          "title": "Se vede fum ridicându-se deasupra podului „Nord” din Kiev, în urma impactului a două rachete balistice rusești Iskander-M.",
+          "link": "https://t.me/AMK_Mapping/42360",
+          "source": "AMK Mapping",
+          "date": "2026-12-23T07:34:28+00:00"
+        }
+      ],
+      "id": "t13"
+    },
+    {
+      "title": "FOTO. Cum arată viitorul logo al magazinelor, după dispariția Carrefour din România",
+      "summary": "După ce Pavăl Holding a confirmat marți dimineață că brandul ZECE va înlocui treptat brandul Carrefour în România, lanțul de magazine a prezentat și noul logo care va lua locul Carrefour.",
+      "date": "2026-12-23T07:24:31+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "FOTO. Cum arată viitorul logo al magazinelor, după dispariția Carrefour din România",
+          "link": "https://hotnews.ro/foto-cum-arata-viitorul-logo-al-magazinelor-dupa-disparitia-carrefour-din-romania-2440421",
+          "source": "HotNews.ro",
+          "date": "2026-12-23T07:24:31+00:00"
+        }
+      ],
+      "id": "t14"
+    },
+    {
+      "title": "Atacurile rusești asupra orașului Zaporojie s-au intensificat înaintea armistițiului de Crăciun. Șase persoane au murit, iar alte nouă, rănite",
+      "summary": "Atacurile rusești asupra orașului Zaporojie din Ucraina s-au intensificat înaintea instalării armistițiului de Crăciun, iar cel mai recent raid, desfășurat în noaptea de 22 decembrie, s-a soldat cu șase morți și nouă răniți.",
+      "date": "2026-12-23T06:56:24+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Atacurile rusești asupra orașului Zaporojie s-au intensificat înaintea armistițiului de Crăciun. Șase persoane au murit, iar alte nouă, rănite",
+          "link": "https://www.mediafax.ro/externe/atacurile-rusesti-asupra-orasului-zaporojie-s-au-intensificat-inaintea-armistitiului-de-craciun-sase-persoane-au-murit-iar-alte-noua-ranite-23864645",
+          "source": "Mediafax",
+          "date": "2026-12-23T06:56:24+00:00"
+        }
+      ],
+      "id": "t15"
+    },
+    {
+      "title": "Federația Internațională de Scrimă mută competițiile în afara UE pentru a permite participarea sportivilor ruși",
+      "summary": "Federația Internațională de Scrimă a decis să mute competițiile în afara UE pentru a permite participarea sportivilor ruși. Franța, Germania, Italia, Ungaria și Bulgaria au pierdut dreptul de a organiza competiții între ianuarie și martie 2027.",
+      "date": "2026-12-23T06:25:25+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Federația Internațională de Scrimă mută competițiile în afara UE pentru a permite participarea sportivilor ruși",
+          "link": "https://www.g4media.ro/federatia-internationala-de-scrima-muta-competitiile-in-afara-ue-pentru-a-permite-participarea-sportivilor-rusi.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-23T06:25:25+00:00"
+        }
+      ],
+      "id": "t16"
     },
     {
       "title": "FM Lim expresses hope to strengthen ties with Ukraine amid diplomatic row",
@@ -35,7 +304,7 @@
           "date": "2026-12-23T01:18:27+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t17"
     },
     {
       "title": "🏍 UAV cu reacție la nord de Nipru, îndreptat spre vest.",
@@ -52,7 +321,7 @@
           "date": "2026-12-23T01:16:14+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t18"
     },
     {
       "title": "Predicția lui Merz după „iarna brutală” din Ucraina. Ce „dovezi incontestabile” i-a trimis Moscova între timp",
@@ -69,7 +338,387 @@
           "date": "2026-12-22T22:00:27+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t19"
+    },
+    {
+      "title": "Cum influențează spațiul de lucru productivitatea angajaților. Ce aduce nou conceptul ARC Office Experience",
+      "summary": "Calitatea mediului interior, eficiența energetică, facilitățile dedicate angajaților și accesibilitatea au devenit criterii importante în alegerea unui spațiu de birouri.",
+      "date": "2026-12-23T07:48:27+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Cum influențează spațiul de lucru productivitatea angajaților. Ce aduce nou conceptul ARC Office Experience",
+          "link": "https://hotnews.ro/cum-influenteaza-spatiul-de-lucru-productivitatea-angajatilor-ce-aduce-nou-conceptul-arc-office-experience-2440447",
+          "source": "HotNews.ro",
+          "date": "2026-12-23T07:48:27+00:00"
+        }
+      ],
+      "id": "t20"
+    },
+    {
+      "title": "Deoarece Șari a făcut o treabă proastă la estomparea videoclipului său, am putut stabili că extremitatea estică a părții principale a „Podului de Nord”",
+      "summary": "Deoarece Șari a făcut o treabă proastă la estomparea videoclipului său, am putut stabili că a fost lovit capătul estic al părții principale a „Podului de Nord” peste râul Nipru din Kiev.",
+      "date": "2026-12-23T07:48:24+00:00",
+      "sources": [
+        "AMK Mapping"
+      ],
+      "items": [
+        {
+          "title": "Deoarece Șari a făcut o treabă proastă la estomparea videoclipului său, am putut stabili că extremitatea estică a părții principale a „Podului de Nord”",
+          "link": "https://t.me/AMK_Mapping/42361",
+          "source": "AMK Mapping",
+          "date": "2026-12-23T07:48:24+00:00"
+        }
+      ],
+      "id": "t21"
+    },
+    {
+      "title": "Guvernul își angajează astăzi răspunderea în Parlament pe legea bugetului pentru 2027",
+      "summary": "Guvernul își angajează răspunderea, miercuri, de la ora 10:00, în plenul reunit al Camerei Deputaților și Senatului, pe proiectul legii bugetului de stat pentru 2027 și proiectul legii bugetului asigurărilor sociale de stat pe anul 2027, după ce le-a aprobat în ședința de luni.",
+      "date": "2026-12-23T07:48:02+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Guvernul își angajează astăzi răspunderea în Parlament pe legea bugetului pentru 2027",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/guvernul-isi-angajeaza-astazi-raspunderea-in-parlament-pe-legea-bugetului-pentru-2027-4091345",
+          "source": "Digi24",
+          "date": "2026-12-23T07:48:02+00:00"
+        }
+      ],
+      "id": "t22"
+    },
+    {
+      "title": "Accident cu nouă mașini pe A7, sensul spre București: un bărbat a fost rănit. Primele imagini de la fața locului",
+      "summary": "Nouă autovehicule au fost implicate, miercuri dimineaţă, într-un accident rutier produs pe autostrada A7, la kilometrul 170, pe sensul de mers spre Bucureşti, în urma căruia un bărbat de 33 de ani a fost rănit, a informat Serviciul de Ambulanţă Judeţean (SAJ) Vrancea. Traficul este blocat pe acest sens.",
+      "date": "2026-12-23T07:47:50+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Accident cu nouă mașini pe A7, sensul spre București: un bărbat a fost rănit. Primele imagini de la fața locului",
+          "link": "https://www.digi24.ro/stiri/actualitate/evenimente/accident-cu-noua-masini-pe-a7-sensul-spre-bucuresti-un-barbat-a-fost-ranit-traficul-este-blocat-4092005",
+          "source": "Digi24",
+          "date": "2026-12-23T07:47:50+00:00"
+        }
+      ],
+      "id": "t23"
+    },
+    {
+      "title": "Gov't task force reviews progress of special bill on nuclear-powered submarine program",
+      "summary": "SEOUL, Dec. 23 (Yonhap) -- An interagency government task force on Wednesday rev...",
+      "date": "2026-12-23T07:42:40+00:00",
+      "sources": [
+        "Yonhap (Coreea de Sud)"
+      ],
+      "items": [
+        {
+          "title": "Gov't task force reviews progress of special bill on nuclear-powered submarine program",
+          "link": "https://en.yna.co.kr/view/AEN20261223008000315",
+          "source": "Yonhap (Coreea de Sud)",
+          "date": "2026-12-23T07:42:40+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "💣 Bombe aeriene ghidate în regiunile Donețk, Dnipropetrovsk, sudul regiunii Harkov.",
+      "summary": "💣 Bombe aeriene ghidate în regiunile Donețk, Dnipropetrovsk, sudul regiunii Harkov.",
+      "date": "2026-12-23T07:42:29+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "💣 Bombe aeriene ghidate în regiunile Donețk, Dnipropetrovsk, sudul regiunii Harkov.",
+          "link": "https://t.me/kpszsu/107268",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-23T07:42:29+00:00"
+        },
+        {
+          "title": "💣 Bombe aeriene ghidate în regiunile Donețk și Dnipropetrovsk.",
+          "link": "https://t.me/kpszsu/107264",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-23T07:37:56+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "COMUNICAT DE PRESĂ: Petrișor Peiu (AUR): Angajarea răspunderii pe buget reprezintă un nou derapaj democratic. PNL și USR sunt complicii PSD",
+      "summary": "Liderul senatorilor AUR, Petrișor Peiu, critică decizia Guvernului PSD – Luca Niculescu de a-și angaja răspunderea asupra bugetului de stat pentru anul 2027, avertizând că eliminarea dezbaterii și a votului parlamentar reprezintă un derapaj democratic grav și un atac la principiul separației puterilor în stat.",
+      "date": "2026-12-23T07:41:34+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "COMUNICAT DE PRESĂ: Petrișor Peiu (AUR): Angajarea răspunderii pe buget reprezintă un nou derapaj democratic. PNL și USR sunt complicii PSD",
+          "link": "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-petrisor-peiu-aur-angajarea-raspunderii-pe-buget-reprezinta-un-nou-derapaj-democratic-pnl-si-usr-sunt-complicii-psd-23864664",
+          "source": "Mediafax",
+          "date": "2026-12-23T07:41:34+00:00"
+        }
+      ],
+      "id": "t26"
+    },
+    {
+      "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
+      "summary": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
+      "date": "2026-12-23T07:39:06+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
+          "link": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
+          "source": "Tagesschau (DE)",
+          "date": "2026-12-23T07:39:06+00:00"
+        }
+      ],
+      "id": "t27"
+    },
+    {
+      "title": "🏍 UAV cu reacție din regiunea Donețk – spre regiunea Dnipropetrovsk, îndreptându-se spre Pokrovske.",
+      "summary": "🏍 UAV cu propulsie reactivă din regiunea Donețk – spre regiunea Dnipropetrovsk, îndreptându-se spre Pokrovske.",
+      "date": "2026-12-23T07:38:53+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 UAV cu reacție din regiunea Donețk – spre regiunea Dnipropetrovsk, îndreptându-se spre Pokrovske.",
+          "link": "https://t.me/kpszsu/107265",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-23T07:38:53+00:00"
+        }
+      ],
+      "id": "t28"
+    },
+    {
+      "title": "(2nd LD) Seoul shares end higher on institutional buying",
+      "summary": "SEOUL, Dec. 23 (Yonhap) -- Seoul shares ended higher Wednesday amid concerns ove...",
+      "date": "2026-12-23T07:38:40+00:00",
+      "sources": [
+        "Yonhap (Coreea de Sud)"
+      ],
+      "items": [
+        {
+          "title": "(2nd LD) Seoul shares end higher on institutional buying",
+          "link": "https://en.yna.co.kr/view/AEN20261223005652320",
+          "source": "Yonhap (Coreea de Sud)",
+          "date": "2026-12-23T07:38:40+00:00"
+        }
+      ],
+      "id": "t29"
+    },
+    {
+      "title": "Mii de oameni care au intrat legal în SUA sunt obligați să plece din țară. Autoritățile americane au stabilit un termen limită",
+      "summary": "Mii de oameni sunt obligați să plece din SUA deși au fost admiși legal în țară, conform unei decizii a Departamentului pentru Securitate Internă. Autoritățile americane au stabilit un termen limită pentru plecarea voluntară. Cei care nu vor pleca singuri vor fi deportați.",
+      "date": "2026-12-23T07:38:14+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Mii de oameni care au intrat legal în SUA sunt obligați să plece din țară. Autoritățile americane au stabilit un termen limită",
+          "link": "https://www.mediafax.ro/politic/mii-de-oameni-care-au-intrat-legal-in-sua-sunt-obligati-sa-plece-din-tara-autoritatile-americane-au-stabilit-un-termen-limita-23864668",
+          "source": "Mediafax",
+          "date": "2026-12-23T07:38:14+00:00"
+        }
+      ],
+      "id": "t30"
+    },
+    {
+      "title": "Druids and visitors greet first post-solstice sunrise at Stonehenge",
+      "summary": "Druizii și vizitatorii au întâmpinat primul răsărit după solstițiul de iarnă la Stonehenge cu cântece, ritualuri și reflecții despre renaștere și zile mai luminoase.",
+      "date": "2026-12-23T07:38:03+00:00",
+      "sources": [
+        "Euronews"
+      ],
+      "items": [
+        {
+          "title": "Druids and visitors greet first post-solstice sunrise at Stonehenge",
+          "link": "https://www.euronews.com/video/2026/12/23/druids-and-visitors-greet-first-post-solstice-sunrise-at-stonehenge",
+          "source": "Euronews",
+          "date": "2026-12-23T07:38:03+00:00"
+        }
+      ],
+      "id": "t31"
+    },
+    {
+      "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
+      "summary": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
+      "date": "2026-12-23T07:36:12+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
+          "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
+          "source": "Tagesschau (DE)",
+          "date": "2026-12-23T07:36:12+00:00"
+        }
+      ],
+      "id": "t32"
+    },
+    {
+      "title": "Samyang Foods completes 1st overseas plant in China, production set for Jan.",
+      "summary": "SEUL, 23 decembrie (Yonhap) -- Samyang Foods Inc., producătorul popularului Bul...",
+      "date": "2026-12-23T07:33:25+00:00",
+      "sources": [
+        "Yonhap (Coreea de Sud)"
+      ],
+      "items": [
+        {
+          "title": "Samyang Foods completes 1st overseas plant in China, production set for Jan.",
+          "link": "https://en.yna.co.kr/view/AEN20261223006700320",
+          "source": "Yonhap (Coreea de Sud)",
+          "date": "2026-12-23T07:33:25+00:00"
+        }
+      ],
+      "id": "t33"
+    },
+    {
+      "title": "Snoop: Milițianul care a aruncat la canal cenușa martirilor Revoluției a fost promovat de Pahonțu în SPP, apoi decorat și avansat. Afacerile cu foști ofițeri SRI în care a fost implicat",
+      "summary": "Lucian Pahonțu l-a adus în conducerea SPP și l-a propus pentru decorare și avansare ca general în rezervă pe Dorel Marian Nuțu, milițianul care a aruncat la canal cenușa martirilor de la Timișoara în decembrie 1989.",
+      "date": "2026-12-23T07:31:35+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Snoop: Milițianul care a aruncat la canal cenușa martirilor Revoluției a fost promovat de Pahonțu în SPP, apoi decorat și avansat. Afacerile cu foști ofițeri SRI în care a fost implicat",
+          "link": "https://hotnews.ro/snoop-militianul-care-a-aruncat-la-canal-cenusa-martirilor-revolutiei-a-fost-promovat-de-pahontu-in-spp-apoi-decorat-si-avansat-afacerile-cu-fosti-ofiteri-sri-in-care-a-fost-implicat-2440393",
+          "source": "HotNews.ro",
+          "date": "2026-12-23T07:31:35+00:00"
+        }
+      ],
+      "id": "t34"
+    },
+    {
+      "title": "Afacerile angrosiștilor au stagnat în primele zece luni din 2026, spune Statistica",
+      "summary": "Comerțul engros a crescut marginal (0,2%) în primele zece luni din 2026 față de aceeași perioadă din 2025, potrivit datelor publicate miercuri de Institutul Național de Statistică (INS). Avansul este același pe seria brută și pe seria ajustată în funcție de numărul de zile lucrătoare.",
+      "date": "2026-12-23T07:29:37+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Afacerile angrosiștilor au stagnat în primele zece luni din 2026, spune Statistica",
+          "link": "https://hotnews.ro/afacerile-angrosistilor-au-stagnat-in-primele-zece-luni-din-2026-spune-statistica-2440419",
+          "source": "HotNews.ro",
+          "date": "2026-12-23T07:29:37+00:00"
+        }
+      ],
+      "id": "t35"
+    },
+    {
+      "title": "Jarrod Agen, noul director de comunicare al Casei Albe. Trump a ales un responsabil din domeniul energiei",
+      "summary": "Alegerea lui Trump pentru funcția de director de comunicare nu este la primul astfel de mandat. Agen a lucrat și pentru Mike Pence, fost vicepreședinte, pe durata primului mandat al lui Trump, înainte de a se angaja la Lockheed Martin.",
+      "date": "2026-12-23T07:07:42+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Jarrod Agen, noul director de comunicare al Casei Albe. Trump a ales un responsabil din domeniul energiei",
+          "link": "https://www.mediafax.ro/externe/jarrod-agen-noul-director-de-comunicare-al-casei-albe-trump-a-ales-un-responsabil-din-domeniul-energiei-23864628",
+          "source": "Mediafax",
+          "date": "2026-12-23T07:07:42+00:00"
+        }
+      ],
+      "id": "t36"
+    },
+    {
+      "title": "Accident feroviar rar în Japonia: Opt vagoane au deraiat de pe șine",
+      "summary": "Peste 130 de pasageri au fost evacuați miercuri dimineață dintr-un tren care a deraiat în estul capitalei Japoniei. Autoritățile japoneze au anunțat deschiderea unei anchete, transmite Mediafax.",
+      "date": "2026-12-23T06:58:39+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Accident feroviar rar în Japonia: Opt vagoane au deraiat de pe șine",
+          "link": "https://www.g4media.ro/accident-feroviar-rar-in-japonia-opt-vagoane-au-deraiat-de-pe-sine.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-23T06:58:39+00:00"
+        }
+      ],
+      "id": "t37"
+    },
+    {
+      "title": "Donald Trump și noul premier israelian, întâlnire de peste o oră. Ce a spus liderul SUA despre o ofensivă împotriva Iranului",
+      "summary": "Preşedintele american Donald Trump a minimizat marţi şansele unei noi ofensive a Statelor Unite şi a Israelului împotriva Iranului, după prima sa întâlnire cu noul prim-ministru israelian, Gadi Eisenkot, comentează AFP.",
+      "date": "2026-12-23T06:42:47+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Donald Trump și noul premier israelian, întâlnire de peste o oră. Ce a spus liderul SUA despre o ofensivă împotriva Iranului",
+          "link": "https://www.digi24.ro/stiri/externe/sua/donald-trump-si-noul-premier-israelian-intalnire-de-peste-o-ora-ce-a-spus-liderul-sua-despre-o-ofensiva-impotriva-iranului-4091985",
+          "source": "Digi24",
+          "date": "2026-12-23T06:42:47+00:00"
+        }
+      ],
+      "id": "t38"
+    },
+    {
+      "title": "14.000 de urmăritori pe Facebook pentru o femeie din Galați, virală după ce a refuzat să plătească bilet în tramvai pentru că nu ar mai fi ”persoană”, ci ”om viu”/”Dispun aici și acum dezintegrare totală în vacuum a tuturor participanților la tăierea buricului la nounascuți”",
+      "summary": "Mii și mii de aprecieri, comentarii și distribuiri a adunat, în ultimele luni, pe rețeaua de socializare Facebook, un filmuleț de câteva minute în care ”Maya Suveran” – o femeie din județul Galați – s-a înregistrat pe telefon în momentul în care controlorii i-au cerut biletul de tramvai – pe care nu îl avea.",
+      "date": "2026-12-23T06:41:13+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "14.000 de urmăritori pe Facebook pentru o femeie din Galați, virală după ce a refuzat să plătească bilet în tramvai pentru că nu ar mai fi ”persoană”, ci ”om viu”/”Dispun aici și acum dezintegrare totală în vacuum a tuturor participanților la tăierea buricului la nounascuți”",
+          "link": "https://www.g4media.ro/14-000-de-urmaritori-pe-facebook-pentru-o-femeie-din-galati-virala-dupa-ce-a-refuzat-sa-plateasca-bilet-in-tramvai-pentru-ca-nu-ar-mai-fi-persoana-ci-om-viu.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-23T06:41:13+00:00"
+        }
+      ],
+      "id": "t39"
+    },
+    {
+      "title": "Cod galben de ceață în București și 29 de județe. Ce zone sunt vizate de avertizările meteo imediate",
+      "summary": "Administraţia Naţională de Meteorologie (ANM) a emis o serie de avertizări nowcasting Cod galben de ceaţă, valabile în orele următoare în Capitală şi în localităţi din 29 de judeţe.",
+      "date": "2026-12-23T06:37:17+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Cod galben de ceață în București și 29 de județe. Ce zone sunt vizate de avertizările meteo imediate",
+          "link": "https://www.digi24.ro/meteo/cod-galben-de-ceata-in-bucuresti-si-29-de-judete-ce-zone-sunt-vizate-de-avertizarile-meteo-imediate-4091981",
+          "source": "Digi24",
+          "date": "2026-12-23T06:37:17+00:00"
+        }
+      ],
+      "id": "t40"
+    },
+    {
+      "title": "Omagiile aduse lui Clint Eastwood. Arnold Schwarzenegger: „Eu am reuşit să fac din idolul meu un bun prieten. Puteam să-l întreb orice”",
+      "summary": "„Găsea mereu un nou mod de a mă inspira”, spune Arnold Schwarzenegger despre Clint Eastwood, decedat la vârsta de 96 de ani. „Pe măsură ce timpul va trece, îmi va lipsi din ce în ce mai mult”, a declarat, la rândul său, regizorul Steven Spielberg. „Clint nu a fost doar un cineast legendar, ci şi un prieten.",
+      "date": "2026-12-23T06:21:16+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Omagiile aduse lui Clint Eastwood. Arnold Schwarzenegger: „Eu am reuşit să fac din idolul meu un bun prieten. Puteam să-l întreb orice”",
+          "link": "https://www.digi24.ro/magazin/timp-liber/showbiz/omagiile-aduse-lui-clint-eastwood-arnold-schwarzenegger-eu-am-reusit-sa-fac-din-idolul-meu-un-bun-prieten-puteam-sa-l-intreb-orice-4091975",
+          "source": "Digi24",
+          "date": "2026-12-23T06:21:16+00:00"
+        }
+      ],
+      "id": "t41"
     },
     {
       "title": "„Nu există un plan imediat” pentru o nouă acțiune împotriva Iranului, declară Trump după discuțiile cu Eisenkot",
@@ -86,7 +735,7 @@
           "date": "2026-12-23T01:23:00+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t42"
     },
     {
       "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
@@ -103,7 +752,7 @@
           "date": "2026-12-23T01:22:53+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t43"
     },
     {
       "title": "Trump s-a întâlnit cu noul premier al Israelului. Președintele SUA afirmă că nu există „planuri imediate” pentru noi atacuri asupra Iranului",
@@ -120,7 +769,7 @@
           "date": "2026-12-23T01:22:37+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t44"
     },
     {
       "title": "📢 Anularea alertei de pericol de utilizare a armelor balistice.",
@@ -137,7 +786,7 @@
           "date": "2026-12-23T01:20:35+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t45"
     },
     {
       "title": "Top women's tennis stars flocking to S. Korea for Christmas weekend exhibition",
@@ -154,7 +803,7 @@
           "date": "2026-12-23T01:19:23+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t46"
     },
     {
       "title": "Trump meets Israel’s PM Eisenkot, says they have no immediate plan' for new military action against Iran",
@@ -171,7 +820,7 @@
           "date": "2026-12-23T01:19:04+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t47"
     },
     {
       "title": "(ȘTIRE PRINCIPALĂ) Banca Coreei va fi mutată la Sejong, ca parte a relocării a 174 de instituții publice",
@@ -188,7 +837,7 @@
           "date": "2026-12-23T01:16:14+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t48"
     },
     {
       "title": "Arms agency signs deal with Korean Air to upgrade naval communications systems",
@@ -205,7 +854,7 @@
           "date": "2026-12-23T01:09:17+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t49"
     },
     {
       "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
@@ -222,7 +871,7 @@
           "date": "2026-12-23T01:08:42+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t50"
     },
     {
       "title": "Organizatorul SantaCon pledează vinovat la acuzația de evaziune fiscală după ce a fost acuzat că a încasat 1,4 milioane USD",
@@ -239,7 +888,7 @@
           "date": "2026-12-23T01:08:24+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t51"
     },
     {
       "title": "(URGENT) BOK urmează să se mute la Sejong în cadrul procesului de relocare a 174 de instituții publice",
@@ -256,7 +905,7 @@
           "date": "2026-12-23T01:03:53+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t52"
     },
     {
       "title": "☄️ Amenințarea utilizării armelor balistice din Kursk",
@@ -273,7 +922,7 @@
           "date": "2026-12-23T01:00:12+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t53"
     },
     {
       "title": "SpaceX completes historic double-catch of orbital rocket",
@@ -290,7 +939,7 @@
           "date": "2026-12-23T00:47:26+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t54"
     },
     {
       "title": "Scandalul de spionaj din Grecia pune din nou presiune pe guvern. Opoziția cere demisia premierului Kyriakos Mitsotakis și alegeri anticipate",
@@ -307,7 +956,7 @@
           "date": "2026-12-23T00:14:21+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t55"
     },
     {
       "title": "Lazio Roma câștigă Supercupa Italiei după victoria împotriva Interului în finală (2-1)",
@@ -324,7 +973,7 @@
           "date": "2026-12-22T23:13:08+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t56"
     },
     {
       "title": "Descoperire arheologică de excepție în Grecia, în locul în care Aristotel l-a educat pe Alexandru cel Mare",
@@ -341,7 +990,7 @@
           "date": "2026-12-22T23:06:45+00:00"
         }
       ],
-      "id": "t20"
+      "id": "t57"
     },
     {
       "title": "Istoricul Mădălin Hodor: „Dacă Nicolae Ceaușescu nu ar fi înghețat, la intrarea oamenilor în piață, el n-ar fi plecat din sediul CC”",
@@ -358,7 +1007,7 @@
           "date": "2026-12-22T22:29:24+00:00"
         }
       ],
-      "id": "t21"
+      "id": "t58"
     },
     {
       "title": "Complicele Amianei Păștina, acuzate de sprijin în uciderea mamei pentru avere, rămân în arest preventiv",
@@ -375,7 +1024,7 @@
           "date": "2026-12-22T22:20:52+00:00"
         }
       ],
-      "id": "t22"
+      "id": "t59"
     },
     {
       "title": "Doi morţi şi trei răniţi, într-un accident produs în judeţul Brăila după ce o maşină s-a răsturnat pe un drum comunal",
@@ -392,41 +1041,7 @@
           "date": "2026-12-22T22:13:06+00:00"
         }
       ],
-      "id": "t23"
-    },
-    {
-      "title": "Trei români, acuzați de furturi de milioane de lire sterline din locuințele unor persoane bogate din Marea Britanie",
-      "summary": "Trei cetățeni români au fost inculpați în Marea Britanie într-un dosar care vizează o serie de furturi din locuințe de lux din Londra și din comitatele învecinate.",
-      "date": "2026-12-22T22:06:27+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Trei români, acuzați de furturi de milioane de lire sterline din locuințele unor persoane bogate din Marea Britanie",
-          "link": "https://www.digi24.ro/stiri/trei-romani-acuzati-de-furturi-de-milioane-de-lire-sterline-din-locuintele-unor-persoane-bogate-din-marea-britanie-4091863",
-          "source": "Digi24",
-          "date": "2026-12-22T22:06:27+00:00"
-        }
-      ],
-      "id": "t24"
-    },
-    {
-      "title": "Cel puțin șase oameni au murit în urma atacurilor rusești de marți asupra orașului ucrainean Zaporojie: nouă răniți, inclusiv un copil",
-      "summary": "Atacurile ruseşti asupra oraşului ucrainean Zaporojie au provocat marţi cel puţin şase morţi, au anunţat serviciile de urgenţă ucrainene, în timp ce Moscova îşi intensifică atacurile asupra acestui oraş din sudul ţării, situat pe linia frontului, relatează AFP.",
-      "date": "2026-12-22T22:02:37+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Cel puțin șase oameni au murit în urma atacurilor rusești de marți asupra orașului ucrainean Zaporojie: nouă răniți, inclusiv un copil",
-          "link": "https://www.digi24.ro/stiri/externe/cel-putin-sase-oameni-au-murit-in-urma-atacurilor-rusesti-de-marti-asupra-orasului-ucrainean-zaporojie-noua-raniti-inclusiv-un-copil-4091865",
-          "source": "Digi24",
-          "date": "2026-12-22T22:02:37+00:00"
-        }
-      ],
-      "id": "t25"
+      "id": "t60"
     }
   ]
 }

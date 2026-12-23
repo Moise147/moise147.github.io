@@ -1,133 +1,207 @@
 {
   "news": [
     {
-      "title": "Donald Trump s-a întâlnit cu noul premier israelian, Gadi Eisenkot",
-      "summary": "Președintele american Donald Trump l-a primit în Florida pe noul prim-ministru israelian, Gadi Eisenkot, pentru primele discuții oficiale. Liderul de la Casa Albă a declarat că nu există planuri imediate pentru noi atacuri militare împotriva Iranului, în pofida pozițiilor exprimate de fostul premier Benjamin Netanyahu.",
-      "category": "externe",
+      "title": "Intensificarea atacurilor rusești în Ucraina și discuții despre armistițiu",
+      "summary": "Atacurile rusești cu drone și rachete s-au intensificat în regiuni precum Zaporojie și Kiev înaintea unor posibile pauze de Crăciun. Între timp, experții analizează dacă scurte armistiții festive ar putea conduce la o încetare mai lungă a focului.",
+      "category": "război",
       "importance": 8,
       "status": "confirmed",
-      "date": "2026-12-23T01:23:00+00:00",
+      "date": "2026-12-23T07:50:51+00:00",
       "sources": [
         {
-          "name": "South China Morning Post – China",
-          "kind": "rss",
-          "link": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot"
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/107269"
         },
         {
-          "name": "Tagesschau (DE)",
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/107268"
+        },
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/107267"
+        },
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/107266"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Guvernul își angajează răspunderea în Parlament pe bugetul pentru 2027",
+      "summary": "Executivul își angajează răspunderea în plenul reunit al Parlamentului asupra proiectului legii bugetului de stat și a bugetului asigurărilor sociale pentru anul 2027. Opoziția, prin vocea AUR, critică decizia ca fiind un derapaj democratic și analizează posibilitatea contestării la Curtea Constituțională.",
+      "category": "politică",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-23T07:48:02+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/guvernul-isi-angajeaza-astazi-raspunderea-in-parlament-pe-legea-bugetului-pentru-2027-4091345"
         },
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/trump-s-a-intalnit-cu-noul-premier-al-israelului-presedintele-sua-afirma-ca-nu-exista-planuri-imediate-pentru-noi-atacuri-asupra-iranului-23864588"
-        },
-        {
-          "name": "The Hindu – International",
-          "kind": "rss",
-          "link": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece"
+          "link": "https://comunicate.mediafax.ro/comunicate-aur/comunicat-de-presa-petrisor-peiu-aur-angajarea-raspunderii-pe-buget-reprezinta-un-nou-derapaj-democratic-pnl-si-usr-sunt-complicii-psd-23864664"
         }
       ],
       "ai": true
     },
     {
-      "title": "Intensificarea atacurilor rusești în Ucraina: cel puțin șase morți la Zaporojie",
-      "summary": "Atacurile rusești asupra orașului ucrainean Zaporojie s-au soldat cu cel puțin șase morți și nouă răniți. Între timp, cancelarul german Friedrich Merz a declarat că Ucraina se află în fața unei ierni brutale din cauza bombardamentelor asupra infrastructurii civile, dar speră la șanse de pace în primăvară.",
+      "title": "Explozii la o fabrică de armament din Serbia: anchetă privind un atac rus cu drone",
+      "summary": "Potrivit unor oficiali occidentali și investigații recente citate de presă, o serie de explozii devastatoare la o fabrică de muniție din Serbia ar fi fost provocate de drone înarmate, la ordinul Rusiei. Incidentul s-a soldat cu numeroase victime.",
       "category": "război",
       "importance": 8,
       "status": "confirmed",
-      "date": "2026-12-22T22:02:37+00:00",
+      "date": "2026-12-23T07:42:05+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/cel-putin-sase-oameni-au-murit-in-urma-atacurilor-rusesti-de-marti-asupra-orasului-ucrainean-zaporojie-noua-raniti-inclusiv-un-copil-4091865"
+          "link": "https://www.digi24.ro/stiri/externe/ue/urca-treptat-pe-scara-escaladarii-exploziile-de-la-fabrica-din-serbia-uzina-ar-fi-fost-atacata-cu-drone-la-ordinul-rusiei-nyt-4092013"
         },
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/predictia-lui-merz-dupa-iarna-brutala-din-ucraina-ce-dovezi-incontestabile-i-a-trimis-moscova-intre-timp-2440013"
+          "link": "https://hotnews.ro/drone-inarmate-lansate-la-ordinul-rusiei-principala-ipoteza-pentru-exploziile-din-serbia-soldate-cu-20-de-morti-2440413"
         }
       ],
       "ai": true
     },
     {
-      "title": "Guvernul a adoptat bugetul pe 2027 și își angajează răspunderea",
-      "summary": "Guvernul condus de premierul Luca Niculescu a aprobat amendamente de aproape 640 de milioane de lei la pachetul fiscal-bugetar pentru anul 2027, fără a majora deficitul. Cabinetul își angajează răspunderea asupra bugetului în fața Parlamentului.",
-      "category": "politică",
+      "title": "Se deschide circulația pe tronsonul Bacău-Roman Sud al Autostrăzii Moldovei",
+      "summary": "Un nou sector de peste 30 de kilometri de pe Autostrada Moldovei (A7), între Bacău și Roman Sud, este deschis circulației rurose. Astfel, șoferii pot circula în regim de autostradă în mod continuu de la București până la Roman.",
+      "category": "România",
       "importance": 8,
       "status": "confirmed",
-      "date": "2026-12-22T21:52:50+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/sedinta-la-guvern-pentru-aprobarea-formei-finale-a-bugetului-pe-2027-dupa-depunerea-amendamentelor-in-parlament-4091535"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/decizia-guvernului-ce-amendamente-a-acceptat-la-bugetul-pe-2027-pe-care-isi-asuma-raspunderea-unde-merg-banii-2440278"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Explozie la o fabrică de muniție din Serbia atribuită unui atac cu drone rusești",
-      "summary": "Serviciile de informații occidentale suspectează că o explozie devastatoare la o fabrică de muniție din Serbia, care a provocat moartea a cel puțin 20 de persoane, a fost cauzată de un atac cu drone executat la ordinul Rusiei.",
-      "category": "securitate",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-22T20:46:47+00:00",
+      "date": "2026-12-23T07:12:19+00:00",
       "sources": [
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/nyt-explozia-de-la-fabrica-din-serbia-ar-fi-fost-provocata-de-un-atac-cu-drone-la-ordinul-rusiei.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "SpaceX a reușit recuperarea ambelor trepte ale rachetei Starship",
-      "summary": "Compania SpaceX a realizat în premieră mondială recuperarea ambelor trepte ale unei rachete orbitale Starship în cadrul aceleiași misiuni, marcând un progres important pentru reducerea costurilor în industria spațială.",
-      "category": "externe",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-23T00:47:26+00:00",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "kind": "rss",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
+          "link": "https://www.g4media.ro/astazi-se-deschide-circulatia-pe-inca-un-tronson-de-pe-autostrada-moldovei-intre-bacau-si-roman.html"
         },
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/tehnologie/premiera-in-industria-spatiala-spacex-a-recuperat-ambele-trepte-ale-rachetei-starship-in-cadrul-aceleiasi-misiuni-23864564"
+          "link": "https://www.mediafax.ro/economic/astazi-se-deschide-circulatia-pe-inca-un-tronson-de-pe-autostrada-moldovei-a7-intre-bacau-si-roman-sud-23864647"
         }
       ],
       "ai": true
     },
     {
-      "title": "Scandal de spionaj în Grecia: opoziția cere demisia premierului Mitsotakis",
-      "summary": "Premierul grec Kyriakos Mitsotakis se confruntă cu cereri de demisie și alegeri anticipate din partea opoziției, după ce în instanță au fost prezentate noi probe care leagă serviciul de informații de utilizarea ilegală a unui program de spionaj.",
+      "title": "Cel puțin 12 morți în urma unor atacuri aeriene pakistaneze în Afganistan",
+      "summary": "Cel puțin 12 persoane, majoritatea femei și copii, au murit în urma unor lovituri aeriene efectuate de Pakistan pe teritoriul afgan. Atacurile vin pe fondul unor tensiuni amplificate de un incident recent la o exploatare minieră.",
       "category": "externe",
       "importance": 7,
-      "status": "single",
-      "date": "2026-12-23T00:14:21+00:00",
+      "status": "confirmed",
+      "date": "2026-12-23T07:47:55+00:00",
       "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/cel-putin-12-morti-si-20-de-raniti-in-urma-unor-atacuri-aeriene-pakistaneze-in-afganistan-majoritatea-victimelor-sunt-femei-si-copii.html"
+        },
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/scandalul-de-spionaj-din-grecia-pune-din-nou-presiune-pe-guvern-opozitia-cere-demisia-premierului-kyriakos-mitsotakis-si-alegeri-anticipate-23864582"
+          "link": "https://www.mediafax.ro/externe/cel-putin-12-morti-si-20-de-raniti-in-urma-unor-atacuri-aeriene-pakistaneze-in-afganistan-anunta-guvernul-taliban-23864646"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Donald Trump s-a întâlnit cu noul premier israelian, Gadi Eisenkot",
+      "summary": "Președintele american Donald Trump l-a primit pe noul premier al Israelului, discuțiile incluzând perspectivele unor ofensive regionale și viitorul asistenței militare. Trump a minimizat șansele unei noi acțiuni majore împotriva Iranului.",
+      "category": "externe",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-23T07:39:06+00:00",
+      "sources": [
+        {
+          "name": "Tagesschau (DE)",
+          "kind": "rss",
+          "link": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/sua/donald-trump-si-noul-premier-israelian-intalnire-de-peste-o-ora-ce-a-spus-liderul-sua-despre-o-ofensiva-impotriva-iranului-4091985"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Eurobarometru: Încrederea românilor în UE a crescut la 55%",
+      "summary": "Încrederea populației din România în Uniunea Europeană a urcat la 55%, plasându-se peste media comunitară. Cu toate acestea, creșterea prețurilor rămâne o îngrijorare majoră, iar 59% dintre cetățeni se declară nemulțumiți de funcționarea democrației interne.",
+      "category": "politică",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-23T07:26:59+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/increderea-romanilor-in-ue-a-crescut-la-55-dar-59-sunt-nemultumiti-de-modul-in-care-functioneaza-democratia-eurobarometru.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Federația Internațională de Scrimă mută competițiile în afara UE pentru sportivii ruși",
+      "summary": "Pentru a permite participarea sportivilor ruși și belaruși în pofida sancțiunilor europene, Federația Internațională de Scrimă a decis să mute competițiile programate în primele luni ale lui 2027 în afara Uniunii Europene.",
+      "category": "externe",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-23T06:25:25+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/federatia-internationala-de-scrima-muta-competitiile-in-afara-ue-pentru-a-permite-participarea-sportivilor-rusi.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Accident rutier cu nouă mașini pe autostrada A7, sensul spre București",
+      "summary": "Nouă autovehicule au fost implicate într-un carambol pe autostrada A7, în județul Vrancea, soldat cu rănirea unui bărbat de 33 de ani. Traficul rutier pe sensul spre Capitală a fost temporar blocat.",
+      "category": "România",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-23T07:47:50+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/evenimente/accident-cu-noua-masini-pe-a7-sensul-spre-bucuresti-un-barbat-a-fost-ranit-traficul-este-blocat-4092005"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Brandul „ZECE” va înlocui rețeaua Carrefour în România",
+      "summary": "După preluarea operațiunilor de către Pavăl Holding, magazinele Carrefour din România vor fi rebranduite treptat sub denumirea „ZECE”, fiind prezentat deja noul logo care va marca această tranziție.",
+      "category": "economie",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-23T07:24:31+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/foto-cum-arata-viitorul-logo-al-magazinelor-dupa-disparitia-carrefour-din-romania-2440421"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-23T01:26:26.111804+00:00",
+  "script_run_time": "2026-12-23T07:53:38.541376+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -139,7 +213,7 @@
   "stats": {
     "sources_ok": 36,
     "sources_total": 46,
-    "candidates": 41,
+    "candidates": 45,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -148,7 +222,7 @@
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 16,
+        "found": 17,
         "used": 6
       },
       "South Front": {
@@ -163,7 +237,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 30,
+        "found": 35,
         "used": 6
       },
       "The Guardian – World": {
@@ -294,7 +368,7 @@
       "NPR – World": {
         "ok": true,
         "found": 10,
-        "used": 5
+        "used": 6
       },
       "The New York Times – World": {
         "ok": true,
@@ -334,7 +408,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 2
+        "used": 6
       },
       "South China Morning Post – China": {
         "ok": true,
@@ -344,7 +418,7 @@
       "The Diplomat (Asia-Pacific/security)": {
         "ok": true,
         "found": 40,
-        "used": 4
+        "used": 3
       },
       "Asia Times": {
         "ok": true,
