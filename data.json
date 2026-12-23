@@ -1,165 +1,202 @@
 {
   "news": [
     {
-      "title": "Atacuri rusești masive asupra Ucrainei: Avarii la Kiev și amenințări la barajul hidrocentralei",
-      "summary": "Aproximativ 360.000 de locuințe din Kiev au rămas fără electricitate în urma unor bombardamente nocturne care au vizat infrastructura esențială. De asemenea, Ucraina acuză forțele ruse că au încercat să avarieze barajul hidrocentralei din capitală.",
+      "title": "A intrat în vigoare armistițiul de 48 de ore dintre Rusia și Ucraina",
+      "summary": "Un armistițiu de Crăciun de 48 de ore a intrat oficial în vigoare între Rusia și Ucraina. Cu doar câteva ore înainte de încetarea focului, un atac rusesc masiv asupra Kievului s-a soldat cu șase morți, 30 de răniți și a incendiat sediul Crucii Roșii.",
       "category": "război",
       "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-23T15:36:37+00:00",
+      "date": "2026-12-23T21:16:14+00:00",
       "sources": [
         {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/aproape-360-000-de-locuinte-din-kiev-fara-electricitate-dupa-bombardamentele-rusesti-zelenski-o-cruzime-irationala-4092495"
+          "name": "AMK Mapping",
+          "kind": "telegram",
+          "link": "https://t.me/AMK_Mapping/42394"
         },
         {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/ucraina-acuza-rusia-ca-a-incercat-sa-avarieze-barajul-hidrocentralei-de-la-kiev.html"
+          "name": "AMK Mapping",
+          "kind": "telegram",
+          "link": "https://t.me/AMK_Mapping/42393"
+        },
+        {
+          "name": "AMK Mapping",
+          "kind": "telegram",
+          "link": "https://t.me/AMK_Mapping/42392"
+        },
+        {
+          "name": "AMK Mapping",
+          "kind": "telegram",
+          "link": "https://t.me/AMK_Mapping/42391"
         }
       ],
       "ai": true
     },
     {
-      "title": "Ucraina a aprobat un buget de stat record pentru apărare în 2027",
-      "summary": "Președintele Volodimir Zelenski a aprobat bugetul de stat pentru anul 2027, care alocă o sumă record de 100 de miliarde de euro pentru apărare, cel mai mare nivel din lume raportat la PIB.",
-      "category": "război",
+      "title": "Nicușor Dan: România este pregătită pentru unirea cu Republica Moldova",
+      "summary": "Președintele Nicușor Dan a declarat că își dorește unirea României cu Republica Moldova și că țara este pregătită pentru acest pas. Șeful statului a subliniat însă că decizia aparține exclusiv cetățenilor de peste Prut.",
+      "category": "securitate",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-23T21:07:55+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/mesajul-lui-nicusor-dan-despre-posibilitatea-unirii-romaniei-cu-republica-moldova-2441097"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/nicusor-dan-romania-este-pregatita-pentru-unirea-cu-republica-moldova-daca-cetatenii-o-vor.html"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/politic/nicusor-dan-romania-este-pregatita-pentru-unirea-cu-republica-moldova-de-cine-depinde-decizia-23865081"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Nicușor Dan avertizează că Rusia va încerca să influențeze alegerile din 2028",
+      "summary": "Președintele Nicușor Dan a avertizat că România rămâne vulnerabilă în fața tentativelor Rusiei de a influența procesele electorale prin campanii de dezinformare în mediul online. Securizarea spațiului informațional va fi o prioritate pentru următoarele șase luni, raportul urmând să includă și legăturile lui Călin Georgescu cu Moscova.",
+      "category": "securitate",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-23T20:56:14+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-avertizeaza-asupra-riscului-influentarii-alegerilor-din-2028-ce-prioritati-are-presedintele-pentru-urmatoarele-sase-luni-4093155"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/nicusor-dan-avertizeaza-ca-rusia-ar-putea-incerca-sa-influenteze-alegerile-din-2028-sigur-se-va-intampla.html"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/politic/nicusor-dan-avertizeaza-asupra-riscului-influentarii-alegerilor-din-2028-sigur-se-va-intampla-ce-spune-despre-o-posibila-suspendare-a-sa-23865078"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "România pregătește un răspuns la acuzațiile Rusiei transmise la ONU",
+      "summary": "Președintele Nicușor Dan a anunțat că România va trimite în câteva zile un răspuns oficial la documentul depus de Federația Rusă la ONU, prin care Moscova aduce acuzații referitoare la presupusa cobeligeranță a României.",
+      "category": "securitate",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-23T15:15:29+00:00",
+      "date": "2026-12-23T20:30:50+00:00",
       "sources": [
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/buget-record-de-razboi-aprobat-de-zelenski-100-000-000-000-de-euro-cel-mai-mare-din-lume-raportat-la-pib-cat-aloca-rusii-2440875"
+          "link": "https://hotnews.ro/suntem-oameni-seriosi-anuntul-lui-nicusor-dan-dupa-ce-rusia-a-trimis-la-onu-un-document-referitor-la-cobeligeranta-romaniei-2441091"
         }
       ],
       "ai": true
     },
     {
-      "title": "Franța a devansat alegerile prezidențiale din 2027 pentru datele de 11 și 25 aprilie",
-      "summary": "Palatul Élysée a anunțat că primul și al doilea tur al alegerilor prezidențiale din Franța din 2027 vor avea loc pe 11 și 25 aprilie, cu o săptămână mai devreme decât se plănuise inițial, pentru a evita un vot programat imediat după mitingurile de 1 Mai.",
-      "category": "politică",
+      "title": "Nicușor Dan, despre reducerea prezenței trupelor americane în România",
+      "summary": "Președintele Nicușor Dan a explicat că reevaluarea prezenței militare americane în România face parte dintr-o schimbare globală de viziune a Statelor Unite, care acordă o importanță tot mai mare regiunii Indo-Pacific.",
+      "category": "securitate",
       "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-23T15:41:17+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/decizie-de-ultim-moment-in-franta-data-alegerilor-prezidentiale-a-fost-schimbata-2440910"
-        },
-        {
-          "name": "France 24 (EN)",
-          "kind": "rss",
-          "link": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Guvernul a suplimentat bugetul Sănătății cu un miliard de lei din Fondul de rezervă",
-      "summary": "Executivul a aprobat suplimentarea bugetului Casei Naționale de Asigurări de Sănătate cu un miliard de lei pentru plata medicamentelor compensate și gratuite, a serviciilor medicale și a concediilor medicale.",
-      "category": "România",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-23T15:28:30+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/bugetul-casei-nationale-de-asigurari-de-sanatate-va-fi-suplimentat-cu-1-miliard-de-lei-pentru-plata-medicamentelor-compensate-si-gratuite-si-a-concediilor-medicale.html"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/economie/alexandru-nazare-anunta-suplimentarea-cu-un-miliard-de-lei-a-bugetului-pentru-sanatate-inainte-de-finalul-anului-4092793"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/sanatate/inca-un-miliard-de-lei-pentru-medicamente-compensate-si-concedii-medicale-rogobete-sanatatea-nu-se-conduce-cu-foarfeca-bugetara-23864991"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/economic/guvernul-aloca-peste-115-miliarde-de-lei-pentru-agricultura-sanatate-interne-si-justitie-23864992"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Guvernul extinde atribuțiile Băncii de Investiții și Dezvoltare și pregătește fondul ROBoost",
-      "summary": "A fost aprobată o ordonanță de urgență pentru extinderea atribuțiilor Băncii de Investiții și Dezvoltare în vederea mobilizării de capital privat, fiind vizată lansarea fondului ROBoost în primul trimestru din 2027.",
-      "category": "economie",
-      "importance": 6,
       "status": "single",
-      "date": "2026-12-23T15:48:19+00:00",
+      "date": "2026-12-23T21:01:25+00:00",
       "sources": [
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/economic/guvernul-extinde-rolul-bid-pentru-finantarea-companiilor-fondul-roboost-ar-putea-fi-lansat-in-2027-23865002"
+          "link": "https://www.mediafax.ro/politic/ce-spune-nicusor-dan-despre-prezenta-trupelor-americane-in-romania-este-vorba-de-o-schimbare-de-viziune-23865083"
         }
       ],
       "ai": true
     },
     {
-      "title": "Relații internaționale și boicoturi legate de Eurovision 2027 pe fondul situației din Orientul Mijlociu",
-      "summary": "Comisia Europeană și Israelul au convenit asupra unei foi de parcurs privind cooperarea bilaterală și situația din Fâșia Gaza. În paralel, mai multe state, printre care Spania, Olanda și Slovenia, au anunțat că nu vor participa la Eurovision 2027 din cauza prezenței Israelului în concurs.",
+      "title": "Finlanda a doborât un obiect aerian neidentificat venit dinspre Rusia",
+      "summary": "Autoritățile finlandeze au doborât un obiect aerian neidentificat care a pătruns în spațiul său aerian dinspre Federația Rusă. Ministrul finlandez al Apărării a dat asigurări că supravegherea teritorială funcționează optim.",
+      "category": "securitate",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-23T20:48:48+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "SpaceX acuză Ucraina de utilizarea neautorizată a rețelei Starlink",
+      "summary": "Compania SpaceX a anunțat că a descoperit o utilizare neautorizată pe scară largă a rețelei Starlink de către forțele ucrainene pentru operațiuni militare cu drone, după introducerea unor restricții recente.",
+      "category": "război",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-23T20:13:54+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/spacex-acuza-ucraina-ca-foloseste-starlink-neautorizat-ce-spune-ca-au-facut-fortele-ucrainene-2441088"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "A murit actorul și regizorul Clint Eastwood la vârsta de 96 de ani",
+      "summary": "Legendarul actor și regizor american Clint Eastwood s-a stins din viață la vârsta de 96 de ani, din cauze naturale, la ferma sa din California.",
       "category": "externe",
       "importance": 6,
       "status": "single",
-      "date": "2026-12-23T15:24:31+00:00",
+      "date": "2026-12-23T21:15:37+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.g4media.ro/foaie-de-parcurs-stabilita-de-comisia-europeana-si-israel-privind-cooperarea-bilaterala-fasia-gaza-si-autoritatea-palestiniana.html"
-        },
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/spania-nu-va-participa-la-concursul-eurovision-2027-in-semn-de-protest-fata-de-prezenta-israelului-in-concurs-olanda-si-slovenia-au-declarat-deja-ca-nu-vor-participa-la-evenimentul-de-anul-viitor-d.html"
+          "link": "https://www.mediafax.ro/life-entertaiment/clint-eastwood-a-murit-la-96-de-ani-cauza-decesului-legendarului-actor-si-regizor-a-fost-confirmata-23865092"
         }
       ],
       "ai": true
     },
     {
-      "title": "Controverse politice după ce PSD a atacat la CCR legea privind eliminarea supraimpozitării part-time",
-      "summary": "Reprezentanți ai PNL au criticat decizia social-democraților de a ataca la Curtea Constituțională legea care elimină supraimpozitarea contractelor de muncă part-time, acuzând o tentativă de blocare a măsurii.",
-      "category": "politică",
+      "title": "Catherine Pollard, aprobată ca secretar general interimar al ONU",
+      "summary": "Diplomata guianeză Catherine Pollard a depus jurământul ca lider interimar al ONU, preluând conducerea organizației pentru perioada 1 ianuarie - 28 februarie, după un impas de două luni în Adunarea Generală.",
+      "category": "externe",
       "importance": 6,
       "status": "single",
-      "date": "2026-12-23T15:17:13+00:00",
+      "date": "2026-12-23T21:05:23+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
+          "name": "France 24 (EN)",
           "kind": "rss",
-          "link": "https://www.g4media.ro/deputata-raluca-turcan-pnl-dupa-ce-social-democratii-au-atacat-la-ccr-legea-privind-eliminarea-supraimpozitarii-contractelor-part-time-daca-muncesti-doua-ore-psd-te-pune-sa-platesti-pent.html"
+          "link": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
         }
       ],
       "ai": true
     },
     {
-      "title": "Tesla Model Y depășește Dacia Sandero în topul vânzărilor auto din Europa",
-      "summary": "Datele de pe piața auto europeană arată că Dacia Sandero a fost depășită pe final de an de Tesla Model Y, care a devenit cel mai înmatriculat autoturism din Europa în 2026, cu putin peste 200.000 de unități pentru modelul românesc.",
-      "category": "economie",
+      "title": "Atac cibernetic la Casio: datele a 1,35 milioane de clienți, expuse",
+      "summary": "Compania Casio a confirmat că o breșă de securitate la furnizorului său terț Yotpo a dus la expunerea datelor a 1,35 milioane de clienți.",
+      "category": "cyber",
       "importance": 6,
       "status": "single",
-      "date": "2026-12-23T14:40:42+00:00",
+      "date": "2026-12-23T20:56:29+00:00",
       "sources": [
         {
-          "name": "HotNews.ro",
+          "name": "BleepingComputer",
           "kind": "rss",
-          "link": "https://hotnews.ro/dacia-sandero-depasita-pe-final-de-an-europa-are-un-nou-lider-pe-piata-auto-2440862"
+          "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-23T15:49:37.967964+00:00",
+  "script_run_time": "2026-12-23T21:22:11.537190+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -171,11 +208,11 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 42,
+    "candidates": 39,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 17,
+        "found": 19,
         "used": 6
       },
       "AMK Mapping": {
@@ -185,17 +222,17 @@
       },
       "South Front": {
         "ok": true,
-        "found": 7,
+        "found": 10,
         "used": 6
       },
       "Kiber Boroshno": {
         "ok": true,
         "found": 18,
-        "used": 5
+        "used": 4
       },
       "BBC News – World": {
         "ok": true,
-        "found": 29,
+        "found": 27,
         "used": 6
       },
       "The Guardian – World": {
@@ -246,7 +283,7 @@
       "The Record (cyber)": {
         "ok": true,
         "found": 5,
-        "used": 5
+        "used": 4
       },
       "The Moscow Times": {
         "ok": true,
@@ -326,7 +363,7 @@
       "NPR – World": {
         "ok": true,
         "found": 10,
-        "used": 3
+        "used": 4
       },
       "The New York Times – World": {
         "ok": true,
@@ -376,7 +413,7 @@
       "The Diplomat (Asia-Pacific/security)": {
         "ok": true,
         "found": 40,
-        "used": 3
+        "used": 0
       },
       "Asia Times": {
         "ok": true,

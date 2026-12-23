@@ -1,8 +1,63 @@
 {
-  "generated": "2026-12-23T15:49:37.967964+00:00",
+  "generated": "2026-12-23T21:22:11.537190+00:00",
   "day": "2026-12-23",
   "count": 60,
   "topics": [
+    {
+      "title": "Nicușor Dan avertizează asupra riscului influențării alegerilor din 2028. Ce priorități are președintele pentru următoarele șase luni",
+      "summary": "Președintele Nicușor Dan a declarat miercuri că una dintre principalele sale priorități pentru următoarele șase luni va fi securizarea spațiului informațional, în perspectiva alegerilor din 2028.",
+      "date": "2026-12-23T20:56:14+00:00",
+      "sources": [
+        "Digi24",
+        "G4Media.ro",
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Nicușor Dan avertizează asupra riscului influențării alegerilor din 2028. Ce priorități are președintele pentru următoarele șase luni",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-avertizeaza-asupra-riscului-influentarii-alegerilor-din-2028-ce-prioritati-are-presedintele-pentru-urmatoarele-sase-luni-4093155",
+          "source": "Digi24",
+          "date": "2026-12-23T20:56:14+00:00"
+        },
+        {
+          "title": "Nicușor Dan avertizează că Rusia ar putea încerca să influențeze alegerile din 2028: „Sigur se va întâmpla”",
+          "link": "https://www.g4media.ro/nicusor-dan-avertizeaza-ca-rusia-ar-putea-incerca-sa-influenteze-alegerile-din-2028-sigur-se-va-intampla.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-23T20:30:30+00:00"
+        },
+        {
+          "title": "Nicușor Dan avertizează asupra riscului influențării alegerilor din 2028: „Sigur se va întâmpla”. Ce spune despre o posibilă suspendare a sa",
+          "link": "https://www.mediafax.ro/politic/nicusor-dan-avertizeaza-asupra-riscului-influentarii-alegerilor-din-2028-sigur-se-va-intampla-ce-spune-despre-o-posibila-suspendare-a-sa-23865078",
+          "source": "Mediafax",
+          "date": "2026-12-23T20:06:41+00:00"
+        }
+      ],
+      "id": "t1"
+    },
+    {
+      "title": "Nicușor Dan: România este pregătită pentru unirea cu Republica Moldova, dacă cetățenii o vor",
+      "summary": "Președintele Nicușor Dan a declarat miercuri seară că România este pregătită pentru unirea cu Republica Moldova, însă a subliniat că o eventuală decizie în acest sens aparține exclusiv cetățenilor de peste Prut, relatează Mediafax.",
+      "date": "2026-12-23T20:41:24+00:00",
+      "sources": [
+        "G4Media.ro",
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Nicușor Dan: România este pregătită pentru unirea cu Republica Moldova, dacă cetățenii o vor",
+          "link": "https://www.g4media.ro/nicusor-dan-romania-este-pregatita-pentru-unirea-cu-republica-moldova-daca-cetatenii-o-vor.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-23T20:41:24+00:00"
+        },
+        {
+          "title": "Nicușor Dan: România este pregătită pentru unirea cu Republica Moldova. De cine depinde decizia",
+          "link": "https://www.mediafax.ro/politic/nicusor-dan-romania-este-pregatita-pentru-unirea-cu-republica-moldova-de-cine-depinde-decizia-23865081",
+          "source": "Mediafax",
+          "date": "2026-12-23T20:24:05+00:00"
+        }
+      ],
+      "id": "t2"
+    },
     {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "summary": "La prima sa întâlnire cu președintele SUA, noul prim-ministru israelian l-a descris pe Trump drept „cel mai bun prieten al Israelului”.",
@@ -25,7 +80,7 @@
           "date": "2026-12-23T01:19:04+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t3"
     },
     {
       "title": "Cel puțin 12 morți și 20 de răniți în urma unor atacuri aeriene pakistaneze în Afganistan / Majoritatea victimelor sunt femei și copii",
@@ -49,7 +104,7 @@
           "date": "2026-12-23T07:01:40+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t4"
     },
     {
       "title": "Astăzi se deschide circulația pe încă un tronson de pe Autostrada Moldovei, între Bacău și Roman",
@@ -73,7 +128,7 @@
           "date": "2026-12-23T06:56:16+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t5"
     },
     {
       "title": "Ucraina acuză Rusia că a încercat să avarieze barajul hidrocentralei de la Kiev",
@@ -90,7 +145,41 @@
           "date": "2026-12-23T15:30:13+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t6"
+    },
+    {
+      "title": "În prezent, spațiul aerian ucrainean este complet curățat de dronele și rachetele rusești.",
+      "summary": "În prezent, spațiul aerian ucrainean este complet curățat de dronele și rachetele rusești. Nici aviația nu este prezentă în aer, cu excepția câtorva avioane Su-35 care efectuează o patrulare deasupra Mării Azov.",
+      "date": "2026-12-23T21:08:07+00:00",
+      "sources": [
+        "AMK Mapping"
+      ],
+      "items": [
+        {
+          "title": "În prezent, spațiul aerian ucrainean este complet curățat de dronele și rachetele rusești.",
+          "link": "https://t.me/AMK_Mapping/42392",
+          "source": "AMK Mapping",
+          "date": "2026-12-23T21:08:07+00:00"
+        }
+      ],
+      "id": "t7"
+    },
+    {
+      "title": "SpaceX acuză Ucraina că folosește Starlink neautorizat. Ce spune că au făcut forțele ucrainene",
+      "summary": "SpaceX a anunțat miercuri că a descoperit o utilizare neautorizată pe scară largă a rețelei sale de internet prin satelit Starlink de către Ucraina pentru operațiuni militare cu drone, după ce compania a introdus în octombrie restricții care au perturbat operațiunile militare ucrainene împotriva Rusiei.",
+      "date": "2026-12-23T20:13:54+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "SpaceX acuză Ucraina că folosește Starlink neautorizat. Ce spune că au făcut forțele ucrainene",
+          "link": "https://hotnews.ro/spacex-acuza-ucraina-ca-foloseste-starlink-neautorizat-ce-spune-ca-au-facut-fortele-ucrainene-2441088",
+          "source": "HotNews.ro",
+          "date": "2026-12-23T20:13:54+00:00"
+        }
+      ],
+      "id": "t8"
     },
     {
       "title": "Russian Defense Ministry increases equipment reserves in special op area",
@@ -107,7 +196,64 @@
           "date": "2026-12-23T07:50:09+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t9"
+    },
+    {
+      "title": "Ceasefire violation reported:",
+      "summary": "Ceasefire violation reported: Russian Molniya FPV drone detected over southern Zaporizhzhia City. An explosion was heard.",
+      "date": "2026-12-23T21:16:14+00:00",
+      "sources": [
+        "AMK Mapping"
+      ],
+      "items": [
+        {
+          "title": "Ceasefire violation reported:",
+          "link": "https://t.me/AMK_Mapping/42394",
+          "source": "AMK Mapping",
+          "date": "2026-12-23T21:16:14+00:00"
+        },
+        {
+          "title": "Ceasefire violation reported:",
+          "link": "https://t.me/AMK_Mapping/42393",
+          "source": "AMK Mapping",
+          "date": "2026-12-23T21:15:10+00:00"
+        }
+      ],
+      "id": "t10"
+    },
+    {
+      "title": "Mesajul lui Nicușor Dan despre posibilitatea unirii României cu Republica Moldova",
+      "summary": "Președintele Nicușor Dan afirmă că el și-ar dori ca România și Republica Moldova să se unească, dar a punctat că acest lucru „ține strict de voința cetățenilor” din țara vecină.",
+      "date": "2026-12-23T21:07:55+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Mesajul lui Nicușor Dan despre posibilitatea unirii României cu Republica Moldova",
+          "link": "https://hotnews.ro/mesajul-lui-nicusor-dan-despre-posibilitatea-unirii-romaniei-cu-republica-moldova-2441097",
+          "source": "HotNews.ro",
+          "date": "2026-12-23T21:07:55+00:00"
+        }
+      ],
+      "id": "t11"
+    },
+    {
+      "title": "Atac la fabrica de explozibili din Serbia. „Se pare că Rusia și-a luat acest risc”. Comandorul Mateiu: „Serviciile au date precise”",
+      "summary": "Comandorul în rezervă Sandu-Valentin Mateiu a declarat, miercuri, la Digi24, că informația scursă în presă referitoare la un posibil atac cu drone ordonat de Rusia asupra fabricii de explozibili din Serbia este cel mai probabil adevărată, deoarece în astfel de situații serviciile de informații au date precise.",
+      "date": "2026-12-23T21:00:12+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Atac la fabrica de explozibili din Serbia. „Se pare că Rusia și-a luat acest risc”. Comandorul Mateiu: „Serviciile au date precise”",
+          "link": "https://www.digi24.ro/stiri/externe/atac-la-fabrica-de-explozibili-din-serbia-se-pare-ca-rusia-si-a-luat-acest-risc-comandorul-mateiu-serviciile-au-date-precise-4093163",
+          "source": "Digi24",
+          "date": "2026-12-23T21:00:12+00:00"
+        }
+      ],
+      "id": "t12"
     },
     {
       "title": "Aproape 360.000 de locuințe din Kiev, fără electricitate după bombardamentele rusești. Zelenski: „O cruzime irațională”",
@@ -124,7 +270,7 @@
           "date": "2026-12-23T15:36:37+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t13"
     },
     {
       "title": "🛵 Regiunea Kiev: Dronele se îndreaptă spre Vasylkiv.",
@@ -147,7 +293,7 @@
           "date": "2026-12-23T07:40:21+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t14"
     },
     {
       "title": "Buget record de război, aprobat de Zelenski: 100.000.000.000 de euro, cel mai mare din lume raportat la PIB. Cât alocă rușii",
@@ -164,7 +310,7 @@
           "date": "2026-12-23T15:15:29+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t15"
     },
     {
       "title": "🏍🛵 Drone în Zaporojia dinspre est și sud.",
@@ -181,7 +327,7 @@
           "date": "2026-12-23T07:50:51+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t16"
     },
     {
       "title": "Number of drones downed en route to Moscow reaches 72",
@@ -198,7 +344,7 @@
           "date": "2026-12-23T07:42:11+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t17"
     },
     {
       "title": "„Urcă treptat pe scara escaladării”. Exploziile de la fabrica din Serbia: uzina ar fi fost atacată cu drone la ordinul Rusiei (NYT)",
@@ -215,7 +361,7 @@
           "date": "2026-12-23T07:42:05+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t18"
     },
     {
       "title": "🏍 Un grup de drone cu reacție din regiunea Sumî – spre regiunea Cernigov, îndreptându-se spre Mena, Cernigov.",
@@ -232,7 +378,7 @@
           "date": "2026-12-23T07:39:35+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t19"
     },
     {
       "title": "Încrederea românilor în UE a crescut la 55%, dar 59% sunt nemulţumiţi de modul în care funcţionează democraţia (Eurobarometru)",
@@ -249,7 +395,7 @@
           "date": "2026-12-23T07:26:59+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t20"
     },
     {
       "title": "Cum a provocat Rusia explozia de la fabrica de armament din Serbia. Dezvăluiri despre catastrofa cu 20 de morți și 1.700 de răniți",
@@ -266,7 +412,7 @@
           "date": "2026-12-23T07:24:00+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t21"
     },
     {
       "title": "Un viitor mai sănătos poate începe la școală: cum modelează Programul pentru școli al Uniunii Europene obiceiurile alimentare sănătoase pe tot parcursul vieții",
@@ -283,7 +429,7 @@
           "date": "2026-12-23T07:21:00+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t22"
     },
     {
       "title": "Russia’s emergency chief reveals staff death toll from Ukrainian attacks since 2022",
@@ -300,7 +446,58 @@
           "date": "2026-12-23T00:51:00+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t23"
+    },
+    {
+      "title": "Ce spune Nicușor Dan despre prezența trupelor americane în România: „Este vorba de o schimbare de viziune”",
+      "summary": "Președintele Nicușor Dan a declarat că Statele Unite își reevaluează prezența militară la nivel mondial, în contextul importanței tot mai mari acordate regiunii Indo-Pacific. „Nu e vorba exclusiv de România”, a subliniat șeful statului.",
+      "date": "2026-12-23T21:01:25+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Ce spune Nicușor Dan despre prezența trupelor americane în România: „Este vorba de o schimbare de viziune”",
+          "link": "https://www.mediafax.ro/politic/ce-spune-nicusor-dan-despre-prezenta-trupelor-americane-in-romania-este-vorba-de-o-schimbare-de-viziune-23865083",
+          "source": "Mediafax",
+          "date": "2026-12-23T21:01:25+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "Armistițiul de Crăciun de 48 de ore dintre Rusia și Ucraina a început oficial.",
+      "summary": "A început oficial armistițiul de Crăciun de 48 de ore între Rusia și Ucraina.",
+      "date": "2026-12-23T21:00:09+00:00",
+      "sources": [
+        "AMK Mapping"
+      ],
+      "items": [
+        {
+          "title": "Armistițiul de Crăciun de 48 de ore dintre Rusia și Ucraina a început oficial.",
+          "link": "https://t.me/AMK_Mapping/42391",
+          "source": "AMK Mapping",
+          "date": "2026-12-23T21:00:09+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "„Suntem oameni serioși”. Anunțul lui Nicușor Dan după ce Rusia a trimis la ONU un document referitor la cobeligeranța României",
+      "summary": "România pregăteşte un răspuns la acuzaţiile aduse ţării noastre, într-un document trimis la ONU, de către Federaţia Rusă, iar acesta va fi trimis în câteva zile, a anunțat președintele Nicușor Dan. Șeful statului a precizat că nimic din ceea ce România a făcut nu poate să ducă spre ceea ce susţine Rusia, şi anume că …",
+      "date": "2026-12-23T20:30:50+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "„Suntem oameni serioși”. Anunțul lui Nicușor Dan după ce Rusia a trimis la ONU un document referitor la cobeligeranța României",
+          "link": "https://hotnews.ro/suntem-oameni-seriosi-anuntul-lui-nicusor-dan-dupa-ce-rusia-a-trimis-la-onu-un-document-referitor-la-cobeligeranta-romaniei-2441091",
+          "source": "HotNews.ro",
+          "date": "2026-12-23T20:30:50+00:00"
+        }
+      ],
+      "id": "t26"
     },
     {
       "title": "Un copil diagnosticat cu diabet zaharat de tip 1 suportă până la 75.000 de înțepături înainte de majorat",
@@ -317,7 +514,7 @@
           "date": "2026-12-23T15:01:48+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t27"
     },
     {
       "title": "Se vede fum ridicându-se deasupra podului „Nord” din Kiev, în urma impactului a două rachete balistice rusești Iskander-M.",
@@ -334,7 +531,7 @@
           "date": "2026-12-23T07:34:28+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t28"
     },
     {
       "title": "FOTO. Cum arată viitorul logo al magazinelor, după dispariția Carrefour din România",
@@ -351,7 +548,7 @@
           "date": "2026-12-23T07:24:31+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t29"
     },
     {
       "title": "Atacurile rusești asupra orașului Zaporojie s-au intensificat înaintea armistițiului de Crăciun. Șase persoane au murit, iar alte nouă, rănite",
@@ -368,7 +565,7 @@
           "date": "2026-12-23T06:56:24+00:00"
         }
       ],
-      "id": "t20"
+      "id": "t30"
     },
     {
       "title": "Federația Internațională de Scrimă mută competițiile în afara UE pentru a permite participarea sportivilor ruși",
@@ -385,7 +582,7 @@
           "date": "2026-12-23T06:25:25+00:00"
         }
       ],
-      "id": "t21"
+      "id": "t31"
     },
     {
       "title": "FM Lim expresses hope to strengthen ties with Ukraine amid diplomatic row",
@@ -402,7 +599,7 @@
           "date": "2026-12-23T01:18:27+00:00"
         }
       ],
-      "id": "t22"
+      "id": "t32"
     },
     {
       "title": "🏍 UAV cu reacție la nord de Nipru, îndreptat spre vest.",
@@ -419,7 +616,7 @@
           "date": "2026-12-23T01:16:14+00:00"
         }
       ],
-      "id": "t23"
+      "id": "t33"
     },
     {
       "title": "Predicția lui Merz după „iarna brutală” din Ucraina. Ce „dovezi incontestabile” i-a trimis Moscova între timp",
@@ -436,7 +633,364 @@
           "date": "2026-12-22T22:00:27+00:00"
         }
       ],
-      "id": "t24"
+      "id": "t34"
+    },
+    {
+      "title": "Clint Eastwood a murit la 96 de ani. Cauza decesului legendarului actor și regizor a fost confirmată",
+      "summary": "Actorul și regizorul american Clint Eastwood a murit la vârsta de 96 de ani, din cauze naturale, potrivit informațiilor confirmate de reprezentanta familiei. Starul de la Hollywood s-a stins din viață marți, 22 decembrie, la ferma sa din Carmel, California.",
+      "date": "2026-12-23T21:15:37+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Clint Eastwood a murit la 96 de ani. Cauza decesului legendarului actor și regizor a fost confirmată",
+          "link": "https://www.mediafax.ro/life-entertaiment/clint-eastwood-a-murit-la-96-de-ani-cauza-decesului-legendarului-actor-si-regizor-a-fost-confirmata-23865092",
+          "source": "Mediafax",
+          "date": "2026-12-23T21:15:37+00:00"
+        }
+      ],
+      "id": "t35"
+    },
+    {
+      "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+      "summary": "Diplomata guianeză Catherine Pollard a depus miercuri jurământul în calitate de lider interimar al Organizației Națiunilor Unite, după ce Adunarea Generală a organismului internațional a aprobat-o pentru a ocupa funcția de secretar general în perioada 1 ianuarie - 28 februarie.",
+      "date": "2026-12-23T21:05:23+00:00",
+      "sources": [
+        "France 24 (EN)"
+      ],
+      "items": [
+        {
+          "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+          "link": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+          "source": "France 24 (EN)",
+          "date": "2026-12-23T21:05:23+00:00"
+        }
+      ],
+      "id": "t36"
+    },
+    {
+      "title": "Afghanistan says it carried out airstrikes in northern Pakistan",
+      "summary": "Ministerul a declarat într-un comunicat că atacurile au vizat o instalație din zona Datoi din districtul Datta Khel din provincia Khyber Pakhtunkhwa din Pakistan.",
+      "date": "2026-12-23T21:04:58+00:00",
+      "sources": [
+        "The Hindu – International"
+      ],
+      "items": [
+        {
+          "title": "Afghanistan says it carried out airstrikes in northern Pakistan",
+          "link": "https://www.thehindu.com/news/international/afghanistan-says-it-carried-out-airstrikes-in-northern-pakistan/article71850366.ece",
+          "source": "The Hindu – International",
+          "date": "2026-12-23T21:04:58+00:00"
+        }
+      ],
+      "id": "t37"
+    },
+    {
+      "title": "Missouri House members mistakenly certified for 4-year terms, state lawmaker says",
+      "summary": "Secretarul de stat al statului Missouri, Denny Hoskins (R), a certificat din greșeală reprezentanții aleși ai statului pentru mandate de patru ani în loc de doi, a afirmat mai întâi un legislator recent reales.",
+      "date": "2026-12-23T21:03:18+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "Missouri House members mistakenly certified for 4-year terms, state lawmaker says",
+          "link": "https://thehill.com/homenews/state-watch/6300065-missouri-official-state-house-term-error/",
+          "source": "The Hill",
+          "date": "2026-12-23T21:03:18+00:00"
+        }
+      ],
+      "id": "t38"
+    },
+    {
+      "title": "Iranul permite în premieră femeilor să obțină permise de conducere pentru motociclete",
+      "summary": "Iranul a început să elibereze permise de conducere pentru motociclete femeilor, o schimbare importantă într-o țară în care libertățile acestora sunt de mult timp restricționate de autorități.",
+      "date": "2026-12-23T21:00:32+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Iranul permite în premieră femeilor să obțină permise de conducere pentru motociclete",
+          "link": "https://www.g4media.ro/iranul-permite-in-premiera-femeilor-sa-obtina-permise-de-conducere-pentru-motociclete.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-23T21:00:32+00:00"
+        }
+      ],
+      "id": "t39"
+    },
+    {
+      "title": "Consumer sentiment falls for 3rd month in Nov. on sluggish stock market, AI woes",
+      "summary": "SEOUL, Dec. 24 (Yonhap) -- Consumer sentiment fell for the third consecutive mon...",
+      "date": "2026-12-23T21:00:09+00:00",
+      "sources": [
+        "Yonhap (Coreea de Sud)"
+      ],
+      "items": [
+        {
+          "title": "Consumer sentiment falls for 3rd month in Nov. on sluggish stock market, AI woes",
+          "link": "https://en.yna.co.kr/view/AEN20261223006800320",
+          "source": "Yonhap (Coreea de Sud)",
+          "date": "2026-12-23T21:00:09+00:00"
+        }
+      ],
+      "id": "t40"
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "date": "2026-12-23T20:56:29+00:00",
+      "sources": [
+        "BleepingComputer"
+      ],
+      "items": [
+        {
+          "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+          "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+          "source": "BleepingComputer",
+          "date": "2026-12-23T20:56:29+00:00"
+        }
+      ],
+      "id": "t41"
+    },
+    {
+      "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
+      "summary": "In diesem Jahr ist das Klimaphänomen El Niño außergewöhnlich stark. Mehrere Länder Südamerikas berichten von Starkregen und Überschwemmungen. In Peru kamen zahlreiche Menschen ums Leben. Zehntausende in Paraguay mussten ihre Häuser verlassen.",
+      "date": "2026-12-23T20:53:25+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
+          "link": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
+          "source": "Tagesschau (DE)",
+          "date": "2026-12-23T20:53:25+00:00"
+        }
+      ],
+      "id": "t42"
+    },
+    {
+      "title": "Rusia a atacat puternic Kievul cu câteva ore înainte de armistiţiu. Sediul Crucii Roşii a luat foc",
+      "summary": "Un atac rusesc de amploare asupra Kievului s-a soldat miercuri seara cu șase morți și cel puțin 30 de răniți, între care doi copii, potrivit ministrului ucrainean de Externe.",
+      "date": "2026-12-23T20:52:47+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Rusia a atacat puternic Kievul cu câteva ore înainte de armistiţiu. Sediul Crucii Roşii a luat foc",
+          "link": "https://hotnews.ro/rusia-a-atacat-puternic-kievul-cu-cateva-ore-inainte-de-armistitiu-sediul-crucii-rosii-a-luat-foc-2441098",
+          "source": "HotNews.ro",
+          "date": "2026-12-23T20:52:47+00:00"
+        }
+      ],
+      "id": "t43"
+    },
+    {
+      "title": "Va apărea un partid prezidențial în 2027? Răspunsul lui Nicușor Dan",
+      "summary": "Președintele Nicușor Dan a declarat miercuri seară că nu va face demersuri pentru înființarea unui partid prezidențial, însă a recunoscut că există o așteptare în societatea românească pentru apariția unor noi forțe politice.",
+      "date": "2026-12-23T20:50:04+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Va apărea un partid prezidențial în 2027? Răspunsul lui Nicușor Dan",
+          "link": "https://www.mediafax.ro/politic/va-aparea-un-partid-prezidential-in-2027-raspunsul-lui-nicusor-dan-23865084",
+          "source": "Mediafax",
+          "date": "2026-12-23T20:50:04+00:00"
+        }
+      ],
+      "id": "t44"
+    },
+    {
+      "title": "Finlanda doboară un obiect aerian neidentificat care a intrat în spațiul său aerian dinspre Rusia",
+      "summary": "„Supravegherea teritorială a Finlandei funcționează, iar siguranța finlandezilor este asigurată în permanență”, a declarat ministrul finlandez al Apărării, Antti Hakkanen.",
+      "date": "2026-12-23T20:48:48+00:00",
+      "sources": [
+        "Kyiv Independent"
+      ],
+      "items": [
+        {
+          "title": "Finlanda doboară un obiect aerian neidentificat care a intrat în spațiul său aerian dinspre Rusia",
+          "link": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/",
+          "source": "Kyiv Independent",
+          "date": "2026-12-23T20:48:48+00:00"
+        }
+      ],
+      "id": "t45"
+    },
+    {
+      "title": "CDC avertizează cu privire la apariția unei noi tulpini de variolă maimuțelor",
+      "summary": "Centrele pentru Controlul și Prevenirea Bolilor (CDC) au avertizat în această săptămână că o nouă tulpină de variolă maimuțelor este în creștere în mai multe state. Luni, CDC a emis o recomandare de sănătate pentru a anunța că subclada Ib a depășit subclada IIb ca tulpină predominantă a infecției virale în SUA.",
+      "date": "2026-12-23T20:47:27+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "CDC avertizează cu privire la apariția unei noi tulpini de variolă maimuțelor",
+          "link": "https://thehill.com/policy/healthcare/6300239-cdc-warns-mpox-clade-ib-rise/",
+          "source": "The Hill",
+          "date": "2026-12-23T20:47:27+00:00"
+        }
+      ],
+      "id": "t46"
+    },
+    {
+      "title": "Un copil de 10 ani a murit în Constanța, în urma unei posibile intoxicații cu monoxid de carbon. Mama sa a ajuns la spital",
+      "summary": "Un copil de 10 ani a murit, miercuri seară, iar mama sa, în vârstă de 48 de ani, a fost transportată la spital, după ce cei doi s-ar fi intoxicat cu monoxid de carbon provenit de la soba din locuința lor, din municipiul Constanța. Aceștia au fost găsiți inconștienți de tatăl copilului.",
+      "date": "2026-12-23T20:44:28+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Un copil de 10 ani a murit în Constanța, în urma unei posibile intoxicații cu monoxid de carbon. Mama sa a ajuns la spital",
+          "link": "https://www.digi24.ro/stiri/un-copil-de-10-ani-a-murit-in-constanta-in-urma-unei-posibile-intoxicatii-cu-monoxid-de-carbon-mama-sa-a-ajuns-la-spital-4093149",
+          "source": "Digi24",
+          "date": "2026-12-23T20:44:28+00:00"
+        }
+      ],
+      "id": "t47"
+    },
+    {
+      "title": "Fostul primar al metropolei chineze Chongqing, exclus din partid după ce ar fi citit cărți interzise",
+      "summary": "Fostul primar al metropolei chineze Chongqing, Hu Henghua, a fost exclus miercuri din Partidul Comunist și destituit din funcțiile publice, în urma unei anchete care vizează acuzații de corupție și abuz de putere, relatează Xinhua.",
+      "date": "2026-12-23T20:40:32+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Fostul primar al metropolei chineze Chongqing, exclus din partid după ce ar fi citit cărți interzise",
+          "link": "https://www.g4media.ro/fostul-primar-al-metropolei-chineze-chongqing-exclus-din-partid-dupa-ce-ar-fi-citit-carti-interzise.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-23T20:40:32+00:00"
+        }
+      ],
+      "id": "t48"
+    },
+    {
+      "title": "Regizorul Cristian Mungiu, despre societatea românească: „Trăim în această minunată țară coruptă, dar în care nimeni nu e corupt”",
+      "summary": "Regizorul Cristian Mungiu a vorbit, într-un interviu acordat lui Cosmin Prelipceanu, la Digi24, despre contradicțiile societății românești, despre discrepanța dintre valorile pe care oamenii pretind că le împărtășesc și comportamentul lor în viața de zi cu zi, dar și despre lipsa asumării responsabilității individuale.…",
+      "date": "2026-12-23T20:39:47+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Regizorul Cristian Mungiu, despre societatea românească: „Trăim în această minunată țară coruptă, dar în care nimeni nu e corupt”",
+          "link": "https://www.digi24.ro/magazin/timp-liber/cultura/regizorul-cristian-mungiu-despre-societatea-romaneasca-traim-in-aceasta-minunata-tara-corupta-dar-in-care-nimeni-nu-e-corupt-4093083",
+          "source": "Digi24",
+          "date": "2026-12-23T20:39:47+00:00"
+        }
+      ],
+      "id": "t49"
+    },
+    {
+      "title": "VIDEO Larry, motanul de la Downing Street 10, și premierul Andy Burnham anunță schimbări în asistența veterinară din Marea Britanie",
+      "summary": "Andy Burnham l-a recrutat pe principalul vânător de șoareci din Downing Street, motanul Larry , pentru un mesaj festiv în care evidențiază noile reguli guvernamentale menite să limiteze creșterea cheltuielilor veterinare, scrie The Independent.",
+      "date": "2026-12-23T20:39:05+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "VIDEO Larry, motanul de la Downing Street 10, și premierul Andy Burnham anunță schimbări în asistența veterinară din Marea Britanie",
+          "link": "https://www.g4media.ro/video-larry-motanul-de-la-downing-street-10-si-premierul-andy-burnham-anunta-schimbari-in-asistenta-veterinara.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-23T20:39:05+00:00"
+        }
+      ],
+      "id": "t50"
+    },
+    {
+      "title": "Cristian Mungiu, despre polarizarea societății: „Trăim într-o lume în care nu știm sigur dacă părerile noastre mai sunt ale noastre”",
+      "summary": "Regizorul Cristian Mungiu atrage atenția asupra agresivității tot mai prezente în societatea românească, de la rețelele sociale până la discursul politic, dar și asupra lipsei de curaj în abordarea unor teme considerate sensibile din perspectiva corectitudinii politice.",
+      "date": "2026-12-23T20:38:48+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Cristian Mungiu, despre polarizarea societății: „Trăim într-o lume în care nu știm sigur dacă părerile noastre mai sunt ale noastre”",
+          "link": "https://www.digi24.ro/magazin/timp-liber/cultura/cristian-mungiu-despre-polarizarea-societatii-traim-intr-o-lume-in-care-nu-stim-sigur-daca-parerile-noastre-mai-sunt-ale-noastre-4092865",
+          "source": "Digi24",
+          "date": "2026-12-23T20:38:48+00:00"
+        }
+      ],
+      "id": "t51"
+    },
+    {
+      "title": "Cristian Mungiu, despre șansele filmului „Fjord” la Oscar. Cum pot contribui românii la campania de promovare: E un război de marketing",
+      "summary": "Regizorul Cristian Mungiu speră ca filmul „Fjord” să obțină nominalizări la premiile Oscar, în condițiile în care, pentru prima dată, beneficiază de sprijinul unui distribuitor american dispus să investească milioane de euro în campania de promovare.",
+      "date": "2026-12-23T20:38:26+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Cristian Mungiu, despre șansele filmului „Fjord” la Oscar. Cum pot contribui românii la campania de promovare: E un război de marketing",
+          "link": "https://www.digi24.ro/magazin/timp-liber/cultura/cristian-mungiu-despre-sansele-filmului-fjord-la-oscar-cum-pot-contribui-romanii-la-campania-de-promovare-e-un-razboi-de-marketing-4092841",
+          "source": "Digi24",
+          "date": "2026-12-23T20:38:26+00:00"
+        }
+      ],
+      "id": "t52"
+    },
+    {
+      "title": "VIDEO | Un influencer brazilian susține că a primit implanturi mamare feminine fără acordul său, la o clinică din Turcia",
+      "summary": "Un influencer brazilian afirmă că o clinică din Turcia i-a implantat proteze mamare feminine, deși el solicitase o intervenție pentru mărirea mușchilor pectorali, relatează People.com și New York Post. Bărbatul susține că medicul a schimbat dimensiunea și tipul implanturilor fără să-i ceară acordul.",
+      "date": "2026-12-23T20:20:07+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "VIDEO | Un influencer brazilian susține că a primit implanturi mamare feminine fără acordul său, la o clinică din Turcia",
+          "link": "https://www.g4media.ro/video-un-influencer-brazilian-sustine-ca-a-primit-implanturi-mamare-feminine-fara-acordul-sau-la-o-clinica-din-turcia.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-23T20:20:07+00:00"
+        }
+      ],
+      "id": "t53"
+    },
+    {
+      "title": "Cea mai importantă realizare pe care Nicușor Dan spune că a reușit-o în politica externă a României de când e președinte",
+      "summary": "Imaginea României pe planul politicii externe s-a consolidat „foarte mult” în ultimul an și jumătate, consideră președintele Nicușor Dan. Șeful statului a fost întrebat miercuri seară, într-un interviu difuzat de Antena 3 CNN, care este lucrul care „i-a ieșit cel mai bine” de când a preluat mandatul de președinte.",
+      "date": "2026-12-23T19:51:45+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Cea mai importantă realizare pe care Nicușor Dan spune că a reușit-o în politica externă a României de când e președinte",
+          "link": "https://hotnews.ro/cea-mai-importanta-realizare-pe-care-nicusor-dan-spune-ca-a-reusit-o-in-politica-externa-a-romaniei-de-cand-e-presedinte-2441082",
+          "source": "HotNews.ro",
+          "date": "2026-12-23T19:51:45+00:00"
+        }
+      ],
+      "id": "t54"
+    },
+    {
+      "title": "Remus Borza, administratorul judiciar STB, spune că unele autobuze sunt „murdare, infecte, pline de ploşniţe și gândaci”. Pe cine dă vina",
+      "summary": "Administratorul judiciar al Societăţii de Transport Bucureşti (STB), Remus Borza, afirmă că vehiculele STB-ului „sunt murdare, infecte, pline de ploşniţe, de gândaci” şi că acest lucru nu se întâmplă „neapărat din cauza lipsei igienizării lor”, ci şi pentru că „mai sunt câţiva călători pe care îi uită Dumnezeu cu mila…",
+      "date": "2026-12-23T19:42:57+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Remus Borza, administratorul judiciar STB, spune că unele autobuze sunt „murdare, infecte, pline de ploşniţe și gândaci”. Pe cine dă vina",
+          "link": "https://hotnews.ro/remus-borza-administratorul-judiciar-stb-spune-ca-unele-autobuze-sunt-murdare-infecte-pline-de-plosnite-si-gandaci-pe-cine-da-vina-2441076",
+          "source": "HotNews.ro",
+          "date": "2026-12-23T19:42:57+00:00"
+        }
+      ],
+      "id": "t55"
     },
     {
       "title": "Guvernul extinde rolul BID pentru finanțarea companiilor. Fondul ROBoost ar putea fi lansat în 2027",
@@ -453,7 +1007,7 @@
           "date": "2026-12-23T15:48:19+00:00"
         }
       ],
-      "id": "t25"
+      "id": "t56"
     },
     {
       "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
@@ -470,7 +1024,7 @@
           "date": "2026-12-23T15:47:29+00:00"
         }
       ],
-      "id": "t26"
+      "id": "t57"
     },
     {
       "title": "Femeile japoneze într-o misiune patriotică de a face mai mulți copii",
@@ -487,7 +1041,7 @@
           "date": "2026-12-23T15:46:51+00:00"
         }
       ],
-      "id": "t27"
+      "id": "t58"
     },
     {
       "title": "Myanmar military announces Christmas ceasefire",
@@ -504,7 +1058,7 @@
           "date": "2026-12-23T15:46:00+00:00"
         }
       ],
-      "id": "t28"
+      "id": "t59"
     },
     {
       "title": "Bijuteriile de marcă de sub bradul de Crăciun ar putea fi aur de la amanet",
@@ -519,539 +1073,6 @@
           "link": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
           "source": "The New York Times – World",
           "date": "2026-12-23T15:44:25+00:00"
-        }
-      ],
-      "id": "t29"
-    },
-    {
-      "title": "Accident grav în județul Argeș: Un bărbat a murit, iar o femeie a fost grav rănită după ce mașina lor s-a răsturnat",
-      "summary": "Un bărbat a murit, iar o femeie a fost grav rănită, miercuri după-amiază, după ce mașina în care se aflau s-a răsturnat în satul Valea Bradului din comuna Mihăești, județul Argeș. Ambele victime au rămas încarcerate, potrivit Inspectoratului pentru Situații de Urgență Argeș.",
-      "date": "2026-12-23T15:42:22+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Accident grav în județul Argeș: Un bărbat a murit, iar o femeie a fost grav rănită după ce mașina lor s-a răsturnat",
-          "link": "https://www.digi24.ro/stiri/actualitate/accident-grav-in-judetul-arges-un-barbat-a-murit-iar-o-femeie-a-fost-grav-ranita-dupa-ce-masina-lor-s-a-rasturnat-4092829",
-          "source": "Digi24",
-          "date": "2026-12-23T15:42:22+00:00"
-        }
-      ],
-      "id": "t30"
-    },
-    {
-      "title": "Decizie de ultim moment în Franța. Data alegerilor prezidențiale a fost schimbată",
-      "summary": "Palatul Élysée a anunțat miercuri că scrutinul prezidențial programat în 2027, în care Marine Le Pen este cotată cu prima șansă, conform sondajelor, va avea loc în altă perioadă decât se anunțase anterior.",
-      "date": "2026-12-23T15:41:17+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Decizie de ultim moment în Franța. Data alegerilor prezidențiale a fost schimbată",
-          "link": "https://hotnews.ro/decizie-de-ultim-moment-in-franta-data-alegerilor-prezidentiale-a-fost-schimbata-2440910",
-          "source": "HotNews.ro",
-          "date": "2026-12-23T15:41:17+00:00"
-        }
-      ],
-      "id": "t31"
-    },
-    {
-      "title": "Vali Vijelie l-a luat consultant fiscal pe fostul vicepreședinte ANAF Doru Dudaș. „Consider că acesta este adevăratul rol al unui consultant fiscal”",
-      "summary": "Consultantul fiscal Doru Dudaș, fost vicepreședinte al ANAF, a confirmat, miercuri, că, prin firma sa, Dudaș Consulting, a semnat un contract de consultanță cu cântărețul de manele Vali Vijelie, scrie Startupcafe.ro.",
-      "date": "2026-12-23T15:34:17+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Vali Vijelie l-a luat consultant fiscal pe fostul vicepreședinte ANAF Doru Dudaș. „Consider că acesta este adevăratul rol al unui consultant fiscal”",
-          "link": "https://hotnews.ro/manelistul-vali-vijelie-l-a-luat-consultant-fiscal-pe-fostul-vicepresedinte-anaf-doru-dudas-consider-ca-acesta-este-adevaratul-rol-al-unui-consultant-fiscal-2440901",
-          "source": "HotNews.ro",
-          "date": "2026-12-23T15:34:17+00:00"
-        }
-      ],
-      "id": "t32"
-    },
-    {
-      "title": "Russian Pacific Fleet holds more than 2,400 military-political events in 2026",
-      "summary": "Dmitry Artyomov a adăugat că flota a organizat, de asemenea, evenimente în onoarea celei de-a 81-a aniversări a Victoriei în Marele Război Patriotic împotriva Germaniei naziste.",
-      "date": "2026-12-23T15:31:31+00:00",
-      "sources": [
-        "TASS (EN)"
-      ],
-      "items": [
-        {
-          "title": "Russian Pacific Fleet holds more than 2,400 military-political events in 2026",
-          "link": "https://tass.com/defense/2240141",
-          "source": "TASS (EN)",
-          "date": "2026-12-23T15:31:31+00:00"
-        }
-      ],
-      "id": "t33"
-    },
-    {
-      "title": "Four days in total: schedule for New Year and Christmas ceasefires revealed",
-      "summary": "Davyd Arakhamiia, membru al grupului de negociere ucrainean, a publicat un calendar care acoperă încetarea focului de Crăciun, de Anul Nou și de Crăciunul „ortodox”.",
-      "date": "2026-12-23T15:31:00+00:00",
-      "sources": [
-        "Ukrainska Pravda (EN)"
-      ],
-      "items": [
-        {
-          "title": "Four days in total: schedule for New Year and Christmas ceasefires revealed",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069142/",
-          "source": "Ukrainska Pravda (EN)",
-          "date": "2026-12-23T15:31:00+00:00"
-        }
-      ],
-      "id": "t34"
-    },
-    {
-      "title": "Programul transportului public de suprafață, în București și Ilfov, de sărbători: linie specială de noapte în Capitală, de Revelion",
-      "summary": "Asociaţia pentru Transport Public Bucureşti – Ilfov (TPBI) informează că în perioada sărbătorilor, între 25 decembrie 2026 şi 10 ianuarie 2027, liniile de transport public de suprafaţă din Capitală vor funcţiona după programul unei zile de duminică.",
-      "date": "2026-12-23T15:30:45+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Programul transportului public de suprafață, în București și Ilfov, de sărbători: linie specială de noapte în Capitală, de Revelion",
-          "link": "https://www.digi24.ro/stiri/actualitate/programul-transportului-public-de-suprafata-in-bucuresti-si-ilfov-de-sarbatori-linie-speciala-de-noapte-in-bucuresti-de-revelion-4092815",
-          "source": "Digi24",
-          "date": "2026-12-23T15:30:45+00:00"
-        }
-      ],
-      "id": "t35"
-    },
-    {
-      "title": "Arabia Saudită dorește pacea cu Israelul. Este Israelul dispus să plătească prețul?",
-      "summary": "Începând cu luna decembrie 2026, potențialul normalizării relațiilor dintre Arabia Saudită și Israel depinde de angajamentul premierului israelian Gadi Eisenkot față de o cale credibilă către statalitatea palestiniană și de modul în care președintele Donald Trump va folosi influența americană pentru a facilita această…",
-      "date": "2026-12-23T15:30:00+00:00",
-      "sources": [
-        "The Hill"
-      ],
-      "items": [
-        {
-          "title": "Arabia Saudită dorește pacea cu Israelul. Este Israelul dispus să plătească prețul?",
-          "link": "https://thehill.com/opinion/international/6297913-trump-eisenkot-middle-east-peace/",
-          "source": "The Hill",
-          "date": "2026-12-23T15:30:00+00:00"
-        }
-      ],
-      "id": "t36"
-    },
-    {
-      "title": "Cum își construia Mihai Viteazul imaginea în Europa fără presă, televiziune și consultanți de PR moderni? (P)",
-      "summary": "Cu peste patru secole înainte de apariția rețelelor sociale, Mihai Viteazul reușea să atragă atenția marilor curți europene. Portretele, scrisorile diplomatice și relatările despre victoriile sale militare îi construiau o reputație internațională de care depindea inclusiv viitorul său politic.",
-      "date": "2026-12-23T15:29:05+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Cum își construia Mihai Viteazul imaginea în Europa fără presă, televiziune și consultanți de PR moderni? (P)",
-          "link": "https://www.mediafax.ro/cultura-media/cum-isi-construia-mihai-viteazul-imaginea-in-europa-fara-presa-televiziune-si-consultanti-de-pr-moderni-p-23864995",
-          "source": "Mediafax",
-          "date": "2026-12-23T15:29:05+00:00"
-        }
-      ],
-      "id": "t37"
-    },
-    {
-      "title": "Bugetul Casei Naţionale de Asigurări de Sănătate va fi suplimentat cu 1 miliard de lei pentru plata medicamentelor compensate şi gratuite şi a concediilor medicale",
-      "summary": "Ministrul Sănătăţii, Alexandru Rogobete, a declarat miercuri că în şedinţa de Guvern a fost suplimentat bugetul Casei Naţionale de Asigurări de Sănătate cu 1 miliard de lei, din Fondul de rezervă, pentru plata medicamentelor compensate şi gratuite şi a concediilor medicale, scrie Agerpres.",
-      "date": "2026-12-23T15:28:30+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Bugetul Casei Naţionale de Asigurări de Sănătate va fi suplimentat cu 1 miliard de lei pentru plata medicamentelor compensate şi gratuite şi a concediilor medicale",
-          "link": "https://www.g4media.ro/bugetul-casei-nationale-de-asigurari-de-sanatate-va-fi-suplimentat-cu-1-miliard-de-lei-pentru-plata-medicamentelor-compensate-si-gratuite-si-a-concediilor-medicale.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-23T15:28:30+00:00"
-        }
-      ],
-      "id": "t38"
-    },
-    {
-      "title": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
-      "summary": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
-      "date": "2026-12-23T15:26:18+00:00",
-      "sources": [
-        "France 24 (EN)"
-      ],
-      "items": [
-        {
-          "title": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
-          "link": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-          "source": "France 24 (EN)",
-          "date": "2026-12-23T15:26:18+00:00"
-        }
-      ],
-      "id": "t39"
-    },
-    {
-      "title": "Foaie de parcurs stabilită de Comisia Europeană şi Israel privind cooperarea bilaterală, Fâşia Gaza şi Autoritatea Palestiniană",
-      "summary": "Comisia Europeană (CE) şi Israelul au convenit asupra unei foi de parcurs pentru a continua relaţia cu noul guvern al prim-ministrului israelian Gadi Eisenkot ce include paşi din ambele părţi privind cooperarea bilaterală, Fâşia Gaza şi Autoritatea Naţională Palestiniană (ANP), informează miercuri agenția de știri EFE,…",
-      "date": "2026-12-23T15:24:31+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Foaie de parcurs stabilită de Comisia Europeană şi Israel privind cooperarea bilaterală, Fâşia Gaza şi Autoritatea Palestiniană",
-          "link": "https://www.g4media.ro/foaie-de-parcurs-stabilita-de-comisia-europeana-si-israel-privind-cooperarea-bilaterala-fasia-gaza-si-autoritatea-palestiniana.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-23T15:24:31+00:00"
-        }
-      ],
-      "id": "t40"
-    },
-    {
-      "title": "Spania nu va participa la concursul Eurovision 2027, în semn de protest față de prezența Israelului în concurs / Olanda și Slovenia au declarat deja că nu vor participa la evenimentul de anul viitor din Bulgaria, din același motiv",
-      "summary": "Postul de televiziune de stat RTVE a anunțat că Spania nu va participa la concursul Eurovision de anul viitor, în semn de protest față de participarea Israelului la eveniment, relatează Vesti.bg.",
-      "date": "2026-12-23T15:23:51+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Spania nu va participa la concursul Eurovision 2027, în semn de protest față de prezența Israelului în concurs / Olanda și Slovenia au declarat deja că nu vor participa la evenimentul de anul viitor din Bulgaria, din același motiv",
-          "link": "https://www.g4media.ro/spania-nu-va-participa-la-concursul-eurovision-2027-in-semn-de-protest-fata-de-prezenta-israelului-in-concurs-olanda-si-slovenia-au-declarat-deja-ca-nu-vor-participa-la-evenimentul-de-anul-viitor-d.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-23T15:23:51+00:00"
-        }
-      ],
-      "id": "t41"
-    },
-    {
-      "title": "Pensionarii care ar putea încasa cu până la 1.140 de lei mai mult pe an din 2028. Cum se modifică taxarea pensiilor",
-      "summary": "Afectaţi de scumpirile din ultimii ani, numeroşi pensionari români aşteaptă majorări ale veniturilor care să le permită să facă faţă mai uşor cheltuielilor zilnice. Pentru o parte dintre aceştia, veniturile nete ar urma să crească începând cu 2028, independent de eventualele indexări ale pensiilor.",
-      "date": "2026-12-23T15:22:58+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Pensionarii care ar putea încasa cu până la 1.140 de lei mai mult pe an din 2028. Cum se modifică taxarea pensiilor",
-          "link": "https://www.digi24.ro/stiri/pensionarii-care-ar-putea-incasa-cu-pana-la-1-140-de-lei-mai-mult-pe-an-din-2028-cum-se-modifica-taxarea-pensiilor-4092795",
-          "source": "Digi24",
-          "date": "2026-12-23T15:22:58+00:00"
-        }
-      ],
-      "id": "t42"
-    },
-    {
-      "title": "🏍 UAV cu reacție în direcția orașului Cernigov dinspre est.",
-      "summary": "🏍 UAV cu reacție în direcția Cernigov dinspre est.",
-      "date": "2026-12-23T15:21:37+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🏍 UAV cu reacție în direcția orașului Cernigov dinspre est.",
-          "link": "https://t.me/kpszsu/107420",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-23T15:21:37+00:00"
-        }
-      ],
-      "id": "t43"
-    },
-    {
-      "title": "Tzancă Uraganu, chemat la ANAF: „Mai luăm și noi bacșiș câteodată. Să vedem cum se impozitează”",
-      "summary": "Tzancă Uraganu a făcut o vizită, în prag de Crăciun, la ANAF. Cântărețul a fost chemat în urma controalelor care vizează veniturile din prestațiile artistice. La sediul Antifraudei a ajuns și fiul lui Nuțu Cămătaru.",
-      "date": "2026-12-23T15:21:25+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Tzancă Uraganu, chemat la ANAF: „Mai luăm și noi bacșiș câteodată. Să vedem cum se impozitează”",
-          "link": "https://www.digi24.ro/stiri/actualitate/evenimente/tzanca-uraganu-chemat-la-anaf-mai-luam-si-noi-bacsis-cateodata-sa-vedem-cum-se-impoziteaza-4092801",
-          "source": "Digi24",
-          "date": "2026-12-23T15:21:25+00:00"
-        }
-      ],
-      "id": "t44"
-    },
-    {
-      "title": "Egypt open to working with Russia on Iranian settlement — top diplomat",
-      "summary": "Serghei Șoigu a declarat că în prezent se observă „o tendință foarte periculoasă” în regiunea Orientului Mijlociu, având în vedere situațiile din Yemen, Sudan și Liban.",
-      "date": "2026-12-23T15:20:45+00:00",
-      "sources": [
-        "TASS (EN)"
-      ],
-      "items": [
-        {
-          "title": "Egypt open to working with Russia on Iranian settlement — top diplomat",
-          "link": "https://tass.com/world/2240131",
-          "source": "TASS (EN)",
-          "date": "2026-12-23T15:20:45+00:00"
-        }
-      ],
-      "id": "t45"
-    },
-    {
-      "title": "Houthis report Saudi air strike on four industrial facilities near Sanaa",
-      "summary": "Trei civili au fost răniți în atacul asupra uneia dintre instalații",
-      "date": "2026-12-23T15:20:05+00:00",
-      "sources": [
-        "TASS (EN)"
-      ],
-      "items": [
-        {
-          "title": "Houthis report Saudi air strike on four industrial facilities near Sanaa",
-          "link": "https://tass.com/world/2240133",
-          "source": "TASS (EN)",
-          "date": "2026-12-23T15:20:05+00:00"
-        }
-      ],
-      "id": "t46"
-    },
-    {
-      "title": "Alexandru Nazare anunță suplimentarea cu un miliard de lei a bugetului pentru Sănătate, înainte de finalul anului",
-      "summary": "Ministrul Finanțelor, Alexandru Nazare, a anunțat miercuri că a identificat resursele necesare pentru suplimentarea cu un miliard de lei a bugetului Fondului național unic de asigurări sociale de sănătate.",
-      "date": "2026-12-23T15:18:56+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Alexandru Nazare anunță suplimentarea cu un miliard de lei a bugetului pentru Sănătate, înainte de finalul anului",
-          "link": "https://www.digi24.ro/stiri/economie/alexandru-nazare-anunta-suplimentarea-cu-un-miliard-de-lei-a-bugetului-pentru-sanatate-inainte-de-finalul-anului-4092793",
-          "source": "Digi24",
-          "date": "2026-12-23T15:18:56+00:00"
-        }
-      ],
-      "id": "t47"
-    },
-    {
-      "title": "Încă un miliard de lei pentru medicamente compensate și concedii medicale. Rogobete: „Sănătatea nu se conduce cu foarfeca bugetară”",
-      "summary": "Guvernul a aprobat miercuri suplimentarea bugetului Casei Naționale de Asigurări de Sănătate (CNAS) cu un miliard de lei, destinat plății medicamentelor compensate și gratuite și a concediilor medicale.",
-      "date": "2026-12-23T15:17:16+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Încă un miliard de lei pentru medicamente compensate și concedii medicale. Rogobete: „Sănătatea nu se conduce cu foarfeca bugetară”",
-          "link": "https://www.mediafax.ro/sanatate/inca-un-miliard-de-lei-pentru-medicamente-compensate-si-concedii-medicale-rogobete-sanatatea-nu-se-conduce-cu-foarfeca-bugetara-23864991",
-          "source": "Mediafax",
-          "date": "2026-12-23T15:17:16+00:00"
-        }
-      ],
-      "id": "t48"
-    },
-    {
-      "title": "Deputata Raluca Turcan (PNL), după ce social-democrații au atacat la CCR legea privind eliminarea supraimpozitării contractelor part-time: „Dacă muncești două ore, PSD te pune să plătești pentru opt!” / Deputatul liberal Robert Sighiartău: „ PSD insistă să penalizeze munca cinstită”",
-      "summary": "Deputata Raluca Turcan (PNL) a declarat miercuri că PSD întârzie eliminarea supraimpozitării contractelor part-time prin atacarea legii la CCR. „PSD a atacat la CCR legea privind eliminarea supraimpozitării contractelor part-time!",
-      "date": "2026-12-23T15:17:13+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Deputata Raluca Turcan (PNL), după ce social-democrații au atacat la CCR legea privind eliminarea supraimpozitării contractelor part-time: „Dacă muncești două ore, PSD te pune să plătești pentru opt!” / Deputatul liberal Robert Sighiartău: „ PSD insistă să penalizeze munca cinstită”",
-          "link": "https://www.g4media.ro/deputata-raluca-turcan-pnl-dupa-ce-social-democratii-au-atacat-la-ccr-legea-privind-eliminarea-supraimpozitarii-contractelor-part-time-daca-muncesti-doua-ore-psd-te-pune-sa-platesti-pent.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-23T15:17:13+00:00"
-        }
-      ],
-      "id": "t49"
-    },
-    {
-      "title": "Guvernul alocă peste 1,15 miliarde de lei pentru agricultură, sănătate, interne și justiție",
-      "summary": "Guvernul a aprobat miercuri alocarea a peste 1,15 miliarde de lei din Fondul de rezervă bugetară pentru suplimentarea bugetelor a patru ministere. Cea mai mare sumă, un miliard de lei, revine Ministerului Sănătății, pentru decontarea serviciilor medicale și a concediilor medicale.",
-      "date": "2026-12-23T15:16:09+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Guvernul alocă peste 1,15 miliarde de lei pentru agricultură, sănătate, interne și justiție",
-          "link": "https://www.mediafax.ro/economic/guvernul-aloca-peste-115-miliarde-de-lei-pentru-agricultura-sanatate-interne-si-justitie-23864992",
-          "source": "Mediafax",
-          "date": "2026-12-23T15:16:09+00:00"
-        }
-      ],
-      "id": "t50"
-    },
-    {
-      "title": "Google admite că motorul de căutare bazat pe inteligență artificială determină „mult mai puține persoane” să acceseze site-urile web",
-      "summary": "Google a recunoscut că funcțiile de căutare bazate pe inteligență artificială reduc traficul către publicațiile și site-urile de la care preiau informații.",
-      "date": "2026-12-23T15:12:43+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Google admite că motorul de căutare bazat pe inteligență artificială determină „mult mai puține persoane” să acceseze site-urile web",
-          "link": "https://www.g4media.ro/google-admite-ca-motorul-de-cautare-bazat-pe-inteligenta-artificiala-determina-mult-mai-putine-persoane-sa-acceseze-site-urile-web.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-23T15:12:43+00:00"
-        }
-      ],
-      "id": "t51"
-    },
-    {
-      "title": "„Un caz extrem de neobișnuit”. Reclamat pentru că îi sună alarma prea tare la 5 dimineața, un austriac riscă o amendă de 150 de euro",
-      "summary": "Supărat că ceasul deșteptător al unui austriac în vârstă de 37 de ani sună prea devreme și prea gălăgios dimineața, un vecin l-a reclamat la poliție. Christoph Bacher locuiește într-un apartament din orașul montan Saalfelden, situat lângă Salzburg.",
-      "date": "2026-12-23T15:00:43+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "„Un caz extrem de neobișnuit”. Reclamat pentru că îi sună alarma prea tare la 5 dimineața, un austriac riscă o amendă de 150 de euro",
-          "link": "https://hotnews.ro/un-caz-extrem-de-neobisnuit-reclamat-pentru-ca-ii-suna-alarma-prea-tare-la-5-dimineata-un-austriac-risca-o-amenda-de-150-de-euro-2440873",
-          "source": "HotNews.ro",
-          "date": "2026-12-23T15:00:43+00:00"
-        }
-      ],
-      "id": "t52"
-    },
-    {
-      "title": "„Ce mare lucru am făcut? Doar m-am mândrit cu nepotul pe Facebook!”. Cum le ceri bunicilor și rudelor să nu posteze poze cu copiii tăi",
-      "summary": "Fotografiile lângă brad, filmulețele în care copiii desfac darurile de Crăciun sau imaginile de la masa în familie ajung uneori pe rețelele sociale înainte ca părinții să fie întrebați dacă sunt de acord cu publicarea lor.",
-      "date": "2026-12-23T14:49:14+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "„Ce mare lucru am făcut? Doar m-am mândrit cu nepotul pe Facebook!”. Cum le ceri bunicilor și rudelor să nu posteze poze cu copiii tăi",
-          "link": "https://hotnews.ro/ce-mare-lucru-am-facut-doar-m-am-mandrit-cu-nepotul-pe-facebook-cum-le-ceri-bunicilor-si-rudelor-sa-nu-posteze-poze-cu-copiii-tai-2440866",
-          "source": "HotNews.ro",
-          "date": "2026-12-23T14:49:14+00:00"
-        }
-      ],
-      "id": "t53"
-    },
-    {
-      "title": "Dacia Sandero, depășită pe final de an. Europa are un nou lider pe piața auto",
-      "summary": "Datele complete de pe piețele europene de automobile confirmă informațiile publicate de Profit.ro anterior și care arată că modelul Dacia Sandero nu mai este cel mai vândut autoturism din Europa în 2026. Noul lider este Tesla Model Y, care a mai deținut acest titlu în 2023.",
-      "date": "2026-12-23T14:40:42+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Dacia Sandero, depășită pe final de an. Europa are un nou lider pe piața auto",
-          "link": "https://hotnews.ro/dacia-sandero-depasita-pe-final-de-an-europa-are-un-nou-lider-pe-piata-auto-2440862",
-          "source": "HotNews.ro",
-          "date": "2026-12-23T14:40:42+00:00"
-        }
-      ],
-      "id": "t54"
-    },
-    {
-      "title": "Cum influențează spațiul de lucru productivitatea angajaților. Ce aduce nou conceptul ARC Office Experience",
-      "summary": "Calitatea mediului interior, eficiența energetică, facilitățile dedicate angajaților și accesibilitatea au devenit criterii importante în alegerea unui spațiu de birouri.",
-      "date": "2026-12-23T07:48:27+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Cum influențează spațiul de lucru productivitatea angajaților. Ce aduce nou conceptul ARC Office Experience",
-          "link": "https://hotnews.ro/cum-influenteaza-spatiul-de-lucru-productivitatea-angajatilor-ce-aduce-nou-conceptul-arc-office-experience-2440447",
-          "source": "HotNews.ro",
-          "date": "2026-12-23T07:48:27+00:00"
-        }
-      ],
-      "id": "t55"
-    },
-    {
-      "title": "Deoarece Șari a făcut o treabă proastă la estomparea videoclipului său, am putut stabili că extremitatea estică a părții principale a „Podului de Nord”",
-      "summary": "Deoarece Șari a făcut o treabă proastă la estomparea videoclipului său, am putut stabili că a fost lovit capătul estic al părții principale a „Podului de Nord” peste râul Nipru din Kiev.",
-      "date": "2026-12-23T07:48:24+00:00",
-      "sources": [
-        "AMK Mapping"
-      ],
-      "items": [
-        {
-          "title": "Deoarece Șari a făcut o treabă proastă la estomparea videoclipului său, am putut stabili că extremitatea estică a părții principale a „Podului de Nord”",
-          "link": "https://t.me/AMK_Mapping/42361",
-          "source": "AMK Mapping",
-          "date": "2026-12-23T07:48:24+00:00"
-        }
-      ],
-      "id": "t56"
-    },
-    {
-      "title": "Guvernul își angajează astăzi răspunderea în Parlament pe legea bugetului pentru 2027",
-      "summary": "Guvernul își angajează răspunderea, miercuri, de la ora 10:00, în plenul reunit al Camerei Deputaților și Senatului, pe proiectul legii bugetului de stat pentru 2027 și proiectul legii bugetului asigurărilor sociale de stat pe anul 2027, după ce le-a aprobat în ședința de luni.",
-      "date": "2026-12-23T07:48:02+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Guvernul își angajează astăzi răspunderea în Parlament pe legea bugetului pentru 2027",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/guvernul-isi-angajeaza-astazi-raspunderea-in-parlament-pe-legea-bugetului-pentru-2027-4091345",
-          "source": "Digi24",
-          "date": "2026-12-23T07:48:02+00:00"
-        }
-      ],
-      "id": "t57"
-    },
-    {
-      "title": "Accident cu nouă mașini pe A7, sensul spre București: un bărbat a fost rănit. Primele imagini de la fața locului",
-      "summary": "Nouă autovehicule au fost implicate, miercuri dimineaţă, într-un accident rutier produs pe autostrada A7, la kilometrul 170, pe sensul de mers spre Bucureşti, în urma căruia un bărbat de 33 de ani a fost rănit, a informat Serviciul de Ambulanţă Judeţean (SAJ) Vrancea. Traficul este blocat pe acest sens.",
-      "date": "2026-12-23T07:47:50+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Accident cu nouă mașini pe A7, sensul spre București: un bărbat a fost rănit. Primele imagini de la fața locului",
-          "link": "https://www.digi24.ro/stiri/actualitate/evenimente/accident-cu-noua-masini-pe-a7-sensul-spre-bucuresti-un-barbat-a-fost-ranit-traficul-este-blocat-4092005",
-          "source": "Digi24",
-          "date": "2026-12-23T07:47:50+00:00"
-        }
-      ],
-      "id": "t58"
-    },
-    {
-      "title": "Gov't task force reviews progress of special bill on nuclear-powered submarine program",
-      "summary": "SEOUL, Dec. 23 (Yonhap) -- An interagency government task force on Wednesday rev...",
-      "date": "2026-12-23T07:42:40+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "Gov't task force reviews progress of special bill on nuclear-powered submarine program",
-          "link": "https://en.yna.co.kr/view/AEN20261223008000315",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-23T07:42:40+00:00"
-        }
-      ],
-      "id": "t59"
-    },
-    {
-      "title": "💣 Bombe aeriene ghidate în regiunile Donețk, Dnipropetrovsk, sudul regiunii Harkov.",
-      "summary": "💣 Bombe aeriene ghidate în regiunile Donețk, Dnipropetrovsk, sudul regiunii Harkov.",
-      "date": "2026-12-23T07:42:29+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "💣 Bombe aeriene ghidate în regiunile Donețk, Dnipropetrovsk, sudul regiunii Harkov.",
-          "link": "https://t.me/kpszsu/107268",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-23T07:42:29+00:00"
-        },
-        {
-          "title": "💣 Bombe aeriene ghidate în regiunile Donețk și Dnipropetrovsk.",
-          "link": "https://t.me/kpszsu/107264",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-23T07:37:56+00:00"
         }
       ],
       "id": "t60"
