@@ -1,49 +1,43 @@
 {
   "news": [
     {
-      "title": "Evaluări occidentale privind echipamentele rusești și vizite pe front",
-      "summary": "Oficialii occidentali susțin că Rusia folosește echipamente militare în regres, inclusiv tancuri din perioada de după cel de-al Doilea Război Mondial, în timp ce Vladimir Putin a efectuat o vizită la un sediu militar din Herson.",
+      "title": "Armistițiul de Crăciun de 48 de ore între Rusia și Ucraina a intrat în vigoare",
+      "summary": "Un armistițiu temporar de 48 de ore între Rusia și Ucraina a intrat în vigoare, precedat de bombardamente intense și urmat de un schimb de cadavre ale militarilor căzuți în regiunea Gomel. Liderul american Donald Trump a salutat încetarea focului ca pe un pas spre pace, în timp ce Kievul a semnalat continuarea tensiunilor și a atacurilor pe fondul discuțiilor diplomatice.",
       "category": "război",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-24T01:58:02.304459+00:00",
-      "sources": [
-        {
-          "name": "CNN – Top Stories",
-          "kind": "rss",
-          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Violări ale armistițiului și tensiuni pe frontul din Ucraina",
-      "summary": "În timp ce autoritățile au promis să riposteze imediat la orice încălcare, au fost raportate primele posibile încălcări ale armistițiului prin operarea de drone rusești în regiunile Zaporijia, Dnipropetrovsk și Donețk.",
-      "category": "război",
-      "importance": 8,
+      "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-24T01:38:07+00:00",
+      "date": "2026-12-24T08:48:25+00:00",
       "sources": [
         {
-          "name": "The Hindu – International",
+          "name": "TASS (EN)",
           "kind": "rss",
-          "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece"
+          "link": "https://tass.com/world/2240411"
         },
         {
-          "name": "AMK Mapping",
-          "kind": "telegram",
-          "link": "https://t.me/AMK_Mapping/42423"
+          "name": "TASS (EN)",
+          "kind": "rss",
+          "link": "https://tass.com/politics/2240403"
+        },
+        {
+          "name": "BBC News – World",
+          "kind": "rss",
+          "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/the-opposite-of-what-christmas-should-be-a-day-of-death-and-darkness-in-kyiv/"
         }
       ],
       "ai": true
     },
     {
       "title": "Zelenski critică propunerea lui Jared Kushner privind securitatea europeană",
-      "summary": "Președintele ucrainean Volodimir Zelenski a avertizat că negocierea unei noi arhitecturi de securitate în Europa cu Rusia, propusă de emisari americani, este periculoasă în timpul războiului și suspectează că ideea provine de la Moscova.",
+      "summary": "Președintele ucrainean Volodimir Zelenski a avertizat că negocierea unei noi arhitecturi de securitate în Europa cu Rusia, propusă de emisarii americani Jared Kushner și Steve Witkoff, este periculoasă în timpul războiului și ar putea proveni de la Moscova.",
       "category": "război",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-23T22:38:31+00:00",
+      "date": "2026-12-24T08:09:44+00:00",
       "sources": [
         {
           "name": "Digi24",
@@ -54,161 +48,76 @@
       "ai": true
     },
     {
-      "title": "Nicușor Dan: Rusia escaladează conflictul din cauza impasului de pe front",
-      "summary": "Președintele Nicușor Dan a afirmat că Rusia intensifică acțiunile agresive deoarece nu mai poate progresa pe câmpul de luptă și încearcă în paralel să slăbească sprijinul Europei pentru Ucraina.",
-      "category": "securitate",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-23T22:31:14+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-avertizeaza-de-ce-escaladeaza-rusia-conflictul-si-cum-incearca-sa-slabeasca-sprijinul-europei-pentru-ucraina-4093059"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "SUA și China au prelungit armistițiul comercial cu șase luni",
-      "summary": "Statele Unite și China au convenit să prelungească armistițiul comercial bilateral până la 10 iulie 2027, pentru a evita întreruperile economice în industriile critice.",
+      "title": "SUA și China prelungesc armistițiul comercial până în iulie 2027",
+      "summary": "Statele Unite și China au convenit să prelungească cu șase luni acordul comercial de la Busan, evitând escaladarea disputelor economice și menținând armistițiul până pe 10 iulie 2027.",
       "category": "economie",
       "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-24T01:39:37+00:00",
-      "sources": [
-        {
-          "name": "The Hindu – International",
-          "kind": "rss",
-          "link": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/economic/sua-china-prelungire-armistitiu-comercial-iulie-2027-23865113"
-        },
-        {
-          "name": "Le Monde",
-          "kind": "rss",
-          "link": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Explozie puternică la o fabrică chimică din China: cel puțin doi morți",
-      "summary": "O explozie majoră a afectat o uzină chimică din nordul Chinei, provocând moartea a cel puțin două persoane și impunerea evacuării a peste 1.000 de locuitori din zonele învecinate.",
-      "category": "externe",
-      "importance": 7,
       "status": "single",
-      "date": "2026-12-24T01:01:33+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/explozie-fabrica-chimica-china-doi-morti-23865125"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "SpaceX confirmă restricționarea serviciului Starlink în Ucraina",
-      "summary": "Compania SpaceX a recunoscut că a impus restricții asupra rețelei Starlink în Ucraina, în urma identificării utilizării acesteia pentru operațiuni neautorizate cu drone militare.",
-      "category": "război",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-23T23:59:56+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/spacex-recunoaste-ca-a-restrictionat-starlink-in-ucraina-ce-explicatii-a-oferit-compania-lui-elon-musk-23865120"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Ministerul Mediului elimină din OUG prevederile contestate privind pădurile din Ilfov",
-      "summary": "Ministerul Mediului a scos din proiectul de ordonanță de urgență articolele care ar fi permis tăieri suplimentare în pădurile din Ilfov și drumuri forestiere fără autorizație, în urma protestelor civice.",
-      "category": "România",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-23T22:18:23+00:00",
+      "date": "2026-12-24T08:40:00+00:00",
       "sources": [
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/ministerul-mediului-renunta-taieri-paduri-ilfov-centura-verde.html"
+          "link": "https://www.g4media.ro/sua-si-china-prelungesc-armistitiul-comercial-pana-in-iulie-2027-disputa-privind-cipurile-continua.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Un general rus a fost rănit grav pe front în urma unor rapoarte false",
-      "summary": "Comandantul diviziei ruse de infanterie motorizată 144, generalul-maior Dmitri Mihailov, a fost grav rănit după ce a ajuns pe linia frontului, fiind dezinformat în prealabil de subordonați cu privire la pozițiile trupelor.",
-      "category": "război",
-      "importance": 7,
+      "title": "Japonia își reduce flota militară din cauza deficitului de personal",
+      "summary": "Japonia își apără planurile de a reduce dimensiunea flotei sale militare și de a miza pe drone pentru a contracara amenințările de securitate, din cauza unei crize majore de personal.",
+      "category": "securitate",
+      "importance": 6,
       "status": "single",
-      "date": "2026-12-23T21:56:32+00:00",
+      "date": "2026-12-24T08:42:47+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/strategie-indrazneata-japonia-isi-reduce-flota-militara-din-lipsa-de-personal-si-mizeaza-pe-drone-23865224"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Activisti civici au refăcut platforma guvernamentală privind companiile de stat",
+      "summary": "Datele despre conducerile și salariile din companiile de stat, care fuseseră eliminate după închiderea site-ului guvernamental oficial, au fost preluate și publicate pe o platformă alternativă creată de activiști civici.",
+      "category": "politică",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-24T08:20:15+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/datele-de-pe-site-ul-guvernanta-gov-ro-preluate-de-o-platforma-alternativa-un-backup-al-informatiilor-despre-sefii-companiilor-de-stat-a-fost-publicat-online.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Ministerul Muncii tipărește noile taloane de pensii majorate",
+      "summary": "Ministrul Muncii, Florin Manole, a dat asigurări că noile taloane pentru pensiile majorate de la 1 ianuarie 2027 se tipăresc în regim de urgență, lucrându-se în două schimburi pentru a evita orice întârziere.",
+      "category": "politică",
+      "importance": 6,
+      "status": "confirmed",
+      "date": "2026-12-24T08:12:32+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/rusia/un-general-rus-grav-ranit-dupa-ce-a-confundat-linia-frontului-cu-spatele-propriilor-trupe-subordonatii-sai-l-ar-fi-mintit-sistematic-4092891"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Declarația președintelui Nicușor Dan despre o posibilă unire cu Republica Moldova",
-      "summary": "Președintele României a declarat că își dorește unirea cu Republica Moldova, subliniind însă că acest pas depinde exclusiv de voința cetățenilor de peste Prut.",
-      "category": "România",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-23T21:07:55+00:00",
-      "sources": [
+          "link": "https://www.digi24.ro/stiri/actualitate/social/noile-taloane-cu-pensiile-majorate-de-la-1-ianuarie-2027-se-tiparesc-si-vor-ajunge-la-fiecare-dintre-pensionari-promite-florin-manole-4093373"
+        },
         {
-          "name": "HotNews.ro",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://hotnews.ro/mesajul-lui-nicusor-dan-despre-posibilitatea-unirii-romaniei-cu-republica-moldova-2441097"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Rapoarte neconfirmate privind un atac cu drone asupra unei baze americane din Kuweit",
-      "summary": "Canalele de Telegram au difuzat informații neconfirmate oficial despre un potențial atac cu drone iraniene care ar fi vizat baza aeriană americana Ali Al Salem din Kuweit.",
-      "category": "securitate",
-      "importance": 6,
-      "status": "unverified",
-      "date": "2026-12-24T01:40:28+00:00",
-      "sources": [
-        {
-          "name": "AMK Mapping",
-          "kind": "telegram",
-          "link": "https://t.me/AMK_Mapping/42424"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Catherine Pollard a depus jurământul ca secretar general interimar al ONU",
-      "summary": "Adunarea Generală a ONU a aprobat-o pe diplomații Catherine Pollard în funcția de secretar general interimar pentru perioada 1 ianuarie - 28 februarie, depășind un impas de două luni.",
-      "category": "externe",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-23T21:05:23+00:00",
-      "sources": [
-        {
-          "name": "France 24 (EN)",
-          "kind": "rss",
-          "link": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
+          "link": "https://www.mediafax.ro/stirile-zilei/se-tiparesc-noile-taloane-de-pensii-florin-manole-da-asigurari-ca-nu-vor-fi-intarzieri-23865215"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-24T01:58:02.304459+00:00",
+  "script_run_time": "2026-12-24T08:55:10.846420+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -220,7 +129,7 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 36,
+    "candidates": 43,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -244,7 +153,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 28,
+        "found": 29,
         "used": 6
       },
       "The Guardian – World": {
@@ -415,7 +324,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 1
+        "used": 6
       },
       "South China Morning Post – China": {
         "ok": true,

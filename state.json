@@ -1,86 +1,6 @@
 {
-  "updated": "2026-12-24T01:58:02.304459+00:00",
+  "updated": "2026-12-24T08:55:10.846420+00:00",
   "translations": {
-    "https://asia.nikkei.com/business/companies/japanese-ramen-chain-puts-chicken-bone-broth-on-menu-in-hopes-of-halal-debut": {
-      "title": "Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut",
-      "text": "",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision": {
-      "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
-      "text": "",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion": {
-      "title": "Taiwan's diplomatic scene bustles despite international exclusion",
-      "text": "",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll": {
-      "title": "Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll",
-      "text": "",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://asia.nikkei.com/business/travel-leisure/2-hotel-keihan-properties-in-japan-join-hyatt-s-network": {
-      "title": "2 Hotel Keihan properties in Japan join Hyatt's network",
-      "text": "",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://asia.nikkei.com/opinion/the-kingmaker-the-upstart-and-japan-s-first-female-leader": {
-      "title": "Făuritoarea de regi, nou-venita și prima femeie lider din Japonia",
-      "text": "",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378967/hong-kong-employers-stay-positive-2027-hiring-despite-dip-survey-shows": {
-      "title": "Hong Kong employers stay positive on 2027 hiring despite dip, survey shows",
-      "text": "Sentimentul privind angajările în rândul angajatorilor din Hong Kong a rămas pozitiv pentru primul trimestru din 2027, în ciuda scăderii cu 9 puncte procentuale față de trimestrul anterior, sectoarele serviciilor sociale și al imobiliarelor dând dovadă de o prudență deosebită, potrivit unui sondaj realizat de ManpowerGroup.\nFirma de resurse umane a declarat marți că perspectivele nete de angajare ale orașului, ajustate sezonier, pentru primele trei luni ale anului 2027 au scăzut la 5%, în scădere cu 9 puncte procentuale față de trimestrul al patrulea al acestui an.\nDe asemenea, orașul...",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://www.scmp.com/economy/china-economy/article/3378950/shanghai-cracks-down-unlicensed-rideshares-sector-swells-buffer-underemployed": {
-      "title": "Shanghai cracks down on unlicensed rideshares as sector swells as buffer for underemployed",
-      "text": "Shanghai a intensificat măsurile dure împotriva serviciilor de ride-hailing fără licență, pasagerii raportând dificultăți tot mai mari în găsirea de curse într-un sector care a devenit o sursă esențială de venit pentru mulți chinezi fără un venit stabil în ultimii ani.\nNoile reglementări care guvernează atât taxiurile tradiționale, cât și serviciile de ride-hailing au intrat în vigoare duminică în centrul financiar al Chinei, înăsprind aplicarea unui sistem de licențiere dublă pentru șoferi și vehicule.\nȘoferii sunt obligați să obțină un...",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html": {
-      "title": "Marktbericht: Chip-Beschränkungen drücken Stimmung",
-      "text": "Neue US-Exportkontrollen für KI-Chips bewegen China, Japan und die Tech-Welt - und drücken auf die Anlegerstimmung. Im Fokus stehen aber auch US-Konjunkturdaten und der erwartete Fed-Zinspfad.",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://en.yna.co.kr/view/AEN20261222006051320": {
-      "title": "(LEAD) Seoul shares end over 2 pct lower on tech losses",
-      "text": "SEOUL, Dec. 22 (Yonhap) -- Seoul shares fell more than 2 percent Tuesday, weighe...",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece": {
-      "title": "Cine este Catherine Pollard, șefa interimară a ONU?",
-      "text": "Pe 21 decembrie, Consiliul de Securitate al ONU a recomandat-o pe experimentata funcționară ONU Catherine Pollard din Guyana ca secretar general interimar, după ce cei cinci membri permanenți nu au reușit să cadă de acord asupra unui succesor permanent pentru António Guterres. Dar cine este Catherine Pollard și de ce a fost aleasă?",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss": {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "text": "China și Comisia Europeană au criticat proiectul de lege, iar Ministerul Comerțului din Beijing a avertizat că va lua contramăsuri dacă SUA vor continua pe această cale.",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/": {
-      "title": "Russian attacks kill 7, injure 71 across Ukraine over past day as Russian forces launch 6 missile strikes on Zaporizhzhia Oblast",
-      "text": "Russian forces also launched 154 drones at Ukraine overnight on Dec. 22, including 112 jet-powered ones, the Air Force reported.",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks": {
-      "title": "Trump și Eisenkot vor discuta despre Iran, Gaza și Siria în primele discuții față în față",
-      "text": "În Statele Unite, rivalii democrați ai lui Trump au câștigat alegerile pentru Congres, în parte datorită nemulțumirii față de faptul că SUA s-au alăturat lui Netanyahu în atacarea Iranului, iar mulți democrați au încercat să reducă sprijinul pentru Israel.",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://tass.com/economy/2239145": {
-      "title": "Piața bursieră rusă scade la începutul sesiunii principale de tranzacționare",
-      "text": "Indicele MOEX și indicele RTS au scăzut cu 0,98%, situându-se la 2.114,35 și, respectiv, 800,45 de puncte",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
-    "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece": {
-      "title": "China calls new U.S. chip export restrictions ‘egregious’",
-      "text": "U.S. lawmakers unanimously passed legislation on Monday (December 21, 2026) aimed at tightening restrictions on semiconductor chips",
-      "date": "2026-12-22T07:05:23.114051+00:00"
-    },
     "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner": {
       "title": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
       "text": "",
@@ -675,6 +595,81 @@
       "title": "US judge halts Trump administration’s bid to expel Somali refugees",
       "text": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
       "date": "2026-12-24T01:58:02.304459+00:00"
+    },
+    "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power": {
+      "title": "António Guterres părăsește ONU după un deceniu între diplomație și limitele puterii",
+      "text": "În ultimul său discurs în fața Adunării Generale a ONU, secretarul general António Guterres nu a ascuns cât de profundă este dezamăgirea sa. Liniile de falie ale lumii se lărgesc, iar fisurile s-au transformat în prăpăstii, a spus el.",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://tass.com/world/2240411": {
+      "title": "Russia, Ukraine to hold exchange of fallen servicemen’s bodies in Gomel Region on Dec. 24",
+      "text": "Ultimul schimb de cadavre ale luptătorilor căzuți a avut loc între Rusia și Ucraina pe 26 noiembrie.",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html": {
+      "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
+      "text": "Der gewaltsame Tod eines Zugbegleiters im Februar hatte bundesweit Entsetzen ausgelöst. Nun zeigen neue Zahlen der deutschen Bahn: Bis Oktober dieses Jahres hat es mehr Angriffe auf Bahn-Beschäftigte gegeben als im Vorjahreszeitraum.",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://tass.com/world/2240409": {
+      "title": "China urges Kiev to understand President Xi Jinping's principles on Ukraine settlement",
+      "text": "Poziția Chinei cu privire la criza din Ucraina rămâne „coerentă și clară”, a declarat purtătorul de cuvânt al Ministerului Afacerilor Externe, Guo Jiakun.",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://tass.com/politics/2240403": {
+      "title": "Russian envoy highlights progress toward peace in Ukraine",
+      "text": "„Eforturile de pace ale președintelui Trump și ale echipei sale continuă odată cu începerea armistițiului de Crăciun și cu avansarea lucrărilor privind pacea și arhitectura de securitate postbelică”, a declarat Kirill Dmitriev.",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://tass.com/economy/2240407": {
+      "title": "High key rate, drone attacks rank as year’s top events for businesses — RSPP",
+      "text": "Potrivit sondajului, 86,1% dintre respondenți au identificat rata-cheie persistent ridicată drept principalul eveniment al anului, în timp ce 84,7% au menționat intensificarea atacurilor cu drone",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261224008300320": {
+      "title": "SK hynix seeks to build new office in Seoul's Gangnam district",
+      "text": "SEOUL, Dec. 24 (Yonhap) -- SK hynix Inc. is seeking to build a new office in an ...",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261224008200315": {
+      "title": "JCS chief inspects military readiness ahead of year-end holidays",
+      "text": "SEOUL, Dec. 24 (Yonhap) -- South Korea's top military officer visited the Marine...",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss": {
+      "title": "Armistițiul de două zile de Crăciun între Ucraina și Rusia a intrat în vigoare după bombardamente intense",
+      "text": "Ucrainenii speră că primul armistițiu la nivel național din primăvară va aduce o oarecare ușurare la sfârșitul unui alt an de război.",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://tass.com/defense/2240405": {
+      "title": "Foreign-made missile likely used in attack on Leningrad Region — expert",
+      "text": "Denis Fedutinov a menționat că Ucraina a desfășurat anterior rachete de croazieră de fabricație străină",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://kyivindependent.com/the-opposite-of-what-christmas-should-be-a-day-of-death-and-darkness-in-kyiv/": {
+      "title": "„Exact opusul a ceea ce ar trebui să fie Crăciunul” – O zi a morții și a întunericului la Kiev",
+      "text": "AVERTISMENT: Această poveste conține descrieri explicite pe care unii cititori le-ar putea considera tulburătoare. KIEV — Cu doar câteva zile înainte de Crăciun, în ajunul unui armistițiu de sărbători menit să le ofere ucrainenilor șansa de a sărbători alături de cei dragi în pace și liniște, Rusia a lansat unul dintre cele mai ample atacuri în masă.",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261224008100315": {
+      "title": "Top women's tennis players ready to put on great show at holiday exhibition in S. Korea",
+      "text": "SEOUL, Dec. 24 (Yonhap) -- They may only be playing in an exhibition event in So...",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://www.euronews.com/video/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma": {
+      "title": "DR Congo: Christmas brings a rare moment of joy to war-hit Goma",
+      "text": "Copiii din Goma, afectată de război, s-au bucurat de un moment rar de veselie festivă, când Moș Crăciun a sosit cu dulciuri, jocuri și distracții de Crăciun. Inițiativa a oferit familiilor o binemeritată pauză de la greutățile conflictului.",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609": {
+      "title": "Two Dead in Ukrainian Drone Strikes on Russia as Christmas Truce Takes Effect",
+      "text": "Atacurile cu drone ucrainene au ucis 2 persoane și au rănit alte 6 în regiunile rusești Rostov și Briansk în noaptea de joi.",
+      "date": "2026-12-24T08:55:10.846420+00:00"
+    },
+    "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf": {
+      "title": "India news: Dense fog descends over New Delhi",
+      "text": "Ceața densă va acoperi și alte state, cum ar fi Uttar Pradesh, Bihar, Punjab și Haryana. În plus, Sheikh Hasina a dat de înțeles că speră să se întoarcă în Bangladesh până pe 26 decembrie seara.",
+      "date": "2026-12-24T08:55:10.846420+00:00"
     }
   },
   "archived": {
@@ -1264,7 +1259,45 @@
     "https://en.yna.co.kr/view/AEN20261224002200315": "2026-12-24T01:58:02.304459+00:00",
     "https://en.yna.co.kr/view/AEN20261224002100315": "2026-12-24T01:58:02.304459+00:00",
     "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html": "2026-12-24T01:58:02.304459+00:00",
-    "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss": "2026-12-24T01:58:02.304459+00:00"
+    "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss": "2026-12-24T01:58:02.304459+00:00",
+    "https://www.g4media.ro/un-an-langa-verstappen-cat-o-cariera-intreaga-isack-hadjar-am-invatat-mai-mult-decat-in-orice-alt-sezon.html": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.mediafax.ro/social/cadouri-de-craciun-pe-care-oamenii-nu-le-au-uitat-nici-dupa-zeci-de-ani-cum-reactionam-atunci-cand-primim-un-dar-neinspirat-23865235": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.mediafax.ro/externe/strategie-indrazneata-japonia-isi-reduce-flota-militara-din-lipsa-de-personal-si-mizeaza-pe-drone-23865224": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.g4media.ro/sua-si-china-prelungesc-armistitiul-comercial-pana-in-iulie-2027-disputa-privind-cipurile-continua.html": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.mediafax.ro/cultura-media/cum-va-arata-palatul-cantacuzino-dupa-restaurare-expozitie-de-24-milioane-de-euro-23865230": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.digi24.ro/meteo/meteorologii-au-emis-o-informare-de-ploi-viscol-si-ninsori-unde-se-va-depune-strat-nou-de-zapada-4093377": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.g4media.ro/csm-bucuresti-penalizare-importanta-primita-din-partea-comisiei-de-disciplina-a-frh.html": "2026-12-24T08:55:10.846420+00:00",
+    "https://hotnews.ro/cati-romani-s-au-uitat-la-finala-chefi-la-cutite-castigata-de-emanuele-calabri-2441281": "2026-12-24T08:55:10.846420+00:00",
+    "https://hotnews.ro/rapperul-50-cent-gratiat-pentru-doua-condamnari-legate-de-droguri-de-acum-30-de-ani-craciun-fericit-curtis-2441262": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.g4media.ro/datele-de-pe-site-ul-guvernanta-gov-ro-preluate-de-o-platforma-alternativa-un-backup-al-informatiilor-despre-sefii-companiilor-de-stat-a-fost-publicat-online.html": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.digi24.ro/stiri/actualitate/social/noile-taloane-cu-pensiile-majorate-de-la-1-ianuarie-2027-se-tiparesc-si-vor-ajunge-la-fiecare-dintre-pensionari-promite-florin-manole-4093373": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-sotia-imi-spune-ca-daca-nu-ar-avea-informatiile-pe-care-i-le-dau-ar-fi-tentata-sa-protesteze-si-ea-4093225": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.mediafax.ro/social/vreme-ploioasa-de-craciun-in-sudul-si-estul-tarii-meteorologii-anunta-ninsori-la-munte-23865209": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.mediafax.ro/stirile-zilei/se-tiparesc-noile-taloane-de-pensii-florin-manole-da-asigurari-ca-nu-vor-fi-intarzieri-23865215": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.digi24.ro/stiri/externe/cel-mai-ravnit-oras-din-ucraina-o-insula-de-normalitate-ferita-de-atacurile-rusiei-cum-au-ajuns-sa-se-refugieze-aici-mii-de-ucraineni-4092509": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.mediafax.ro/sport/un-fotbalist-de-la-psg-a-fost-jefuit-in-timp-ce-isi-petrecea-vacanta-in-laponia-un-adolescent-de-16-ani-prins-cu-prada-23865203": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.g4media.ro/romania-locul-129-intr-un-clasament-privind-capacitatea-de-supravietuire-in-cazul-unei-apocalipse-ai.html": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.lemonde.fr/pixels/article/2026/12/24/les-derapages-des-modeles-d-ia-de-pointe-d-anthropic-de-plus-en-plus-difficiles-a-detecter_6825032_4408997.html": "2026-12-24T08:55:10.846420+00:00",
+    "https://hotnews.ro/filmul-fjord-al-lui-cristian-mungiu-in-cursa-pentru-oscar-2027-banca-transilvania-se-alatura-campaniei-un-oscar-pentru-romania-2441258": "2026-12-24T08:55:10.846420+00:00",
+    "https://hotnews.ro/cod-galben-de-ceata-in-21-de-judete-care-este-prognoza-pentru-ajunul-craciunului-2441252": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.g4media.ro/armistitiul-de-craciun-dintre-rusia-si-ucraina-a-intrat-in-vigoare-trump-il-considera-un-pas-catre-pace.html": "2026-12-24T08:55:10.846420+00:00",
+    "https://hotnews.ro/cum-alegi-cel-mai-bun-furnizor-de-ethical-hacking-pentru-compania-ta-ghidul-orange-business-2441250": "2026-12-24T08:55:10.846420+00:00",
+    "https://hotnews.ro/scandal-intre-doi-oficiali-ai-lui-trump-la-mar-a-lago-seful-cia-te-voi-distruge-2441245": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power": "2026-12-24T08:55:10.846420+00:00",
+    "https://tass.com/world/2240411": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html": "2026-12-24T08:55:10.846420+00:00",
+    "https://tass.com/world/2240409": "2026-12-24T08:55:10.846420+00:00",
+    "https://tass.com/politics/2240403": "2026-12-24T08:55:10.846420+00:00",
+    "https://tass.com/economy/2240407": "2026-12-24T08:55:10.846420+00:00",
+    "https://en.yna.co.kr/view/AEN20261224008300320": "2026-12-24T08:55:10.846420+00:00",
+    "https://en.yna.co.kr/view/AEN20261224008200315": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss": "2026-12-24T08:55:10.846420+00:00",
+    "https://tass.com/defense/2240405": "2026-12-24T08:55:10.846420+00:00",
+    "https://kyivindependent.com/the-opposite-of-what-christmas-should-be-a-day-of-death-and-darkness-in-kyiv/": "2026-12-24T08:55:10.846420+00:00",
+    "https://en.yna.co.kr/view/AEN20261224008100315": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.euronews.com/video/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609": "2026-12-24T08:55:10.846420+00:00",
+    "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf": "2026-12-24T08:55:10.846420+00:00"
   },
   "last_digest_date": "2026-12-23",
   "alerted": {
