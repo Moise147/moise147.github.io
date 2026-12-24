@@ -33,3 +33,9 @@ Rezumat: O explozie puternică a distrus parțial o fabrică de produse chimice 
 Sursa: Mediafax
 Data: 2026-12-24T01:01:33+00:00
 Link: https://www.mediafax.ro/externe/explozie-fabrica-chimica-china-doi-morti-23865125
+
+Titlu: Rușii au dezvăluit pozițiile a zeci de obiective militare, încercând să le camufleze
+Rezumat: Yandex a ascuns pe hărțile sale cel puțin 232 de obiective militare rusești folosind imagini cu păduri și câmpuri, a descoperit The New York Times (NYT). Cu toate acestea, această camuflare a contribuit la identificarea a 79 de structuri necunoscute până atunci, legate în principal de apărarea antiaeriană (AA). Jurnaliștii au verificat peste 10.000 de obiective militare rusești cunoscute pe „Yandex Maps”, folosind inteligența artificială. Rezultatele au fost comparate cu imagini satelitare de arhivă și cu datele de pe Google Maps.
+Sursa: Digi24
+Data: 2026-12-24T16:15:10+00:00
+Link: https://www.digi24.ro/stiri/externe/rusia/rusii-au-dezvaluit-pozitiile-a-zeci-de-obiective-militare-incercand-sa-le-camufleze-4093935
