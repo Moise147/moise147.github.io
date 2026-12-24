@@ -1,126 +1,202 @@
 {
   "news": [
     {
-      "title": "Armistițiul de Crăciun de 48 de ore între Rusia și Ucraina a intrat în vigoare",
-      "summary": "Un armistițiu temporar de 48 de ore între Rusia și Ucraina a intrat în vigoare, precedat de bombardamente intense și urmat de un schimb de cadavre ale militarilor căzuți în regiunea Gomel. Liderul american Donald Trump a salutat încetarea focului ca pe un pas spre pace, în timp ce Kievul a semnalat continuarea tensiunilor și a atacurilor pe fondul discuțiilor diplomatice.",
-      "category": "război",
-      "importance": 9,
-      "status": "confirmed",
-      "date": "2026-12-24T08:48:25+00:00",
+      "title": "Potrivit oficialilor occidentali, Rusia „regresează” în ceea ce privește echipamentele și desfășoară tancuri din perioada de după Al Doilea ",
+      "summary": "• Jailed Wall Street Journal reporter Evan Gershkovich denied detention appeal in Moscow\n• Putin visits Russian troops at military headquarters in Kherson\n• Watch moment WSJ journalist appears in Russian court",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-24T16:33:17.739309+00:00",
       "sources": [
         {
-          "name": "TASS (EN)",
+          "name": "CNN – Top Stories",
           "kind": "rss",
-          "link": "https://tass.com/world/2240411"
-        },
-        {
-          "name": "TASS (EN)",
-          "kind": "rss",
-          "link": "https://tass.com/politics/2240403"
-        },
-        {
-          "name": "BBC News – World",
-          "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/the-opposite-of-what-christmas-should-be-a-day-of-death-and-darkness-in-kyiv/"
+          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
         }
       ],
-      "ai": true
+      "ai": false
     },
     {
-      "title": "Zelenski critică propunerea lui Jared Kushner privind securitatea europeană",
-      "summary": "Președintele ucrainean Volodimir Zelenski a avertizat că negocierea unei noi arhitecturi de securitate în Europa cu Rusia, propusă de emisarii americani Jared Kushner și Steve Witkoff, este periculoasă în timpul războiului și ar putea proveni de la Moscova.",
-      "category": "război",
-      "importance": 8,
+      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+      "summary": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+      "category": "altele",
+      "importance": null,
       "status": "single",
-      "date": "2026-12-24T08:09:44+00:00",
+      "date": "2026-12-24T16:31:03+00:00",
+      "sources": [
+        {
+          "name": "Tagesschau (DE)",
+          "kind": "rss",
+          "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Mesaj RO-Alert emis în nordul județului Tulcea, după o posibilă incursiune a unor drone. Precizările MApN",
+      "summary": "Un mesaj RO-Alert privind posibila prezență a unor drone a fost transmis joi seară în nordul și estul județului Tulcea, după ce sistemul de supraveghere radar al Ministerului Apărării Naționale a detectat două contacte radar la vest de Insula Șerpilor. Autoritățile le recomandă oamenilor să rămână calmi și să sune la 112 dacă observă obiecte căzute din spațiul aerian.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-24T16:25:44+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/zelenski-suspecteaza-ca-propunerea-lui-kushner-privind-un-acord-de-securitate-intre-europa-si-rusia-vine-de-la-moscova-4093257"
+          "link": "https://www.digi24.ro/stiri/actualitate/social/mesaj-ro-alert-emis-in-nordul-judetului-tulcea-dupa-o-posibila-incursiune-a-unor-drone-recomandarile-autoritatilor-4093913"
         }
       ],
-      "ai": true
+      "ai": false
     },
     {
-      "title": "SUA și China prelungesc armistițiul comercial până în iulie 2027",
-      "summary": "Statele Unite și China au convenit să prelungească cu șase luni acordul comercial de la Busan, evitând escaladarea disputelor economice și menținând armistițiul până pe 10 iulie 2027.",
-      "category": "economie",
-      "importance": 7,
+      "title": "Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’",
+      "summary": "Președintele ucrainean Volodimir Zelenski a declarat joi că Rusia a încălcat armistițiul de Crăciun de 48 de ore, dar a menționat că situația a fost „calmă” în majoritatea comunităților de pe linia frontului. „Până în prezent, nu s-au înregistrat atacuri rusești cu rachete, utilizarea de bombe aeriene sau atacuri masive cu drone de la începutul zilei”, a scris Zelenski în...",
+      "category": "altele",
+      "importance": null,
       "status": "single",
-      "date": "2026-12-24T08:40:00+00:00",
+      "date": "2026-12-24T16:22:59+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
+          "name": "The Hill",
           "kind": "rss",
-          "link": "https://www.g4media.ro/sua-si-china-prelungesc-armistitiul-comercial-pana-in-iulie-2027-disputa-privind-cipurile-continua.html"
+          "link": "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/"
         }
       ],
-      "ai": true
+      "ai": false
     },
     {
-      "title": "Japonia își reduce flota militară din cauza deficitului de personal",
-      "summary": "Japonia își apără planurile de a reduce dimensiunea flotei sale militare și de a miza pe drone pentru a contracara amenințările de securitate, din cauza unei crize majore de personal.",
-      "category": "securitate",
-      "importance": 6,
+      "title": "No Ukrainian territory in Donbass, Novorossiya — Putin",
+      "summary": "Președintele rus a precizat de ce a făcut referire la articolul 1 din Carta ONU în discursul său de la summitul G20",
+      "category": "altele",
+      "importance": null,
       "status": "single",
-      "date": "2026-12-24T08:42:47+00:00",
+      "date": "2026-12-24T16:20:01+00:00",
+      "sources": [
+        {
+          "name": "TASS (EN)",
+          "kind": "rss",
+          "link": "https://tass.com/politics/2240781"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Armistițiul din Ucraina începe după o zi de atacuri rusești masive",
+      "summary": "Cu câteva ore înainte de începerea armistițiului, atât Kievul, cât și Moscova au promis să riposteze imediat dacă cealaltă parte va încălca acordul.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-24T16:18:19+00:00",
+      "sources": [
+        {
+          "name": "The Hindu – International",
+          "kind": "rss",
+          "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Legitimitatea autorităților de la Kiev este crucială pentru viabilitatea acordului de pace – Putin",
+      "summary": "Dacă autoritățile nu au legitimitate, atunci viitorii lideri ai Ucrainei ar putea pune sub semnul întrebării valabilitatea documentelor, a continuat președintele rus.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-24T16:18:16+00:00",
+      "sources": [
+        {
+          "name": "TASS (EN)",
+          "kind": "rss",
+          "link": "https://tass.com/politics/2240769"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Noi acuzații ale Moscovei: șeful spionajului rus susține că Republica Moldova își cedează suveranitatea Bucureștiului",
+      "summary": "Șeful spionajului rus, Serghei Narîșkin, susține că Republica Moldova își cedează suveranitatea Bucureștiului sub promisiunea integrării europene. Oficialul rus acuză Occidentul că încearcă să transforme fostele republici sovietice în instrumente de confruntare cu Rusia.",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-24T16:16:24+00:00",
       "sources": [
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/strategie-indrazneata-japonia-isi-reduce-flota-militara-din-lipsa-de-personal-si-mizeaza-pe-drone-23865224"
+          "link": "https://www.mediafax.ro/politic/noi-acuzatii-ale-moscovei-seful-spionajului-rus-sustine-ca-republica-moldova-isi-cedeaza-suveranitatea-bucurestiului-23865357"
         }
       ],
-      "ai": true
+      "ai": false
     },
     {
-      "title": "Activisti civici au refăcut platforma guvernamentală privind companiile de stat",
-      "summary": "Datele despre conducerile și salariile din companiile de stat, care fuseseră eliminate după închiderea site-ului guvernamental oficial, au fost preluate și publicate pe o platformă alternativă creată de activiști civici.",
-      "category": "politică",
-      "importance": 6,
+      "title": "Peace agreement must be acceptable for Russia and Ukraine — Putin",
+      "summary": "Documentele trebuie să fie corecte din toate punctele de vedere, inclusiv din punct de vedere juridic, a adăugat președintele rus.",
+      "category": "altele",
+      "importance": null,
       "status": "single",
-      "date": "2026-12-24T08:20:15+00:00",
+      "date": "2026-12-24T16:12:21+00:00",
+      "sources": [
+        {
+          "name": "TASS (EN)",
+          "kind": "rss",
+          "link": "https://tass.com/politics/2240753"
+        }
+      ],
+      "ai": false
+    },
+    {
+      "title": "Noi incursiuni ale dronelor lângă Insula Șerpilor în plin armistițiu / Mesaj RO-Alert în Tulcea / Alerta a încetat",
+      "summary": "Update 18.17:  Alerta aeriană a încetat la ora 18:07, potrivit MApN Articol inițial: Noi incursiuni ale unor drone lângă Insula Șerpilor au fost anunțate joi de Ministerul Apărării, iar ISU a transmis un mesaj RO-Alert în județul Tulcea, potrivit unui comunicat. Deocamdată, MApN nu a comunicat dacă a ridicat avioane de vânătoare de la sol […] \n © G4Media.ro .",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-24T16:07:59+00:00",
       "sources": [
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/datele-de-pe-site-ul-guvernanta-gov-ro-preluate-de-o-platforma-alternativa-un-backup-al-informatiilor-despre-sefii-companiilor-de-stat-a-fost-publicat-online.html"
+          "link": "https://www.g4media.ro/noi-incursiuni-ale-dronelor-langa-insula-serpilor-in-plin-armistitiu-mesaj-ro-alert-in-tulcea.html"
         }
       ],
-      "ai": true
+      "ai": false
     },
     {
-      "title": "Ministerul Muncii tipărește noile taloane de pensii majorate",
-      "summary": "Ministrul Muncii, Florin Manole, a dat asigurări că noile taloane pentru pensiile majorate de la 1 ianuarie 2027 se tipăresc în regim de urgență, lucrându-se în două schimburi pentru a evita orice întârziere.",
-      "category": "politică",
-      "importance": 6,
-      "status": "confirmed",
-      "date": "2026-12-24T08:12:32+00:00",
+      "title": "Reacția marilor comercianți după publicarea unui nou proiect de ordin privind carnea de porc: termenul de 8 zile nu poate fi în interesul co",
+      "summary": "Noul proiect de Ordin comun al MADR - ANSVSA - ANPC privind normele de trasabilitate și etichetare a cărnii de porc, publicat miercuri în transparență decizională, este criticat, ca și cel precedent, de Asociația Marilor Rețele Comerciale din România (AMRCR).",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-24T15:12:04+00:00",
       "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/social/noile-taloane-cu-pensiile-majorate-de-la-1-ianuarie-2027-se-tiparesc-si-vor-ajunge-la-fiecare-dintre-pensionari-promite-florin-manole-4093373"
-        },
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/stirile-zilei/se-tiparesc-noile-taloane-de-pensii-florin-manole-da-asigurari-ca-nu-vor-fi-intarzieri-23865215"
+          "link": "https://www.mediafax.ro/economic/reactia-marilor-comercianti-dupa-publicarea-unui-nou-proiect-de-ordin-privind-carnea-de-porc-termenul-de-8-zile-nu-poate-fi-in-interesul-consumatorului-23865347"
         }
       ],
-      "ai": true
+      "ai": false
+    },
+    {
+      "title": "Surpriza din topul stațiunilor pentru sejurul de Crăciun: interes pentru spa pe litoral / Cât costă vacanțele în țară și în străinătate",
+      "summary": "România rămâne principala opțiune a românilor care călătoresc de Crăciun în 2026, în ciuda interesului constant pentru târgurile europene și destinațiile exotice, arată un comunicat al Asociației Naționale a Agențiilor de Turism (ANAT). Cererea se menține la un nivel ridicat, comparabil cu cel din anul precedent, însă turiștii sunt mai atenți la bugete, servicii incluse […] \n © G4Media.ro .",
+      "category": "altele",
+      "importance": null,
+      "status": "single",
+      "date": "2026-12-24T14:45:43+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/surpriza-din-topul-statiunilor-pentru-sejurul-de-craciun-interes-pentru-spa-pe-litoral-cat-costa-vacantele-in-tara-si-in-strainatate.html"
+        }
+      ],
+      "ai": false
     }
   ],
-  "script_run_time": "2026-12-24T08:55:10.846420+00:00",
-  "ai": true,
-  "model": "gemini-3.5-flash-lite",
-  "ai_error": null,
+  "script_run_time": "2026-12-24T16:33:17.739309+00:00",
+  "ai": false,
+  "model": null,
+  "ai_error": "RuntimeError: Anthropic: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiLscCsn9S2zSZ7Cb8vRE, path",
   "keys": {
     "anthropic": true,
     "gemini": true
@@ -133,27 +209,27 @@
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 19,
+        "found": 18,
         "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 17,
+        "found": 16,
         "used": 6
       },
       "South Front": {
         "ok": true,
-        "found": 9,
+        "found": 8,
         "used": 6
       },
       "Kiber Boroshno": {
         "ok": true,
         "found": 18,
-        "used": 4
+        "used": 1
       },
       "BBC News – World": {
         "ok": true,
-        "found": 29,
+        "found": 30,
         "used": 6
       },
       "The Guardian – World": {
@@ -204,7 +280,7 @@
       "The Record (cyber)": {
         "ok": true,
         "found": 5,
-        "used": 5
+        "used": 4
       },
       "The Moscow Times": {
         "ok": true,
@@ -214,7 +290,7 @@
       "Meduza (EN)": {
         "ok": true,
         "found": 30,
-        "used": 6
+        "used": 2
       },
       "TASS (EN)": {
         "ok": true,
@@ -244,7 +320,7 @@
       "EUobserver": {
         "ok": true,
         "found": 20,
-        "used": 6
+        "used": 2
       },
       "Tagesschau (DE)": {
         "ok": true,
@@ -284,7 +360,7 @@
       "NPR – World": {
         "ok": true,
         "found": 10,
-        "used": 4
+        "used": 6
       },
       "The New York Times – World": {
         "ok": true,
@@ -334,7 +410,7 @@
       "The Diplomat (Asia-Pacific/security)": {
         "ok": true,
         "found": 40,
-        "used": 0
+        "used": 1
       },
       "Asia Times": {
         "ok": true,
