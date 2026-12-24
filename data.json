@@ -1,171 +1,199 @@
 {
   "news": [
     {
-      "title": "A intrat în vigoare armistițiul de 48 de ore dintre Rusia și Ucraina",
-      "summary": "Un armistițiu de Crăciun de 48 de ore a intrat oficial în vigoare între Rusia și Ucraina. Cu doar câteva ore înainte de încetarea focului, un atac rusesc masiv asupra Kievului s-a soldat cu șase morți, 30 de răniți și a incendiat sediul Crucii Roșii.",
+      "title": "Evaluări occidentale privind echipamentele rusești și vizite pe front",
+      "summary": "Oficialii occidentali susțin că Rusia folosește echipamente militare în regres, inclusiv tancuri din perioada de după cel de-al Doilea Război Mondial, în timp ce Vladimir Putin a efectuat o vizită la un sediu militar din Herson.",
       "category": "război",
-      "importance": 9,
-      "status": "confirmed",
-      "date": "2026-12-23T21:16:14+00:00",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-24T01:58:02.304459+00:00",
       "sources": [
         {
-          "name": "AMK Mapping",
-          "kind": "telegram",
-          "link": "https://t.me/AMK_Mapping/42394"
-        },
-        {
-          "name": "AMK Mapping",
-          "kind": "telegram",
-          "link": "https://t.me/AMK_Mapping/42393"
-        },
-        {
-          "name": "AMK Mapping",
-          "kind": "telegram",
-          "link": "https://t.me/AMK_Mapping/42392"
-        },
-        {
-          "name": "AMK Mapping",
-          "kind": "telegram",
-          "link": "https://t.me/AMK_Mapping/42391"
+          "name": "CNN – Top Stories",
+          "kind": "rss",
+          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Nicușor Dan: România este pregătită pentru unirea cu Republica Moldova",
-      "summary": "Președintele Nicușor Dan a declarat că își dorește unirea României cu Republica Moldova și că țara este pregătită pentru acest pas. Șeful statului a subliniat însă că decizia aparține exclusiv cetățenilor de peste Prut.",
-      "category": "securitate",
+      "title": "Violări ale armistițiului și tensiuni pe frontul din Ucraina",
+      "summary": "În timp ce autoritățile au promis să riposteze imediat la orice încălcare, au fost raportate primele posibile încălcări ale armistițiului prin operarea de drone rusești în regiunile Zaporijia, Dnipropetrovsk și Donețk.",
+      "category": "război",
       "importance": 8,
       "status": "confirmed",
+      "date": "2026-12-24T01:38:07+00:00",
+      "sources": [
+        {
+          "name": "The Hindu – International",
+          "kind": "rss",
+          "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece"
+        },
+        {
+          "name": "AMK Mapping",
+          "kind": "telegram",
+          "link": "https://t.me/AMK_Mapping/42423"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Zelenski critică propunerea lui Jared Kushner privind securitatea europeană",
+      "summary": "Președintele ucrainean Volodimir Zelenski a avertizat că negocierea unei noi arhitecturi de securitate în Europa cu Rusia, propusă de emisari americani, este periculoasă în timpul războiului și suspectează că ideea provine de la Moscova.",
+      "category": "război",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-23T22:38:31+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/zelenski-suspecteaza-ca-propunerea-lui-kushner-privind-un-acord-de-securitate-intre-europa-si-rusia-vine-de-la-moscova-4093257"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Nicușor Dan: Rusia escaladează conflictul din cauza impasului de pe front",
+      "summary": "Președintele Nicușor Dan a afirmat că Rusia intensifică acțiunile agresive deoarece nu mai poate progresa pe câmpul de luptă și încearcă în paralel să slăbească sprijinul Europei pentru Ucraina.",
+      "category": "securitate",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-23T22:31:14+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-avertizeaza-de-ce-escaladeaza-rusia-conflictul-si-cum-incearca-sa-slabeasca-sprijinul-europei-pentru-ucraina-4093059"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "SUA și China au prelungit armistițiul comercial cu șase luni",
+      "summary": "Statele Unite și China au convenit să prelungească armistițiul comercial bilateral până la 10 iulie 2027, pentru a evita întreruperile economice în industriile critice.",
+      "category": "economie",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-24T01:39:37+00:00",
+      "sources": [
+        {
+          "name": "The Hindu – International",
+          "kind": "rss",
+          "link": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/economic/sua-china-prelungire-armistitiu-comercial-iulie-2027-23865113"
+        },
+        {
+          "name": "Le Monde",
+          "kind": "rss",
+          "link": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Explozie puternică la o fabrică chimică din China: cel puțin doi morți",
+      "summary": "O explozie majoră a afectat o uzină chimică din nordul Chinei, provocând moartea a cel puțin două persoane și impunerea evacuării a peste 1.000 de locuitori din zonele învecinate.",
+      "category": "externe",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-24T01:01:33+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/explozie-fabrica-chimica-china-doi-morti-23865125"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "SpaceX confirmă restricționarea serviciului Starlink în Ucraina",
+      "summary": "Compania SpaceX a recunoscut că a impus restricții asupra rețelei Starlink în Ucraina, în urma identificării utilizării acesteia pentru operațiuni neautorizate cu drone militare.",
+      "category": "război",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-23T23:59:56+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/spacex-recunoaste-ca-a-restrictionat-starlink-in-ucraina-ce-explicatii-a-oferit-compania-lui-elon-musk-23865120"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Ministerul Mediului elimină din OUG prevederile contestate privind pădurile din Ilfov",
+      "summary": "Ministerul Mediului a scos din proiectul de ordonanță de urgență articolele care ar fi permis tăieri suplimentare în pădurile din Ilfov și drumuri forestiere fără autorizație, în urma protestelor civice.",
+      "category": "România",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-23T22:18:23+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/ministerul-mediului-renunta-taieri-paduri-ilfov-centura-verde.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Un general rus a fost rănit grav pe front în urma unor rapoarte false",
+      "summary": "Comandantul diviziei ruse de infanterie motorizată 144, generalul-maior Dmitri Mihailov, a fost grav rănit după ce a ajuns pe linia frontului, fiind dezinformat în prealabil de subordonați cu privire la pozițiile trupelor.",
+      "category": "război",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-23T21:56:32+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/rusia/un-general-rus-grav-ranit-dupa-ce-a-confundat-linia-frontului-cu-spatele-propriilor-trupe-subordonatii-sai-l-ar-fi-mintit-sistematic-4092891"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Declarația președintelui Nicușor Dan despre o posibilă unire cu Republica Moldova",
+      "summary": "Președintele României a declarat că își dorește unirea cu Republica Moldova, subliniind însă că acest pas depinde exclusiv de voința cetățenilor de peste Prut.",
+      "category": "România",
+      "importance": 7,
+      "status": "single",
       "date": "2026-12-23T21:07:55+00:00",
       "sources": [
         {
           "name": "HotNews.ro",
           "kind": "rss",
           "link": "https://hotnews.ro/mesajul-lui-nicusor-dan-despre-posibilitatea-unirii-romaniei-cu-republica-moldova-2441097"
-        },
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/nicusor-dan-romania-este-pregatita-pentru-unirea-cu-republica-moldova-daca-cetatenii-o-vor.html"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/politic/nicusor-dan-romania-este-pregatita-pentru-unirea-cu-republica-moldova-de-cine-depinde-decizia-23865081"
         }
       ],
       "ai": true
     },
     {
-      "title": "Nicușor Dan avertizează că Rusia va încerca să influențeze alegerile din 2028",
-      "summary": "Președintele Nicușor Dan a avertizat că România rămâne vulnerabilă în fața tentativelor Rusiei de a influența procesele electorale prin campanii de dezinformare în mediul online. Securizarea spațiului informațional va fi o prioritate pentru următoarele șase luni, raportul urmând să includă și legăturile lui Călin Georgescu cu Moscova.",
+      "title": "Rapoarte neconfirmate privind un atac cu drone asupra unei baze americane din Kuweit",
+      "summary": "Canalele de Telegram au difuzat informații neconfirmate oficial despre un potențial atac cu drone iraniene care ar fi vizat baza aeriană americana Ali Al Salem din Kuweit.",
       "category": "securitate",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-23T20:56:14+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-avertizeaza-asupra-riscului-influentarii-alegerilor-din-2028-ce-prioritati-are-presedintele-pentru-urmatoarele-sase-luni-4093155"
-        },
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/nicusor-dan-avertizeaza-ca-rusia-ar-putea-incerca-sa-influenteze-alegerile-din-2028-sigur-se-va-intampla.html"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/politic/nicusor-dan-avertizeaza-asupra-riscului-influentarii-alegerilor-din-2028-sigur-se-va-intampla-ce-spune-despre-o-posibila-suspendare-a-sa-23865078"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "România pregătește un răspuns la acuzațiile Rusiei transmise la ONU",
-      "summary": "Președintele Nicușor Dan a anunțat că România va trimite în câteva zile un răspuns oficial la documentul depus de Federația Rusă la ONU, prin care Moscova aduce acuzații referitoare la presupusa cobeligeranță a României.",
-      "category": "securitate",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-23T20:30:50+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/suntem-oameni-seriosi-anuntul-lui-nicusor-dan-dupa-ce-rusia-a-trimis-la-onu-un-document-referitor-la-cobeligeranta-romaniei-2441091"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Nicușor Dan, despre reducerea prezenței trupelor americane în România",
-      "summary": "Președintele Nicușor Dan a explicat că reevaluarea prezenței militare americane în România face parte dintr-o schimbare globală de viziune a Statelor Unite, care acordă o importanță tot mai mare regiunii Indo-Pacific.",
-      "category": "securitate",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-23T21:01:25+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/politic/ce-spune-nicusor-dan-despre-prezenta-trupelor-americane-in-romania-este-vorba-de-o-schimbare-de-viziune-23865083"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Finlanda a doborât un obiect aerian neidentificat venit dinspre Rusia",
-      "summary": "Autoritățile finlandeze au doborât un obiect aerian neidentificat care a pătruns în spațiul său aerian dinspre Federația Rusă. Ministrul finlandez al Apărării a dat asigurări că supravegherea teritorială funcționează optim.",
-      "category": "securitate",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-23T20:48:48+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "SpaceX acuză Ucraina de utilizarea neautorizată a rețelei Starlink",
-      "summary": "Compania SpaceX a anunțat că a descoperit o utilizare neautorizată pe scară largă a rețelei Starlink de către forțele ucrainene pentru operațiuni militare cu drone, după introducerea unor restricții recente.",
-      "category": "război",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-23T20:13:54+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/spacex-acuza-ucraina-ca-foloseste-starlink-neautorizat-ce-spune-ca-au-facut-fortele-ucrainene-2441088"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "A murit actorul și regizorul Clint Eastwood la vârsta de 96 de ani",
-      "summary": "Legendarul actor și regizor american Clint Eastwood s-a stins din viață la vârsta de 96 de ani, din cauze naturale, la ferma sa din California.",
-      "category": "externe",
       "importance": 6,
-      "status": "single",
-      "date": "2026-12-23T21:15:37+00:00",
+      "status": "unverified",
+      "date": "2026-12-24T01:40:28+00:00",
       "sources": [
         {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/life-entertaiment/clint-eastwood-a-murit-la-96-de-ani-cauza-decesului-legendarului-actor-si-regizor-a-fost-confirmata-23865092"
+          "name": "AMK Mapping",
+          "kind": "telegram",
+          "link": "https://t.me/AMK_Mapping/42424"
         }
       ],
       "ai": true
     },
     {
-      "title": "Catherine Pollard, aprobată ca secretar general interimar al ONU",
-      "summary": "Diplomata guianeză Catherine Pollard a depus jurământul ca lider interimar al ONU, preluând conducerea organizației pentru perioada 1 ianuarie - 28 februarie, după un impas de două luni în Adunarea Generală.",
+      "title": "Catherine Pollard a depus jurământul ca secretar general interimar al ONU",
+      "summary": "Adunarea Generală a ONU a aprobat-o pe diplomații Catherine Pollard în funcția de secretar general interimar pentru perioada 1 ianuarie - 28 februarie, depășind un impas de două luni.",
       "category": "externe",
       "importance": 6,
       "status": "single",
@@ -178,25 +206,9 @@
         }
       ],
       "ai": true
-    },
-    {
-      "title": "Atac cibernetic la Casio: datele a 1,35 milioane de clienți, expuse",
-      "summary": "Compania Casio a confirmat că o breșă de securitate la furnizorului său terț Yotpo a dus la expunerea datelor a 1,35 milioane de clienți.",
-      "category": "cyber",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-23T20:56:29+00:00",
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "kind": "rss",
-          "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
-        }
-      ],
-      "ai": true
     }
   ],
-  "script_run_time": "2026-12-23T21:22:11.537190+00:00",
+  "script_run_time": "2026-12-24T01:58:02.304459+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -208,7 +220,7 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 39,
+    "candidates": 36,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -217,12 +229,12 @@
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 20,
+        "found": 17,
         "used": 6
       },
       "South Front": {
         "ok": true,
-        "found": 10,
+        "found": 9,
         "used": 6
       },
       "Kiber Boroshno": {
@@ -232,7 +244,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 27,
+        "found": 28,
         "used": 6
       },
       "The Guardian – World": {
@@ -283,7 +295,7 @@
       "The Record (cyber)": {
         "ok": true,
         "found": 5,
-        "used": 4
+        "used": 5
       },
       "The Moscow Times": {
         "ok": true,
@@ -403,7 +415,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 1
       },
       "South China Morning Post – China": {
         "ok": true,
