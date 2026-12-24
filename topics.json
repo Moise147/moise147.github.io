@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T16:33:17.739309+00:00",
+  "generated": "2026-12-24T21:37:27.053138+00:00",
   "day": "2026-12-24",
   "count": 60,
   "topics": [
@@ -107,6 +107,23 @@
       "id": "t4"
     },
     {
+      "title": "„Armistițiul este respectat de ambele părți”, spune Putin. Ce răspuns dă la propunerea majoră făcută de Zelenski și susținută de lideri europeni",
+      "summary": "Putin a vorbit despre „încălcări minore”, dar „fără consecințe semnificative” și a contrazis astfel anunțul făcut de Ministerul său al Apărării.",
+      "date": "2026-12-24T20:03:10+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "„Armistițiul este respectat de ambele părți”, spune Putin. Ce răspuns dă la propunerea majoră făcută de Zelenski și susținută de lideri europeni",
+          "link": "https://hotnews.ro/armistitiul-este-respectat-de-ambele-parti-spune-putin-ce-raspuns-da-la-propunerea-majora-facut-de-zelenski-si-sustinuta-de-lideri-europeni-2441698",
+          "source": "HotNews.ro",
+          "date": "2026-12-24T20:03:10+00:00"
+        }
+      ],
+      "id": "t5"
+    },
+    {
       "title": "Foreign-made missile likely used in attack on Leningrad Region — expert",
       "summary": "Denis Fedutinov a menționat că Ucraina a desfășurat anterior rachete de croazieră de fabricație străină",
       "date": "2026-12-24T08:42:51+00:00",
@@ -121,7 +138,7 @@
           "date": "2026-12-24T08:42:51+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t6"
     },
     {
       "title": "SpaceX recunoaște că a restricționat Starlink în Ucraina. Ce explicații a oferit compania lui Elon Musk",
@@ -138,7 +155,7 @@
           "date": "2026-12-23T23:59:56+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t7"
     },
     {
       "title": "Zelenski suspectează că propunerea lui Kushner privind un acord de securitate între Europa şi Rusia vine de la Moscova",
@@ -155,7 +172,75 @@
           "date": "2026-12-23T22:38:31+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t8"
+    },
+    {
+      "title": "If territorial issues in Ukraine are to be resolved, referendum needed — Putin",
+      "summary": "Președintele rus a adăugat că, pentru ca referendumul să fie unul complet, Curtea Constituțională a Ucrainei trebuie să participe la acesta.",
+      "date": "2026-12-24T20:56:26+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "If territorial issues in Ukraine are to be resolved, referendum needed — Putin",
+          "link": "https://tass.com/politics/2240919",
+          "source": "TASS (EN)",
+          "date": "2026-12-24T20:56:26+00:00"
+        }
+      ],
+      "id": "t9"
+    },
+    {
+      "title": "Vladimir Putin neagă că a primit o propunere pentru un armistițiu prelungit cu Ucraina până pe 8 ianuarie",
+      "summary": "Președintele ucrainean Vladimir Putin a susținut că armistițiul de Crăciun cu Ucraina este respectat, negând că ar fi primit o propunere pentru o încetare continuă a focului până pe 8 ianuarie.",
+      "date": "2026-12-24T20:34:24+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Vladimir Putin neagă că a primit o propunere pentru un armistițiu prelungit cu Ucraina până pe 8 ianuarie",
+          "link": "https://www.mediafax.ro/externe/vladimir-putin-neaga-ca-a-primit-o-propunere-pentru-un-armistitiu-prelungit-cu-ucraina-pana-pe-8-ianuarie-23865423",
+          "source": "Mediafax",
+          "date": "2026-12-24T20:34:24+00:00"
+        }
+      ],
+      "id": "t10"
+    },
+    {
+      "title": "Volodimir Zelenski a acordat titlul de „Erou al Ucrainei” altor șapte militari, trei dintre ei post-mortem",
+      "summary": "Președintele Ucrainei, Volodimir Zelenski, a acordat titlul de „Erou al Ucrainei” și Ordinul „Steaua de Aur” altor șapte militari, trei dintre ei post-mortem, pentru curaj și eroism.",
+      "date": "2026-12-24T19:53:14+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Volodimir Zelenski a acordat titlul de „Erou al Ucrainei” altor șapte militari, trei dintre ei post-mortem",
+          "link": "https://www.mediafax.ro/externe/volodimir-zelenski-a-acordat-titlul-de-erou-al-ucrainei-altor-sapte-militari-trei-dintre-ei-post-mortem-23865420",
+          "source": "Mediafax",
+          "date": "2026-12-24T19:53:14+00:00"
+        }
+      ],
+      "id": "t11"
+    },
+    {
+      "title": "Putin nu se va opri la Ucraina: dezvăluiri din discuțiile dictatorului cu oligarhii ruși. „Acolo totul este deja hotărât”",
+      "summary": "Victoria asupra Ucrainei în cadrul „operațiunii militare speciale” este deja o chestiune decisă, dar Rusia va trebui să continue lupta pentru un loc pe harta lumii și în cercul marilor puteri.",
+      "date": "2026-12-24T19:45:05+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Putin nu se va opri la Ucraina: dezvăluiri din discuțiile dictatorului cu oligarhii ruși. „Acolo totul este deja hotărât”",
+          "link": "https://www.digi24.ro/stiri/externe/rusia/putin-nu-se-va-opri-la-ucraina-dezvaluiri-din-discutiile-dictatorului-cu-oligarhii-rusi-acolo-totul-este-deja-hotarat-4094017",
+          "source": "Digi24",
+          "date": "2026-12-24T19:45:05+00:00"
+        }
+      ],
+      "id": "t12"
     },
     {
       "title": "Mesaj RO-Alert emis în nordul județului Tulcea, după o posibilă incursiune a unor drone. Precizările MApN",
@@ -172,7 +257,7 @@
           "date": "2026-12-24T16:25:44+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t13"
     },
     {
       "title": "Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’",
@@ -189,7 +274,7 @@
           "date": "2026-12-24T16:22:59+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t14"
     },
     {
       "title": "Peace agreement must be acceptable for Russia and Ukraine — Putin",
@@ -206,7 +291,7 @@
           "date": "2026-12-24T16:12:21+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t15"
     },
     {
       "title": "Russia, Ukraine to hold exchange of fallen servicemen’s bodies in Gomel Region on Dec. 24",
@@ -223,7 +308,7 @@
           "date": "2026-12-24T08:48:25+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t16"
     },
     {
       "title": "China urges Kiev to understand President Xi Jinping's principles on Ukraine settlement",
@@ -240,7 +325,7 @@
           "date": "2026-12-24T08:47:56+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t17"
     },
     {
       "title": "High key rate, drone attacks rank as year’s top events for businesses — RSPP",
@@ -257,7 +342,7 @@
           "date": "2026-12-24T08:46:35+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t18"
     },
     {
       "title": "Strategie „îndrăzneață”. Japonia își reduce flota militară din lipsă de personal și mizează pe drone",
@@ -274,7 +359,7 @@
           "date": "2026-12-24T08:42:47+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t19"
     },
     {
       "title": "Two Dead in Ukrainian Drone Strikes on Russia as Christmas Truce Takes Effect",
@@ -291,7 +376,7 @@
           "date": "2026-12-24T08:38:11+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t20"
     },
     {
       "title": "Rapoarte neconfirmate privind un atac cu drone iraniene asupra bazei aeriene americane Ali Al Salem din Kuweit.",
@@ -308,7 +393,7 @@
           "date": "2026-12-24T01:40:28+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t21"
     },
     {
       "title": "Potential ceasefire violations in the last hour:",
@@ -325,7 +410,109 @@
           "date": "2026-12-24T01:37:58+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t22"
+    },
+    {
+      "title": "Vatican’s special envoy to Ukraine satisfied with work on humanitarian issues",
+      "summary": "Eforturile umanitare pot duce la pace, a declarat Matteo Zuppi",
+      "date": "2026-12-24T21:02:39+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Vatican’s special envoy to Ukraine satisfied with work on humanitarian issues",
+          "link": "https://tass.com/world/2240921",
+          "source": "TASS (EN)",
+          "date": "2026-12-24T21:02:39+00:00"
+        }
+      ],
+      "id": "t23"
+    },
+    {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "date": "2026-12-24T20:56:02+00:00",
+      "sources": [
+        "BBC News – World"
+      ],
+      "items": [
+        {
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2026-12-24T20:56:02+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "Ucraina a primit un lot de avioane F-16. Unele dintre ele vor fi demontate pentru piese",
+      "summary": "Belgia a anunţat joi că a transferat oficial Ucrainei zece avioane de luptă F-16 pentru a sprijini capacităţile aeriene ale Kievului împotriva Rusiei în cadrul unui angajament asumat în 2024, transmite AFP.",
+      "date": "2026-12-24T20:18:30+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Ucraina a primit un lot de avioane F-16. Unele dintre ele vor fi demontate pentru piese",
+          "link": "https://hotnews.ro/ucraina-a-primit-un-lot-de-avioane-f-16-unele-dintre-ele-vor-fi-demontate-2441722",
+          "source": "HotNews.ro",
+          "date": "2026-12-24T20:18:30+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "Dezvăluire incredibilă. Familia prezidențială americană și-a uitat fiica adolescentă la Kremlin",
+      "summary": "Familia Clinton și-a uitat fiica adolescentă la Kremlin. Dezvăluirea incredibilă a fost făcută de Hillary Clinton care a mai spus că fata a fost recuperată cu ajutorul unei asistente. Incidentul s-a produs pe vremea când președintele Rusiei era Boris Elțin.",
+      "date": "2026-12-24T19:38:01+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Dezvăluire incredibilă. Familia prezidențială americană și-a uitat fiica adolescentă la Kremlin",
+          "link": "https://www.mediafax.ro/politic/dezvaluire-incredibila-familia-prezidentiala-americana-si-a-uitat-fiica-adolescenta-la-kremlin-23865414",
+          "source": "Mediafax",
+          "date": "2026-12-24T19:38:01+00:00"
+        }
+      ],
+      "id": "t26"
+    },
+    {
+      "title": "Ambasadorul SUA la București, mesaj de Crăciun pentru români: Credința, familia și libertatea sunt valori pe care țările noastre le împărtășesc cu mândrie",
+      "summary": "Ambasadorul SUA la București, Darryl Nirenberg, a transmis un mesaj de Crăciun, alături de soția sa, în care a vorbit despre primul an petrecut în România și momentele cele mai importante, transmite Mediafax.",
+      "date": "2026-12-24T19:36:09+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Ambasadorul SUA la București, mesaj de Crăciun pentru români: Credința, familia și libertatea sunt valori pe care țările noastre le împărtășesc cu mândrie",
+          "link": "https://www.g4media.ro/ambasadorul-sua-la-bucuresti-mesaj-de-craciun-pentru-romani-credinta-familia-si-libertatea-sunt-valori-pe-care-tarile-noastre-le-impartasesc-cu-mandrie.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-24T19:36:09+00:00"
+        }
+      ],
+      "id": "t27"
+    },
+    {
+      "title": "Csikszereda își schimbă strategia: academia, ultima soluție",
+      "summary": "Csikszereda ia în calcul să promoveze mai mulți juniori din propria academie, inclusiv de la U19, în a doua parte a sezonului, începând din 2027. Decizia vine pe fondul problemelor financiare grave și al șanselor tot mai mici de evitare a retrogradării.",
+      "date": "2026-12-24T19:30:49+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Csikszereda își schimbă strategia: academia, ultima soluție",
+          "link": "https://hotnews.ro/csikszereda-isi-schimba-strategia-academia-ultima-solutie-2441710",
+          "source": "HotNews.ro",
+          "date": "2026-12-24T19:30:49+00:00"
+        }
+      ],
+      "id": "t28"
     },
     {
       "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
@@ -342,7 +529,7 @@
           "date": "2026-12-24T16:31:03+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t29"
     },
     {
       "title": "No Ukrainian territory in Donbass, Novorossiya — Putin",
@@ -359,7 +546,7 @@
           "date": "2026-12-24T16:20:01+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t30"
     },
     {
       "title": "Legitimitatea autorităților de la Kiev este crucială pentru viabilitatea acordului de pace – Putin",
@@ -376,7 +563,7 @@
           "date": "2026-12-24T16:18:16+00:00"
         }
       ],
-      "id": "t20"
+      "id": "t31"
     },
     {
       "title": "Noi acuzații ale Moscovei: șeful spionajului rus susține că Republica Moldova își cedează suveranitatea Bucureștiului",
@@ -393,7 +580,7 @@
           "date": "2026-12-24T16:16:24+00:00"
         }
       ],
-      "id": "t21"
+      "id": "t32"
     },
     {
       "title": "Reacția marilor comercianți după publicarea unui nou proiect de ordin privind carnea de porc: termenul de 8 zile nu poate fi în interesul consumatorului",
@@ -410,7 +597,7 @@
           "date": "2026-12-24T15:12:04+00:00"
         }
       ],
-      "id": "t22"
+      "id": "t33"
     },
     {
       "title": "Surpriza din topul stațiunilor pentru sejurul de Crăciun: interes pentru spa pe litoral / Cât costă vacanțele în țară și în străinătate",
@@ -427,7 +614,7 @@
           "date": "2026-12-24T14:45:43+00:00"
         }
       ],
-      "id": "t23"
+      "id": "t34"
     },
     {
       "title": "Russian envoy highlights progress toward peace in Ukraine",
@@ -444,7 +631,7 @@
           "date": "2026-12-24T08:47:29+00:00"
         }
       ],
-      "id": "t24"
+      "id": "t35"
     },
     {
       "title": "CSM București, penalizare importantă primită din partea Comisiei de Disciplină a Federației Române de Handbal",
@@ -461,7 +648,7 @@
           "date": "2026-12-24T08:26:28+00:00"
         }
       ],
-      "id": "t25"
+      "id": "t36"
     },
     {
       "title": "Cel mai râvnit oraș din Ucraina, o insulă de normalitate ferită de atacurile Rusiei. Cum au ajuns să se refugieze aici mii de ucraineni",
@@ -478,7 +665,7 @@
           "date": "2026-12-24T08:10:33+00:00"
         }
       ],
-      "id": "t26"
+      "id": "t37"
     },
     {
       "title": "România, locul 129 într-un clasament privind capacitatea de supraviețuire în cazul unei apocalipse AI",
@@ -495,7 +682,7 @@
           "date": "2026-12-24T08:00:59+00:00"
         }
       ],
-      "id": "t27"
+      "id": "t38"
     },
     {
       "title": "Filmul „Fjord” al lui Cristian Mungiu, în cursa pentru Oscar 2027. Banca Transilvania se alătură campaniei „Un Oscar pentru România”",
@@ -512,7 +699,7 @@
           "date": "2026-12-24T07:49:45+00:00"
         }
       ],
-      "id": "t28"
+      "id": "t39"
     },
     {
       "title": "Armistițiul din Ucraina începe după o zi de atacuri rusești masive",
@@ -529,7 +716,7 @@
           "date": "2026-12-24T01:38:07+00:00"
         }
       ],
-      "id": "t29"
+      "id": "t40"
     },
     {
       "title": "Nicușor Dan avertizează: De ce escaladează Rusia conflictul și cum încearcă să slăbească sprijinul Europei pentru Ucraina",
@@ -546,514 +733,327 @@
           "date": "2026-12-23T22:31:14+00:00"
         }
       ],
-      "id": "t30"
+      "id": "t41"
     },
     {
-      "title": "Three dead, seven injured in Damascus taxi explosion",
-      "summary": "Atentatul a avut loc în ajunul Crăciunului și nicio grupare nu și-a asumat până acum responsabilitatea.",
-      "date": "2026-12-24T16:29:22+00:00",
-      "sources": [
-        "Euronews"
-      ],
-      "items": [
-        {
-          "title": "Three dead, seven injured in Damascus taxi explosion",
-          "link": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
-          "source": "Euronews",
-          "date": "2026-12-24T16:29:22+00:00"
-        }
-      ],
-      "id": "t31"
-    },
-    {
-      "title": "All elements of port system to be protected — Russian first deputy PM",
-      "summary": "Denis Manturov a declarat că trebuie acordată o atenție deosebită acțiunilor coordonate ale tuturor agențiilor",
-      "date": "2026-12-24T16:29:22+00:00",
+      "title": "Two attacks by Ukrainian army recorded in DPR during Christmas truce",
+      "summary": "Atacurile au fost observate în direcția Gorlovka",
+      "date": "2026-12-24T21:31:18+00:00",
       "sources": [
         "TASS (EN)"
       ],
       "items": [
         {
-          "title": "All elements of port system to be protected — Russian first deputy PM",
-          "link": "https://tass.com/economy/2240803",
+          "title": "Two attacks by Ukrainian army recorded in DPR during Christmas truce",
+          "link": "https://tass.com/emergencies/2240927",
           "source": "TASS (EN)",
-          "date": "2026-12-24T16:29:22+00:00"
-        }
-      ],
-      "id": "t32"
-    },
-    {
-      "title": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
-      "summary": "Ministerul Apărării al talibanilor afgani a declarat pe 23 decembrie că a lansat atacuri aeriene asupra unei instalații din districtul Waziristanul de Nord din Khyber Pakhtunkhwa, susținând că aceasta a servit drept centru comun pentru serviciile de informații pakistaneze, precum și pentru teroriștii Statului Islamic.",
-      "date": "2026-12-24T16:26:55+00:00",
-      "sources": [
-        "The Hindu – International"
-      ],
-      "items": [
-        {
-          "title": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
-          "link": "https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece",
-          "source": "The Hindu – International",
-          "date": "2026-12-24T16:26:55+00:00"
-        }
-      ],
-      "id": "t33"
-    },
-    {
-      "title": "O nouă lege pentru consumatorii vulnerabili de energie, anunțată de ministrul Muncii. Când va intra în vigoare",
-      "summary": "Ministrul Muncii, Florin Manole, afirmă că speră ca până la jumătatea anului viitor să existe o nouă lege pentru consumatorul vulnerabil, care să unifice toate tipurile de beneficii şi să egalizeze toate pragurile de venit sub care se primesc aceste beneficii, informează News.ro.",
-      "date": "2026-12-24T16:24:01+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "O nouă lege pentru consumatorii vulnerabili de energie, anunțată de ministrul Muncii. Când va intra în vigoare",
-          "link": "https://hotnews.ro/o-noua-lege-pentru-consumatorii-vulnerabili-de-energie-anuntata-de-ministrul-muncii-cand-va-intra-in-vigoare-2441626",
-          "source": "HotNews.ro",
-          "date": "2026-12-24T16:24:01+00:00"
-        }
-      ],
-      "id": "t34"
-    },
-    {
-      "title": "Belgia a transferat Ucrainei zece avioane de luptă F-16",
-      "summary": "Belgia a anunţat joi că a transferat oficial Ucrainei zece avioane de luptă F-16 pentru a sprijini capacităţile aeriene ale Kievului împotriva Rusiei în cadrul unui angajament asumat în 2024, transmite Agerpres.",
-      "date": "2026-12-24T16:23:54+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Belgia a transferat Ucrainei zece avioane de luptă F-16",
-          "link": "https://www.g4media.ro/belgia-a-transferat-ucrainei-zece-avioane-de-lupta-f-16.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-24T16:23:54+00:00"
-        }
-      ],
-      "id": "t35"
-    },
-    {
-      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-      "summary": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-      "date": "2026-12-24T16:17:52+00:00",
-      "sources": [
-        "Tagesschau (DE)"
-      ],
-      "items": [
-        {
-          "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-          "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-          "source": "Tagesschau (DE)",
-          "date": "2026-12-24T16:17:52+00:00"
-        }
-      ],
-      "id": "t36"
-    },
-    {
-      "title": "Rușii au dezvăluit pozițiile a zeci de obiective militare, încercând să le camufleze",
-      "summary": "Yandex a ascuns pe hărțile sale cel puțin 232 de obiective militare rusești folosind imagini cu păduri și câmpuri, a descoperit The New York Times (NYT). Cu toate acestea, această camuflare a contribuit la identificarea a 79 de structuri necunoscute până atunci, legate în principal de apărarea antiaeriană (AA).",
-      "date": "2026-12-24T16:15:10+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Rușii au dezvăluit pozițiile a zeci de obiective militare, încercând să le camufleze",
-          "link": "https://www.digi24.ro/stiri/externe/rusia/rusii-au-dezvaluit-pozitiile-a-zeci-de-obiective-militare-incercand-sa-le-camufleze-4093935",
-          "source": "Digi24",
-          "date": "2026-12-24T16:15:10+00:00"
-        }
-      ],
-      "id": "t37"
-    },
-    {
-      "title": "Syrian Christians celebrate third Christmas after al-Assad's fall",
-      "summary": "Unii localnici din Damasc spun că sărbătorile restrânse au loc pe fondul insecurității cu care s-au confruntat creștinii sirieni în ultima perioadă.",
-      "date": "2026-12-24T16:11:33+00:00",
-      "sources": [
-        "Euronews"
-      ],
-      "items": [
-        {
-          "title": "Syrian Christians celebrate third Christmas after al-Assad's fall",
-          "link": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
-          "source": "Euronews",
-          "date": "2026-12-24T16:11:33+00:00"
-        }
-      ],
-      "id": "t38"
-    },
-    {
-      "title": "Int'l humanitarian funding for N. Korea falls 10 pct on-year in 2026: U.N. data",
-      "summary": "WASHINGTON, Dec. 24 (Yonhap) -- International humanitarian funding directed to N...",
-      "date": "2026-12-24T16:10:22+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "Int'l humanitarian funding for N. Korea falls 10 pct on-year in 2026: U.N. data",
-          "link": "https://en.yna.co.kr/view/AEN20261225000200315",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-24T16:10:22+00:00"
-        }
-      ],
-      "id": "t39"
-    },
-    {
-      "title": "Șeful diplomației iraniene susține că SUA și-au „pierdut orice speranță” de a obține o victorie militară: „Nu ne pot face să ne predăm”",
-      "summary": "Ministrul iranian de Externe, Abbas Araghchi, a declarat pentru Euronews că nicio presiune economică și nicio sancțiune nu vor forța Teheranul să cedeze, acuzând Statele Unite că revin la o strategie care, potrivit lui, a eșuat timp de aproape cinci decenii.",
-      "date": "2026-12-24T16:09:57+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Șeful diplomației iraniene susține că SUA și-au „pierdut orice speranță” de a obține o victorie militară: „Nu ne pot face să ne predăm”",
-          "link": "https://www.digi24.ro/stiri/externe/mapamond/seful-diplomatiei-iraniene-sustine-ca-sua-si-au-pierdut-orice-speranta-de-a-obtine-o-victorie-militara-nu-ne-pot-face-sa-ne-predam-4093929",
-          "source": "Digi24",
-          "date": "2026-12-24T16:09:57+00:00"
-        }
-      ],
-      "id": "t40"
-    },
-    {
-      "title": "Rezultate LOTO - Joi, 24 decembrie 2026: Tragerile Speciale Loto de Crăciun, cu fonduri de câștiguri suplimentate",
-      "summary": "Loteria Română organizează joi, 24 decembrie 2026, Tragerile Speciale Loto de Crăciun. Pentru această ediție, Loteria Română a suplimentat fondul de câștiguri al categoriei I la Loto 6/49 cu 100.000 de lei, la Joker cu 50.000 de lei și la Loto 5/40 cu 25.000 de lei.",
-      "date": "2026-12-24T16:09:03+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Rezultate LOTO - Joi, 24 decembrie 2026: Tragerile Speciale Loto de Crăciun, cu fonduri de câștiguri suplimentate",
-          "link": "https://www.digi24.ro/stiri/actualitate/social/rezultate-loto-joi-24-decembrie-2026-tragerile-speciale-loto-de-craciun-cu-fonduri-de-castiguri-suplimentate-4091439",
-          "source": "Digi24",
-          "date": "2026-12-24T16:09:03+00:00"
-        }
-      ],
-      "id": "t41"
-    },
-    {
-      "title": "De ce dorește AfD să reia dezbaterea privind COVID-19",
-      "summary": "Noul guvern de extremă dreapta din Saxonia-Anhalt plănuiește încă o anchetă privind COVID și vrea să dea nume. Gestionarea pandemiei de către guvern rămâne o problemă politică dificilă în Germania.",
-      "date": "2026-12-24T16:05:00+00:00",
-      "sources": [
-        "Deutsche Welle"
-      ],
-      "items": [
-        {
-          "title": "De ce dorește AfD să reia dezbaterea privind COVID-19",
-          "link": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "date": "2026-12-24T16:05:00+00:00"
+          "date": "2026-12-24T21:31:18+00:00"
         }
       ],
       "id": "t42"
     },
     {
-      "title": "Two Indian crew missing after tankers struck off Oman coast",
-      "summary": "Oficialii militari iranieni spun că cel puțin trei petroliere au lovit mine navale în Strâmtoarea Ormuz joi.",
-      "date": "2026-12-24T16:04:11+00:00",
+      "title": "Storms spark US holiday travel chaos",
+      "summary": "Mii de zboruri au fost întârziate sau blocate la sol într-una dintre cele mai aglomerate perioade ale anului pentru transportul aerian.",
+      "date": "2026-12-24T21:31:00+00:00",
       "sources": [
-        "Al Jazeera"
+        "Deutsche Welle"
       ],
       "items": [
         {
-          "title": "Two Indian crew missing after tankers struck off Oman coast",
-          "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-          "source": "Al Jazeera",
-          "date": "2026-12-24T16:04:11+00:00"
+          "title": "Storms spark US holiday travel chaos",
+          "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "date": "2026-12-24T21:31:00+00:00"
         }
       ],
       "id": "t43"
     },
     {
-      "title": "Sainte-Soline : la préfecture autorise le remplissage de la mégabassine contre des mesures de « compensation »",
-      "summary": "Les autorités de l’Etat prévoient notamment la création de prairies, pour pallier la dérogation de protection d’un oiseau menacé. Les opposants à la retenue, qui avaient à nouveau manifesté en novembre, dénoncent un « passage en force ».",
-      "date": "2026-12-24T16:04:06+00:00",
+      "title": "Slovenia nu va participa la Eurovision 2027. Motivul care stă la baza deciziei: „Nu mai este posibilă nici măcar teoretic”",
+      "summary": "Postul public de televiziune din Republica Cehă a anunțat în octombrie că se retrage și el din Eurovision 2027, în cadrul unei campanii de reducere a costurilor.",
+      "date": "2026-12-24T21:29:26+00:00",
       "sources": [
-        "Le Monde"
+        "Digi24"
       ],
       "items": [
         {
-          "title": "Sainte-Soline : la préfecture autorise le remplissage de la mégabassine contre des mesures de « compensation »",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/24/sainte-soline-la-prefecture-autorise-le-remplissage-de-la-megabassine-contre-des-mesures-de-compensation_6825109_3244.html",
-          "source": "Le Monde",
-          "date": "2026-12-24T16:04:06+00:00"
+          "title": "Slovenia nu va participa la Eurovision 2027. Motivul care stă la baza deciziei: „Nu mai este posibilă nici măcar teoretic”",
+          "link": "https://www.digi24.ro/stiri/externe/ue/slovenia-nu-va-participa-la-eurovision-2027-motivul-care-sta-la-baza-deciziei-nu-mai-este-posibila-nici-macar-teoretic-4094043",
+          "source": "Digi24",
+          "date": "2026-12-24T21:29:26+00:00"
         }
       ],
       "id": "t44"
     },
     {
-      "title": "Amid soaring living costs, Sri Lanka mulls fresh IMF deal",
-      "summary": "Sri Lanka, currently on its 17th IMF deal since 1965, is known for its poor track record in fully implementing a programme",
-      "date": "2026-12-24T16:03:59+00:00",
+      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "summary": "În Nairobi, călătoriile de vacanță se învârt în jurul haosului organizat din autogara Machakos Country. Nu există avioane aici, dar gara este atât de aglomerată încât este poreclită „aeroportul” Machakos.",
+      "date": "2026-12-24T21:27:24+00:00",
       "sources": [
-        "The Hindu – International"
+        "NPR – World"
       ],
       "items": [
         {
-          "title": "Amid soaring living costs, Sri Lanka mulls fresh IMF deal",
-          "link": "https://www.thehindu.com/news/international/amid-soaring-living-costs-sri-lanka-mulls-fresh-imf-deal/article71852935.ece",
-          "source": "The Hindu – International",
-          "date": "2026-12-24T16:03:59+00:00"
+          "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+          "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+          "source": "NPR – World",
+          "date": "2026-12-24T21:27:24+00:00"
         }
       ],
       "id": "t45"
     },
     {
-      "title": "Tot mai multe semne că SUA iau în calcul o lovitură împotriva Cubei. Problema majoră despre care vorbește un membru al administrației Trump",
-      "summary": "Trump caută noi măsuri pentru a produce o schimbare politică în Cuba, iar o acțiune militară este discutată, dar o decizie finală nu a fost luată, iar mai mulți consilieri îndeamnă la prudență. Cubanezii sunt tot mai îngrijorați de posibilitatea unei acțiuni militare iminente a SUA împotriva insulei.",
-      "date": "2026-12-24T16:01:05+00:00",
+      "title": "FACTBOX: How Catholics celebrate Christmas",
+      "summary": "Pe 25 decembrie, bisericile catolice țin trei liturghii festive: seara, dimineața și ziua. După slujbele solemne, familiile se adună pentru prânzul sau cina de Crăciun.",
+      "date": "2026-12-24T21:27:13+00:00",
       "sources": [
-        "HotNews.ro"
+        "TASS (EN)"
       ],
       "items": [
         {
-          "title": "Tot mai multe semne că SUA iau în calcul o lovitură împotriva Cubei. Problema majoră despre care vorbește un membru al administrației Trump",
-          "link": "https://hotnews.ro/tot-mai-multe-semne-ca-sua-iau-in-calcul-o-lovitura-impotriva-cubei-problema-majora-despre-care-vorbeste-un-membru-al-administratiei-trump-2441502",
-          "source": "HotNews.ro",
-          "date": "2026-12-24T16:01:05+00:00"
+          "title": "FACTBOX: How Catholics celebrate Christmas",
+          "link": "https://tass.com/society/2240923",
+          "source": "TASS (EN)",
+          "date": "2026-12-24T21:27:13+00:00"
         }
       ],
       "id": "t46"
     },
     {
-      "title": "„Viziunea lui Nicușor Dan despre politică este patrihonțismul sănătos”, spune politologul Vladimir Tismăneanu. Definiția dată",
-      "summary": "Politologu face astfel referire la sintagma „naționalism sănătos”, folosită de președintele Nicușor Dan, precum și la refuzul liderului de la Cotroceni de a-l demite pe șeful SPP, Lucian Pahonțu, în ciuda dezvăluirilor că el a fost prezent în cel mai fierbinte punct al represiunii din noaptea de 21 decembrie 1989.",
-      "date": "2026-12-24T15:53:10+00:00",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "summary": "Pe lângă perturbările de trafic, au fost emise avertizări de inundații pentru zonele de coastă din SUA și Canada, inclusiv pentru părți din Connecticut.",
+      "date": "2026-12-24T21:22:33+00:00",
       "sources": [
-        "HotNews.ro"
+        "BBC News – World"
       ],
       "items": [
         {
-          "title": "„Viziunea lui Nicușor Dan despre politică este patrihonțismul sănătos”, spune politologul Vladimir Tismăneanu. Definiția dată",
-          "link": "https://hotnews.ro/patrihontismul-sanatos-este-viziunea-despre-politica-a-lui-nicusor-dan-acuza-politologul-vladimir-tismaneanu-2441608",
-          "source": "HotNews.ro",
-          "date": "2026-12-24T15:53:10+00:00"
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2026-12-24T21:22:33+00:00"
         }
       ],
       "id": "t47"
     },
     {
-      "title": "„Bradul de Crăciun” de la NASA. Imagine spectaculoasă cu un roi stelar aflat la 2.500 de ani lumină",
-      "summary": "NASA a publicat o imagine cu un roi stelar cunoscut sub numele „Bradul de Crăciun”, o formațiune cosmică alcătuită din gaze și praf interstelar, scrie BBC News. Formațiunea este denumită oficial NGC 2264, „Bradul de Crăciun” este însă numele cu care este identificată mai ușor.",
-      "date": "2026-12-24T15:45:45+00:00",
+      "title": "Kansas City mayor says he’ll decide on Missouri statewide run in next few months",
+      "summary": "Primarul orașului Kansas City, Missouri, Quinton Lucas (democrat), a declarat că va decide în lunile următoare dacă va candida pentru o funcție mai înaltă, având în vedere șansa de a ocupa unul dintre locurile din Senatul statului, deținute de republicani, sau reședința guvernatorului în 2028.",
+      "date": "2026-12-24T21:18:41+00:00",
       "sources": [
-        "HotNews.ro"
+        "The Hill"
       ],
       "items": [
         {
-          "title": "„Bradul de Crăciun” de la NASA. Imagine spectaculoasă cu un roi stelar aflat la 2.500 de ani lumină",
-          "link": "https://hotnews.ro/bradul-de-craciun-de-la-nasa-imagine-spectaculoasa-cu-un-roi-stelar-aflat-la-2-500-de-ani-lumina-2441611",
-          "source": "HotNews.ro",
-          "date": "2026-12-24T15:45:45+00:00"
+          "title": "Kansas City mayor says he’ll decide on Missouri statewide run in next few months",
+          "link": "https://thehill.com/homenews/campaign/6301709-quinton-lucas-missouri-governor-senate-run/",
+          "source": "The Hill",
+          "date": "2026-12-24T21:18:41+00:00"
         }
       ],
       "id": "t48"
     },
     {
-      "title": "Monstru în loc de tată: și-a violat fiica ani în șir, în București. Agresorul a fost reținut în Ajunul Crăciunului",
-      "summary": "Un bărbat în vârstă de 37 de ani a fost reținut de polițiștii Capitalei, fiind cercetat într-un dosar de viol asupra unui minor în formă continuată. Acesta este acuzat că ar fi abuzat-o în repetate rânduri pe fiica sa, în perioada în care fata avea între 10 și 14 ani.",
-      "date": "2026-12-24T15:39:43+00:00",
+      "title": "McEntee spune că sprijinul din partea lui Fuentes este „binevenit”",
+      "summary": "Fostul consilier al lui Trump la Casa Albă, John McEntee, a declarat că ar „primi cu bucurie” sprijinul influencerului de extremă dreapta Nick Fuentes, dar a recunoscut că nu au comunicat.",
+      "date": "2026-12-24T21:11:32+00:00",
       "sources": [
-        "Mediafax"
+        "The Hill"
       ],
       "items": [
         {
-          "title": "Monstru în loc de tată: și-a violat fiica ani în șir, în București. Agresorul a fost reținut în Ajunul Crăciunului",
-          "link": "https://www.mediafax.ro/social/monstru-in-loc-de-tata-si-a-violat-fiica-ani-in-sir-in-bucuresti-agresorul-a-fost-retinut-in-ajunul-craciunului-23865363",
-          "source": "Mediafax",
-          "date": "2026-12-24T15:39:43+00:00"
+          "title": "McEntee spune că sprijinul din partea lui Fuentes este „binevenit”",
+          "link": "https://thehill.com/homenews/campaign/6301747-john-mcentee-nick-fuentes/",
+          "source": "The Hill",
+          "date": "2026-12-24T21:11:32+00:00"
         }
       ],
       "id": "t49"
     },
     {
-      "title": "Scandal diplomatic la Bruxelles: Ambasadorul SUA numește un politician belgian ”idiot” și amenință țara ”să nu-l testeze” pe Trump din cauza amânării achiziției avioanelor F-35 / Reacția belgienilor: „Avem dreptul să luăm propriile decizii”",
-      "summary": "Ambasadorul Statelor Unite în Belgia, Bill White, a declanșat un nou scandal diplomatic la Bruxelles, după ce a atacat timp de mai multe zile politicienii belgieni pe rețelele sociale – numind deciziile unui lider ”idioate” și a avertizat țara gazdă „să nu-l testeze” pe el și pe președintele Donald Trump.",
-      "date": "2026-12-24T15:33:58+00:00",
+      "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+      "summary": "Președintele american Donald Trump a declarat joi că va semna cu reticență un pachet de legi ample privind controlul exporturilor specifice Chinei, la o zi după ce Washingtonul și Beijingul și-au prelungit acordul comercial cu încă șase luni.&#10; „Cred că este un proiect de lege care poate cauza multe probleme, dar îl…",
+      "date": "2026-12-24T21:07:24+00:00",
       "sources": [
-        "G4Media.ro"
+        "South China Morning Post – China"
       ],
       "items": [
         {
-          "title": "Scandal diplomatic la Bruxelles: Ambasadorul SUA numește un politician belgian ”idiot” și amenință țara ”să nu-l testeze” pe Trump din cauza amânării achiziției avioanelor F-35 / Reacția belgienilor: „Avem dreptul să luăm propriile decizii”",
-          "link": "https://www.g4media.ro/scandal-diplomatic-la-bruxelles-ambasadorul-sua-numeste-un-politician-belgian-idiot-si-ameninta-tara-sa-nu-l-testeze-pe-trump-din-cauza-amanarii-achizitiei-avioane.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-24T15:33:58+00:00"
+          "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+          "source": "South China Morning Post – China",
+          "date": "2026-12-24T21:07:24+00:00"
         }
       ],
       "id": "t50"
     },
     {
-      "title": "Livrările de arme din Coreea de Nord către Rusia au scăzut drastic: „Din ianuarie 2026 au mai fost doar cinci” (Bloomberg)",
-      "summary": "Livrările de arme din Coreea de Nord către Rusia pe cale maritimă au înregistrat o scădere drastică, imaginile din satelit indicând o încetare aproape completă a vizitelor navelor rusești care transportă arme, a raportat Bloomberg, conform Kyiv Post.",
-      "date": "2026-12-24T15:32:25+00:00",
+      "title": "Javier Milei susține că SUA vor ajuta Argentina să preia controlul asupra Insulelor Falkland: „Se observă o slăbire a Marii Britanii”",
+      "summary": "Președintele Argentinei, Javier Milei, a afirmat că Statele Unite ale lui Donald Trump vor ajuta țara sa să preia controlul asupra Insulelor Falkland, întrucât Regatul Unit este „slăbit”, relatează dpa.",
+      "date": "2026-12-24T21:07:17+00:00",
       "sources": [
         "Digi24"
       ],
       "items": [
         {
-          "title": "Livrările de arme din Coreea de Nord către Rusia au scăzut drastic: „Din ianuarie 2026 au mai fost doar cinci” (Bloomberg)",
-          "link": "https://www.digi24.ro/stiri/externe/coreea-de-nord/livrarile-de-arme-din-coreea-de-nord-catre-rusia-au-scazut-drastic-din-ianuarie-2026-au-mai-fost-doar-cinci-bloomberg-4093903",
+          "title": "Javier Milei susține că SUA vor ajuta Argentina să preia controlul asupra Insulelor Falkland: „Se observă o slăbire a Marii Britanii”",
+          "link": "https://www.digi24.ro/stiri/externe/mapamond/javier-milei-sustine-ca-sua-vor-ajuta-argentina-sa-preia-controlul-asupra-insulelor-falkland-se-observa-o-slabire-a-marii-britanii-4094037",
           "source": "Digi24",
-          "date": "2026-12-24T15:32:25+00:00"
+          "date": "2026-12-24T21:07:17+00:00"
         }
       ],
       "id": "t51"
     },
     {
-      "title": "Bebelușul unei femei care a născut într-un apartament din Mamaia a murit la două zile după naștere",
-      "summary": "Un nou-născut a murit pe 16 decembrie, la două zile după ce mama sa, în vârstă de 34 de ani, a născut într-un apartament din stațiunea Mamaia, fără asistență medicală.",
-      "date": "2026-12-24T15:26:59+00:00",
+      "title": "Corriere della Sera: ”Capcana” Iranului – de ce regimul nu poate face pace chiar și în condițiile lipsei de combustibil, energie electrică și sprijin public",
+      "summary": "Analiză IL CORRIERE DELLA SERA (Italia), via Rador: Cine decide, la Teheran, la ce cantitate de pâine, benzină sau electricitate are dreptul fiecare familie? Decizia este luata din ce în ce mai des, nu de guvern, ci de armată.",
+      "date": "2026-12-24T21:01:12+00:00",
       "sources": [
-        "Mediafax"
+        "G4Media.ro"
       ],
       "items": [
         {
-          "title": "Bebelușul unei femei care a născut într-un apartament din Mamaia a murit la două zile după naștere",
-          "link": "https://www.mediafax.ro/social/bebelusul-unei-femei-care-a-nascut-intr-un-apartament-din-mamaia-a-murit-la-doua-zile-dupa-nastere-23865355",
-          "source": "Mediafax",
-          "date": "2026-12-24T15:26:59+00:00"
+          "title": "Corriere della Sera: ”Capcana” Iranului – de ce regimul nu poate face pace chiar și în condițiile lipsei de combustibil, energie electrică și sprijin public",
+          "link": "https://www.g4media.ro/corriere-della-sera-capcana-iranului-de-ce-regimul-nu-poate-face-pace-chiar-si-in-conditiile-lipsei-de-combustibil-energie-electrica-si-sprijin-public.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-24T21:01:12+00:00"
         }
       ],
       "id": "t52"
     },
     {
-      "title": "Unde este Moș Crăciun acum. Aici poți urmări în timp real traseul său în jurul lumii",
-      "summary": "În fiecare an, în ajunul Crăciunului, Moș Crăciun pleacă în călătoria sa din Laponia, împreună cu renii săi de încredere. Este un drum de aproape 510.000.000 km, cu o viteză de aproape 3.000 km pe secundă.",
-      "date": "2026-12-24T15:20:07+00:00",
+      "title": "Military Situation In Iran On December 24, 2026 (Map Update)",
+      "summary": "Military Situation In Iran On December 24, 2026 (Map Update) Military Situation In Yemen On December 24, 2026 (Map Update)",
+      "date": "2026-12-24T20:59:08+00:00",
       "sources": [
-        "Digi24"
+        "South Front"
       ],
       "items": [
         {
-          "title": "Unde este Moș Crăciun acum. Aici poți urmări în timp real traseul său în jurul lumii",
-          "link": "https://www.digi24.ro/stiri/unde-este-mos-craciun-acum-aici-poti-urmari-in-timp-real-traseul-sau-in-jurul-lumii-4093857",
-          "source": "Digi24",
-          "date": "2026-12-24T15:20:07+00:00"
+          "title": "Military Situation In Iran On December 24, 2026 (Map Update)",
+          "link": "https://t.me/southfronteng/66384",
+          "source": "South Front",
+          "date": "2026-12-24T20:59:08+00:00"
         }
       ],
       "id": "t53"
     },
     {
-      "title": "Substanţă precursoare a moleculelor organice constitutive ale vieţii, descoperită în atmosfera lui Titan, satelit al planetei Saturn",
-      "summary": "Oamenii de ştiinţă au detectat în atmosfera lui Titan, cel mai mare satelit al lui Saturn, o substanţă chimică ce reprezintă un precursor al moleculelor organice complexe, indicând o posibilă modalitate prin care compuşii chimici abiotici s-ar putea combina pentru a forma elementele constitutive ale vieţii, transmite A…",
-      "date": "2026-12-24T15:05:03+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Substanţă precursoare a moleculelor organice constitutive ale vieţii, descoperită în atmosfera lui Titan, satelit al planetei Saturn",
-          "link": "https://www.g4media.ro/substanta-precursoare-a-moleculelor-organice-constitutive-ale-vietii-descoperita-in-atmosfera-lui-titan-satelit-al-planetei-saturn.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-24T15:05:03+00:00"
-        }
-      ],
-      "id": "t54"
-    },
-    {
-      "title": "Ultimul mesaj de Crăciun din mandatul președintelui german Steinmeier: ”Democrația este mai puternică decât cred unii”",
-      "summary": "Este ultimul său discurs de Crăciun în calitate de președinte al Germaniei. Potrivit lui Frank-Walter Steinmeier, ura și furia otrăvesc climatul din societate. Cu toate acestea, președintele nu și-a pierdut optimismul, scrie Deutsche Welle. De aproape zece ani, Frank-Walter Steinmeier este șeful statului german.",
-      "date": "2026-12-24T14:59:54+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Ultimul mesaj de Crăciun din mandatul președintelui german Steinmeier: ”Democrația este mai puternică decât cred unii”",
-          "link": "https://www.g4media.ro/ultimul-mesaj-de-craciun-din-mandatul-presedintelui-german-steinmeier-democratia-este-mai-puternica-decat-cred-unii.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-24T14:59:54+00:00"
-        }
-      ],
-      "id": "t55"
-    },
-    {
-      "title": "Patronul din SuperLiga îl vrea pe Dennis Politic: „Eu am rearanjat mulți fotbaliști”",
-      "summary": "Valeriu Iftime, finanțatorul clubului FC Botoșani, intenționează să îl transfere definitiv pe Dennis Politic de la FCSB. Iftime a precizat că nu a discutat cu oficialii roș-albaștrilor, dar va tatona terenul în perioada următoare.",
-      "date": "2026-12-24T14:46:53+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Patronul din SuperLiga îl vrea pe Dennis Politic: „Eu am rearanjat mulți fotbaliști”",
-          "link": "https://hotnews.ro/patronul-din-superliga-il-vrea-pe-dennis-politic-eu-am-rearanjat-multi-fotbalisti-2441587",
-          "source": "HotNews.ro",
-          "date": "2026-12-24T14:46:53+00:00"
-        }
-      ],
-      "id": "t56"
-    },
-    {
-      "title": "Un an lângă Verstappen, cât o carieră întreagă – Isack Hadjar: „Am învățat mai mult decât în orice alt sezon”",
-      "summary": "Isack Hadjar îl laudă pe coechipierul Max Verstappen. Pilotul francez transmite că a învățat mai multe într-un an lângă multiplul campion decât în orice alt sezon al său din Formula 1.",
-      "date": "2026-12-24T08:53:12+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Un an lângă Verstappen, cât o carieră întreagă – Isack Hadjar: „Am învățat mai mult decât în orice alt sezon”",
-          "link": "https://www.g4media.ro/un-an-langa-verstappen-cat-o-cariera-intreaga-isack-hadjar-am-invatat-mai-mult-decat-in-orice-alt-sezon.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-24T08:53:12+00:00"
-        }
-      ],
-      "id": "t57"
-    },
-    {
-      "title": "António Guterres părăsește ONU după un deceniu între diplomație și limitele puterii",
-      "summary": "În ultimul său discurs în fața Adunării Generale a ONU, secretarul general António Guterres nu a ascuns cât de profundă este dezamăgirea sa. Liniile de falie ale lumii se lărgesc, iar fisurile s-au transformat în prăpăstii, a spus el.",
-      "date": "2026-12-24T08:52:46+00:00",
-      "sources": [
-        "Euronews"
-      ],
-      "items": [
-        {
-          "title": "António Guterres părăsește ONU după un deceniu între diplomație și limitele puterii",
-          "link": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power",
-          "source": "Euronews",
-          "date": "2026-12-24T08:52:46+00:00"
-        }
-      ],
-      "id": "t58"
-    },
-    {
-      "title": "Cadouri de Crăciun pe care oamenii nu le-au uitat nici după zeci de ani. Cum reacționăm atunci când primim un dar neinspirat",
-      "summary": "De la fotolii extravagante și pulovere tricotate greșit până la cadouri care au provocat momente stânjenitoare, unele surprize de sub brad au devenit povești transmise din generație în generație.",
-      "date": "2026-12-24T08:48:41+00:00",
+      "title": "Furt în Ajunul Crăciunului. Un bărbat a rămas fără bani și telefon după ce a fost atacat de trei persoane",
+      "summary": "Un bărbat a rămas fără bani și telefon în Ziua de Ajun în Reghin, după ce trei persoane l-au atacat.",
+      "date": "2026-12-24T20:52:27+00:00",
       "sources": [
         "Mediafax"
       ],
       "items": [
         {
-          "title": "Cadouri de Crăciun pe care oamenii nu le-au uitat nici după zeci de ani. Cum reacționăm atunci când primim un dar neinspirat",
-          "link": "https://www.mediafax.ro/social/cadouri-de-craciun-pe-care-oamenii-nu-le-au-uitat-nici-dupa-zeci-de-ani-cum-reactionam-atunci-cand-primim-un-dar-neinspirat-23865235",
+          "title": "Furt în Ajunul Crăciunului. Un bărbat a rămas fără bani și telefon după ce a fost atacat de trei persoane",
+          "link": "https://www.mediafax.ro/social/furt-in-ajunul-craciunului-un-barbat-a-ramas-fara-bani-si-telefon-dupa-ce-a-fost-atacat-de-trei-persoane-23865426",
           "source": "Mediafax",
-          "date": "2026-12-24T08:48:41+00:00"
+          "date": "2026-12-24T20:52:27+00:00"
+        }
+      ],
+      "id": "t54"
+    },
+    {
+      "title": "Atentat sinucigaș la o înmormântare în Pakistan: Cel puțin 19 morți și peste 50 de răniți / Talibanii pakistanezi neagă implicarea",
+      "summary": "Cel puțin 19 persoane au murit și peste 50 au fost rănite joi, în urma unui atentat sinucigaș comis în timpul unei ceremonii funerare în nord-vestul Pakistanului, au anunțat oficialii locali, citați de BBC.",
+      "date": "2026-12-24T20:52:21+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Atentat sinucigaș la o înmormântare în Pakistan: Cel puțin 19 morți și peste 50 de răniți / Talibanii pakistanezi neagă implicarea",
+          "link": "https://www.g4media.ro/atentat-sinucigas-la-o-inmormantare-in-pakistan-cel-putin-19-morti-si-peste-50-de-raniti-talibanii-pakistanezi-neaga-implicarea.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-24T20:52:21+00:00"
+        }
+      ],
+      "id": "t55"
+    },
+    {
+      "title": "India, Nepal committed to taking ties to new heights: Modi",
+      "summary": "Prim-ministrul a avut o convorbire telefonică cu omologul său nepalez, Balendra Shah.",
+      "date": "2026-12-24T20:45:20+00:00",
+      "sources": [
+        "The Hindu – International"
+      ],
+      "items": [
+        {
+          "title": "India, Nepal committed to taking ties to new heights: Modi",
+          "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+          "source": "The Hindu – International",
+          "date": "2026-12-24T20:45:20+00:00"
+        }
+      ],
+      "id": "t56"
+    },
+    {
+      "title": "Trump vorbește despre scenariul unei intervenții militare în Cuba. Când va decide dacă declanșează operațiunea",
+      "summary": "Preşedintele SUA Donald Trump a declarat joi că va decide „în următoarele săptămâni” dacă Statele Unite vor interveni militar împotriva Cubei, în contextul în care Washingtonul îşi intensifică presiunile asupra insulei comuniste, transmite France Presse, citată de Agerpres.",
+      "date": "2026-12-24T20:44:38+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Trump vorbește despre scenariul unei intervenții militare în Cuba. Când va decide dacă declanșează operațiunea",
+          "link": "https://hotnews.ro/trump-vorbeste-despre-scenariul-unei-interventii-militare-in-cuba-cand-va-decide-daca-declanseaza-operatiunea-2441737",
+          "source": "HotNews.ro",
+          "date": "2026-12-24T20:44:38+00:00"
+        }
+      ],
+      "id": "t57"
+    },
+    {
+      "title": "HOROSCOP 25 decembrie. Cum sărbătoresc zodiile Crăciunul?",
+      "summary": "În ziua de Crăciun, zodiile au parte de mese în familie și momente cu cei dragi, iar unele reuniuni pot aduce oportunități pe diverse planuri.",
+      "date": "2026-12-24T20:31:20+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "HOROSCOP 25 decembrie. Cum sărbătoresc zodiile Crăciunul?",
+          "link": "https://www.mediafax.ro/horoscop/horoscop-25-decembrie-cum-sarbatoresc-zodiile-craciunul-23865421",
+          "source": "Mediafax",
+          "date": "2026-12-24T20:31:20+00:00"
+        }
+      ],
+      "id": "t58"
+    },
+    {
+      "title": "Trump spune că va decide în „următoarele săptămâni” dacă SUA vor interveni militar împotriva Cubei",
+      "summary": "Preşedintele SUA Donald Trump a declarat joi că va decide „în următoarele săptămâni” dacă Statele Unite vor interveni militar împotriva Cubei, în contextul în care Washingtonul îşi intensifică presiunile asupra insulei comuniste, transmite Agerpres.",
+      "date": "2026-12-24T20:23:56+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Trump spune că va decide în „următoarele săptămâni” dacă SUA vor interveni militar împotriva Cubei",
+          "link": "https://www.g4media.ro/trump-spune-ca-va-decide-in-urmatoarele-saptamani-daca-sua-vor-interveni-militar-impotriva-cubei.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-24T20:23:56+00:00"
         }
       ],
       "id": "t59"
     },
     {
-      "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
-      "summary": "Der gewaltsame Tod eines Zugbegleiters im Februar hatte bundesweit Entsetzen ausgelöst. Nun zeigen neue Zahlen der deutschen Bahn: Bis Oktober dieses Jahres hat es mehr Angriffe auf Bahn-Beschäftigte gegeben als im Vorjahreszeitraum.",
-      "date": "2026-12-24T08:48:06+00:00",
+      "title": "Trump amenință Cuba cu intervenție militară: ce se ascunde în spatele declarațiilor care alarmează Havana și ONU",
+      "summary": "Preşedintele SUA Donald Trump a declarat joi că va decide „în următoarele săptămâni\" dacă Statele Unite vor interveni militar împotriva Cubei, în contextul în care Washingtonul îşi intensifică presiunile asupra insulei comuniste.",
+      "date": "2026-12-24T20:15:51+00:00",
       "sources": [
-        "Tagesschau (DE)"
+        "Digi24"
       ],
       "items": [
         {
-          "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
-          "link": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
-          "source": "Tagesschau (DE)",
-          "date": "2026-12-24T08:48:06+00:00"
+          "title": "Trump amenință Cuba cu intervenție militară: ce se ascunde în spatele declarațiilor care alarmează Havana și ONU",
+          "link": "https://www.digi24.ro/stiri/externe/sua/trump-ameninta-cuba-cu-interventie-militara-ce-se-ascunde-in-spatele-declaratiilor-care-alarmeaza-havana-si-onu-4094023",
+          "source": "Digi24",
+          "date": "2026-12-24T20:15:51+00:00"
         }
       ],
       "id": "t60"
