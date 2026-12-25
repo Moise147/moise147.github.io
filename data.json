@@ -1,17 +1,17 @@
 {
   "news": [
     {
-      "title": "Evoluția armistițiului de Crăciun în Ucraina și declarațiile liderilor",
-      "summary": "Vladimir Putin a declarat că armistițiul de Crăciun este respectat în general, deși au fost semnalate unele incidente minore, și a negat că ar fi primit o propunere pentru o încetare a focului prelungită până pe 8 ianuarie. În același timp, trupele ucrainene de pe linia frontului rămân în alertă maximă, iar presa rusă raportează acuzații reciproce privind încălcarea armistițiului.",
+      "title": "Vladimir Putin neagă că a primit o propunere pentru prelungirea armistițiului în Ucraina",
+      "summary": "Liderii din Italia, Germania, Polonia, Marea Britanie și Franța au cerut un armistițiu în Ucraina până pe 8 ianuarie, însă președintele rus Vladimir Putin a negat că ar fi primit o astfel de propunere, susținând că actuala încetare a focului de Crăciun este respectată în mare parte.",
       "category": "război",
       "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-24T21:31:18+00:00",
+      "date": "2026-12-25T00:35:18+00:00",
       "sources": [
         {
-          "name": "TASS (EN)",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://tass.com/emergencies/2240927"
+          "link": "https://www.mediafax.ro/externe/liderii-europeni-cer-un-armistitiu-in-ucraina-pe-intreaga-perioada-a-sarbatorilor-de-iarna-pana-pe-8-ianuarie-23865437"
         },
         {
           "name": "Mediafax",
@@ -27,29 +27,23 @@
       "ai": true
     },
     {
-      "title": "Vladimir Putin susține necesitatea unui referendum în Ucraina",
-      "summary": "Președintele rus Vladimir Putin a declarat că orice soluționare a chestiunilor teritoriale legate de Ucraina va necesita organizarea unui referendum. Acesta a menționat că, pentru validitatea procesului, ar fi necesară și implicarea Curții Constituționale a Ucrainei.",
-      "category": "război",
+      "title": "Donald Național SUA analizează posibilitatea unei intervenții militare în Cuba",
+      "summary": "Președintele american Donald Trump a declarat că SUA vor analiza în următoarele săptămâni dacă o intervenție militară împotriva Cubei este necesară, în timp ce Washingtonul își intensifică presiunile asupra regimului de la Havana.",
+      "category": "externe",
       "importance": 8,
-      "status": "single",
-      "date": "2026-12-24T20:56:26+00:00",
+      "status": "confirmed",
+      "date": "2026-12-25T01:17:49+00:00",
       "sources": [
         {
           "name": "TASS (EN)",
           "kind": "rss",
-          "link": "https://tass.com/politics/2240919"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Donald Trump avertizează Cuba cu o posibilă intervenție militară",
-      "summary": "Președintele american Donald Trump a declarat că va decide în următoarele săptămâni dacă SUA vor declanșa o intervenție militară împotriva Cubei. Washingtonul își intensifică astfel presiunile politice și economice asupra insulei, stârnind îngrijorări la Havana și la nivel internațional.",
-      "category": "externe",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-24T20:44:38+00:00",
-      "sources": [
+          "link": "https://tass.com/world/2240949"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/trump-despre-o-posibila-interventie-militara-in-cuba-in-urmatoarele-saptamani-vom-afla-23865435"
+        },
         {
           "name": "HotNews.ro",
           "kind": "rss",
@@ -59,18 +53,29 @@
           "name": "G4Media.ro",
           "kind": "rss",
           "link": "https://www.g4media.ro/trump-spune-ca-va-decide-in-urmatoarele-saptamani-daca-sua-vor-interveni-militar-impotriva-cubei.html"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/sua/trump-ameninta-cuba-cu-interventie-militara-ce-se-ascunde-in-spatele-declaratiilor-care-alarmeaza-havana-si-onu-4094023"
         }
       ],
       "ai": true
     },
     {
-      "title": "Ucraina a primit un nou lot de avioane F-16 din Belgia",
-      "summary": "Belgia a transferat oficial Ucrainei zece avioane de luptă F-16 pentru a sprijini apărarea aeriană. Dintre acestea, șase aparate sunt în stare de zbor, în timp ce restul de patru vor fi utilizate pentru piese de schimb.",
+      "title": "Patriarhia Română salută eliberarea preotului român din Ucraina",
+      "summary": "Purtătorul de cuvânt al Patriarhiei Române, Adrian Agachi, a salutat eliberarea părintelui Dumitru Tocar din regiunea Cernăuți, care fusese mobilizat forțat pe front, subliniind însă că incidentul ridică o problemă serioasă ce nu trebuie trecută cu vederea.",
+      "category": "România",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-25T01:12:11+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/social/situatia-nu-trebuie-trecuta-cu-vederea-purtatorul-de-cuvant-al-patriarhiei-romane-reactie-dupa-ce-preotul-roman-din-ucraina-mobilizat-pentru-razboi-a-fost-eliberat-23865440"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Belgia a transferat zece avioane de luptă F-16 către Ucraina",
+      "summary": "Guvernul belgian a livrat Ucrainei un lot de zece avioane de vânătoare F-16, dintre care șase sunt complet operaționale, iar restul de patru vor fi utilizate ca sursă de piese de schimb pentru întreținerea flotei aeriene.",
       "category": "război",
       "importance": 8,
       "status": "single",
@@ -85,40 +90,8 @@
       "ai": true
     },
     {
-      "title": "Donald Trump va promulga pachetul de legi privind controlul exporturilor de cipuri",
-      "summary": "Președintele SUA a anunțat că va semna legislația amplă de control al exporturilor vizând China, în pofida tensiunilor comerciale bilaterale. La rândul său, Beijingul a promis măsuri drastice de retorsiune.",
-      "category": "externe",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-24T21:07:24+00:00",
-      "sources": [
-        {
-          "name": "South China Morning Post – China",
-          "kind": "rss",
-          "link": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Javier Milei afirmă că SUA vor sprijini Argentina în cazul Insulelor Falkland",
-      "summary": "Președintele Argentinei, Javier Milei, susține că administrația americană condusă de Donald Trump va ajuta Buenos Aires să preia controlul asupra Insulelor Falkland, invocând o presupusă slăbire a poziției Regatului Unit.",
-      "category": "externe",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-24T21:07:17+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/mapamond/javier-milei-sustine-ca-sua-vor-ajuta-argentina-sa-preia-controlul-asupra-insulelor-falkland-se-observa-o-slabire-a-marii-britanii-4094037"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Atentat sinucigaș în Pakistan: Cel puțin 19 morți",
-      "summary": "Un atentat sinucigaș comis în timpul unei ceremonii funerare în nord-vestul Pakistanului s-a soldat cu cel puțin 19 morți și peste 50 de răniți. Talibanii pakistanezi au negat orice implicare în acest atac.",
+      "title": "Atentat sinucigaș la o înmormântare în Pakistan: Cel puțin 19 morți",
+      "summary": "Cel puțin 19 persoane au fost ucise și peste 50 rănite într-un atentat sinucigaș comis în timpul unei ceremonii funerare în nord-vestul Pakistanului, în provincia Khyber Pakhtunkhwa.",
       "category": "externe",
       "importance": 7,
       "status": "single",
@@ -133,92 +106,28 @@
       "ai": true
     },
     {
-      "title": "Rusia consolidează infrastructura militară peinsula Mocinîi din Golful Finlandei",
-      "summary": "Potrivit unor rapoarte de presă preไซate internațional, Rusia desfășoară noi lucrări și infrastructură militară pe insula strategică Mocinîi, situată la intersecția dintre Finlanda, Rusia și Estonia.",
-      "category": "securitate",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-24T19:55:53+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/rusia-isi-consolideaza-prezenta-pe-mocinii-o-insula-strategica-din-golful-finlandei.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Haos în transportul aerian din SUA din cauza furtunilor de Crăciun",
-      "summary": "Mii de zboruri au fost anulate sau întârziate în Statele Unite din cauza unor furtuni violente în Ajunul Crăciunului. Autoritățile au emis, de asemenea, avertizări de inundații de coastă în mai multe regiuni.",
+      "title": "Furtunile de Ajunul Crăciunului provoacă haos în transportul aerian din SUA",
+      "summary": "Furtunile violente din perioada sărbătorilor au generat întârzieri și anulări masive pentru mii de zboruri în SUA, fiind însoțite de avertizări de inundații în mai multe zone de coastă.",
       "category": "externe",
       "importance": 6,
       "status": "confirmed",
-      "date": "2026-12-24T21:31:00+00:00",
+      "date": "2026-12-25T01:21:15+00:00",
       "sources": [
-        {
-          "name": "Deutsche Welle",
-          "kind": "rss",
-          "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf"
-        },
         {
           "name": "BBC News – World",
           "kind": "rss",
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Criza economică și energetică din Iran transferă puterea deciziei către armată",
-      "summary": "O analiză publicată în presa europeană arată că, pe fondul penuriei severe de combustibil, energie și alimente din Iran, deciziile privind raționalizarea resurselor sunt luate tot mai des de către armată, adâncind criza regimului de la Teheran.",
-      "category": "externe",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-24T21:01:12+00:00",
-      "sources": [
+        },
         {
-          "name": "G4Media.ro",
+          "name": "Deutsche Welle",
           "kind": "rss",
-          "link": "https://www.g4media.ro/corriere-della-sera-capcana-iranului-de-ce-regimul-nu-poate-face-pace-chiar-si-in-conditiile-lipsei-de-combustibil-energie-electrica-si-sprijin-public.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Mesajul de Crăciun al ambasadorului SUA la București",
-      "summary": "Ambasadorul Statelor Unite în România, Darryl Nirenberg, a transmis un mesaj de Crăciun în care a subliniat că libertatea,credința și familia sunt valori fundamentale împărtășite cu mândrie de ambele țări.",
-      "category": "România",
-      "importance": 5,
-      "status": "single",
-      "date": "2026-12-24T19:36:09+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/ambasadorul-sua-la-bucuresti-mesaj-de-craciun-pentru-romani-credinta-familia-si-libertatea-sunt-valori-pe-care-tarile-noastre-le-impartasesc-cu-mandrie.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Cod galben de ceață și ghețuș în mai multe județe din România",
-      "summary": "Meteorologii au emis avertizări de tip cod galben pentru ceață densă și polei, vizând mai multe localități din estul și nord-estul țării, cu recomandări pentru prudență în trafic.",
-      "category": "România",
-      "importance": 5,
-      "status": "single",
-      "date": "2026-12-24T19:21:40+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/cod-galben-de-ceata-si-ghetus-in-sute-de-localitati-avertisment-pentru-soferi-2441703"
+          "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-24T21:37:27.053138+00:00",
+  "script_run_time": "2026-12-25T01:54:25.668781+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -230,7 +139,7 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 40,
+    "candidates": 35,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -239,12 +148,12 @@
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 16,
+        "found": 15,
         "used": 6
       },
       "South Front": {
         "ok": true,
-        "found": 9,
+        "found": 8,
         "used": 6
       },
       "Kiber Boroshno": {
@@ -425,7 +334,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 0
       },
       "South China Morning Post – China": {
         "ok": true,
