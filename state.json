@@ -1,86 +1,6 @@
 {
-  "updated": "2026-12-25T01:54:25.668781+00:00",
+  "updated": "2026-12-25T09:04:39.048465+00:00",
   "translations": {
-    "https://t.me/kpszsu/107269": {
-      "title": "🏍🛵 Drone în Zaporojia dinspre est și sud.",
-      "text": "🏍🛵 Drone în Zaporojie din est și sud.",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://tass.com/defense/2239771": {
-      "title": "Russian Defense Ministry increases equipment reserves in special op area",
-      "text": "Generalul Alexander Sanchik, ministrul adjunct al Apărării, a subliniat că inamicul folosește în mod activ drone, rachete și arme ghidate de precizie de fabricație occidentală",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://t.me/AMK_Mapping/42361": {
-      "title": "Deoarece Șari a făcut o treabă proastă la estomparea videoclipului său, am putut stabili că extremitatea estică a părții principale a „Podului de Nord”",
-      "text": "Deoarece Șari a făcut o treabă proastă la estomparea videoclipului său, am putut stabili că a fost lovit capătul estic al părții principale a „Podului de Nord” peste râul Nipru din Kiev.",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://en.yna.co.kr/view/AEN20261223008000315": {
-      "title": "Gov't task force reviews progress of special bill on nuclear-powered submarine program",
-      "text": "SEOUL, Dec. 23 (Yonhap) -- An interagency government task force on Wednesday rev...",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://t.me/kpszsu/107268": {
-      "title": "💣 Bombe aeriene ghidate în regiunile Donețk, Dnipropetrovsk, sudul regiunii Harkov.",
-      "text": "💣 Bombe aeriene ghidate în regiunile Donețk, Dnipropetrovsk, sudul regiunii Harkov.",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://tass.com/emergencies/2239769": {
-      "title": "Number of drones downed en route to Moscow reaches 72",
-      "text": "Zece drone au fost distruse de sistemul de apărare aeriană al Ministerului Apărării",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://t.me/kpszsu/107267": {
-      "title": "Regiunea Kiev:",
-      "text": "Regiunea Kiev:\n🏍 Drone cu reacție asupra orașelor Brovary, Irpin, Bucea, Kiev.",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://t.me/kpszsu/107266": {
-      "title": "🏍 Un grup de drone cu reacție din regiunea Sumî – spre regiunea Cernigov, îndreptându-se spre Mena, Cernigov.",
-      "text": "🏍 Un grup de drone cu reacție din regiunea Sumî - spre regiunea Cernigău, îndreptându-se spre Mena, Cernigău.",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html": {
-      "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
-      "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://t.me/kpszsu/107265": {
-      "title": "🏍 UAV cu reacție din regiunea Donețk – spre regiunea Dnipropetrovsk, îndreptându-se spre Pokrovske.",
-      "text": "🏍 UAV cu propulsie reactivă din regiunea Donețk – spre regiunea Dnipropetrovsk, îndreptându-se spre Pokrovske.",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://en.yna.co.kr/view/AEN20261223005652320": {
-      "title": "(2nd LD) Seoul shares end higher on institutional buying",
-      "text": "SEOUL, Dec. 23 (Yonhap) -- Seoul shares ended higher Wednesday amid concerns ove...",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://www.euronews.com/video/2026/12/23/druids-and-visitors-greet-first-post-solstice-sunrise-at-stonehenge": {
-      "title": "Druids and visitors greet first post-solstice sunrise at Stonehenge",
-      "text": "Druizii și vizitatorii au întâmpinat primul răsărit după solstițiul de iarnă la Stonehenge cu cântece, ritualuri și reflecții despre renaștere și zile mai luminoase.",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://t.me/kpszsu/107264": {
-      "title": "💣 Bombe aeriene ghidate în regiunile Donețk și Dnipropetrovsk.",
-      "text": "💣 Bombe aeriene ghidate în regiunile Donețk și Dnipropetrovsk.",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html": {
-      "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
-      "text": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://t.me/AMK_Mapping/42360": {
-      "title": "Se vede fum ridicându-se deasupra podului „Nord” din Kiev, în urma impactului a două rachete balistice rusești Iskander-M.",
-      "text": "Se vede fum ridicându-se deasupra podului „Nord” din Kiev, în urma impactului a două rachete balistice rusești Iskander-M.",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
-    "https://en.yna.co.kr/view/AEN20261223006700320": {
-      "title": "Samyang Foods completes 1st overseas plant in China, production set for Jan.",
-      "text": "SEUL, 23 decembrie (Yonhap) -- Samyang Foods Inc., producătorul popularului Bul...",
-      "date": "2026-12-23T07:53:38.541376+00:00"
-    },
     "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html": {
       "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
       "text": "De 43 de ani, Julio César Cu Cámara se scufundă în sistemul de canalizare al capitalei Mexicului. Deoarece nu are un succesor la orizont, nu intenționează să se pensioneze.",
@@ -530,6 +450,81 @@
       "title": "'Tender Gaze' brings together candid self-portraits of 72 artists",
       "text": "JEJU, South Korea, Dec. 25 (Yonhap) -- As British painter Celia Paul was quoted ...",
       "date": "2026-12-25T01:54:25.668781+00:00"
+    },
+    "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379338/insurer-aia-files-police-report-over-alleged-dark-web-sale-3m-customers-data": {
+      "title": "Insurer AIA files police report over alleged dark web sale of 3m customers’ data",
+      "text": "Furnizorul de asigurări AIA Hong Kong a declarat că a depus o plângere la poliție cu privire la informațiile care circulă online, potrivit cărora datele a până la trei milioane dintre clienții săi sunt vândute pe dark web, afirmând că nu a găsit nicio dovadă care să susțină aceste acuzații.\n„Suntem la curent cu rapoartele recente de pe internet care susțin că datele clienților AIA Hong Kong sunt vândute pe dark web”, a declarat compania într-un anunț publicat pe site-ul său vineri.\n„Pe baza investigației noastre de până acum, nu am găsit nicio dovadă care să...",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ": {
+      "title": "Lumânări și baloane albe printre dărâmături: venezuelenii plâng victimele cutremurului de Crăciun",
+      "text": "Families in Caraballeda, Venezuela mark Christmas amid rubble, honouring loved ones killed in June earthquakes that claimed at least 6,500 lives.",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss": {
+      "title": "Papa se roagă pentru „pacea Crăciunului”, în timp ce armistițiul dintre Ucraina și Rusia se menține",
+      "text": "Comentariile pontifului vin în contextul în care armistițiul de Crăciun de 48 de ore dintre Rusia și Ucraina pare să se mențină în mare parte.",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss": {
+      "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+      "text": "Papa Leo al XIV-lea a transmis un mesaj de speranță și pace în timpul Liturghiei din Ajunul Crăciunului",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html": {
+      "title": "Photos: Christmas Celebrations Around the World",
+      "text": "Sărbătoarea este marcată prin slujbe și privegheri, întâlniri și apariții ale lui Moș Crăciun.",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss": {
+      "title": "Un Crăciun al durerii pentru familiile din Venezuela, la șase luni după cutremur",
+      "text": "La șase luni după cutremurele devastatoare, familiile venezuelene s-au întors printre ruine în ajunul Crăciunului pentru a-și comemora cei dragi.",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://www.scmp.com/news/hong-kong/article/3379341/missing-man-76-found-dead-lion-rock-after-8-day-search": {
+      "title": "Missing man, 76, found dead on Lion Rock after 8-day search",
+      "text": "Un bărbat de 76 de ani, dispărut de la centrul de îngrijire rezidențială în care locuia în urmă cu opt zile, a fost găsit mort pe versantul muntelui Lion Rock.\nPoliția a declarat că Lam Yui-tong a fost găsit vineri în jurul prânzului și declarat decedat la fața locului, iar pompierii i-au coborât corpul de pe deal.\nLam a plecat de la centrul de îngrijire din Chuk Yuen (North) Estate, Wong Tai Sin, pe 17 decembrie.\nLa începutul acestei luni, acesta suferise un accident vascular cerebral și fusese internat la Spitalul Regina Elisabeta din Yau Ma Tei.\nÎnregistrările camerelor de supraveghere l-au arătat ulterior...",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://tass.com/world/2241013": {
+      "title": "US unlikely to invade Cuba in 2027, says Havana’s envoy to UN",
+      "text": "Ernesto Soberon Guzman a subliniat că conducerea Cubei este pregătită pentru un dialog egal cu Statele Unite, bazat pe respectul pentru independența țării",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html": {
+      "title": "La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba",
+      "text": "Le président américain, Donald Trump, a déclaré jeudi qu’il déciderait « au cours des prochaines semaines » de la nécessité ou non d’une opération armée contre l’Etat insulaire des Caraïbes.",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261225002900315": {
+      "title": "Top diplomats of S. Korea, Japan vow cooperation on shuttle diplomacy next month",
+      "text": "SEOUL, Dec. 25 (Yonhap) -- South Korea and Japan agreed Friday to work together ...",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html": {
+      "title": "Bilanțul coaliției social-creștine pentru 2026: sănătate, îngrijire, pensii - ce s-a realizat, ce nu?",
+      "text": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action": {
+      "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+      "text": "Vineri, China a îndemnat SUA să înceteze toate amenințările cu forța împotriva Cubei și a declarat că va „sprijini ferm” insula în apărarea suveranității sale naționale. Declarațiile au venit după ce președintele american Donald Trump a afirmat că va decide în „următoarele două săptămâni” dacă este necesară lansarea unor operațiuni militare în Cuba.",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss": {
+      "title": "În Argentina și în alte țări, suprataxele FMI subminează democrația",
+      "text": "Taxele punitive de creditare ale FMI adâncesc austeritatea, afectează serviciile publice și alimentează represiunea în țările îndatorate.",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://tass.com/politics/2241007": {
+      "title": "Europe is seeking to give Ukraine time to rearm by pushing for ceasefire — lawmaker",
+      "text": "CE solicită în continuare o încetare a focului ca o condiție pentru negocierile privind Ucraina, a declarat Alexander Boroday.",
+      "date": "2026-12-25T09:04:39.048465+00:00"
+    },
+    "https://tass.com/world/2241009": {
+      "title": "No one in Cuba considers surrendering in face of US threats — envoy to UN",
+      "text": "Guvernul SUA trebuie să înțeleagă că Cuba este o țară independentă și suverană, a subliniat Ernesto Soberon Guzman.",
+      "date": "2026-12-25T09:04:39.048465+00:00"
     }
   },
   "archived": {
@@ -1243,7 +1238,47 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss": "2026-12-25T01:54:25.668781+00:00",
     "https://tass.com/world/2240949": "2026-12-25T01:54:25.668781+00:00",
     "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html": "2026-12-25T01:54:25.668781+00:00",
-    "https://en.yna.co.kr/view/AEN20261224008400315": "2026-12-25T01:54:25.668781+00:00"
+    "https://en.yna.co.kr/view/AEN20261224008400315": "2026-12-25T01:54:25.668781+00:00",
+    "https://www.digi24.ro/stiri/mesaje-ro-alert-in-nordul-judetului-tulcea-mapn-a-detectat-un-contact-radar-la-35-km-nord-de-insula-serpilor-4094165": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.g4media.ro/sentimentul-pro-european-se-consolideaza-in-ungaria-dupa-infrangerea-categorica-in-alegeri-a-lui-viktor-orban-iar-rezervele-fata-de-ucraina-se-atenueaza.html": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.mediafax.ro/social/un-barbat-de-73-de-ani-a-murit-lovit-de-o-masina-in-sectorul-4-in-seara-de-ajun-23865555": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.g4media.ro/furtuna-politica-in-grecia-dupa-refuzul-fostului-secretar-general-al-guvernului-de-a-depune-marturie-in-procesul-de-spionaj-interceptarilor-cu-softul-predator.html": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.mediafax.ro/sport/rafael-leao-scandal-tata-doua-milioane-euro-23865547": "2026-12-25T09:04:39.048465+00:00",
+    "https://hotnews.ro/cum-era-de-fapt-sa-locuiesti-in-casa-din-filmul-singur-acasa-2441804": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.mediafax.ro/social/rogobete-mesaj-de-craciun-pentru-personalul-medical-dumneavoastra-sunteti-cei-care-faceti-romania-bine-23865548": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.mediafax.ro/social/cel-mai-important-lucru-de-craciun-sa-ajungem-acasa-mesajul-ministrului-mihai-alexandru-ghigiu-23865544": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.digi24.ro/stiri/sci-tech/gadget/ochelarii-inteligenti-ai-meta-interzisi-la-vanzare-intr-o-tara-europeana-care-e-problema-cu-gadgetul-promovat-de-mark-zuckerberg-4094243": "2026-12-25T09:04:39.048465+00:00",
+    "https://hotnews.ro/mesajul-lui-nicusor-dan-de-craciun-sa-pastram-deschiderea-si-generozitatea-acestor-zile-2441822": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.digi24.ro/magazin/timp-liber/showbiz/bruce-willis-nu-mai-poate-spune-o-replica-celebra-din-greu-de-ucis-actorul-sufera-de-dementa-apelul-sotiei-catre-congresul-sua-4094219": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.g4media.ro/libia-a-redeschis-aeroportul-international-tripoli-dupa-12-ani.html": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.digi24.ro/stiri/actualitate/social/unde-isi-petrec-cei-mai-multi-romani-craciunul-in-2026-si-care-sunt-preferintele-in-functie-de-buget-4094223": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.g4media.ro/presedintele-nicusor-dan-mesaj-de-craciun-si-fotografie-cu-colindatori.html": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.mediafax.ro/politic/mesajul-de-craciun-transmis-de-nicusor-dan-sa-pastram-deschiderea-si-generozitatea-acestor-zile-si-in-perioada-de-dupa-sarbatori-23865543": "2026-12-25T09:04:39.048465+00:00",
+    "https://hotnews.ro/harry-potter-unul-dintre-cele-mai-asteptate-seriale-ale-ultimilor-ani-a-aparut-in-streaming-si-tinteste-recordul-game-of-thrones-2435329": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.mediafax.ro/sport/un-jucator-marcheaza-aproape-jumatate-din-golurile-echipei-atacantii-de-care-depind-granzii-europei-si-care-este-situatia-in-superliga-23865535": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.g4media.ro/11-capodopere-care-definesc-arta-religioasa-de-la-renastere-la-suprarealism-si-unde-pot-fi-admirate-in-original.html": "2026-12-25T09:04:39.048465+00:00",
+    "https://hotnews.ro/ce-mesaj-a-transmis-papa-leon-in-slujba-de-craciun-de-la-vatican-a-vorbit-cu-zelenski-inainte-2441796": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.g4media.ro/cadillac-singura-echipa-fara-sponsor-principal-din-f1-vrea-sa-atraga-un-partener-important-al-mclaren.html": "2026-12-25T09:04:39.048465+00:00",
+    "https://hotnews.ro/prognoza-meteo-pe-urmatoarele-patru-saptamani-cum-va-fi-vremea-de-revelion-si-in-primele-zile-din-noul-an-avertismentul-meteorologilor-2441787": "2026-12-25T09:04:39.048465+00:00",
+    "https://hotnews.ro/bursele-din-china-sunt-pe-rosu-dupa-anuntul-lui-donald-trump-beijingul-ia-in-calcul-riposta-2441775": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.digi24.ro/stiri/externe/douasprezece-ore-de-teroare-la-bordul-unei-nave-atacate-de-doua-ori-de-iran-nu-am-mai-vazut-niciodata-asa-ceva-era-un-infern-4080689": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.digi24.ro/stiri/actualitate/social/dictionarul-generatiei-alpha-ce-inseamna-cuvintele-si-expresiile-pe-care-copiii-le-folosesc-dar-parintii-nu-le-inteleg-4093635": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379338/insurer-aia-files-police-report-over-alleged-dark-web-sale-3m-customers-data": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.scmp.com/news/hong-kong/article/3379341/missing-man-76-found-dead-lion-rock-after-8-day-search": "2026-12-25T09:04:39.048465+00:00",
+    "https://tass.com/world/2241013": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html": "2026-12-25T09:04:39.048465+00:00",
+    "https://en.yna.co.kr/view/AEN20261225002900315": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action": "2026-12-25T09:04:39.048465+00:00",
+    "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss": "2026-12-25T09:04:39.048465+00:00",
+    "https://tass.com/politics/2241007": "2026-12-25T09:04:39.048465+00:00",
+    "https://tass.com/world/2241009": "2026-12-25T09:04:39.048465+00:00"
   },
   "last_digest_date": "2026-12-24",
   "alerted": {},

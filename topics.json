@@ -1,8 +1,100 @@
 {
-  "generated": "2026-12-25T01:54:25.668781+00:00",
+  "generated": "2026-12-25T09:04:39.048465+00:00",
   "day": "2026-12-25",
-  "count": 13,
+  "count": 50,
   "topics": [
+    {
+      "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+      "summary": "Papa Leo al XIV-lea a transmis un mesaj de speranță și pace în timpul Liturghiei din Ajunul Crăciunului",
+      "date": "2026-12-25T08:49:21+00:00",
+      "sources": [
+        "Al Jazeera",
+        "The New York Times – World"
+      ],
+      "items": [
+        {
+          "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-25T08:49:21+00:00"
+        },
+        {
+          "title": "Photos: Christmas Celebrations Around the World",
+          "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-25T08:48:49+00:00"
+        }
+      ],
+      "id": "t1"
+    },
+    {
+      "title": "Ce mesaj a transmis Papa Leon în slujba de Crăciun de la Vatican. A vorbit cu Zelenski înainte",
+      "summary": "„Fie ca această pace de Crăciun să crească și să se răspândească astăzi în întreaga lume”, a spus, joi seară, suveranul pontif, la slujba pe care a oficiat-o la Vatican, scrie BBC. Declarația vine în timp ce armistițiul de Crăciun de 48 de ore dintre Rusia și Ucraina, ajuns în ultima zi, pare să fie …",
+      "date": "2026-12-25T07:57:38+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Ce mesaj a transmis Papa Leon în slujba de Crăciun de la Vatican. A vorbit cu Zelenski înainte",
+          "link": "https://hotnews.ro/ce-mesaj-a-transmis-papa-leon-in-slujba-de-craciun-de-la-vatican-a-vorbit-cu-zelenski-inainte-2441796",
+          "source": "HotNews.ro",
+          "date": "2026-12-25T07:57:38+00:00"
+        }
+      ],
+      "id": "t2"
+    },
+    {
+      "title": "Mesaje Ro-Alert în nordul județului Tulcea: MApN a detectat un contact radar la 35 km nord de Insula Șerpilor",
+      "summary": "Două mesaje RO-Alert vizând posibile incursiuni de drone au fost transmise vineri dimineaţă pentru zona de nord a judeţului Tulcea.",
+      "date": "2026-12-25T08:56:23+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Mesaje Ro-Alert în nordul județului Tulcea: MApN a detectat un contact radar la 35 km nord de Insula Șerpilor",
+          "link": "https://www.digi24.ro/stiri/mesaje-ro-alert-in-nordul-judetului-tulcea-mapn-a-detectat-un-contact-radar-la-35-km-nord-de-insula-serpilor-4094165",
+          "source": "Digi24",
+          "date": "2026-12-25T08:56:23+00:00"
+        }
+      ],
+      "id": "t3"
+    },
+    {
+      "title": "Sentimentul pro-european se consolidează în Ungaria după înfrângerea categorică în alegeri a lui Viktor Orban, iar rezervele față de Ucraina se atenuează",
+      "summary": "Analiză NÉPSZABADSÁG (Ungaria), via Rador: Dintre cele 27 de state membre ale Uniunii Europene, Ungaria a înregistrat cea mai mare creștere a încrederii în UE în ultimele luni. În timp ce în primăvară 51% dintre unguri au declarat că au mai degrabă încredere în UE, toamna procentul acestora a ajuns deja la 60%.",
+      "date": "2026-12-25T08:54:48+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Sentimentul pro-european se consolidează în Ungaria după înfrângerea categorică în alegeri a lui Viktor Orban, iar rezervele față de Ucraina se atenuează",
+          "link": "https://www.g4media.ro/sentimentul-pro-european-se-consolideaza-in-ungaria-dupa-infrangerea-categorica-in-alegeri-a-lui-viktor-orban-iar-rezervele-fata-de-ucraina-se-atenueaza.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-25T08:54:48+00:00"
+        }
+      ],
+      "id": "t4"
+    },
+    {
+      "title": "Europe is seeking to give Ukraine time to rearm by pushing for ceasefire — lawmaker",
+      "summary": "CE solicită în continuare o încetare a focului ca o condiție pentru negocierile privind Ucraina, a declarat Alexander Boroday.",
+      "date": "2026-12-25T08:11:48+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Europe is seeking to give Ukraine time to rearm by pushing for ceasefire — lawmaker",
+          "link": "https://tass.com/politics/2241007",
+          "source": "TASS (EN)",
+          "date": "2026-12-25T08:11:48+00:00"
+        }
+      ],
+      "id": "t5"
+    },
     {
       "title": "Mesajul lui Volodimir Zelenski pentru ucraineni în Ajunul Crăciunului: „O singură țară pentru noi toți. Nu avem nevoie de alta”",
       "summary": "Președintele Volodimir Zelenski le-a lăudat ucrainenilor reziliența și hotărârea de a-și păstra tradițiile în ciuda invaziei rusești în curs. Într-un mesaj video publicat pe Facebook, liderul de la Kiev a descris Ajunul Crăciunului ca fiind o dovadă a puterii și umanității poporului ucrainean, relatează Kyiv Post.",
@@ -18,7 +110,41 @@
           "date": "2026-12-24T22:44:52+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t6"
+    },
+    {
+      "title": "Papa se roagă pentru „pacea Crăciunului”, în timp ce armistițiul dintre Ucraina și Rusia se menține",
+      "summary": "Comentariile pontifului vin în contextul în care armistițiul de Crăciun de 48 de ore dintre Rusia și Ucraina pare să se mențină în mare parte.",
+      "date": "2026-12-25T09:02:53+00:00",
+      "sources": [
+        "BBC News – World"
+      ],
+      "items": [
+        {
+          "title": "Papa se roagă pentru „pacea Crăciunului”, în timp ce armistițiul dintre Ucraina și Rusia se menține",
+          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2026-12-25T09:02:53+00:00"
+        }
+      ],
+      "id": "t7"
+    },
+    {
+      "title": "Rogobete, mesaj de Crăciun pentru personalul medical: „Dumneavoastră sunteți cei care faceți România bine!",
+      "summary": "Ministrul Sănătății, Alexandru Rogobete, a transmis un mesaj de mulțumire și recunoștință pentru personalul medical și nemedical care lucrează în spitalele din România în ziua de Crăciun, îngrijind pacienții în timp ce mulți dintre români petrec sărbătorile alături de familii.",
+      "date": "2026-12-25T08:32:35+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Rogobete, mesaj de Crăciun pentru personalul medical: „Dumneavoastră sunteți cei care faceți România bine!",
+          "link": "https://www.mediafax.ro/social/rogobete-mesaj-de-craciun-pentru-personalul-medical-dumneavoastra-sunteti-cei-care-faceti-romania-bine-23865548",
+          "source": "Mediafax",
+          "date": "2026-12-25T08:32:35+00:00"
+        }
+      ],
+      "id": "t8"
     },
     {
       "title": "Potrivit oficialilor occidentali, Rusia „regresează” în ceea ce privește echipamentele și desfășoară tancuri din perioada de după Al Doilea Război Mondial",
@@ -35,7 +161,7 @@
           "date": "2026-12-25T01:54:25.668781+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t9"
     },
     {
       "title": "„Situația nu trebuie trecută cu vederea”. Purtătorul de cuvânt al Patriarhiei Române, reacție după ce preotul român din Ucraina, mobilizat pentru război, a fost eliberat",
@@ -52,7 +178,7 @@
           "date": "2026-12-25T01:12:11+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t10"
     },
     {
       "title": "Liderii europeni cer un armistițiu în Ucraina pe întreaga perioadă a sărbătorilor de iarnă, până pe 8 ianuarie",
@@ -69,7 +195,517 @@
           "date": "2026-12-25T00:35:18+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t11"
+    },
+    {
+      "title": "Insurer AIA files police report over alleged dark web sale of 3m customers’ data",
+      "summary": "Furnizorul de asigurări AIA Hong Kong a declarat că a depus o plângere la poliție cu privire la informațiile care circulă online, potrivit cărora datele a până la trei milioane dintre clienții săi sunt vândute pe dark web, afirmând că nu a găsit nicio dovadă care să susțină aceste acuzații.",
+      "date": "2026-12-25T09:04:24+00:00",
+      "sources": [
+        "South China Morning Post – China"
+      ],
+      "items": [
+        {
+          "title": "Insurer AIA files police report over alleged dark web sale of 3m customers’ data",
+          "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379338/insurer-aia-files-police-report-over-alleged-dark-web-sale-3m-customers-data",
+          "source": "South China Morning Post – China",
+          "date": "2026-12-25T09:04:24+00:00"
+        }
+      ],
+      "id": "t12"
+    },
+    {
+      "title": "Lumânări și baloane albe printre dărâmături: venezuelenii plâng victimele cutremurului de Crăciun",
+      "summary": "Families in Caraballeda, Venezuela mark Christmas amid rubble, honouring loved ones killed in June earthquakes that claimed at least 6,500 lives.",
+      "date": "2026-12-25T09:03:19+00:00",
+      "sources": [
+        "Euronews"
+      ],
+      "items": [
+        {
+          "title": "Lumânări și baloane albe printre dărâmături: venezuelenii plâng victimele cutremurului de Crăciun",
+          "link": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
+          "source": "Euronews",
+          "date": "2026-12-25T09:03:19+00:00"
+        }
+      ],
+      "id": "t13"
+    },
+    {
+      "title": "Un bărbat de 73 de ani a murit lovit de o mașină, în Sectorul 4, în seara de Ajun",
+      "summary": "Un bărbat în vârstă de 73 de ani a murit după ce a fost lovit de un autoturism pe strada Luică, în Sectorul 4 al Capitalei. Accidentul s-a produs în seara de Ajun.",
+      "date": "2026-12-25T08:50:07+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Un bărbat de 73 de ani a murit lovit de o mașină, în Sectorul 4, în seara de Ajun",
+          "link": "https://www.mediafax.ro/social/un-barbat-de-73-de-ani-a-murit-lovit-de-o-masina-in-sectorul-4-in-seara-de-ajun-23865555",
+          "source": "Mediafax",
+          "date": "2026-12-25T08:50:07+00:00"
+        }
+      ],
+      "id": "t14"
+    },
+    {
+      "title": "Furtună politică în Grecia după refuzul fostului secretar general al guvernului de a depune mărturie în procesul de spionaj interceptărilor cu softul Predator",
+      "summary": "Analiză a publicației elene To Vima, via Rador: Atitudinea lui Grigoris Dimitriadis, fostul secretar general al cabinetului premierului grec, în fața instanței reaprinde confruntarea politică pe tema interceptărilor realizate prin intermediul Serviciului Elen de Informații (EYP) și softul privat de spionaj Predator.",
+      "date": "2026-12-25T08:47:16+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Furtună politică în Grecia după refuzul fostului secretar general al guvernului de a depune mărturie în procesul de spionaj interceptărilor cu softul Predator",
+          "link": "https://www.g4media.ro/furtuna-politica-in-grecia-dupa-refuzul-fostului-secretar-general-al-guvernului-de-a-depune-marturie-in-procesul-de-spionaj-interceptarilor-cu-softul-predator.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-25T08:47:16+00:00"
+        }
+      ],
+      "id": "t15"
+    },
+    {
+      "title": "Un Crăciun al durerii pentru familiile din Venezuela, la șase luni după cutremur",
+      "summary": "La șase luni după cutremurele devastatoare, familiile venezuelene s-au întors printre ruine în ajunul Crăciunului pentru a-și comemora cei dragi.",
+      "date": "2026-12-25T08:46:24+00:00",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "items": [
+        {
+          "title": "Un Crăciun al durerii pentru familiile din Venezuela, la șase luni după cutremur",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-25T08:46:24+00:00"
+        }
+      ],
+      "id": "t16"
+    },
+    {
+      "title": "Missing man, 76, found dead on Lion Rock after 8-day search",
+      "summary": "Un bărbat de 76 de ani, dispărut de la centrul de îngrijire rezidențială în care locuia în urmă cu opt zile, a fost găsit mort pe versantul muntelui Lion Rock. Poliția a declarat că Lam Yui-tong a fost găsit vineri în jurul prânzului și declarat decedat la fața locului, iar pompierii i-au coborât corpul de pe deal.",
+      "date": "2026-12-25T08:46:14+00:00",
+      "sources": [
+        "South China Morning Post – China"
+      ],
+      "items": [
+        {
+          "title": "Missing man, 76, found dead on Lion Rock after 8-day search",
+          "link": "https://www.scmp.com/news/hong-kong/article/3379341/missing-man-76-found-dead-lion-rock-after-8-day-search",
+          "source": "South China Morning Post – China",
+          "date": "2026-12-25T08:46:14+00:00"
+        }
+      ],
+      "id": "t17"
+    },
+    {
+      "title": "US unlikely to invade Cuba in 2027, says Havana’s envoy to UN",
+      "summary": "Ernesto Soberon Guzman a subliniat că conducerea Cubei este pregătită pentru un dialog egal cu Statele Unite, bazat pe respectul pentru independența țării",
+      "date": "2026-12-25T08:39:53+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "US unlikely to invade Cuba in 2027, says Havana’s envoy to UN",
+          "link": "https://tass.com/world/2241013",
+          "source": "TASS (EN)",
+          "date": "2026-12-25T08:39:53+00:00"
+        }
+      ],
+      "id": "t18"
+    },
+    {
+      "title": "Cum era, de fapt, să locuiești în casa din filmul „Singur acasă”",
+      "summary": "Filmele „Singur acasă” (Home Alone) au făcut furori și în acest an pe platformele de streaming, fiind probabil cea mai iubită franciză din perioada sărbătorilor de iarnă. Comedia a fost reluată și în acest an de Pro TV. Încă de la lansarea în 1990, „Singur acasă” s-a bucurat de un succes răsunător, ocupând primul loc …",
+      "date": "2026-12-25T08:34:20+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Cum era, de fapt, să locuiești în casa din filmul „Singur acasă”",
+          "link": "https://hotnews.ro/cum-era-de-fapt-sa-locuiesti-in-casa-din-filmul-singur-acasa-2441804",
+          "source": "HotNews.ro",
+          "date": "2026-12-25T08:34:20+00:00"
+        }
+      ],
+      "id": "t19"
+    },
+    {
+      "title": "Cel mai important lucru de Crăciun: să ajungem acasă. Mesajul ministrului Mihai Alexandru Ghigiu",
+      "summary": "Ministrul Mihai Alexandru Ghigiu le-a transmis românilor un mesaj de Crăciun, îndemnându-i să petreacă timp alături de cei dragi și adresându-le mulțumiri celor care își petrec sărbătorile la datorie, departe de familiile lor.",
+      "date": "2026-12-25T08:31:54+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Cel mai important lucru de Crăciun: să ajungem acasă. Mesajul ministrului Mihai Alexandru Ghigiu",
+          "link": "https://www.mediafax.ro/social/cel-mai-important-lucru-de-craciun-sa-ajungem-acasa-mesajul-ministrului-mihai-alexandru-ghigiu-23865544",
+          "source": "Mediafax",
+          "date": "2026-12-25T08:31:54+00:00"
+        }
+      ],
+      "id": "t20"
+    },
+    {
+      "title": "Ochelarii inteligenți ai Meta, interziși la vânzare într-o țară europeană: care e problema cu gadgetul promovat de Mark Zuckerberg",
+      "summary": "Olanda a devenit prima țară care a impus o interdicție la nivel național asupra vânzării ochelarilor inteligenți ai Meta, afirmând că utilizarea acestora poate duce la încălcări ale confidențialității la scară largă și de natură structurală.",
+      "date": "2026-12-25T08:31:09+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Ochelarii inteligenți ai Meta, interziși la vânzare într-o țară europeană: care e problema cu gadgetul promovat de Mark Zuckerberg",
+          "link": "https://www.digi24.ro/stiri/sci-tech/gadget/ochelarii-inteligenti-ai-meta-interzisi-la-vanzare-intr-o-tara-europeana-care-e-problema-cu-gadgetul-promovat-de-mark-zuckerberg-4094243",
+          "source": "Digi24",
+          "date": "2026-12-25T08:31:09+00:00"
+        }
+      ],
+      "id": "t21"
+    },
+    {
+      "title": "Mesajul lui Nicușor Dan de Crăciun",
+      "summary": "Președintele Nicușor Dan a transmis, vineri, un mesaj de Crăciun în care a îndemnat oamenii să păstreze „generozitatea acestor zile” și după ce trec sărbătorile. Mesajul său a fost unul scurt: „Crăciun fericit, pace și bucurie alături de cei dragi.",
+      "date": "2026-12-25T08:28:58+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Mesajul lui Nicușor Dan de Crăciun",
+          "link": "https://hotnews.ro/mesajul-lui-nicusor-dan-de-craciun-sa-pastram-deschiderea-si-generozitatea-acestor-zile-2441822",
+          "source": "HotNews.ro",
+          "date": "2026-12-25T08:28:58+00:00"
+        }
+      ],
+      "id": "t22"
+    },
+    {
+      "title": "La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba",
+      "summary": "Le président américain, Donald Trump, a déclaré jeudi qu’il déciderait « au cours des prochaines semaines » de la nécessité ou non d’une opération armée contre l’Etat insulaire des Caraïbes.",
+      "date": "2026-12-25T08:25:58+00:00",
+      "sources": [
+        "Le Monde"
+      ],
+      "items": [
+        {
+          "title": "La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html",
+          "source": "Le Monde",
+          "date": "2026-12-25T08:25:58+00:00"
+        }
+      ],
+      "id": "t23"
+    },
+    {
+      "title": "Top diplomats of S. Korea, Japan vow cooperation on shuttle diplomacy next month",
+      "summary": "SEOUL, Dec. 25 (Yonhap) -- South Korea and Japan agreed Friday to work together ...",
+      "date": "2026-12-25T08:23:57+00:00",
+      "sources": [
+        "Yonhap (Coreea de Sud)"
+      ],
+      "items": [
+        {
+          "title": "Top diplomats of S. Korea, Japan vow cooperation on shuttle diplomacy next month",
+          "link": "https://en.yna.co.kr/view/AEN20261225002900315",
+          "source": "Yonhap (Coreea de Sud)",
+          "date": "2026-12-25T08:23:57+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "Bilanțul coaliției social-creștine pentru 2026: sănătate, îngrijire, pensii - ce s-a realizat, ce nu?",
+      "summary": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
+      "date": "2026-12-25T08:23:47+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "Bilanțul coaliției social-creștine pentru 2026: sănătate, îngrijire, pensii - ce s-a realizat, ce nu?",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
+          "source": "Tagesschau (DE)",
+          "date": "2026-12-25T08:23:47+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+      "summary": "Vineri, China a îndemnat SUA să înceteze toate amenințările cu forța împotriva Cubei și a declarat că va „sprijini ferm” insula în apărarea suveranității sale naționale.",
+      "date": "2026-12-25T08:22:34+00:00",
+      "sources": [
+        "France 24 (EN)"
+      ],
+      "items": [
+        {
+          "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+          "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+          "source": "France 24 (EN)",
+          "date": "2026-12-25T08:22:34+00:00"
+        }
+      ],
+      "id": "t26"
+    },
+    {
+      "title": "Bruce Willis nu mai poate spune o replică celebră din „Greu de ucis”. Actorul suferă de demenţă. Apelul soției către Congresul SUA",
+      "summary": "Soţia lui Bruce Willis, Emma Heming Willis, povesteşte cum demenţa frontotemporală a afectat capacitatea actorului de a rosti una dintre cele mai cunoscute replici ale sale din filme.",
+      "date": "2026-12-25T08:21:52+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Bruce Willis nu mai poate spune o replică celebră din „Greu de ucis”. Actorul suferă de demenţă. Apelul soției către Congresul SUA",
+          "link": "https://www.digi24.ro/magazin/timp-liber/showbiz/bruce-willis-nu-mai-poate-spune-o-replica-celebra-din-greu-de-ucis-actorul-sufera-de-dementa-apelul-sotiei-catre-congresul-sua-4094219",
+          "source": "Digi24",
+          "date": "2026-12-25T08:21:52+00:00"
+        }
+      ],
+      "id": "t27"
+    },
+    {
+      "title": "Libia a redeschis Aeroportul Internaţional Tripoli după 12 ani",
+      "summary": "Autorităţile libiene cu sediul la Tripoli au redeschis joi Aeroportul Internaţional Tripoli pentru zboruri comerciale, după mai bine de un deceniu în care acesta a fost închis din cauza conflictului, a declarat prim-ministrul guvernului de unitate naţională (GNU), Abdulhamid Dbeibah, transmite vineri Agerpres.",
+      "date": "2026-12-25T08:18:34+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Libia a redeschis Aeroportul Internaţional Tripoli după 12 ani",
+          "link": "https://www.g4media.ro/libia-a-redeschis-aeroportul-international-tripoli-dupa-12-ani.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-25T08:18:34+00:00"
+        }
+      ],
+      "id": "t28"
+    },
+    {
+      "title": "În Argentina și în alte țări, suprataxele FMI subminează democrația",
+      "summary": "Taxele punitive de creditare ale FMI adâncesc austeritatea, afectează serviciile publice și alimentează represiunea în țările îndatorate.",
+      "date": "2026-12-25T08:15:01+00:00",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "items": [
+        {
+          "title": "În Argentina și în alte țări, suprataxele FMI subminează democrația",
+          "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-25T08:15:01+00:00"
+        }
+      ],
+      "id": "t29"
+    },
+    {
+      "title": "Unde își petrec cei mai mulți români Crăciunul în 2026 și care sunt preferințele în funcție de buget",
+      "summary": "Un sondaj realizat de Avangarde în perioada 18–22 decembrie arată că peste jumătate dintre români (55%) intenționează să petreacă ziua de Crăciun acasă. Răspunsurile celor chestionați arată că 38% estimează că vor cheltui mai puțin decât anul trecut, având în vedere că 40% dintre familii raportează venituri mai mici.",
+      "date": "2026-12-25T08:14:08+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Unde își petrec cei mai mulți români Crăciunul în 2026 și care sunt preferințele în funcție de buget",
+          "link": "https://www.digi24.ro/stiri/actualitate/social/unde-isi-petrec-cei-mai-multi-romani-craciunul-in-2026-si-care-sunt-preferintele-in-functie-de-buget-4094223",
+          "source": "Digi24",
+          "date": "2026-12-25T08:14:08+00:00"
+        }
+      ],
+      "id": "t30"
+    },
+    {
+      "title": "Președintele Nicușor Dan, mesaj de Crăciun și fotografie cu colindători",
+      "summary": "Președintele Nicușor Dan a transmis vineri un mesaj de Crăciun în care i-a îndemnat pe români să păstreze generozitatea sărbătorilor de iarnă și după această perioadă. ”Crăciun fericit, pace și bucurie alături de cei dragi.",
+      "date": "2026-12-25T08:14:00+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Președintele Nicușor Dan, mesaj de Crăciun și fotografie cu colindători",
+          "link": "https://www.g4media.ro/presedintele-nicusor-dan-mesaj-de-craciun-si-fotografie-cu-colindatori.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-25T08:14:00+00:00"
+        }
+      ],
+      "id": "t31"
+    },
+    {
+      "title": "Mesajul de Crăciun transmis de Nicușor Dan: „Să păstrăm deschiderea și generozitatea acestor zile și în perioada de după sărbători”",
+      "summary": "Președintele României, Nicușor Dan, a transmis un mesaj cu ocazia Crăciunului, în care le-a urat românilor pace și bucurie alături de cei dragi și i-a îndemnat să păstreze spiritul generozității și al solidarității și după încheierea sărbătorilor.",
+      "date": "2026-12-25T08:13:31+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Mesajul de Crăciun transmis de Nicușor Dan: „Să păstrăm deschiderea și generozitatea acestor zile și în perioada de după sărbători”",
+          "link": "https://www.mediafax.ro/politic/mesajul-de-craciun-transmis-de-nicusor-dan-sa-pastram-deschiderea-si-generozitatea-acestor-zile-si-in-perioada-de-dupa-sarbatori-23865543",
+          "source": "Mediafax",
+          "date": "2026-12-25T08:13:31+00:00"
+        }
+      ],
+      "id": "t32"
+    },
+    {
+      "title": "No one in Cuba considers surrendering in face of US threats — envoy to UN",
+      "summary": "Guvernul SUA trebuie să înțeleagă că Cuba este o țară independentă și suverană, a subliniat Ernesto Soberon Guzman.",
+      "date": "2026-12-25T08:11:41+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "No one in Cuba considers surrendering in face of US threats — envoy to UN",
+          "link": "https://tass.com/world/2241009",
+          "source": "TASS (EN)",
+          "date": "2026-12-25T08:11:41+00:00"
+        }
+      ],
+      "id": "t33"
+    },
+    {
+      "title": "Unul dintre cele mai așteptate seriale ale ultimilor ani a apărut de Crăciun în streaming și țintește recordul „Game of Thrones”. Serialul „Harry Potter” va dura 10 ani",
+      "summary": "Cărțile „Harry Potter” ale scriitoarei britanice J.K. Rowling au parte de o nouă adaptare pe care revista Variety o descrie drept cel mai ambițios serial HBO din toate timpurile, peste „Game of Thrones”. Primele două episoade au apărut în streaming pe HBO Max pe 25 decembrie, în prima zi a Crăciunului.",
+      "date": "2026-12-25T08:10:32+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Unul dintre cele mai așteptate seriale ale ultimilor ani a apărut de Crăciun în streaming și țintește recordul „Game of Thrones”. Serialul „Harry Potter” va dura 10 ani",
+          "link": "https://hotnews.ro/harry-potter-unul-dintre-cele-mai-asteptate-seriale-ale-ultimilor-ani-a-aparut-in-streaming-si-tinteste-recordul-game-of-thrones-2435329",
+          "source": "HotNews.ro",
+          "date": "2026-12-25T08:10:32+00:00"
+        }
+      ],
+      "id": "t34"
+    },
+    {
+      "title": "11 capodopere care definesc arta religioasă: de la Renaștere la suprarealism și unde pot fi admirate în original",
+      "summary": "De la liniștea contemplativă a Renașterii până la dramatismul baroc și viziunea suprarealistă a secolului XX, arta sacră a funcționat ca o punte între pământesc și divin, dar și ca o formă de propagandă pentru bisericile creștine.",
+      "date": "2026-12-25T08:00:38+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "11 capodopere care definesc arta religioasă: de la Renaștere la suprarealism și unde pot fi admirate în original",
+          "link": "https://www.g4media.ro/11-capodopere-care-definesc-arta-religioasa-de-la-renastere-la-suprarealism-si-unde-pot-fi-admirate-in-original.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-25T08:00:38+00:00"
+        }
+      ],
+      "id": "t35"
+    },
+    {
+      "title": "Cadillac, singura echipă fără sponsor principal din F1, vrea să atragă un partener important al McLaren",
+      "summary": "Cadillac va fi în 2027 singura echipă de pe grila de start din Formula 1 fără vreun sponsor principal. Echipa americană lucrează intens „să fure” un nume important de la McLaren: gigant din domeniul telecomunicațiilor T-Mobile.",
+      "date": "2026-12-25T07:39:29+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Cadillac, singura echipă fără sponsor principal din F1, vrea să atragă un partener important al McLaren",
+          "link": "https://www.g4media.ro/cadillac-singura-echipa-fara-sponsor-principal-din-f1-vrea-sa-atraga-un-partener-important-al-mclaren.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-25T07:39:29+00:00"
+        }
+      ],
+      "id": "t36"
+    },
+    {
+      "title": "Prognoza meteo pe următoarele patru săptămâni. Cum va fi vremea de Revelion și în primele zile din noul an. Anunțul meteorologilor",
+      "summary": "Temperaturile vor fi mai ridicate decât cele normale în următoarele patru săptămâni, în toată ţara, în timp ce în prima săptămână din ianuarie precipitaţiile vor fi excedentare, mai ales în zonele montane.",
+      "date": "2026-12-25T07:34:38+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Prognoza meteo pe următoarele patru săptămâni. Cum va fi vremea de Revelion și în primele zile din noul an. Anunțul meteorologilor",
+          "link": "https://hotnews.ro/prognoza-meteo-pe-urmatoarele-patru-saptamani-cum-va-fi-vremea-de-revelion-si-in-primele-zile-din-noul-an-avertismentul-meteorologilor-2441787",
+          "source": "HotNews.ro",
+          "date": "2026-12-25T07:34:38+00:00"
+        }
+      ],
+      "id": "t37"
+    },
+    {
+      "title": "Bursele din China sunt pe roșu după anunțul lui Donald Trump. Beijingul ia în calcul riposta",
+      "summary": "Bursele din China au înregistrat scăderi semnificative vineri, iar principalii indici sunt pe cale să încheie săptămâna cu pierderi de aproximativ 2%, cea mai slabă evoluție din ultimele două luni, scrie Reuters.",
+      "date": "2026-12-25T07:19:30+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Bursele din China sunt pe roșu după anunțul lui Donald Trump. Beijingul ia în calcul riposta",
+          "link": "https://hotnews.ro/bursele-din-china-sunt-pe-rosu-dupa-anuntul-lui-donald-trump-beijingul-ia-in-calcul-riposta-2441775",
+          "source": "HotNews.ro",
+          "date": "2026-12-25T07:19:30+00:00"
+        }
+      ],
+      "id": "t38"
+    },
+    {
+      "title": "Douăsprezece ore de teroare la bordul unei nave atacate de două ori de Iran. „Nu am mai văzut niciodată așa ceva. Era un infern”",
+      "summary": "Nava-cisternă Tara Gas, care transporta gaze lichefiate din Qatar în India, făcea parte dintr-o rețea importantă de vase ce traversează periculoasa strâmtoare Ormuz pentru a ține în viață piețele energetice din întreaga lume.",
+      "date": "2026-12-25T07:16:45+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Douăsprezece ore de teroare la bordul unei nave atacate de două ori de Iran. „Nu am mai văzut niciodată așa ceva. Era un infern”",
+          "link": "https://www.digi24.ro/stiri/externe/douasprezece-ore-de-teroare-la-bordul-unei-nave-atacate-de-doua-ori-de-iran-nu-am-mai-vazut-niciodata-asa-ceva-era-un-infern-4080689",
+          "source": "Digi24",
+          "date": "2026-12-25T07:16:45+00:00"
+        }
+      ],
+      "id": "t39"
+    },
+    {
+      "title": "Dicționarul generației Alpha: Ce înseamnă cuvintele și expresiile pe care copiii le folosesc, dar părinții nu le înțeleg",
+      "summary": "„Skibidi”, „Sigma”, „Rizz”, „Six-Seven”, „Delulu” sau „Brain rot” sunt doar câteva dintre expresiile care au intrat în vocabularul copiilor și adolescenților din generația Alpha. Preluate din social media, jocuri video și producții virale, acestea formează un limbaj informal, greu de înțeles pentru adulți.",
+      "date": "2026-12-25T07:16:24+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Dicționarul generației Alpha: Ce înseamnă cuvintele și expresiile pe care copiii le folosesc, dar părinții nu le înțeleg",
+          "link": "https://www.digi24.ro/stiri/actualitate/social/dictionarul-generatiei-alpha-ce-inseamna-cuvintele-si-expresiile-pe-care-copiii-le-folosesc-dar-parintii-nu-le-inteleg-4093635",
+          "source": "Digi24",
+          "date": "2026-12-25T07:16:24+00:00"
+        }
+      ],
+      "id": "t40"
+    },
+    {
+      "title": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+      "summary": "L’année noire pour les automobilistes lors du passage à la pompe est un âge d’or pour le négoce du pétrole. Les pactoles historiques engrangés par les grandes maisons de trading le doivent autant à l’envolée des cours liée à la guerre au Moyen-Orient qu’à des opérations spéciales, comme au Venezuela.",
+      "date": "2026-12-25T07:00:04+00:00",
+      "sources": [
+        "Le Monde"
+      ],
+      "items": [
+        {
+          "title": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+          "source": "Le Monde",
+          "date": "2026-12-25T07:00:04+00:00"
+        }
+      ],
+      "id": "t41"
     },
     {
       "title": "Podcast: One country musician is calling for other artists to oppose assault rifles",
@@ -86,7 +722,7 @@
           "date": "2026-12-25T01:54:25.668781+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t42"
     },
     {
       "title": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
@@ -103,7 +739,7 @@
           "date": "2026-12-25T01:54:25.668781+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t43"
     },
     {
       "title": "Gaza’s Christians mark fourth Christmas amid genocide",
@@ -120,7 +756,7 @@
           "date": "2026-12-25T01:19:07+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t44"
     },
     {
       "title": "Trump says US to decide in coming weeks whether military action in Cuba necessary",
@@ -137,7 +773,7 @@
           "date": "2026-12-25T01:17:49+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t45"
     },
     {
       "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
@@ -154,7 +790,7 @@
           "date": "2026-12-25T01:00:15+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t46"
     },
     {
       "title": "'Tender Gaze' brings together candid self-portraits of 72 artists",
@@ -171,7 +807,7 @@
           "date": "2026-12-25T01:00:01+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t47"
     },
     {
       "title": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels sans faire de victime, ni de blessé",
@@ -188,7 +824,7 @@
           "date": "2026-12-25T00:44:00+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t48"
     },
     {
       "title": "Trump, despre o posibilă intervenție militară în Cuba: „În următoarele săptămâni vom afla”",
@@ -205,7 +841,7 @@
           "date": "2026-12-25T00:10:18+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t49"
     },
     {
       "title": "Papa Leon deplânge „încurcătura” afacerilor mondiale în predica din Ajunul Crăciunului: „Omenirea s-a trezit neputincioasă”",
@@ -222,7 +858,7 @@
           "date": "2026-12-24T22:23:35+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t50"
     }
   ]
 }

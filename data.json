@@ -1,133 +1,186 @@
 {
   "news": [
     {
-      "title": "Vladimir Putin neagă că a primit o propunere pentru prelungirea armistițiului în Ucraina",
-      "summary": "Liderii din Italia, Germania, Polonia, Marea Britanie și Franța au cerut un armistițiu în Ucraina până pe 8 ianuarie, însă președintele rus Vladimir Putin a negat că ar fi primit o astfel de propunere, susținând că actuala încetare a focului de Crăciun este respectată în mare parte.",
+      "title": "Armistițiul de Crăciun dintre Rusia și Ucraina se menține; apeluri la pace de la Vatican",
+      "summary": "Armistițiul temporar de 48 de ore convenit între Rusia și Ucraina pare să se mențină în mare parte, în timp ce Papa Leon al XIV-lea a transmis un apel global pentru pace în cadrul slujbei de Crăciun de la Vatican. Totodată, oficialii occidentali continuă să analizeze situația militară de pe front, raportând dificultăți logistice și de echipamente pentru forțele ruse.",
       "category": "război",
       "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-25T00:35:18+00:00",
+      "date": "2026-12-25T09:04:39.048465+00:00",
       "sources": [
         {
-          "name": "Mediafax",
+          "name": "CNN – Top Stories",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/liderii-europeni-cer-un-armistitiu-in-ucraina-pe-intreaga-perioada-a-sarbatorilor-de-iarna-pana-pe-8-ianuarie-23865437"
+          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
         },
         {
-          "name": "Mediafax",
+          "name": "BBC News – World",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/vladimir-putin-neaga-ca-a-primit-o-propunere-pentru-un-armistitiu-prelungit-cu-ucraina-pana-pe-8-ianuarie-23865423"
+          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "TASS (EN)",
+          "kind": "rss",
+          "link": "https://tass.com/politics/2241007"
         },
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/armistitiul-este-respectat-de-ambele-parti-spune-putin-ce-raspuns-da-la-propunerea-majora-facut-de-zelenski-si-sustinuta-de-lideri-europeni-2441698"
+          "link": "https://hotnews.ro/ce-mesaj-a-transmis-papa-leon-in-slujba-de-craciun-de-la-vatican-a-vorbit-cu-zelenski-inainte-2441796"
         }
       ],
       "ai": true
     },
     {
-      "title": "Donald Național SUA analizează posibilitatea unei intervenții militare în Cuba",
-      "summary": "Președintele american Donald Trump a declarat că SUA vor analiza în următoarele săptămâni dacă o intervenție militară împotriva Cubei este necesară, în timp ce Washingtonul își intensifică presiunile asupra regimului de la Havana.",
+      "title": "Mesaje RO-Alert în județul Tulcea după detectarea unui contact radar",
+      "summary": "Autoritățile române au emis mesaje RO-Alert în nordul județului Tulcea după ce MApN a detectat un contact radar la 35 de kilometri nord de Insula Șerpilor, indicând posibile incursiuni aeriene în contextul conflictului din Ucraina.",
+      "category": "România",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-25T08:56:23+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/mesaje-ro-alert-in-nordul-judetului-tulcea-mapn-a-detectat-un-contact-radar-la-35-km-nord-de-insula-serpilor-4094165"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Tensiuni SUA-Cuba: China cere Washingtonului să înceteze amenințările",
+      "summary": "China a cerut Statelor Unite să oprească amenințările cu forța împotriva Cubei, după ce președintele american Donald Trump a declarat că va decide în curând asupra unei posibile acțiuni militare. Diplomații cubanezi au subliniat că Havana este pregătită pentru un dialog pe bază de egalitate, dar respinge orice capitulare.",
       "category": "externe",
       "importance": 8,
       "status": "confirmed",
-      "date": "2026-12-25T01:17:49+00:00",
+      "date": "2026-12-25T08:39:53+00:00",
       "sources": [
         {
           "name": "TASS (EN)",
           "kind": "rss",
-          "link": "https://tass.com/world/2240949"
+          "link": "https://tass.com/world/2241013"
         },
         {
-          "name": "Mediafax",
+          "name": "Le Monde",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/trump-despre-o-posibila-interventie-militara-in-cuba-in-urmatoarele-saptamani-vom-afla-23865435"
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html"
         },
         {
-          "name": "HotNews.ro",
+          "name": "France 24 (EN)",
           "kind": "rss",
-          "link": "https://hotnews.ro/trump-vorbeste-despre-scenariul-unei-interventii-militare-in-cuba-cand-va-decide-daca-declanseaza-operatiunea-2441737"
+          "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action"
         },
         {
-          "name": "G4Media.ro",
+          "name": "TASS (EN)",
           "kind": "rss",
-          "link": "https://www.g4media.ro/trump-spune-ca-va-decide-in-urmatoarele-saptamani-daca-sua-vor-interveni-militar-impotriva-cubei.html"
+          "link": "https://tass.com/world/2241009"
         }
       ],
       "ai": true
     },
     {
-      "title": "Patriarhia Română salută eliberarea preotului român din Ucraina",
-      "summary": "Purtătorul de cuvânt al Patriarhiei Române, Adrian Agachi, a salutat eliberarea părintelui Dumitru Tocar din regiunea Cernăuți, care fusese mobilizat forțat pe front, subliniind însă că incidentul ridică o problemă serioasă ce nu trebuie trecută cu vederea.",
-      "category": "România",
+      "title": "Nava-cisternă atacată în Strâmtoarea Ormuz; impactul asupra piețelor energetice",
+      "summary": "Nava-cisternă Tara Gas, care transporta gaze lichefiate, a fost grav avariată în urma unui atac considerat printre cele mai violente asupra transportului maritim comercial din regiune. Evenimentul subliniază riscurile continue din Strâmtoarea Ormuz și a generat volatilitate pe piețele petroliere internaționale.",
+      "category": "securitate",
       "importance": 8,
-      "status": "single",
-      "date": "2026-12-25T01:12:11+00:00",
+      "status": "confirmed",
+      "date": "2026-12-25T07:16:45+00:00",
       "sources": [
         {
-          "name": "Mediafax",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/social/situatia-nu-trebuie-trecuta-cu-vederea-purtatorul-de-cuvant-al-patriarhiei-romane-reactie-dupa-ce-preotul-roman-din-ucraina-mobilizat-pentru-razboi-a-fost-eliberat-23865440"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Belgia a transferat zece avioane de luptă F-16 către Ucraina",
-      "summary": "Guvernul belgian a livrat Ucrainei un lot de zece avioane de vânătoare F-16, dintre care șase sunt complet operaționale, iar restul de patru vor fi utilizate ca sursă de piese de schimb pentru întreținerea flotei aeriene.",
-      "category": "război",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-24T20:18:30+00:00",
-      "sources": [
+          "link": "https://www.digi24.ro/stiri/externe/douasprezece-ore-de-teroare-la-bordul-unei-nave-atacate-de-doua-ori-de-iran-nu-am-mai-vazut-niciodata-asa-ceva-era-un-infern-4080689"
+        },
         {
-          "name": "HotNews.ro",
+          "name": "Le Monde",
           "kind": "rss",
-          "link": "https://hotnews.ro/ucraina-a-primit-un-lot-de-avioane-f-16-unele-dintre-ele-vor-fi-demontate-2441722"
+          "link": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Atentat sinucigaș la o înmormântare în Pakistan: Cel puțin 19 morți",
-      "summary": "Cel puțin 19 persoane au fost ucise și peste 50 rănite într-un atentat sinucigaș comis în timpul unei ceremonii funerare în nord-vestul Pakistanului, în provincia Khyber Pakhtunkhwa.",
-      "category": "externe",
+      "title": "Cresterea încrederii în Uniunea Europeană în Ungaria",
+      "summary": "Un sondaj recent arată că sentimentul pro-european se consolidează în Ungaria, nivelul de încredere în Uniunea Europeană ajungând la 60% în toamnă, pe fondul atenuării rezervelor politice față de Ucraina.",
+      "category": "politică",
       "importance": 7,
       "status": "single",
-      "date": "2026-12-24T20:52:21+00:00",
+      "date": "2026-12-25T08:54:48+00:00",
       "sources": [
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/atentat-sinucigas-la-o-inmormantare-in-pakistan-cel-putin-19-morti-si-peste-50-de-raniti-talibanii-pakistanezi-neaga-implicarea.html"
+          "link": "https://www.g4media.ro/sentimentul-pro-european-se-consolideaza-in-ungaria-dupa-infrangerea-categorica-in-alegeri-a-lui-viktor-orban-iar-rezervele-fata-de-ucraina-se-atenueaza.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Furtunile de Ajunul Crăciunului provoacă haos în transportul aerian din SUA",
-      "summary": "Furtunile violente din perioada sărbătorilor au generat întârzieri și anulări masive pentru mii de zboruri în SUA, fiind însoțite de avertizări de inundații în mai multe zone de coastă.",
-      "category": "externe",
-      "importance": 6,
-      "status": "confirmed",
-      "date": "2026-12-25T01:21:15+00:00",
+      "title": "Olanda interzice vânzarea ochelarilor inteligenți Meta din motive de confidențialitate",
+      "summary": "Olanda a devenit prima țară din Europa care interzice la nivel național vânzarea ochelarilor inteligenți ai companiei Meta, invocând riscuri structurale la adresa vieții private a cetățenilor. Meta a contestat vehement decizia, anunțând că va face apel.",
+      "category": "cyber",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-25T08:31:09+00:00",
       "sources": [
         {
-          "name": "BBC News – World",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-        },
+          "link": "https://www.digi24.ro/stiri/sci-tech/gadget/ochelarii-inteligenti-ai-meta-interzisi-la-vanzare-intr-o-tara-europeana-care-e-problema-cu-gadgetul-promovat-de-mark-zuckerberg-4094243"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Bursele din China înregistrează scăderi pe fondul tensiunilor comerciale cu SUA",
+      "summary": "Piața de capital din China a consemnat pierderi semnificative din cauza temerilor legate de posibile noi restricții impuse de Statele Unite privind accesul la tehnologii avansate și cipuri pentru inteligența artificială.",
+      "category": "economie",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-25T07:19:30+00:00",
+      "sources": [
         {
-          "name": "Deutsche Welle",
+          "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf"
+          "link": "https://hotnews.ro/bursele-din-china-sunt-pe-rosu-dupa-anuntul-lui-donald-trump-beijingul-ia-in-calcul-riposta-2441775"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Compania de asigurări AIA Hong Kong investighează o presupusă scurgere de date",
+      "summary": "Furnizorul de asigurări AIA Hong Kong a depus o plângere la poliție în urma unor informații apărute pe dark web referitoare la posibila vânzare a datelor a circa trei milioane de clienți, compania menționând că deocamdată nu există dovezi care să confirme breșa.",
+      "category": "cyber",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-25T09:04:24+00:00",
+      "sources": [
+        {
+          "name": "South China Morning Post – China",
+          "kind": "rss",
+          "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379338/insurer-aia-files-police-report-over-alleged-dark-web-sale-3m-customers-data"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Tensiuni politice în Grecia legate de scandalul interceptărilor cu softul Predator",
+      "summary": "Refuzul unui fost oficial guvernamental de a depune mărturie în instanță a reaprins scandalul politic din Grecia privind utilizarea softului de spionaj Predator de către serviciile secrete, determinând opoziția să ceară explicații premierului.",
+      "category": "externe",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-25T08:47:16+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/furtuna-politica-in-grecia-dupa-refuzul-fostului-secretar-general-al-guvernului-de-a-depune-marturie-in-procesul-de-spionaj-interceptarilor-cu-softul-predator.html"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-25T01:54:25.668781+00:00",
+  "script_run_time": "2026-12-25T09:04:39.048465+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -139,7 +192,7 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 35,
+    "candidates": 44,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -148,12 +201,12 @@
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 15,
+        "found": 17,
         "used": 6
       },
       "South Front": {
         "ok": true,
-        "found": 8,
+        "found": 9,
         "used": 6
       },
       "Kiber Boroshno": {
@@ -163,7 +216,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 25,
+        "found": 26,
         "used": 6
       },
       "The Guardian – World": {
@@ -219,7 +272,7 @@
       "The Moscow Times": {
         "ok": true,
         "found": 40,
-        "used": 5
+        "used": 4
       },
       "Meduza (EN)": {
         "ok": true,
@@ -254,7 +307,7 @@
       "EUobserver": {
         "ok": true,
         "found": 20,
-        "used": 1
+        "used": 0
       },
       "Tagesschau (DE)": {
         "ok": true,
@@ -334,7 +387,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 0
+        "used": 6
       },
       "South China Morning Post – China": {
         "ok": true,
@@ -344,7 +397,7 @@
       "The Diplomat (Asia-Pacific/security)": {
         "ok": true,
         "found": 40,
-        "used": 5
+        "used": 2
       },
       "Asia Times": {
         "ok": true,
