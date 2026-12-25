@@ -1,186 +1,169 @@
 {
   "news": [
     {
-      "title": "Armistițiul de Crăciun dintre Rusia și Ucraina se menține; apeluri la pace de la Vatican",
-      "summary": "Armistițiul temporar de 48 de ore convenit între Rusia și Ucraina pare să se mențină în mare parte, în timp ce Papa Leon al XIV-lea a transmis un apel global pentru pace în cadrul slujbei de Crăciun de la Vatican. Totodată, oficialii occidentali continuă să analizeze situația militară de pe front, raportând dificultăți logistice și de echipamente pentru forțele ruse.",
-      "category": "război",
+      "title": "Finlanda a doborât o rachetă rusă de croazieră; reacții de solidaritate din România și UE",
+      "summary": "O rachetă de croazieră rusească KH-101 a intrat în spațiul aerian al Finlandei și a fost doborâtă, autoritățile de la Helsinki estimând că incidentul nu a fost un atac deliberat. Ministrul de Externe al României, Dan Neculăescu, și liderii europeni și-au exprimat solidaritatea fermă cu Finlanda, subliniind importanța unității aliată pentru securitatea colectivă.",
+      "category": "securitate",
       "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-25T09:04:39.048465+00:00",
+      "date": "2026-12-25T16:17:26+00:00",
       "sources": [
         {
-          "name": "CNN – Top Stories",
+          "name": "The New York Times – World",
           "kind": "rss",
-          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/dan-neculaescu-imi-exprim-deplina-solidaritate-cu-finland-reafirm-angajamentul-neclintit-al-romaniei-fata-de-securitatea-si-integritatea-teritoriala-a-tuturor-aliatilor-nato.html"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/reactia-romaniei-dupa-incalcarea-spatiului-aerian-finlandez-de-o-racheta-rusa-ce-spune-mae-4094863"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/politic/dan-neculaescu-isi-exprima-solidaritatea-cu-finlanda-dupa-incalcarea-spatiului-aerian-de-catre-o-posibila-racheta-rusa-unitatea-aliatilor-esentiala-23865648"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Incident cibernetic major: datele a 860.000 de călători spre Coreea de Sud, compromise",
+      "summary": "Autoritățile din Coreea de Sud investighează o breșă gravă de securitate cibernetică, suspectată a fi rezultatul unui atac bazat pe inteligență artificială, care a compromis datele personale a 860.000 de călători.",
+      "category": "cyber",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-25T16:09:27+00:00",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "kind": "rss",
+          "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Acuzații reciproce de încălcare a armistițiului de Crăciun în Ucraina",
+      "summary": "În timp ce un armistițiu temporar mediat de SUA pentru perioada sărbătorilor este în mare parte respectat, atacurile rusești au provocat victime și cel puțin doi morți în Ucraina. Franța, Germania, Marea Britanie, Italia și Polonia, alături de oficiali ai UE, au lansat un apel comun pentru un armistițiu total și continuu.",
+      "category": "război",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-25T16:06:41+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/doi-morti-in-ucraina-in-urma-atacurilor-rusesti-kievul-si-moscova-se-acuza-reciproc-de-incalcarea-armistitiului-de-craciun-4094849"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/o-ocazie-unica-cinci-mari-puteri-europene-alaturi-de-sefii-ue-mesaj-comun-despre-razboiul-din-ucraina-2442084"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Treisprezece cutremure în Vrancea, cel mai puternic de 4,5 grade în ziua de Crăciun",
+      "summary": "Zona seismică Vrancea a fost activată în ziua de Crăciun prin trei cutremure succesive, cel mai important având magnitudinea de 4,5 grade pe scara Richter și producându-se la o adâncime de 15 kilometri.",
+      "category": "România",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-25T16:36:57+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/cutremure-de-craciun-in-zona-seismica-vrancea-ce-magnitudini-au-avut-4094709"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/cutremur-in-romania-in-seara-de-craciun-de-45-grade-pe-scara-richter-epicentrul-a-fost-localizat-in-zona-seismica-vrancea-e-al-treile-seism-din-ziua-de-craciun.html"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/al-treilea-si-cel-mai-puternic-cutremur-de-craciun-in-romania-2442104"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/stirile-zilei/al-treilea-cutremur-in-vrancea-in-ziua-de-craciun-seismul-de-seara-a-avut-magnitudinea-4-5-23865655"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Japonia aprobă un buget record pentru apărare de 77,3 miliarde de euro",
+      "summary": "Guvernul Japoniei a aprobat cel mai mare buget militar din istoria sa, pe fondul îngrijorărilor legate de activitatea militară tot mai intensă a Chinei în regiune.",
+      "category": "externe",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-25T16:29:51+00:00",
+      "sources": [
+        {
+          "name": "Euronews",
+          "kind": "rss",
+          "link": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Mesajul de Crăciun al Papei Leo al XIV-lea: apel pentru Ucraina, Gaza și Sudan",
+      "summary": "În mesajul său tradițional de Crăciun, Papa Leo al XIV-lea a atras atenția asupra suferinței copiilor din zonele de conflict precum Ucraina, Gaza și Sudan, îndemnând omenirea să își redobândească conștiința și umanitatea.",
+      "category": "externe",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-25T16:10:02+00:00",
+      "sources": [
+        {
+          "name": "The Hill",
+          "kind": "rss",
+          "link": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/"
         },
         {
           "name": "BBC News – World",
           "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "TASS (EN)",
+          "name": "The New York Times – World",
           "kind": "rss",
-          "link": "https://tass.com/politics/2241007"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/ce-mesaj-a-transmis-papa-leon-in-slujba-de-craciun-de-la-vatican-a-vorbit-cu-zelenski-inainte-2441796"
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Mesaje RO-Alert în județul Tulcea după detectarea unui contact radar",
-      "summary": "Autoritățile române au emis mesaje RO-Alert în nordul județului Tulcea după ce MApN a detectat un contact radar la 35 de kilometri nord de Insula Șerpilor, indicând posibile incursiuni aeriene în contextul conflictului din Ucraina.",
-      "category": "România",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-25T08:56:23+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/mesaje-ro-alert-in-nordul-judetului-tulcea-mapn-a-detectat-un-contact-radar-la-35-km-nord-de-insula-serpilor-4094165"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Tensiuni SUA-Cuba: China cere Washingtonului să înceteze amenințările",
-      "summary": "China a cerut Statelor Unite să oprească amenințările cu forța împotriva Cubei, după ce președintele american Donald Trump a declarat că va decide în curând asupra unei posibile acțiuni militare. Diplomații cubanezi au subliniat că Havana este pregătită pentru un dialog pe bază de egalitate, dar respinge orice capitulare.",
-      "category": "externe",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-25T08:39:53+00:00",
-      "sources": [
-        {
-          "name": "TASS (EN)",
-          "kind": "rss",
-          "link": "https://tass.com/world/2241013"
-        },
-        {
-          "name": "Le Monde",
-          "kind": "rss",
-          "link": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html"
-        },
-        {
-          "name": "France 24 (EN)",
-          "kind": "rss",
-          "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action"
-        },
-        {
-          "name": "TASS (EN)",
-          "kind": "rss",
-          "link": "https://tass.com/world/2241009"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Nava-cisternă atacată în Strâmtoarea Ormuz; impactul asupra piețelor energetice",
-      "summary": "Nava-cisternă Tara Gas, care transporta gaze lichefiate, a fost grav avariată în urma unui atac considerat printre cele mai violente asupra transportului maritim comercial din regiune. Evenimentul subliniază riscurile continue din Strâmtoarea Ormuz și a generat volatilitate pe piețele petroliere internaționale.",
-      "category": "securitate",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-25T07:16:45+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/douasprezece-ore-de-teroare-la-bordul-unei-nave-atacate-de-doua-ori-de-iran-nu-am-mai-vazut-niciodata-asa-ceva-era-un-infern-4080689"
-        },
-        {
-          "name": "Le Monde",
-          "kind": "rss",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Cresterea încrederii în Uniunea Europeană în Ungaria",
-      "summary": "Un sondaj recent arată că sentimentul pro-european se consolidează în Ungaria, nivelul de încredere în Uniunea Europeană ajungând la 60% în toamnă, pe fondul atenuării rezervelor politice față de Ucraina.",
-      "category": "politică",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-25T08:54:48+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/sentimentul-pro-european-se-consolideaza-in-ungaria-dupa-infrangerea-categorica-in-alegeri-a-lui-viktor-orban-iar-rezervele-fata-de-ucraina-se-atenueaza.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Olanda interzice vânzarea ochelarilor inteligenți Meta din motive de confidențialitate",
-      "summary": "Olanda a devenit prima țară din Europa care interzice la nivel național vânzarea ochelarilor inteligenți ai companiei Meta, invocând riscuri structurale la adresa vieții private a cetățenilor. Meta a contestat vehement decizia, anunțând că va face apel.",
-      "category": "cyber",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-25T08:31:09+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/sci-tech/gadget/ochelarii-inteligenti-ai-meta-interzisi-la-vanzare-intr-o-tara-europeana-care-e-problema-cu-gadgetul-promovat-de-mark-zuckerberg-4094243"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Bursele din China înregistrează scăderi pe fondul tensiunilor comerciale cu SUA",
-      "summary": "Piața de capital din China a consemnat pierderi semnificative din cauza temerilor legate de posibile noi restricții impuse de Statele Unite privind accesul la tehnologii avansate și cipuri pentru inteligența artificială.",
+      "title": "SUA pregătesc contracte de 45 de miliarde de dolari pentru a înlocui gazul rusesc în Europa",
+      "summary": "Statele Unite pregătesc o strategie pe termen lung pentru a furniza gaze naturale lichefiate (GNL) Europei în valoare de aproximativ 45 de miliarde de dolari, sprijinind eliminarea treptată a importurilor din Rusia.",
       "category": "economie",
       "importance": 7,
       "status": "single",
-      "date": "2026-12-25T07:19:30+00:00",
+      "date": "2026-12-25T15:13:29+00:00",
       "sources": [
         {
-          "name": "HotNews.ro",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://hotnews.ro/bursele-din-china-sunt-pe-rosu-dupa-anuntul-lui-donald-trump-beijingul-ia-in-calcul-riposta-2441775"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Compania de asigurări AIA Hong Kong investighează o presupusă scurgere de date",
-      "summary": "Furnizorul de asigurări AIA Hong Kong a depus o plângere la poliție în urma unor informații apărute pe dark web referitoare la posibila vânzare a datelor a circa trei milioane de clienți, compania menționând că deocamdată nu există dovezi care să confirme breșa.",
-      "category": "cyber",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-25T09:04:24+00:00",
-      "sources": [
-        {
-          "name": "South China Morning Post – China",
-          "kind": "rss",
-          "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379338/insurer-aia-files-police-report-over-alleged-dark-web-sale-3m-customers-data"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Tensiuni politice în Grecia legate de scandalul interceptărilor cu softul Predator",
-      "summary": "Refuzul unui fost oficial guvernamental de a depune mărturie în instanță a reaprins scandalul politic din Grecia privind utilizarea softului de spionaj Predator de către serviciile secrete, determinând opoziția să ceară explicații premierului.",
-      "category": "externe",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-25T08:47:16+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/furtuna-politica-in-grecia-dupa-refuzul-fostului-secretar-general-al-guvernului-de-a-depune-marturie-in-procesul-de-spionaj-interceptarilor-cu-softul-predator.html"
+          "link": "https://www.digi24.ro/stiri/externe/ue/sua-vor-sa-inlocuiasca-gazele-naturale-lichefiate-rusesti-din-europa-contracte-de-45-de-miliarde-de-dolari-in-pregatire-4094835"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-25T09:04:39.048465+00:00",
+  "script_run_time": "2026-12-25T16:37:51.802139+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -192,7 +175,7 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 44,
+    "candidates": 45,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -201,7 +184,7 @@
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 17,
+        "found": 18,
         "used": 6
       },
       "South Front": {
@@ -212,11 +195,11 @@
       "Kiber Boroshno": {
         "ok": true,
         "found": 18,
-        "used": 1
+        "used": 4
       },
       "BBC News – World": {
         "ok": true,
-        "found": 26,
+        "found": 27,
         "used": 6
       },
       "The Guardian – World": {
@@ -262,17 +245,17 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 5
+        "used": 2
       },
       "The Record (cyber)": {
         "ok": true,
         "found": 5,
-        "used": 2
+        "used": 0
       },
       "The Moscow Times": {
         "ok": true,
         "found": 40,
-        "used": 4
+        "used": 6
       },
       "Meduza (EN)": {
         "ok": true,
@@ -347,7 +330,7 @@
       "NPR – World": {
         "ok": true,
         "found": 10,
-        "used": 6
+        "used": 4
       },
       "The New York Times – World": {
         "ok": true,
@@ -387,7 +370,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 2
       },
       "South China Morning Post – China": {
         "ok": true,
@@ -397,7 +380,7 @@
       "The Diplomat (Asia-Pacific/security)": {
         "ok": true,
         "found": 40,
-        "used": 2
+        "used": 1
       },
       "Asia Times": {
         "ok": true,
