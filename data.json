@@ -1,160 +1,149 @@
 {
   "news": [
     {
-      "title": "Armistițiul de Crăciun dintre Rusia și Ucraina a expirat; explozii raportate la Kiev",
-      "summary": "Armistițiul de scurtă durată mediat de Statele Unite s-a încheiat fără incidente majore raportate în timpul celor 48 de ore, deși Moscova și Kievul s-au acuzat reciproc de încălcări. La puțin timp după expirarea înțelegerii, explozii au fost auzite la Kiev în urma unei alerte privind rachete rusești.",
+      "title": "Atacuri rusești asupra Ucrainei la expirarea armistițiului de Crăciun",
+      "summary": "Rusia a lansat atacuri cu rachete și drone asupra unor orașe ucrainene, inclusiv Kiev și Zaporijia, la scurt timp după expirarea armistițiului de scurtă durată de Crăciun. În Zaporijia, un bloc de locuințe a fost lovit, provocând răniți și pagube semnificative.",
       "category": "război",
       "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-26T01:15:47+00:00",
+      "date": "2026-12-26T08:30:50+00:00",
       "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/explozii-la-kiev-la-putin-peste-o-ora-dupa-expirarea-armistitiului-de-craciun.html"
+        },
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069492/"
+        },
         {
           "name": "BBC News – World",
           "kind": "rss",
           "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/explozii-la-kiev-la-putin-peste-o-ora-dupa-incheierea-armistitiului-de-craciun-dintre-rusia-si-ucraina-23865718"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/armistitiul-de-craciun-dintre-rusia-si-ucraina-s-a-incheiat-fara-atacuri-majore-raportate-ambele-parti-se-acuza-de-incalcari-23865709"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/armistitiul-de-craciun-dintre-rusia-si-ucraina-s-a-incheiat-fara-ca-vreuna-dintre-parti-sa-raporteze-atacuri-majore-4095083"
         }
       ],
       "ai": true
     },
     {
-      "title": "Finlanda suspectează o nouă încălcare a spațiului său aerian de către un avion rus",
-      "summary": "Autoritățile finlandeze au deschis o anchetă după ce un avion militar rus este suspectat că a încălcat spațiul aerian deasupra Golfului Finlandei. Incidentul survine la scurt timp după interceptarea unei rachete rusești în spațiul aerian al țării.",
-      "category": "securitate",
+      "title": "Evoluții pe frontul din Ucraina și planurile Moscovei pentru extinderea armatei",
+      "summary": "Președintele rus Vladimir Putin a ordonat încorporarea a 286.000 de recruți în 2027, menținând un ritm ridicat de extindere a efectivelor militare. Între timp, oficialii occidentali notează că Rusia folosește echipamente militare învechite, în timp ce capitalele europene analizează posibile cadre de securitate viitoare.",
+      "category": "război",
       "importance": 8,
       "status": "confirmed",
-      "date": "2026-12-25T23:29:48+00:00",
+      "date": "2026-12-26T08:43:27.827800+00:00",
       "sources": [
+        {
+          "name": "CNN – Top Stories",
+          "kind": "rss",
+          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
+        },
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/finlanda-suspecteaza-ca-un-avion-militar-rus-i-a-incalcat-spatiul-aerian-incidentul-vine-dupa-interceptarea-unei-rachete-23865713"
+          "link": "https://www.mediafax.ro/externe/putin-ordona-incorporarea-a-286-000-de-rusi-in-2027-al-doilea-cel-mai-mare-contingent-din-ultimii-zece-ani-23865801"
         },
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/nou-incident-aerian-in-finlanda-un-avion-militar-rusesc-este-suspectat-ca-a-incalcat-spatiul-aerian-al-tarii-4095071"
+          "link": "https://www.digi24.ro/stiri/externe/ue/planurile-europei-pentru-un-acord-de-securitate-cu-rusia-vrem-pace-dar-nu-cu-orice-pret-foreign-policy-4091739"
         }
       ],
       "ai": true
     },
     {
-      "title": "Belgia: Nivel de alertă ridicat în industria de apărare după planuri de sabotaj",
-      "summary": "Serviciile de informații din Belgia au emis un avertisment pentru 153 de companii din industria de apărare privind posibile planuri de sabotaj. Ministrul belgian al Apărării a menționat că există indicii privind o posibilă implicare a Rusiei.",
+      "title": "Presa spaniolă despre provocările de securitate ale României la Marea Neagră",
+      "summary": "Publicația spaniolă El Pais remarcă intensificarea misiunilor de patrulare și apărare ale României în fața dronelor și a altor amenințări venite dinspre Ucraina și Marea Neagră, context marcat de o creștere semnificativă a alertelor față de anul trecut.",
       "category": "securitate",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-25T20:35:47+00:00",
+      "date": "2026-12-26T08:42:14+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/romania-la-vanatoare-de-drone-rusesti-de-cinci-ori-mai-multe-misiuni-decat-anul-trecut-provocarile-de-securitate-in-atentia-unei-mari-publicatii-spaniole-2442355"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Tensiuni crescute între Statele Unite și Cuba",
+      "summary": "O navă de război a Marinei SUA a fost observată în largul coastelor Cubei, alimentând îngrijorările legate de o posibilă intervenție și amplificând tensiunile diplomatice dintre Washington și Havana.",
+      "category": "externe",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-26T08:39:35+00:00",
       "sources": [
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/belgia-nivel-de-alerta-ridicat-in-industria-de-aparare-dupa-ce-serviciile-de-securitate-au-descoperit-planuri-de-sabotaj-ministrul-belgian-al-apararii-sustine-ca-exista-indicii-privind-o-posibila.html"
+          "link": "https://www.g4media.ro/o-nava-militara-americana-observata-in-apropierea-cubei-pe-fondul-temerilor-privind-o-interventie-militara.html"
+        },
+        {
+          "name": "Asia Times",
+          "kind": "rss",
+          "link": "https://asiatimes.com/2026/12/cuba-and-the-basics-of-a-coup-detat/"
         }
       ],
       "ai": true
     },
     {
-      "title": "Miliția irakiană Kataib Hezbollah a revendicat un atac asupra unei baze din Kuweit",
-      "summary": "Gruparea armată Kataib Hezbollah din Irak a revendicat un atac asupra unei baze militare americane din Kuweit. Acțiunea survine pe fondul tensiunilor regionale și al acuzațiilor formulate de Ministerul de Externe kuweitian privind lansarea de atacuri de pe teritoriul statului vecin.",
+      "title": "Atac Boko Haram în Ciad: zeci de militari uciși",
+      "summary": "Cel puțin 56 de soldați din Ciad au fost uciși într-un atac atribuit miliției jihadiste Boko Haram, în apropierea graniței cu Niger, marcând o reizbucnire gravă a violențelor în regiunea Lacului Ciad.",
       "category": "externe",
       "importance": 7,
       "status": "confirmed",
-      "date": "2026-12-25T21:44:26+00:00",
+      "date": "2026-12-26T08:38:19+00:00",
       "sources": [
         {
-          "name": "Digi24",
+          "name": "Tagesschau (DE)",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/cea-mai-puternica-militie-pro-iraniana-din-irak-revendica-un-atac-asupra-unei-baze-militare-americane-din-kuweit-4095051"
+          "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html"
         },
         {
-          "name": "The Hindu – International",
+          "name": "BBC News – World",
           "kind": "rss",
-          "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
+          "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ai": true
     },
     {
-      "title": "Bilanț sumbru privind drepturile omului în Iran: Peste 1.300 de execuții în 2026",
-      "summary": "Un raport preliminar publicat de organizația HRA arată că autoritățile iraniene au executat cel puțin 1.303 persoane pe parcursul anului 2026. Zeci de execuții au fost legate direct de protestele naționale din ianuarie.",
-      "category": "externe",
+      "title": "Provocări în lanțul de aprovizionare pentru rachetele interceptoare Patriot",
+      "summary": "Producția rachetelor interceptoare Patriot necesită până la 36 de luni, punând presiune pe stocurile Statelor Unite în contextul utilizării intense a acestora și al sprijinului acordat Ucrainei.",
+      "category": "securitate",
       "importance": 7,
       "status": "single",
-      "date": "2026-12-25T20:45:45+00:00",
+      "date": "2026-12-26T08:35:49+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.g4media.ro/iranul-a-executat-1-303-persoane-in-2026-41-doar-in-urma-protestelor-din-ianuarie-datele-au-fost-publicate-de-organizatia-activistii-pentru-drepturile-omului-din-iran-cu-sediul-in-sua.html"
+          "link": "https://www.mediafax.ro/externe/ft-de-ce-dureaza-36-de-luni-productia-unei-rachete-interceptoare-patriot-23865800"
         }
       ],
       "ai": true
     },
     {
-      "title": "Acord pentru formarea unui nou guvern pro-reunificare în Ciprul de Nord",
-      "summary": "Partidele pro-reunificare din Republica Turcă a Ciprului de Nord au ajuns la un acord pentru crearea unui nou executiv. Formațiunea de centru-stânga CTP va prelua conducerea guvernului în Nicosia de Nord.",
-      "category": "externe",
-      "importance": 6,
+      "title": "Licitație de un miliard de lei pentru refacerea brațului Bala al Dunării",
+      "summary": "Autoritățile române pregătesc lucrări majore de infrastructură la brațul Bala al Dunării pentru a asigura debitul necesar navigației și funcționării Centralei de la Cernavodă, puternic afectate de secetă.",
+      "category": "economie",
+      "importance": 7,
       "status": "single",
-      "date": "2026-12-25T21:01:00+00:00",
+      "date": "2026-12-26T07:51:24+00:00",
       "sources": [
         {
-          "name": "HotNews.ro",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://hotnews.ro/sperante-pentru-reunificarea-ciprului-republica-separatista-turca-are-un-nou-guvern-ce-promite-sa-ramana-in-istorie-2442264"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Serie de cutremure în zona Vrancea în ziua de Crăciun",
-      "summary": "Institutul Naţional de Fizică a Pământului a înregistrat șapte cutremure în regiunea Vrancea în prima zi de Crăciun. Cel mai puternic seism a avut magnitudinea de 4,3, fiind urmat de alte replici mai mici.",
-      "category": "România",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-25T20:27:14+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/un-nou-cutremur-in-vrancea-numarul-seismelor-din-ziua-de-craciun-a-ajuns-la-sapte-2442248"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Alegeri prezidențiale în Serbia: Favoritul curselor evită să acuze Rusia pentru o explozie",
-      "summary": "Radomir Saicic, favorit în sondaje pentru alegerile prezidențiale din Serbia, a declarat că este prematur și iresponsabil să se învinuiască Rusia pentru explozia de la fabrica de muniții Prva Iskra, a cărei cauză rămâne necunoscută.",
-      "category": "externe",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-25T19:38:50+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/favoritul-alegerilor-prezidentiale-din-serbia-refuza-sa-comenteze-o-posibila-implicare-rusa-in-explozia-de-la-fabrica-de-munitii-este-iresponsabil-si-superficial-2442232"
+          "link": "https://www.mediafax.ro/social/licitatie-de-aproape-1-miliard-de-lei-pentru-refacerea-bratului-bala-al-dunarii-proiectul-esential-dupa-seceta-care-a-afectat-centrala-de-la-cernavoda-23865792"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-26T01:50:11.669689+00:00",
+  "script_run_time": "2026-12-26T08:43:27.827800+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -166,7 +155,7 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 30,
+    "candidates": 44,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -175,7 +164,7 @@
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 9,
+        "found": 14,
         "used": 6
       },
       "South Front": {
@@ -185,12 +174,12 @@
       },
       "Kiber Boroshno": {
         "ok": true,
-        "found": 18,
-        "used": 5
+        "found": 16,
+        "used": 6
       },
       "BBC News – World": {
         "ok": true,
-        "found": 23,
+        "found": 25,
         "used": 6
       },
       "The Guardian – World": {
@@ -361,7 +350,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 1
+        "used": 6
       },
       "South China Morning Post – China": {
         "ok": true,
@@ -376,7 +365,7 @@
       "Asia Times": {
         "ok": true,
         "found": 20,
-        "used": 3
+        "used": 2
       },
       "Yonhap (Coreea de Sud)": {
         "ok": true,
