@@ -1,34 +1,60 @@
 {
   "news": [
     {
-      "title": "Armistițiul de Crăciun dintre Rusia și Ucraina s-a încheiat",
-      "summary": "Armistițiul temporar de Crăciun negociat de SUA între Rusia și Ucraina s-a încheiat, în pofida unor incidente raportate, precum un atac cu drone rusești în regiunea Herson care a rănit cel puțin trei persoane. Ministerul Apărării de la Moscova a susținut că forțele ruse au respectat încetarea focului.",
+      "title": "Armistițiul de Crăciun dintre Rusia și Ucraina a expirat; explozii raportate la Kiev",
+      "summary": "Armistițiul de scurtă durată mediat de Statele Unite s-a încheiat fără incidente majore raportate în timpul celor 48 de ore, deși Moscova și Kievul s-au acuzat reciproc de încălcări. La puțin timp după expirarea înțelegerii, explozii au fost auzite la Kiev în urma unei alerte privind rachete rusești.",
       "category": "război",
-      "importance": 8,
+      "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-25T21:30:59+00:00",
+      "date": "2026-12-26T01:15:47+00:00",
       "sources": [
-        {
-          "name": "TASS (EN)",
-          "kind": "rss",
-          "link": "https://tass.com/defense/2241419"
-        },
         {
           "name": "BBC News – World",
           "kind": "rss",
           "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Kyiv Independent",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/"
+          "link": "https://www.mediafax.ro/externe/explozii-la-kiev-la-putin-peste-o-ora-dupa-incheierea-armistitiului-de-craciun-dintre-rusia-si-ucraina-23865718"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/armistitiul-de-craciun-dintre-rusia-si-ucraina-s-a-incheiat-fara-atacuri-majore-raportate-ambele-parti-se-acuza-de-incalcari-23865709"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/armistitiul-de-craciun-dintre-rusia-si-ucraina-s-a-incheiat-fara-ca-vreuna-dintre-parti-sa-raporteze-atacuri-majore-4095083"
         }
       ],
       "ai": true
     },
     {
-      "title": "Alertă în industria de apărare din Belgia din cauza unor planuri de sabotaj",
-      "summary": "Serviciile de securitate din Belgia au emis un avertisment pentru 153 de companii din industria de apărare, după descoperirea unor planuri de sabotaj. Ministrul belgian al Apărării a menționat că există indicii privind o posibilă implicare a Rusiei.",
+      "title": "Finlanda suspectează o nouă încălcare a spațiului său aerian de către un avion rus",
+      "summary": "Autoritățile finlandeze au deschis o anchetă după ce un avion militar rus este suspectat că a încălcat spațiul aerian deasupra Golfului Finlandei. Incidentul survine la scurt timp după interceptarea unei rachete rusești în spațiul aerian al țării.",
+      "category": "securitate",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-25T23:29:48+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/finlanda-suspecteaza-ca-un-avion-militar-rus-i-a-incalcat-spatiul-aerian-incidentul-vine-dupa-interceptarea-unei-rachete-23865713"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/nou-incident-aerian-in-finlanda-un-avion-militar-rusesc-este-suspectat-ca-a-incalcat-spatiul-aerian-al-tarii-4095071"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Belgia: Nivel de alertă ridicat în industria de apărare după planuri de sabotaj",
+      "summary": "Serviciile de informații din Belgia au emis un avertisment pentru 153 de companii din industria de apărare privind posibile planuri de sabotaj. Ministrul belgian al Apărării a menționat că există indicii privind o posibilă implicare a Rusiei.",
       "category": "securitate",
       "importance": 8,
       "status": "single",
@@ -43,45 +69,29 @@
       "ai": true
     },
     {
-      "title": "Finlanda: Obiectul doborât recent a fost probabil o rachetă de croazieră rusă",
-      "summary": "Președintele Finlandei, Alexander Stubb, a declarat că obiectul aerian doborât în spațiul finlandez a fost „probabil” o rachetă de croazieră rusă, precizând însă că nu pare să fi fost un atac deliberat.",
-      "category": "securitate",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-25T17:47:16+00:00",
-      "sources": [
-        {
-          "name": "The New York Times – World",
-          "kind": "rss",
-          "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Partidele pro-reunificare din Ciprul de Nord au format un nou guvern",
-      "summary": "Formațiunile politice care susțin reunificarea Ciprului au ajuns la un acord pentru formarea unui guvern de coaliție în Republica Turcă a Ciprului de Nord. Este pentru prima dată din 2018 când atât președintele, cât și viitorul executiv susțin transformarea insulei într-un stat federal.",
+      "title": "Miliția irakiană Kataib Hezbollah a revendicat un atac asupra unei baze din Kuweit",
+      "summary": "Gruparea armată Kataib Hezbollah din Irak a revendicat un atac asupra unei baze militare americane din Kuweit. Acțiunea survine pe fondul tensiunilor regionale și al acuzațiilor formulate de Ministerul de Externe kuweitian privind lansarea de atacuri de pe teritoriul statului vecin.",
       "category": "externe",
       "importance": 7,
       "status": "confirmed",
-      "date": "2026-12-25T21:10:52+00:00",
+      "date": "2026-12-25T21:44:26+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/partidele-pro-reunificare-din-ciprul-de-nord-au-ajuns-la-un-acord-pentru-formarea-unui-nou-guvern-4095035"
+          "link": "https://www.digi24.ro/stiri/externe/cea-mai-puternica-militie-pro-iraniana-din-irak-revendica-un-atac-asupra-unei-baze-militare-americane-din-kuweit-4095051"
         },
         {
-          "name": "HotNews.ro",
+          "name": "The Hindu – International",
           "kind": "rss",
-          "link": "https://hotnews.ro/sperante-pentru-reunificarea-ciprului-republica-separatista-turca-are-un-nou-guvern-ce-promite-sa-ramana-in-istorie-2442264"
+          "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
         }
       ],
       "ai": true
     },
     {
-      "title": "Rapoarte privind execuțiile din Iran în 2026",
-      "summary": "Autoritățile iraniene au executat cel puțin 1.303 persoane pe parcursul anului 2026, inclusiv 41 în legătură cu protestele din ianuarie, conform unui raport publicat de o organizație pentru drepturile omului.",
+      "title": "Bilanț sumbru privind drepturile omului în Iran: Peste 1.300 de execuții în 2026",
+      "summary": "Un raport preliminar publicat de organizația HRA arată că autoritățile iraniene au executat cel puțin 1.303 persoane pe parcursul anului 2026. Zeci de execuții au fost legate direct de protestele naționale din ianuarie.",
       "category": "externe",
       "importance": 7,
       "status": "single",
@@ -96,86 +106,29 @@
       "ai": true
     },
     {
-      "title": "Alegeri prezidențiale în Serbia: Favoritul respinge acuzațiile premature la adresa Rusiei",
-      "summary": "Radomir Saicic, favorit la alegerile prezidențiale din Serbia, a declarat că este prematur și iresponsabil să fie acuzată Rusia de implicare în exploziile soldate cu victime la o fabrică de muniții din apropierea Belgradului, cauzele fiind încă necunoscute.",
-      "category": "externe",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-25T20:12:02+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/favoritul-la-presedintia-serbiei-afirma-ca-nu-se-cunoaste-cauza-exploziilor-si-ca-este-prematur-sa-fie-acuzata-rusia-23865692"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/favoritul-la-alegerile-prezidentiale-din-serbia-considera-prematura-acuzarea-rusiei-de-implicare-in-exploziile-de-la-fabrica-de-munitii-4094997"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/favoritul-alegerilor-prezidentiale-din-serbia-refuza-sa-comenteze-o-posibila-implicare-rusa-in-explozia-de-la-fabrica-de-munitii-este-iresponsabil-si-superficial-2442232"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Mesajul de Crăciun al președintelui american Donald Trump",
-      "summary": "Președintele SUA, Donald Trump, a transmis un mesaj de Crăciun în care a criticat statele conduse de democrați, a reluat retorica antimigrație și a lăudat rezultatele economice și de reducere a criminalității din țară.",
-      "category": "externe",
-      "importance": 6,
-      "status": "confirmed",
-      "date": "2026-12-25T21:26:29+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/sua/donald-trump-mesaj-de-craciun-cu-atacuri-la-adresa-democratilor-si-noi-declaratii-antimigratie-lumea-nu-mai-rade-de-tara-noastra-4095043"
-        },
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/donald-trump-mesaj-de-craciun-pe-reteaua-truth-social-america-este-modelul-lumii-america-a-redevenit-mareata-presedintele-sua-i-a-criticat-pe-democrati-si-a-reluat-retorica-anti.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Testarea unui nou avion de vânătoare în China",
-      "summary": "Imagini surprinse în provincia chineză Guizhou indică testarea unei noi aeronave militare invizibile pe radar, capabilă de decolare scurtă și aterizare verticală, potențial un rival pentru aparatul american F-35B.",
+      "title": "Acord pentru formarea unui nou guvern pro-reunificare în Ciprul de Nord",
+      "summary": "Partidele pro-reunificare din Republica Turcă a Ciprului de Nord au ajuns la un acord pentru crearea unui nou executiv. Formațiunea de centru-stânga CTP va prelua conducerea guvernului în Nicosia de Nord.",
       "category": "externe",
       "importance": 6,
       "status": "single",
-      "date": "2026-12-25T20:56:22+00:00",
+      "date": "2026-12-25T21:01:00+00:00",
       "sources": [
         {
-          "name": "Digi24",
+          "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/un-avion-de-vanatoare-misterios-a-fost-surprins-in-zbor-in-china-beijingul-ar-putea-dezvolta-un-rival-pentru-f-35b-american-4095027"
+          "link": "https://hotnews.ro/sperante-pentru-reunificarea-ciprului-republica-separatista-turca-are-un-nou-guvern-ce-promite-sa-ramana-in-istorie-2442264"
         }
       ],
       "ai": true
     },
     {
-      "title": "Val de cutremure în zona Vrancea în ziua de Crăciun",
-      "summary": "Șapte seisme au fost înregistrate în zona seismică Vrancea în prima zi de Crăciun, cel mai puternic având o magnitudine de 4,3 pe scara Richter, potrivit Institutului Național de Fizică a Pământului.",
+      "title": "Serie de cutremure în zona Vrancea în ziua de Crăciun",
+      "summary": "Institutul Naţional de Fizică a Pământului a înregistrat șapte cutremure în regiunea Vrancea în prima zi de Crăciun. Cel mai puternic seism a avut magnitudinea de 4,3, fiind urmat de alte replici mai mici.",
       "category": "România",
       "importance": 6,
-      "status": "confirmed",
-      "date": "2026-12-25T20:40:33+00:00",
+      "status": "single",
+      "date": "2026-12-25T20:27:14+00:00",
       "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/stirile-zilei/val-de-cutremure-in-vrancea-in-ziua-de-craciun-sapte-seisme-inregistrate-cel-mai-puternic-de-4-3-23865655"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/sapte-cutremure-s-au-produs-in-zona-seismica-vrancea-in-prima-zi-de-craciun-cel-mai-puternic-a-avut-magnitudinea-de-43-4094709"
-        },
         {
           "name": "HotNews.ro",
           "kind": "rss",
@@ -183,9 +136,25 @@
         }
       ],
       "ai": true
+    },
+    {
+      "title": "Alegeri prezidențiale în Serbia: Favoritul curselor evită să acuze Rusia pentru o explozie",
+      "summary": "Radomir Saicic, favorit în sondaje pentru alegerile prezidențiale din Serbia, a declarat că este prematur și iresponsabil să se învinuiască Rusia pentru explozia de la fabrica de muniții Prva Iskra, a cărei cauză rămâne necunoscută.",
+      "category": "externe",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-25T19:38:50+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/favoritul-alegerilor-prezidentiale-din-serbia-refuza-sa-comenteze-o-posibila-implicare-rusa-in-explozia-de-la-fabrica-de-munitii-este-iresponsabil-si-superficial-2442232"
+        }
+      ],
+      "ai": true
     }
   ],
-  "script_run_time": "2026-12-25T21:38:40.931823+00:00",
+  "script_run_time": "2026-12-26T01:50:11.669689+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -195,18 +164,18 @@
   },
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 34,
+    "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 45,
+    "candidates": 30,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 19,
-        "used": 3
+        "found": 20,
+        "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 18,
+        "found": 9,
         "used": 6
       },
       "South Front": {
@@ -240,9 +209,9 @@
         "used": 6
       },
       "Euronews": {
-        "ok": false,
-        "found": 0,
-        "used": 0
+        "ok": true,
+        "found": 40,
+        "used": 6
       },
       "Kyiv Independent": {
         "ok": true,
@@ -392,7 +361,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 2
+        "used": 1
       },
       "South China Morning Post – China": {
         "ok": true,
@@ -407,7 +376,7 @@
       "Asia Times": {
         "ok": true,
         "found": 20,
-        "used": 5
+        "used": 3
       },
       "Yonhap (Coreea de Sud)": {
         "ok": true,
