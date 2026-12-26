@@ -1,81 +1,6 @@
 {
-  "updated": "2026-12-26T15:20:23.696120+00:00",
+  "updated": "2026-12-26T19:44:35.404440+00:00",
   "translations": {
-    "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html": {
-      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-      "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion": {
-      "title": "Three dead, seven injured in Damascus taxi explosion",
-      "text": "Atentatul a avut loc în ajunul Crăciunului și nicio grupare nu și-a asumat până acum responsabilitatea.",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://tass.com/economy/2240803": {
-      "title": "All elements of port system to be protected — Russian first deputy PM",
-      "text": "Denis Manturov a declarat că trebuie acordată o atenție deosebită acțiunilor coordonate ale tuturor agențiilor",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece": {
-      "title": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
-      "text": "Ministerul Apărării al talibanilor afgani a declarat pe 23 decembrie că a lansat atacuri aeriene asupra unei instalații din districtul Waziristanul de Nord din Khyber Pakhtunkhwa, susținând că aceasta a servit drept centru comun pentru serviciile de informații pakistaneze, precum și pentru teroriștii Statului Islamic.",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/": {
-      "title": "Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’",
-      "text": "Președintele ucrainean Volodimir Zelenski a declarat joi că Rusia a încălcat armistițiul de Crăciun de 48 de ore, dar a menționat că situația a fost „calmă” în majoritatea comunităților de pe linia frontului. „Până în prezent, nu s-au înregistrat atacuri rusești cu rachete, utilizarea de bombe aeriene sau atacuri masive cu drone de la începutul zilei”, a scris Zelenski în...",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://tass.com/politics/2240781": {
-      "title": "No Ukrainian territory in Donbass, Novorossiya — Putin",
-      "text": "Președintele rus a precizat de ce a făcut referire la articolul 1 din Carta ONU în discursul său de la summitul G20",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://tass.com/politics/2240769": {
-      "title": "Legitimitatea autorităților de la Kiev este crucială pentru viabilitatea acordului de pace – Putin",
-      "text": "Dacă autoritățile nu au legitimitate, atunci viitorii lideri ai Ucrainei ar putea pune sub semnul întrebării valabilitatea documentelor, a continuat președintele rus.",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html": {
-      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-      "text": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://tass.com/politics/2240753": {
-      "title": "Peace agreement must be acceptable for Russia and Ukraine — Putin",
-      "text": "Documentele trebuie să fie corecte din toate punctele de vedere, inclusiv din punct de vedere juridic, a adăugat președintele rus.",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall": {
-      "title": "Syrian Christians celebrate third Christmas after al-Assad's fall",
-      "text": "Unii localnici din Damasc spun că sărbătorile restrânse au loc pe fondul insecurității cu care s-au confruntat creștinii sirieni în ultima perioadă.",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://en.yna.co.kr/view/AEN20261225000200315": {
-      "title": "Int'l humanitarian funding for N. Korea falls 10 pct on-year in 2026: U.N. data",
-      "text": "WASHINGTON, Dec. 24 (Yonhap) -- International humanitarian funding directed to N...",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf": {
-      "title": "De ce dorește AfD să reia dezbaterea privind COVID-19",
-      "text": "Noul guvern de extremă dreapta din Saxonia-Anhalt plănuiește încă o anchetă privind COVID și vrea să dea nume. Gestionarea pandemiei de către guvern rămâne o problemă politică dificilă în Germania.",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss": {
-      "title": "Two Indian crew missing after tankers struck off Oman coast",
-      "text": "Oficialii militari iranieni spun că cel puțin trei petroliere au lovit mine navale în Strâmtoarea Ormuz joi.",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://www.lemonde.fr/planete/article/2026/12/24/sainte-soline-la-prefecture-autorise-le-remplissage-de-la-megabassine-contre-des-mesures-de-compensation_6825109_3244.html": {
-      "title": "Sainte-Soline : la préfecture autorise le remplissage de la mégabassine contre des mesures de « compensation »",
-      "text": "Les autorités de l’Etat prévoient notamment la création de prairies, pour pallier la dérogation de protection d’un oiseau menacé. Les opposants à la retenue, qui avaient à nouveau manifesté en novembre, dénoncent un « passage en force ».",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
-    "https://www.thehindu.com/news/international/amid-soaring-living-costs-sri-lanka-mulls-fresh-imf-deal/article71852935.ece": {
-      "title": "Amid soaring living costs, Sri Lanka mulls fresh IMF deal",
-      "text": "Sri Lanka, currently on its 17th IMF deal since 1965, is known for its poor track record in fully implementing a programme",
-      "date": "2026-12-24T16:33:17.739309+00:00"
-    },
     "https://tass.com/emergencies/2240927": {
       "title": "Two attacks by Ukrainian army recorded in DPR during Christmas truce",
       "text": "Atacurile au fost observate în direcția Gorlovka",
@@ -530,6 +455,81 @@
       "title": "America de Sud se confruntă cu fenomenul meteorologic El Niño",
       "text": "Oficialii ecuadorieni spun că cel puțin 17 persoane au murit în urma alunecărilor de teren provocate de ploile torențiale asociate fenomenului meteorologic El Niño. Dezastrul survine în contextul în care o alunecare de nămol din statul vecin Peru s-a soldat cu peste 70 de victime, iar râul Paraguay a atins niveluri record în capitala Asunción. Dar ce este mai exact El Niño și cum declanșează astfel de fenomene meteorologice extreme? Jack Pownall explică.",
       "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/": {
+      "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+      "text": "Liderii europeni sunt alături de Finlanda după ce țara a confirmat că a doborât o rachetă rusească, cea mai recentă incursiune a Rusiei în Europa, dar prima în Finlanda. Finlanda a doborât miercuri un obiect care i-a traversat granița de est și a declarat ulterior că a luat legătura cu autoritățile ruse, dar a refuzat să ofere detalii.…",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://t.me/kpszsu/107775": {
+      "title": "🏍 Grupuri de drone cu reacție în zona localităților Liubeci și Slavutiț, îndreptate spre regiunea Kiev.",
+      "text": "🏍 Grupuri de drone cu reacție în zona localităților Liubeci și Slavutiț, îndreptându-se spre regiunea Kiev.",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles": {
+      "title": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
+      "text": "Cu un scor de sub 2% în sondaje pentru alegerile prezidențiale din 2027, candidatul independent își organizează primul miting în Guadelupa. În noiembrie, el a provocat controverse afirmând că Ucraina „nu este războiul nostru”.",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://t.me/kpszsu/107774": {
+      "title": "🏍 Drone cu reacție către Nikolaev",
+      "text": "🏍 Drone cu propulsie cu reacție către Nikolaev",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html": {
+      "title": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+      "text": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature professeur Radomir Saicic. L’enjeu principal de cette élection à la fonction essentiellement représentative réside dans la participation.",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html": {
+      "title": "Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche",
+      "text": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette, sa cigarette électronique et son téléphone ont été retrouvés.",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://t.me/kpszsu/107773": {
+      "title": "🏍 UAV cu reacție deasupra Niprului.",
+      "text": "🏍 UAV cu reacție deasupra Niprului.",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://t.me/kpszsu/107772": {
+      "title": "🏍 Drone cu reacție în zona orașului Vapniarka (regiunea Vinița), direcția de zbor spre vest",
+      "text": "🏍 Drone cu reacție în zona orașului Vapniarka (regiunea Vinița), direcția de zbor spre vest",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html": {
+      "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+      "text": "Secretarul de stat Marco Rubio promovează ideea conservatoare că națiunile occidentale pot acționa numai dacă se mândresc cu istoriile lor de cucerire și expansiune.",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://tass.com/emergencies/2241537": {
+      "title": "Three killed, two others injured in Ukrainian drone attack on Melitopol-Moscow bus",
+      "text": "La bordul autobuzului se aflau 37 de pasageri, a declarat guvernatorul regiunii Zaporojie, Evgheni Balitsky.",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html": {
+      "title": "Selenskyj warnt vor neuen russischen Angriffen",
+      "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://t.me/kpszsu/107771": {
+      "title": "🏍 Drone cu reacție în orașul Zaporijia dinspre sud",
+      "text": "🏍 Drone cu reacție în orașul Zaporojie dinspre sud",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://t.me/kpszsu/107770": {
+      "title": "🏍 Drone cu reacție din regiunea Kirovohrad, prin sudul regiunii Cerkasy, pe direcția vest, spre regiunea Vinnița.",
+      "text": "🏍 Drone cu reacție din regiunea Kirovohrad, prin sudul regiunii Cerkasy, pe direcția de vest spre regiunea Vinnița.",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss": {
+      "title": "Can the US block China’s access to AI chips?",
+      "text": "Trump says he will sign a bill tightening export controls.",
+      "date": "2026-12-26T19:44:35.404440+00:00"
+    },
+    "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss": {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "text": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "date": "2026-12-26T19:44:35.404440+00:00"
     }
   },
   "archived": {
@@ -1451,9 +1451,48 @@
     "https://t.me/kpszsu/107700": "2026-12-26T15:20:23.696120+00:00",
     "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/": "2026-12-26T15:20:23.696120+00:00",
     "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html": "2026-12-26T15:20:23.696120+00:00",
-    "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon": "2026-12-26T15:20:23.696120+00:00"
+    "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.mediafax.ro/politic/luca-niculescu-despre-acceptarea-functiei-de-premier-un-moment-in-care-nu-aveam-cum-sa-refuz-23865950": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.g4media.ro/o-portiune-din-terasamentul-drumului-national-12b-s-a-surpat-pe-raza-localitatii-slanic-moldova-circulatia-pietonala-si-un-sens-de-mers-afectate.html": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.digi24.ro/stiri/actualitate/politica/amintirea-care-l-a-marcat-pe-luca-niculescu-povestea-bunicului-deportat-in-baragan-ii-era-teama-sa-iasa-pe-strada-4095727": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.g4media.ro/armata-sarba-a-doborat-o-drona-in-zona-rosie-din-jurul-fabricii-prva-iskra-din-baric-locul-unde-pe-12-decembrie-s-a-produs-o-explozie-devastatoare.html": "2026-12-26T19:44:35.404440+00:00",
+    "https://hotnews.ro/disputa-pe-dosarele-epstein-in-sua-democratii-acuza-administratia-trump-de-o-musamalizare-ilegala-la-casa-alba-2442754": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.mediafax.ro/externe/osce-acord-conducere-2027-2030-ucraina-23865946": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.digi24.ro/stiri/actualitate/politica/cum-sarbatorea-craciunul-premierul-luca-niculescu-in-comunism-dezvaluirile-facute-despre-cadoul-pe-care-il-are-si-astazi-4095679": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.mediafax.ro/politic/luca-niculescu-amintiri-de-craciunurile-copilariei-cum-a-negociat-bananele-pe-mandarine-23865944": "2026-12-26T19:44:35.404440+00:00",
+    "https://hotnews.ro/polonia-a-interceptat-un-avion-rusesc-in-marea-baltica-rusii-provoaca-din-nou-apararea-noasta-aeriana-2442750": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.digi24.ro/stiri/externe/alerta-in-marea-baltica-polonia-a-interceptat-un-avion-militar-rus-care-zbura-fara-plan-de-zbor-4095707": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.mediafax.ro/tehnologie/claude-opus-sterge-date-proiect-stiintific-23865938": "2026-12-26T19:44:35.404440+00:00",
+    "https://hotnews.ro/noi-bombardamente-israeliene-in-gaza-cati-palestinieni-au-fost-ucisi-de-la-instalarea-guvernului-eisenkot-2442740": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.digi24.ro/stiri/externe/ue/zelenski-dupa-ultimele-atacuri-rusesti-putin-demonstreaza-ca-ura-sa-fata-de-ucraina-conteaza-mai-mult-decat-orice-altceva-4095701": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.g4media.ro/doua-femei-au-fost-ucise-si-24-de-persoane-ranite-in-arabia-saudita-de-fragmentele-unei-rachete-interceptate-deasupra-riadului-atacul-este-atribuit-rebelilor-houthi-din-yemen.html": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.digi24.ro/stiri/actualitate/sanatate/unde-imbatranesc-oamenii-cel-mai-sanatos-in-lume-diferenta-fata-de-tarile-unde-bolile-apar-mai-devreme-este-de-35-de-ani-4095689": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.g4media.ro/avertizari-de-inundatii-si-ploi-abundente-in-marea-britanie-dupa-ce-unul-dintre-cele-mai-blande-craciunuri-inregistrate-vreodata.html": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.mediafax.ro/social/un-motociclist-de-29-de-ani-a-murit-dupa-un-accident-rutier-produs-in-gorj-23865935": "2026-12-26T19:44:35.404440+00:00",
+    "https://hotnews.ro/alegeri-prezidentiale-anticipate-in-serbia-vot-sub-tensiune-dupa-victoria-studentilor-si-explozia-de-langa-belgrad-2442714": "2026-12-26T19:44:35.404440+00:00",
+    "https://hotnews.ro/o-noua-busculada-in-nigeria-cel-putin-21-de-persoane-au-murit-calcate-in-picioare-la-un-eveniment-caritabil-2442725": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.digi24.ro/stiri/externe/mapamond/liderul-care-va-participa-la-davos-pentru-prima-data-in-ultimii-20-de-ani-ma-duc-pentru-ca-vreau-sa-le-spun-ce-se-intampla-in-lume-4095681": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.mediafax.ro/externe/doua-femei-au-fost-ucise-in-arabia-saudita-de-fragmentele-unei-rachete-interceptate-deasupra-riadului-alte-24-de-persoane-au-fost-ranite-23865930": "2026-12-26T19:44:35.404440+00:00",
+    "https://hotnews.ro/cei-65-de-kilometri-din-nordul-europei-de-care-poate-depinde-enorm-in-perioada-urmatoare-2441382": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.g4media.ro/drumarii-protesteaza-luni-in-fata-ministerului-finantelor-pentru-indexarea-salariilor.html": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.g4media.ro/remiza-spectaculoasa-a-echipei-watford-antrenata-de-edward-iordanescu-in-championship-de-boxing-day.html": "2026-12-26T19:44:35.404440+00:00",
+    "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/": "2026-12-26T19:44:35.404440+00:00",
+    "https://t.me/kpszsu/107775": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles": "2026-12-26T19:44:35.404440+00:00",
+    "https://t.me/kpszsu/107774": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html": "2026-12-26T19:44:35.404440+00:00",
+    "https://t.me/kpszsu/107773": "2026-12-26T19:44:35.404440+00:00",
+    "https://t.me/kpszsu/107772": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html": "2026-12-26T19:44:35.404440+00:00",
+    "https://tass.com/emergencies/2241537": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html": "2026-12-26T19:44:35.404440+00:00",
+    "https://t.me/kpszsu/107771": "2026-12-26T19:44:35.404440+00:00",
+    "https://t.me/kpszsu/107770": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss": "2026-12-26T19:44:35.404440+00:00",
+    "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss": "2026-12-26T19:44:35.404440+00:00"
   },
-  "last_digest_date": "2026-12-25",
+  "last_digest_date": "2026-12-26",
   "alerted": {},
   "initialized": true
 }

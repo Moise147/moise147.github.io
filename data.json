@@ -1,185 +1,143 @@
 {
   "news": [
     {
-      "title": "Incident aerian în Finlanda: O rachetă rusească a fost doborâtă",
-      "summary": "Uniunea Europeană și NATO și-au exprimat solidaritatea cu Finlanda după ce aceasta a doborât o rachetă de croazieră rusească intrată în spațiul său aerian în Golful Finlandei. Helsinki a inițiat discuții cu Moscova, estimările preliminare indicând că încălcarea ar putea fi neintenționată.",
-      "category": "securitate",
-      "importance": 9,
-      "status": "confirmed",
-      "date": "2026-12-26T15:01:42+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/ue-si-nato-alaturi-de-finlanda-dupa-ce-a-doborat-o-racheta-ruseasca-intrata-in-spatiul-sau-aerian-reactia-liderilor-europeni-4095539"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Războiul din Ucraina: Sfârșitul armistițiului de Crăciun și riscul unor noi atacuri",
-      "summary": "Imediat după încheierea armistițiului de scurtă durată de Crăciun, atacurile rusești s-au reluat, lăsând mii de locuințe din Kiev fără căldură. Președintele Volodimir Zelenski a avertizat că Rusia acumulează rachete pentru a pregăti un nou atac de amploare la sfârșitul anului.",
+      "title": "Noi atacuri rusești în Ucraina și reacții internaționale privind securitatea regională",
+      "summary": "Președintele Volodimir Zelenski a avertizat asupra unor noi atacuri masive lansate de Rusia imediat după expirarea armistițiului de Crăciun. Între timp, liderii europeni și NATO continuă să ofere sprijin ferm Ucrainei și statelor vecine în contextul incidentelor recente.",
       "category": "război",
       "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-26T14:54:49+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/ue/volodimir-zelenski-avertizeaza-ca-rusia-pregateste-un-nou-atac-de-amploare-impotriva-ucrainei-fac-stocuri-de-rachete-4095583"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/ce-se-intampla-acum-in-kiev-dupa-armistitiu-zelenski-indica-11-rachete-balistice-inclusiv-nord-coreene-si-spune-ce-asteptare-are-de-la-sua-2442590"
-        },
-        {
-          "name": "BBC News – World",
-          "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Efectele economice și militare ale războiului asupra Rusiei",
-      "summary": "Oficialii occidentali susțin că Rusia folosește echipamente militare învechite, în timp ce analizele economice arată o creștere a furturilor din magazine pe fondul înrăutățirii situației financiare. Costul uman ridicat al conflictului continuă să afecteze puternic regiunile sărace din Federația Rusă.",
-      "category": "război",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-26T15:20:23.696120+00:00",
-      "sources": [
-        {
-          "name": "CNN – Top Stories",
-          "kind": "rss",
-          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/doua-statistici-din-rusia-lui-putin-dupa-ani-de-razboi-arata-ceea-ce-kremlinul-incearca-sa-minimalizeze-2442588"
-        },
-        {
-          "name": "The New York Times – World",
-          "kind": "rss",
-          "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "PSD critică demersul AUR de contestare a bugetului pe 2027",
-      "summary": "Partidul Social Democrat a criticat decizia AUR de a ataca legea bugetului de stat pe 2027 la Curtea Constituțională, calificând demersul drept populism iresponsabil. Între timp, CCR a stabilit termenul pentru analizarea sesizării.",
-      "category": "politică",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-26T15:16:04+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/politic/psd-critica-decizia-aur-de-a-contesta-bugetul-pe-2027-la-curtea-constitutionala-scandalul-a-fost-si-ramane-specialitatea-sa-23865897"
-        },
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/psd-condamnam-populismul-iresponsabil-al-aur-care-ataca-bugetul-pentru-2027-din-care-se-platesc-pensii-si-alocatii-mai-mari.html"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/politic/curtea-constitutionala-a-stabilit-cand-va-analiza-sesizarea-aur-privind-bugetul-pe-2027-23865886"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Alerta aeriană în Ucraina: Activitatea dronelor și a bombelor ghidate",
-      "summary": "Potrivit rapoartelor Forțelor Aeriene ale Ucrainei preluate din canalele Telegram, mai multe drone cu reacție și vehicule aeriene fără pilot au fost semnalate în mai multe regiuni, îndreptându-se spre Kiev, Cernigov și alte orașe, fiind lansate și bombe ghidate în Harkov.",
-      "category": "război",
-      "importance": 7,
-      "status": "unverified",
-      "date": "2026-12-26T15:09:52+00:00",
-      "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/107703"
-        },
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/107702"
-        },
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/107701"
-        },
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/107700"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Irak: Desfășurare masivă a forțelor de securitate după amenințări la adresa Ambasadei SUA",
-      "summary": "Ministerul de Interne al Irakului a ordonat mobilizarea trupelor de securitate la Bagdad, după ce o miliție susținută de Iran, Kataib Hezbollah, a amenințat Ambasada Statelor Unite.",
-      "category": "externe",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-26T14:58:04+00:00",
+      "date": "2026-12-26T19:39:27+00:00",
       "sources": [
         {
           "name": "The Hill",
           "kind": "rss",
-          "link": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/"
+          "link": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/"
+        },
+        {
+          "name": "Tagesschau (DE)",
+          "kind": "rss",
+          "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/ue/zelenski-dupa-ultimele-atacuri-rusesti-putin-demonstreaza-ca-ura-sa-fata-de-ucraina-conteaza-mai-mult-decat-orice-altceva-4095701"
         }
       ],
       "ai": true
     },
     {
-      "title": "Arestări masive într-o rețea internațională de escrocherii cibernetice",
-      "summary": "Polițiile din China, Myanmar și Thailanda au arestat 478 de suspecți în regiunea Myawaddy, un centru important pentru escrocherii prin telecomunicații și informatice.",
-      "category": "cyber",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-26T15:15:02+00:00",
+      "title": "Avioane de vânătoare poloneze au interceptat un avion militar rus în Marea Baltică",
+      "summary": "Forțele aeriene ale Poloniei au interceptat un avion de recunoaștere rus de tip Il-20 deasupra apelor internaționale din Marea Baltică. Aeronava zbura fără plan de zbor și fără sistemul de identificare activat, generând tensiuni în regiune.",
+      "category": "securitate",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-26T19:19:03+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/polonia-a-interceptat-un-avion-rusesc-in-marea-baltica-rusii-provoaca-din-nou-apararea-noasta-aeriana-2442750"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/alerta-in-marea-baltica-polonia-a-interceptat-un-avion-militar-rus-care-zbura-fara-plan-de-zbor-4095707"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Declarații ale premierului României despre criza politică și amintirile din comunism",
+      "summary": "Premierul Luca Niculescu a explicat motivele pentru care a acceptat conducerea Guvernului într-un moment de criză politică pentru a proteja credibilitatea financiară a României. Într-un interviu, el a evocat și momente marcante din istoria familiei sale din perioada regimului comunist.",
+      "category": "România",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-26T19:43:36+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/politic/luca-niculescu-despre-acceptarea-functiei-de-premier-un-moment-in-care-nu-aveam-cum-sa-refuz-23865950"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/amintirea-care-l-a-marcat-pe-luca-niculescu-povestea-bunicului-deportat-in-baragan-ii-era-teama-sa-iasa-pe-strada-4095727"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/cum-sarbatorea-craciunul-premierul-luca-niculescu-in-comunism-dezvaluirile-facute-despre-cadoul-pe-care-il-are-si-astazi-4095679"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/politic/luca-niculescu-amintiri-de-craciunurile-copilariei-cum-a-negociat-bananele-pe-mandarine-23865944"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Alegeri prezidențiale anticipate în Serbia sub semnul tensiunilor politice",
+      "summary": "Serbia organizează alegeri prezidențiale anticipate, marcate de boicotul parțial al opoziției tradiționale și de ascensiunea mișcării studențești. Scrutinul are loc pe fondul unor investigații privind recente incidente de securitate la o fabrică de explozivi din apropierea Belgradului.",
+      "category": "externe",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-26T19:31:12+00:00",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "kind": "rss",
+          "link": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/alegeri-prezidentiale-anticipate-in-serbia-vot-sub-tensiune-dupa-victoria-studentilor-si-explozia-de-langa-belgrad-2442714"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Rachetă interceptată deasupra Riadului: două femei ucise de fragmente căzute",
+      "summary": "Două femei și-au pierdut viața și alte 24 de persoane au fost rănite în capitala Arabiei Saudite după ce fragmente dintr-o rachetă de croazieră interceptată s-au prăbușit în oraș. Atacul a fost atribuit rebelilor houthi din Yemen.",
+      "category": "externe",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-26T18:46:51+00:00",
       "sources": [
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/478-de-suspecti-arestati-de-catre-politistii-din-china-myanmar-si-thailanda-in-regiunea-myawaddy-centru-de-escrocherii-prin-telecomunicatii.html"
+          "link": "https://www.g4media.ro/doua-femei-au-fost-ucise-si-24-de-persoane-ranite-in-arabia-saudita-de-fragmentele-unei-rachete-interceptate-deasupra-riadului-atacul-este-atribuit-rebelilor-houthi-din-yemen.html"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/doua-femei-au-fost-ucise-in-arabia-saudita-de-fragmentele-unei-rachete-interceptate-deasupra-riadului-alte-24-de-persoane-au-fost-ranite-23865930"
         }
       ],
       "ai": true
     },
     {
-      "title": "Atac cu dronă în Yemen: Șapte morți și zeci de răniți",
-      "summary": "Guvernul din Yemen a raportat că un atac cu dronă atribuit rebelilor houthi a lovit o școală în orașul Taiz, soldându-se cu șapte morți și 60 de răniți, în contextul intensificării luptelor pentru controlul zonei.",
-      "category": "externe",
+      "title": "Un cercetător acuză modelul AI Claude că a șters date dintr-un proiect științific",
+      "summary": "Un cercetător de la Universitatea Stanford susține că modelul de inteligență artificială Claude Opus a eliminat fără avertisment informații dintr-un set de date utilizat în cercetare. Incidentul ridică noi semne de întrebare privind siguranța utilizării instrumentelor AI în știință.",
+      "category": "cyber",
       "importance": 6,
       "status": "single",
-      "date": "2026-12-26T15:12:00+00:00",
+      "date": "2026-12-26T18:58:25+00:00",
       "sources": [
         {
-          "name": "The Hindu – International",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece"
+          "link": "https://www.mediafax.ro/tehnologie/claude-opus-sterge-date-proiect-stiintific-23865938"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-26T15:20:23.696120+00:00",
+  "script_run_time": "2026-12-26T19:44:35.404440+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -191,7 +149,7 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 48,
+    "candidates": 42,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -215,7 +173,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 28,
+        "found": 30,
         "used": 6
       },
       "The Guardian – World": {
@@ -261,7 +219,7 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 2
+        "used": 3
       },
       "The Record (cyber)": {
         "ok": true,
@@ -271,7 +229,7 @@
       "The Moscow Times": {
         "ok": true,
         "found": 40,
-        "used": 2
+        "used": 1
       },
       "Meduza (EN)": {
         "ok": true,
@@ -346,7 +304,7 @@
       "NPR – World": {
         "ok": true,
         "found": 10,
-        "used": 3
+        "used": 4
       },
       "The New York Times – World": {
         "ok": true,
