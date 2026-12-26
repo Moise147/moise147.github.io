@@ -1,81 +1,6 @@
 {
-  "updated": "2026-12-26T08:43:27.827800+00:00",
+  "updated": "2026-12-26T15:20:23.696120+00:00",
   "translations": {
-    "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power": {
-      "title": "António Guterres părăsește ONU după un deceniu între diplomație și limitele puterii",
-      "text": "În ultimul său discurs în fața Adunării Generale a ONU, secretarul general António Guterres nu a ascuns cât de profundă este dezamăgirea sa. Liniile de falie ale lumii se lărgesc, iar fisurile s-au transformat în prăpăstii, a spus el.",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://tass.com/world/2240411": {
-      "title": "Russia, Ukraine to hold exchange of fallen servicemen’s bodies in Gomel Region on Dec. 24",
-      "text": "Ultimul schimb de cadavre ale luptătorilor căzuți a avut loc între Rusia și Ucraina pe 26 noiembrie.",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html": {
-      "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
-      "text": "Der gewaltsame Tod eines Zugbegleiters im Februar hatte bundesweit Entsetzen ausgelöst. Nun zeigen neue Zahlen der deutschen Bahn: Bis Oktober dieses Jahres hat es mehr Angriffe auf Bahn-Beschäftigte gegeben als im Vorjahreszeitraum.",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://tass.com/world/2240409": {
-      "title": "China urges Kiev to understand President Xi Jinping's principles on Ukraine settlement",
-      "text": "Poziția Chinei cu privire la criza din Ucraina rămâne „coerentă și clară”, a declarat purtătorul de cuvânt al Ministerului Afacerilor Externe, Guo Jiakun.",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://tass.com/politics/2240403": {
-      "title": "Russian envoy highlights progress toward peace in Ukraine",
-      "text": "„Eforturile de pace ale președintelui Trump și ale echipei sale continuă odată cu începerea armistițiului de Crăciun și cu avansarea lucrărilor privind pacea și arhitectura de securitate postbelică”, a declarat Kirill Dmitriev.",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://tass.com/economy/2240407": {
-      "title": "High key rate, drone attacks rank as year’s top events for businesses — RSPP",
-      "text": "Potrivit sondajului, 86,1% dintre respondenți au identificat rata-cheie persistent ridicată drept principalul eveniment al anului, în timp ce 84,7% au menționat intensificarea atacurilor cu drone",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://en.yna.co.kr/view/AEN20261224008300320": {
-      "title": "SK hynix seeks to build new office in Seoul's Gangnam district",
-      "text": "SEOUL, Dec. 24 (Yonhap) -- SK hynix Inc. is seeking to build a new office in an ...",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://en.yna.co.kr/view/AEN20261224008200315": {
-      "title": "JCS chief inspects military readiness ahead of year-end holidays",
-      "text": "SEOUL, Dec. 24 (Yonhap) -- South Korea's top military officer visited the Marine...",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss": {
-      "title": "Armistițiul de două zile de Crăciun între Ucraina și Rusia a intrat în vigoare după bombardamente intense",
-      "text": "Ucrainenii speră că primul armistițiu la nivel național din primăvară va aduce o oarecare ușurare la sfârșitul unui alt an de război.",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://tass.com/defense/2240405": {
-      "title": "Foreign-made missile likely used in attack on Leningrad Region — expert",
-      "text": "Denis Fedutinov a menționat că Ucraina a desfășurat anterior rachete de croazieră de fabricație străină",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://kyivindependent.com/the-opposite-of-what-christmas-should-be-a-day-of-death-and-darkness-in-kyiv/": {
-      "title": "„Exact opusul a ceea ce ar trebui să fie Crăciunul” – O zi a morții și a întunericului la Kiev",
-      "text": "AVERTISMENT: Această poveste conține descrieri explicite pe care unii cititori le-ar putea considera tulburătoare. KIEV — Cu doar câteva zile înainte de Crăciun, în ajunul unui armistițiu de sărbători menit să le ofere ucrainenilor șansa de a sărbători alături de cei dragi în pace și liniște, Rusia a lansat unul dintre cele mai ample atacuri în masă.",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://en.yna.co.kr/view/AEN20261224008100315": {
-      "title": "Top women's tennis players ready to put on great show at holiday exhibition in S. Korea",
-      "text": "SEOUL, Dec. 24 (Yonhap) -- They may only be playing in an exhibition event in So...",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://www.euronews.com/video/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma": {
-      "title": "DR Congo: Christmas brings a rare moment of joy to war-hit Goma",
-      "text": "Copiii din Goma, afectată de război, s-au bucurat de un moment rar de veselie festivă, când Moș Crăciun a sosit cu dulciuri, jocuri și distracții de Crăciun. Inițiativa a oferit familiilor o binemeritată pauză de la greutățile conflictului.",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609": {
-      "title": "Two Dead in Ukrainian Drone Strikes on Russia as Christmas Truce Takes Effect",
-      "text": "Atacurile cu drone ucrainene au ucis 2 persoane și au rănit alte 6 în regiunile rusești Rostov și Briansk în noaptea de joi.",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
-    "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf": {
-      "title": "India news: Dense fog descends over New Delhi",
-      "text": "Ceața densă va acoperi și alte state, cum ar fi Uttar Pradesh, Bihar, Punjab și Haryana. În plus, Sheikh Hasina a dat de înțeles că speră să se întoarcă în Bangladesh până pe 26 decembrie seara.",
-      "date": "2026-12-24T08:55:10.846420+00:00"
-    },
     "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html": {
       "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
       "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
@@ -530,6 +455,81 @@
       "title": "Russians hit nine-storey apartment block in Zaporizhzhia: four injured, people may be trapped in flats",
       "text": "Rușii au lovit un bloc de locuințe cu nouă etaje din districtul Khortytskyi din Zaporijia în dimineața zilei de 26 decembrie, rănind patru persoane.",
       "date": "2026-12-26T08:43:27.827800+00:00"
+    },
+    "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece": {
+      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+      "text": "Houthii și-au intensificat eforturile de a cuceri Taiz și au declarat săptămâna aceasta că au capturat Muntele al-Arous, care domină orașul controlat de guvern.",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://t.me/kpszsu/107703": {
+      "title": "🏍 UAV cu reacție la nord de Uman, îndreptat spre regiunea Vinnița.",
+      "text": "🏍 Dronă cu reacție la nord de Uman, îndreptându-se spre regiunea Vinnița.\n🏍 UAV cu reacție la est de Cernigov, îndreptându-se spre sud.\n🏍 Dronă cu reacție în nordul regiunii Rivne, îndreptându-se spre regiunea Volîn.\n🏍 Dronă cu reacție a trecut de Nikolaev dinspre nord, îndreptându-se spre sud.",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://t.me/kpszsu/107702": {
+      "title": "🛵 Drone către Cernigov dinspre nord.",
+      "text": "🛵 Drone în direcția Cernigov dinspre nord.",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf": {
+      "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+      "text": "Teheranul se pregătește pentru o confruntare prelungită cu administrația Trump, pe măsură ce presiunea economică crește. Ar putea blocada SUA să forțeze Iranul să încheie un acord? Sau va declanșa o nouă rundă de escaladare militară?",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/": {
+      "title": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
+      "text": "Potrivit lui Hakkanen, presupusa încălcare a spațiului aerian rus a avut loc în Golful Finlandei, în partea de sud a țării, în largul coastei orașului Porvoo.",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/": {
+      "title": "Vine fiscul: Democrații iau măsuri pentru a se asigura că libertatea de exprimare nu este gratuită",
+      "text": "Acești membri încearcă să garanteze că libertatea de exprimare nu este gratuită pentru mulți dintre cetățenii țării noastre.",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/": {
+      "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+      "text": "Ministerul de Interne al Irakului a dispus o intervenție masivă a forțelor de securitate în capitala țării, după ce o miliție susținută de Iran a amenințat sâmbătă Ambasada SUA din Bagdad.  Ministrul de Interne, Yasser al-Maliki, a dispus ca forțele de securitate ale ministerului să se desfășoare în număr mare în Bagdad, după ce miliția puternic înarmată Kataib Hezbollah i-a avertizat pe locuitori să „rămână cel puțin...",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://www.scmp.com/news/hong-kong/article/3379412/thai-prime-minister-anutin-visits-hong-kongs-che-kung-temple-private-trip": {
+      "title": "Thai prime minister Anutin visits Hong Kong’s Che Kung Temple on private trip",
+      "text": "Prim-ministrul Thailandei a vizitat Templul Che Kung din Hong Kong în timpul unei călătorii private de Crăciun în oraș.\nUn videoclip care circulă pe rețelele de socializare îl arată pe Anutin Charnvirakul ținând o bețișor gigantic de tămâie pentru a-și aduce omagiile la templul din Sha Tin. Soția sa, Thananon, și fiul său, Seranee, stau lângă el.\nVineri, Anutin a postat pe Facebook o fotografie a unei plăci de rugăciune din lemn pe care apare numele său chinezesc, Chen Xiyao, și numărul 0032 – o referire la el ca fiind al 32-lea prim-ministru al...",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://t.me/kpszsu/107701": {
+      "title": "🏍 O dronă cu reacție se îndreaptă spre Kiev dinspre est.",
+      "text": "🏍 O dronă cu propulsie cu reacție se îndreaptă spre Kiev dinspre est.",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/": {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "text": "Kali Linux a lansat versiunea 2026.4, ultima sa actualizare a anului, introducând cinci noi instrumente de hacking, mediul desktop GNOME 51, numeroase actualizări de securitate și îmbunătățirea suportului Kali NetHunter pentru smartwatch-uri. [...]",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss": {
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "text": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://t.me/kpszsu/107700": {
+      "title": "🚀BOMBE GHIDATE pentru regiunea Harkov.",
+      "text": "🚀BOMBE GHIDATE pentru regiunea Harkov.",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/": {
+      "title": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched",
+      "text": "Iranul a promis că va distruge infrastructura IA a SUA dacă vor fi reluate atacurile împotriva Republicii Islamice, lucru pe care președintele Trump a declarat că îl ia în considerare, în timp ce războiul se apropie de pragul de 10 luni. Corpul Gardienilor Revoluției Islamice (IRGC), forța militară influentă a regimului, a lansat vineri, în cadrul unei conferințe de presă, amenințarea de a viza activele IA ale SUA...",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html": {
+      "title": "În Rusia, costul uman al războiului lui Putin este suportat departe de Moscova",
+      "text": "În zonele îndepărtate, mai sărace, de pe întinderea vastă a Rusiei, moartea a mii de soldați trimiși să lupte în Ucraina lasă o amprentă de neșters asupra orașelor și satelor.",
+      "date": "2026-12-26T15:20:23.696120+00:00"
+    },
+    "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon": {
+      "title": "America de Sud se confruntă cu fenomenul meteorologic El Niño",
+      "text": "Oficialii ecuadorieni spun că cel puțin 17 persoane au murit în urma alunecărilor de teren provocate de ploile torențiale asociate fenomenului meteorologic El Niño. Dezastrul survine în contextul în care o alunecare de nămol din statul vecin Peru s-a soldat cu peste 70 de victime, iar râul Paraguay a atins niveluri record în capitala Asunción. Dar ce este mai exact El Niño și cum declanșează astfel de fenomene meteorologice extreme? Jack Pownall explică.",
+      "date": "2026-12-26T15:20:23.696120+00:00"
     }
   },
   "archived": {
@@ -1410,7 +1410,48 @@
     "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html": "2026-12-26T08:43:27.827800+00:00",
     "https://t.me/AMK_Mapping/42540": "2026-12-26T08:43:27.827800+00:00",
     "https://t.me/AMK_Mapping/42539": "2026-12-26T08:43:27.827800+00:00",
-    "https://www.pravda.com.ua/eng/news/2026/12/26/8069492/": "2026-12-26T08:43:27.827800+00:00"
+    "https://www.pravda.com.ua/eng/news/2026/12/26/8069492/": "2026-12-26T08:43:27.827800+00:00",
+    "https://www.mediafax.ro/stirile-zilei/nigeria-cel-putin-20-de-morti-in-urma-unei-busculade-la-un-eveniment-de-craciun-al-doilea-incident-mortal-in-doua-zile-23865899": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.mediafax.ro/politic/psd-critica-decizia-aur-de-a-contesta-bugetul-pe-2027-la-curtea-constitutionala-scandalul-a-fost-si-ramane-specialitatea-sa-23865897": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.g4media.ro/478-de-suspecti-arestati-de-catre-politistii-din-china-myanmar-si-thailanda-in-regiunea-myawaddy-centru-de-escrocherii-prin-telecomunicatii.html": "2026-12-26T15:20:23.696120+00:00",
+    "https://hotnews.ro/doua-statistici-din-rusia-lui-putin-dupa-ani-de-razboi-arata-ceea-ce-kremlinul-incearca-sa-minimalizeze-2442588": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.g4media.ro/pakistanul-interzice-postului-al-jazeera-sa-si-desfasoare-activitatea-in-tara-intr-o-masura-care-submineaza-libertatea-presei.html": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.g4media.ro/psd-condamnam-populismul-iresponsabil-al-aur-care-ataca-bugetul-pentru-2027-din-care-se-platesc-pensii-si-alocatii-mai-mari.html": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.g4media.ro/aston-villa-deschide-boxing-day-cu-o-victorie-in-fata-lui-leeds-united-trupa-lui-unai-emery-e-neinvinsa-de-13-etape.html": "2026-12-26T15:20:23.696120+00:00",
+    "https://hotnews.ro/russia-today-videoclip-de-craciun-in-care-afirma-ca-nato-pregateste-copiii-pentru-razboi-e-placut-sa-mori-in-transee-atat-de-departe-de-casa-2442623": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.digi24.ro/stiri/externe/ue/volodimir-zelenski-avertizeaza-ca-rusia-pregateste-un-nou-atac-de-amploare-impotriva-ucrainei-fac-stocuri-de-rachete-4095583": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.g4media.ro/studiu-modernizarea-stalpilor-de-electricitate-din-nord-estul-bulgariei-a-dus-la-reducerea-mortalitatii-pasarilor-cu-92.html": "2026-12-26T15:20:23.696120+00:00",
+    "https://hotnews.ro/foto-ai-ul-incepe-sa-ia-joburile-mecanicilor-a-fost-lansat-robotul-care-schimba-rotile-2442609": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.g4media.ro/video-300-de-persoane-s-au-autoevacuat-dintr-un-hipermarket-din-bucuresti-in-urma-actionarii-involuntare-a-unui-buton-de-alarmare.html": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.mediafax.ro/economic/amazon-pierde-tot-mai-mult-teren-in-fata-starlink-in-cursa-pentru-internetul-prin-satelit-23865891": "2026-12-26T15:20:23.696120+00:00",
+    "https://hotnews.ro/ce-se-intampla-acum-in-kiev-dupa-armistitiu-zelenski-indica-11-rachete-balistice-inclusiv-nord-coreene-si-spune-ce-asteptare-are-de-la-sua-2442590": "2026-12-26T15:20:23.696120+00:00",
+    "https://hotnews.ro/a-doua-iesire-in-spatiu-pentru-repararea-defectiunii-de-pe-statia-internationala-un-dispozitiv-nu-a-putut-fi-demontat-din-prima-incercare-2442593": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.mediafax.ro/stirile-zilei/victor-negrescu-interviu-in-presa-internationala-la-20-de-ani-de-la-aderarea-romaniei-la-ue-fara-fonduri-europene-avem-o-problema-bugetara-23865892": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.digi24.ro/stiri/externe/sua/trump-despre-o-posibila-implicare-a-moscovei-in-exploziile-din-serbia-de-ce-ar-fi-rusia-de-ce-ar-fi-cineva-pe-care-l-am-cunoaste-4095577": "2026-12-26T15:20:23.696120+00:00",
+    "https://hotnews.ro/val-de-canicula-istoric-de-craciun-tara-unde-s-au-inregistrat-366-de-grade-celsius-record-al-ultimilor-83-de-ani-2442573": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.digi24.ro/stiri/externe/ue-si-nato-alaturi-de-finlanda-dupa-ce-a-doborat-o-racheta-ruseasca-intrata-in-spatiul-sau-aerian-reactia-liderilor-europeni-4095539": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.digi24.ro/stiri/externe/moldova/cadouri-pentru-maia-sandu-ce-obiecte-de-lux-arta-si-simboluri-culturale-a-primit-presedinta-republicii-moldova-in-2026-4095537": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.digi24.ro/stiri/externe/rusia/opt-ani-de-inchisoare-pentru-doi-euro-o-rusoaica-merge-dupa-gratii-pentru-ca-a-sponsorizat-terorismul-4095507": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.mediafax.ro/stirile-zilei/ninsori-abundente-in-japonia-peste-200-de-zboruri-au-fost-anulate-pe-fondul-conditiilor-meteo-23865889": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.digi24.ro/stiri/actualitate/social/inconstienta-pe-munte-in-ziua-de-craciun-turisti-salvati-in-apropierea-varfului-omu-dupa-ce-s-au-aventurat-fara-echipament-adecvat-4095515": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.mediafax.ro/politic/curtea-constitutionala-a-stabilit-cand-va-analiza-sesizarea-aur-privind-bugetul-pe-2027-23865886": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece": "2026-12-26T15:20:23.696120+00:00",
+    "https://t.me/kpszsu/107703": "2026-12-26T15:20:23.696120+00:00",
+    "https://t.me/kpszsu/107702": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf": "2026-12-26T15:20:23.696120+00:00",
+    "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/": "2026-12-26T15:20:23.696120+00:00",
+    "https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/": "2026-12-26T15:20:23.696120+00:00",
+    "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.scmp.com/news/hong-kong/article/3379412/thai-prime-minister-anutin-visits-hong-kongs-che-kung-temple-private-trip": "2026-12-26T15:20:23.696120+00:00",
+    "https://t.me/kpszsu/107701": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss": "2026-12-26T15:20:23.696120+00:00",
+    "https://t.me/kpszsu/107700": "2026-12-26T15:20:23.696120+00:00",
+    "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html": "2026-12-26T15:20:23.696120+00:00",
+    "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon": "2026-12-26T15:20:23.696120+00:00"
   },
   "last_digest_date": "2026-12-25",
   "alerted": {},

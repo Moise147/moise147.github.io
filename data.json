@@ -1,22 +1,43 @@
 {
   "news": [
     {
-      "title": "Atacuri rusești asupra Ucrainei la expirarea armistițiului de Crăciun",
-      "summary": "Rusia a lansat atacuri cu rachete și drone asupra unor orașe ucrainene, inclusiv Kiev și Zaporijia, la scurt timp după expirarea armistițiului de scurtă durată de Crăciun. În Zaporijia, un bloc de locuințe a fost lovit, provocând răniți și pagube semnificative.",
+      "title": "Incident aerian în Finlanda: O rachetă rusească a fost doborâtă",
+      "summary": "Uniunea Europeană și NATO și-au exprimat solidaritatea cu Finlanda după ce aceasta a doborât o rachetă de croazieră rusească intrată în spațiul său aerian în Golful Finlandei. Helsinki a inițiat discuții cu Moscova, estimările preliminare indicând că încălcarea ar putea fi neintenționată.",
+      "category": "securitate",
+      "importance": 9,
+      "status": "confirmed",
+      "date": "2026-12-26T15:01:42+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/ue-si-nato-alaturi-de-finlanda-dupa-ce-a-doborat-o-racheta-ruseasca-intrata-in-spatiul-sau-aerian-reactia-liderilor-europeni-4095539"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Războiul din Ucraina: Sfârșitul armistițiului de Crăciun și riscul unor noi atacuri",
+      "summary": "Imediat după încheierea armistițiului de scurtă durată de Crăciun, atacurile rusești s-au reluat, lăsând mii de locuințe din Kiev fără căldură. Președintele Volodimir Zelenski a avertizat că Rusia acumulează rachete pentru a pregăti un nou atac de amploare la sfârșitul anului.",
       "category": "război",
       "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-26T08:30:50+00:00",
+      "date": "2026-12-26T14:54:49+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.g4media.ro/explozii-la-kiev-la-putin-peste-o-ora-dupa-expirarea-armistitiului-de-craciun.html"
+          "link": "https://www.digi24.ro/stiri/externe/ue/volodimir-zelenski-avertizeaza-ca-rusia-pregateste-un-nou-atac-de-amploare-impotriva-ucrainei-fac-stocuri-de-rachete-4095583"
         },
         {
-          "name": "Ukrainska Pravda (EN)",
+          "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069492/"
+          "link": "https://hotnews.ro/ce-se-intampla-acum-in-kiev-dupa-armistitiu-zelenski-indica-11-rachete-balistice-inclusiv-nord-coreene-si-spune-ce-asteptare-are-de-la-sua-2442590"
         },
         {
           "name": "BBC News – World",
@@ -27,12 +48,12 @@
       "ai": true
     },
     {
-      "title": "Evoluții pe frontul din Ucraina și planurile Moscovei pentru extinderea armatei",
-      "summary": "Președintele rus Vladimir Putin a ordonat încorporarea a 286.000 de recruți în 2027, menținând un ritm ridicat de extindere a efectivelor militare. Între timp, oficialii occidentali notează că Rusia folosește echipamente militare învechite, în timp ce capitalele europene analizează posibile cadre de securitate viitoare.",
+      "title": "Efectele economice și militare ale războiului asupra Rusiei",
+      "summary": "Oficialii occidentali susțin că Rusia folosește echipamente militare învechite, în timp ce analizele economice arată o creștere a furturilor din magazine pe fondul înrăutățirii situației financiare. Costul uman ridicat al conflictului continuă să afecteze puternic regiunile sărace din Federația Rusă.",
       "category": "război",
       "importance": 8,
       "status": "confirmed",
-      "date": "2026-12-26T08:43:27.827800+00:00",
+      "date": "2026-12-26T15:20:23.696120+00:00",
       "sources": [
         {
           "name": "CNN – Top Stories",
@@ -40,110 +61,125 @@
           "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
         },
         {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/putin-ordona-incorporarea-a-286-000-de-rusi-in-2027-al-doilea-cel-mai-mare-contingent-din-ultimii-zece-ani-23865801"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/ue/planurile-europei-pentru-un-acord-de-securitate-cu-rusia-vrem-pace-dar-nu-cu-orice-pret-foreign-policy-4091739"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Presa spaniolă despre provocările de securitate ale României la Marea Neagră",
-      "summary": "Publicația spaniolă El Pais remarcă intensificarea misiunilor de patrulare și apărare ale României în fața dronelor și a altor amenințări venite dinspre Ucraina și Marea Neagră, context marcat de o creștere semnificativă a alertelor față de anul trecut.",
-      "category": "securitate",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-26T08:42:14+00:00",
-      "sources": [
-        {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/romania-la-vanatoare-de-drone-rusesti-de-cinci-ori-mai-multe-misiuni-decat-anul-trecut-provocarile-de-securitate-in-atentia-unei-mari-publicatii-spaniole-2442355"
+          "link": "https://hotnews.ro/doua-statistici-din-rusia-lui-putin-dupa-ani-de-razboi-arata-ceea-ce-kremlinul-incearca-sa-minimalizeze-2442588"
+        },
+        {
+          "name": "The New York Times – World",
+          "kind": "rss",
+          "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Tensiuni crescute între Statele Unite și Cuba",
-      "summary": "O navă de război a Marinei SUA a fost observată în largul coastelor Cubei, alimentând îngrijorările legate de o posibilă intervenție și amplificând tensiunile diplomatice dintre Washington și Havana.",
-      "category": "externe",
+      "title": "PSD critică demersul AUR de contestare a bugetului pe 2027",
+      "summary": "Partidul Social Democrat a criticat decizia AUR de a ataca legea bugetului de stat pe 2027 la Curtea Constituțională, calificând demersul drept populism iresponsabil. Între timp, CCR a stabilit termenul pentru analizarea sesizării.",
+      "category": "politică",
       "importance": 7,
       "status": "confirmed",
-      "date": "2026-12-26T08:39:35+00:00",
+      "date": "2026-12-26T15:16:04+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/politic/psd-critica-decizia-aur-de-a-contesta-bugetul-pe-2027-la-curtea-constitutionala-scandalul-a-fost-si-ramane-specialitatea-sa-23865897"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/psd-condamnam-populismul-iresponsabil-al-aur-care-ataca-bugetul-pentru-2027-din-care-se-platesc-pensii-si-alocatii-mai-mari.html"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/politic/curtea-constitutionala-a-stabilit-cand-va-analiza-sesizarea-aur-privind-bugetul-pe-2027-23865886"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Alerta aeriană în Ucraina: Activitatea dronelor și a bombelor ghidate",
+      "summary": "Potrivit rapoartelor Forțelor Aeriene ale Ucrainei preluate din canalele Telegram, mai multe drone cu reacție și vehicule aeriene fără pilot au fost semnalate în mai multe regiuni, îndreptându-se spre Kiev, Cernigov și alte orașe, fiind lansate și bombe ghidate în Harkov.",
+      "category": "război",
+      "importance": 7,
+      "status": "unverified",
+      "date": "2026-12-26T15:09:52+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/107703"
+        },
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/107702"
+        },
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/107701"
+        },
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/107700"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Irak: Desfășurare masivă a forțelor de securitate după amenințări la adresa Ambasadei SUA",
+      "summary": "Ministerul de Interne al Irakului a ordonat mobilizarea trupelor de securitate la Bagdad, după ce o miliție susținută de Iran, Kataib Hezbollah, a amenințat Ambasada Statelor Unite.",
+      "category": "externe",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-26T14:58:04+00:00",
+      "sources": [
+        {
+          "name": "The Hill",
+          "kind": "rss",
+          "link": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Arestări masive într-o rețea internațională de escrocherii cibernetice",
+      "summary": "Polițiile din China, Myanmar și Thailanda au arestat 478 de suspecți în regiunea Myawaddy, un centru important pentru escrocherii prin telecomunicații și informatice.",
+      "category": "cyber",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-26T15:15:02+00:00",
       "sources": [
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/o-nava-militara-americana-observata-in-apropierea-cubei-pe-fondul-temerilor-privind-o-interventie-militara.html"
-        },
-        {
-          "name": "Asia Times",
-          "kind": "rss",
-          "link": "https://asiatimes.com/2026/12/cuba-and-the-basics-of-a-coup-detat/"
+          "link": "https://www.g4media.ro/478-de-suspecti-arestati-de-catre-politistii-din-china-myanmar-si-thailanda-in-regiunea-myawaddy-centru-de-escrocherii-prin-telecomunicatii.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Atac Boko Haram în Ciad: zeci de militari uciși",
-      "summary": "Cel puțin 56 de soldați din Ciad au fost uciși într-un atac atribuit miliției jihadiste Boko Haram, în apropierea graniței cu Niger, marcând o reizbucnire gravă a violențelor în regiunea Lacului Ciad.",
+      "title": "Atac cu dronă în Yemen: Șapte morți și zeci de răniți",
+      "summary": "Guvernul din Yemen a raportat că un atac cu dronă atribuit rebelilor houthi a lovit o școală în orașul Taiz, soldându-se cu șapte morți și 60 de răniți, în contextul intensificării luptelor pentru controlul zonei.",
       "category": "externe",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-26T08:38:19+00:00",
-      "sources": [
-        {
-          "name": "Tagesschau (DE)",
-          "kind": "rss",
-          "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html"
-        },
-        {
-          "name": "BBC News – World",
-          "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Provocări în lanțul de aprovizionare pentru rachetele interceptoare Patriot",
-      "summary": "Producția rachetelor interceptoare Patriot necesită până la 36 de luni, punând presiune pe stocurile Statelor Unite în contextul utilizării intense a acestora și al sprijinului acordat Ucrainei.",
-      "category": "securitate",
-      "importance": 7,
+      "importance": 6,
       "status": "single",
-      "date": "2026-12-26T08:35:49+00:00",
+      "date": "2026-12-26T15:12:00+00:00",
       "sources": [
         {
-          "name": "Mediafax",
+          "name": "The Hindu – International",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/ft-de-ce-dureaza-36-de-luni-productia-unei-rachete-interceptoare-patriot-23865800"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Licitație de un miliard de lei pentru refacerea brațului Bala al Dunării",
-      "summary": "Autoritățile române pregătesc lucrări majore de infrastructură la brațul Bala al Dunării pentru a asigura debitul necesar navigației și funcționării Centralei de la Cernavodă, puternic afectate de secetă.",
-      "category": "economie",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-26T07:51:24+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/social/licitatie-de-aproape-1-miliard-de-lei-pentru-refacerea-bratului-bala-al-dunarii-proiectul-esential-dupa-seceta-care-a-afectat-centrala-de-la-cernavoda-23865792"
+          "link": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-26T08:43:27.827800+00:00",
+  "script_run_time": "2026-12-26T15:20:23.696120+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -155,11 +191,11 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 44,
+    "candidates": 48,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 20,
+        "found": 19,
         "used": 6
       },
       "AMK Mapping": {
@@ -175,11 +211,11 @@
       "Kiber Boroshno": {
         "ok": true,
         "found": 16,
-        "used": 6
+        "used": 5
       },
       "BBC News – World": {
         "ok": true,
-        "found": 25,
+        "found": 28,
         "used": 6
       },
       "The Guardian – World": {
@@ -225,7 +261,7 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 1
+        "used": 2
       },
       "The Record (cyber)": {
         "ok": true,
@@ -235,12 +271,12 @@
       "The Moscow Times": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 2
       },
       "Meduza (EN)": {
         "ok": true,
         "found": 30,
-        "used": 6
+        "used": 1
       },
       "TASS (EN)": {
         "ok": true,
@@ -270,7 +306,7 @@
       "EUobserver": {
         "ok": true,
         "found": 20,
-        "used": 0
+        "used": 3
       },
       "Tagesschau (DE)": {
         "ok": true,
@@ -350,7 +386,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 4
       },
       "South China Morning Post – China": {
         "ok": true,
@@ -360,12 +396,12 @@
       "The Diplomat (Asia-Pacific/security)": {
         "ok": true,
         "found": 40,
-        "used": 2
+        "used": 1
       },
       "Asia Times": {
         "ok": true,
         "found": 20,
-        "used": 2
+        "used": 1
       },
       "Yonhap (Coreea de Sud)": {
         "ok": true,

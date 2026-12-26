@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-26T08:43:27.827800+00:00",
+  "generated": "2026-12-26T15:20:23.696120+00:00",
   "day": "2026-12-26",
-  "count": 42,
+  "count": 60,
   "topics": [
     {
       "title": "Finlanda suspectează că un avion militar rus i-a încălcat spațiul aerian. Incidentul vine după interceptarea unei rachete",
@@ -93,6 +93,57 @@
       "id": "t4"
     },
     {
+      "title": "Volodimir Zelenski avertizează că Rusia pregătește un nou atac de amploare împotriva Ucrainei: „Fac stocuri de rachete”",
+      "summary": "Președintele Volodimir Zelenski a avertizat că Rusia pregătește un alt atac de amploare împotriva Ucrainei în ultimele zile ale anului, invocând rapoarte ale serviciilor de informații potrivit cărora Moscova acumulează rachete, relatează Kyiv Post.",
+      "date": "2026-12-26T14:54:49+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Volodimir Zelenski avertizează că Rusia pregătește un nou atac de amploare împotriva Ucrainei: „Fac stocuri de rachete”",
+          "link": "https://www.digi24.ro/stiri/externe/ue/volodimir-zelenski-avertizeaza-ca-rusia-pregateste-un-nou-atac-de-amploare-impotriva-ucrainei-fac-stocuri-de-rachete-4095583",
+          "source": "Digi24",
+          "date": "2026-12-26T14:54:49+00:00"
+        }
+      ],
+      "id": "t5"
+    },
+    {
+      "title": "Kiev, după armistițiu: Zelenski indică 11 rachete balistice, inclusiv nord-coreene",
+      "summary": "Mii de blocuri de locuințe din Kiev nu aveau căldură sâmbătă, în contextul reluării atacurilor rusești asupra Ucrainei imediat după încheierea armistițiului de Crăciun, care a permis o reducere semnificativă a ostilităților timp de 48 de ore, în ciuda încălcărilor semnalate.",
+      "date": "2026-12-26T14:30:58+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Kiev, după armistițiu: Zelenski indică 11 rachete balistice, inclusiv nord-coreene",
+          "link": "https://hotnews.ro/ce-se-intampla-acum-in-kiev-dupa-armistitiu-zelenski-indica-11-rachete-balistice-inclusiv-nord-coreene-si-spune-ce-asteptare-are-de-la-sua-2442590",
+          "source": "HotNews.ro",
+          "date": "2026-12-26T14:30:58+00:00"
+        }
+      ],
+      "id": "t6"
+    },
+    {
+      "title": "UE și NATO, alături de Finlanda după ce a doborât o rachetă rusească intrată în spațiul său aerian. Reacția liderilor europeni",
+      "summary": "UE și NATO își exprimă solidaritatea cu Finlanda după ce aceasta a doborât o rachetă de croazieră rusească intrată în spațiul său aerian. Liderii europeni au condamnat incidentul și au cerut consolidarea apărării flancului estic al Europei, notează Politico.",
+      "date": "2026-12-26T13:52:15+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "UE și NATO, alături de Finlanda după ce a doborât o rachetă rusească intrată în spațiul său aerian. Reacția liderilor europeni",
+          "link": "https://www.digi24.ro/stiri/externe/ue-si-nato-alaturi-de-finlanda-dupa-ce-a-doborat-o-racheta-ruseasca-intrata-in-spatiul-sau-aerian-reactia-liderilor-europeni-4095539",
+          "source": "Digi24",
+          "date": "2026-12-26T13:52:15+00:00"
+        }
+      ],
+      "id": "t7"
+    },
+    {
       "title": "🏍 Drone cu reacție din Marea Neagră în regiunea Nikolaev, în zona Berezanka",
       "summary": "🏍 Drone cu reacție din Marea Neagră în regiunea Nikolaev, în zona Berezanka",
       "date": "2026-12-26T08:27:09+00:00",
@@ -107,7 +158,7 @@
           "date": "2026-12-26T08:27:09+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t8"
     },
     {
       "title": "Urmările atacurilor nocturne cu drone cu reacție rusești Geran-5 asupra unei întreprinderi necunoscute din raionul Korosten al regiunii Jîtomîr, Ucraina de Vest",
@@ -124,7 +175,98 @@
           "date": "2026-12-26T08:07:27+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t9"
+    },
+    {
+      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+      "summary": "Houthii și-au intensificat eforturile de a cuceri Taiz și au declarat săptămâna aceasta că au capturat Muntele al-Arous, care domină orașul controlat de guvern.",
+      "date": "2026-12-26T15:12:00+00:00",
+      "sources": [
+        "The Hindu – International"
+      ],
+      "items": [
+        {
+          "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+          "link": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
+          "source": "The Hindu – International",
+          "date": "2026-12-26T15:12:00+00:00"
+        }
+      ],
+      "id": "t10"
+    },
+    {
+      "title": "Două statistici din Rusia lui Putin după ani de război arată ceea ce Kremlinul încearcă să minimalizeze",
+      "summary": "Moscova a spus că economia țării este în stare bună și că inflația este sub control. Realitatea arată altfel, potrivit cifrelor publicate de presa din Rusia. Rusia înregistrează o creștere puternică a furturilor din magazine, pe fondul înrăutățirii situației economice, scrie publicația independentă The Moscow Times.",
+      "date": "2026-12-26T15:09:04+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Două statistici din Rusia lui Putin după ani de război arată ceea ce Kremlinul încearcă să minimalizeze",
+          "link": "https://hotnews.ro/doua-statistici-din-rusia-lui-putin-dupa-ani-de-razboi-arata-ceea-ce-kremlinul-incearca-sa-minimalizeze-2442588",
+          "source": "HotNews.ro",
+          "date": "2026-12-26T15:09:04+00:00"
+        }
+      ],
+      "id": "t11"
+    },
+    {
+      "title": "🛵 Drone către Cernigov dinspre nord.",
+      "summary": "🛵 Drone în direcția Cernigov dinspre nord.",
+      "date": "2026-12-26T15:06:02+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🛵 Drone către Cernigov dinspre nord.",
+          "link": "https://t.me/kpszsu/107702",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-26T15:06:02+00:00"
+        },
+        {
+          "title": "🏍 Drone cu reacție spre Odesa dinspre nord",
+          "link": "https://t.me/kpszsu/107615",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-26T08:23:13+00:00"
+        }
+      ],
+      "id": "t12"
+    },
+    {
+      "title": "Victor Negrescu, interviu în presa internațională, la 20 de ani de la aderarea României la UE: Fără fonduri europene, avem o problemă bugetară",
+      "summary": "Europarlamentarul PSD Victor Negrescu a acordat un interviu publicației France 24 cu prilejul împlinii a 20 de ani de la aderarea României la Uniunea Europeană. Acesta a subliniat dezvoltarea României în aceste două decenii, necesitatea fondurilor europene și presiunile impuse de amenințările hibride.",
+      "date": "2026-12-26T14:22:09+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Victor Negrescu, interviu în presa internațională, la 20 de ani de la aderarea României la UE: Fără fonduri europene, avem o problemă bugetară",
+          "link": "https://www.mediafax.ro/stirile-zilei/victor-negrescu-interviu-in-presa-internationala-la-20-de-ani-de-la-aderarea-romaniei-la-ue-fara-fonduri-europene-avem-o-problema-bugetara-23865892",
+          "source": "Mediafax",
+          "date": "2026-12-26T14:22:09+00:00"
+        }
+      ],
+      "id": "t13"
+    },
+    {
+      "title": "În Rusia, costul uman al războiului lui Putin este suportat departe de Moscova",
+      "summary": "În zonele îndepărtate, mai sărace, de pe întinderea vastă a Rusiei, moartea a mii de soldați trimiși să lupte în Ucraina lasă o amprentă de neșters asupra orașelor și satelor.",
+      "date": "2026-12-26T14:20:05+00:00",
+      "sources": [
+        "The New York Times – World"
+      ],
+      "items": [
+        {
+          "title": "În Rusia, costul uman al războiului lui Putin este suportat departe de Moscova",
+          "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-26T14:20:05+00:00"
+        }
+      ],
+      "id": "t14"
     },
     {
       "title": "Putin ordonă încorporarea a 286.000 de ruși în 2027, al doilea cel mai mare contingent din ultimii zece ani",
@@ -141,7 +283,7 @@
           "date": "2026-12-26T08:38:13+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t15"
     },
     {
       "title": "FT: De ce durează 36 de luni producția unei rachete interceptoare Patriot",
@@ -158,7 +300,7 @@
           "date": "2026-12-26T08:35:49+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t16"
     },
     {
       "title": "Rusia a atacat Kiev la o oră după expirarea armistițiului de Crăciun / O parte din oraș, lasată fără apă",
@@ -175,24 +317,7 @@
           "date": "2026-12-26T08:30:50+00:00"
         }
       ],
-      "id": "t9"
-    },
-    {
-      "title": "🏍 Drone cu reacție spre Odesa dinspre nord",
-      "summary": "🏍 Drone cu reacție spre Odesa dinspre nord",
-      "date": "2026-12-26T08:23:13+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🏍 Drone cu reacție spre Odesa dinspre nord",
-          "link": "https://t.me/kpszsu/107615",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-26T08:23:13+00:00"
-        }
-      ],
-      "id": "t10"
+      "id": "t17"
     },
     {
       "title": "Explozii la Kiev la puțin peste o oră după încheierea armistițiului de Crăciun dintre Rusia și Ucraina",
@@ -209,7 +334,75 @@
           "date": "2026-12-26T00:38:50+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t18"
+    },
+    {
+      "title": "🏍 UAV cu reacție la nord de Uman, îndreptat spre regiunea Vinnița.",
+      "summary": "🏍 Dronă cu reacție la nord de Uman, îndreptându-se spre regiunea Vinnița. 🏍 UAV cu reacție la est de Cernigov, îndreptându-se spre sud. 🏍 Dronă cu reacție în nordul regiunii Rivne, îndreptându-se spre regiunea Volîn. 🏍 Dronă cu reacție a trecut de Nikolaev dinspre nord, îndreptându-se spre sud.",
+      "date": "2026-12-26T15:09:52+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 UAV cu reacție la nord de Uman, îndreptat spre regiunea Vinnița.",
+          "link": "https://t.me/kpszsu/107703",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-26T15:09:52+00:00"
+        }
+      ],
+      "id": "t19"
+    },
+    {
+      "title": "Televiziunea de stat rusă publică un clip în germană în care spune că NATO pregătește copiii pentru război: „E plăcut să mori în tranșee, atât de departe de casă”",
+      "summary": "„Un cadou de Crăciun din partea NATO” este numele sub care televiziunea de stat Russia Today a publicat, pe 23 decembrie, un videoclip în limba germană, cu subtitrare în limba rusă, în care susține că NATO pregătește copiii europeni pentru război.",
+      "date": "2026-12-26T14:58:57+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Televiziunea de stat rusă publică un clip în germană în care spune că NATO pregătește copiii pentru război: „E plăcut să mori în tranșee, atât de departe de casă”",
+          "link": "https://hotnews.ro/russia-today-videoclip-de-craciun-in-care-afirma-ca-nato-pregateste-copiii-pentru-razboi-e-placut-sa-mori-in-transee-atat-de-departe-de-casa-2442623",
+          "source": "HotNews.ro",
+          "date": "2026-12-26T14:58:57+00:00"
+        }
+      ],
+      "id": "t20"
+    },
+    {
+      "title": "🏍 O dronă cu reacție se îndreaptă spre Kiev dinspre est.",
+      "summary": "🏍 O dronă cu propulsie cu reacție se îndreaptă spre Kiev dinspre est.",
+      "date": "2026-12-26T14:37:33+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 O dronă cu reacție se îndreaptă spre Kiev dinspre est.",
+          "link": "https://t.me/kpszsu/107701",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-26T14:37:33+00:00"
+        }
+      ],
+      "id": "t21"
+    },
+    {
+      "title": "Cadouri pentru Maia Sandu: ce obiecte de lux, artă și simboluri culturale a primit președinta Republicii Moldova în 2026",
+      "summary": "Președinta Republicii Moldova, Maia Sandu, a primit 13 cadouri protocolare în perioada iulie-septembrie 2026, în valoare totală de 23.620 de lei.",
+      "date": "2026-12-26T13:51:06+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Cadouri pentru Maia Sandu: ce obiecte de lux, artă și simboluri culturale a primit președinta Republicii Moldova în 2026",
+          "link": "https://www.digi24.ro/stiri/externe/moldova/cadouri-pentru-maia-sandu-ce-obiecte-de-lux-arta-si-simboluri-culturale-a-primit-presedinta-republicii-moldova-in-2026-4095537",
+          "source": "Digi24",
+          "date": "2026-12-26T13:51:06+00:00"
+        }
+      ],
+      "id": "t22"
     },
     {
       "title": "Crypto România: ANAF a publicat în Monitorul Oficial Procedura de înregistrare a operatorilor de criptoactive, raportarea tranzacțiilor utilizatorilor. Formularul 709",
@@ -226,7 +419,7 @@
           "date": "2026-12-26T08:28:51+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t23"
     },
     {
       "title": "Planurile Europei pentru un acord de securitate cu Rusia. „Vrem pace, dar nu cu orice preț” (Foreign Policy)",
@@ -243,7 +436,7 @@
           "date": "2026-12-26T08:22:16+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t24"
     },
     {
       "title": "Ukraine's population has decreased to just 21 million, according to Former Ukrainian Prosecutor General Yuriy Lutsenko.",
@@ -260,7 +453,7 @@
           "date": "2026-12-26T08:05:50+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t25"
     },
     {
       "title": "VIDEO | INTERVIU „Ce faci cu dorul care rămâne?” / Rachel Tâpârjan, regizoarea din Marea Britanie adoptată dintr-un orfelinat din Brăila, despre cei 6 ani de filmări în România, în căutarea propriilor rădăcini, și despre o mamă pe care nu a mai apucat să o cunoască / „Rachel din partea britanică, Tâpârjan din partea românească. Eu sunt amândouă”",
@@ -277,7 +470,500 @@
           "date": "2026-12-26T07:43:52+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t26"
+    },
+    {
+      "title": "Nigeria: Cel puțin 20 de morți în urma unei busculade la un eveniment de Crăciun. Al doilea incident mortal în două zile",
+      "summary": "Cel puțin 20 de persoane au murit și mai multe au fost rănite sâmbătă, în statul Bauchi din nordul Nigeriei, după o busculadă produsă în timpul unui eveniment anual de Crăciun la care urmau să fie împărțite cadouri.",
+      "date": "2026-12-26T15:17:24+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Nigeria: Cel puțin 20 de morți în urma unei busculade la un eveniment de Crăciun. Al doilea incident mortal în două zile",
+          "link": "https://www.mediafax.ro/stirile-zilei/nigeria-cel-putin-20-de-morti-in-urma-unei-busculade-la-un-eveniment-de-craciun-al-doilea-incident-mortal-in-doua-zile-23865899",
+          "source": "Mediafax",
+          "date": "2026-12-26T15:17:24+00:00"
+        }
+      ],
+      "id": "t27"
+    },
+    {
+      "title": "PSD critică decizia AUR de a contesta bugetul pe 2027 la Curtea Constituțională: „Scandalul a fost și rămâne specialitatea sa”",
+      "summary": "Partidul Social Democrat (PSD) a criticat sâmbătă decizia AUR de a contesta la Curtea Constituțională bugetul de stat pe 2027, acuzând formațiunea condusă de George Simion de „populism iresponsabil”.",
+      "date": "2026-12-26T15:16:04+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "PSD critică decizia AUR de a contesta bugetul pe 2027 la Curtea Constituțională: „Scandalul a fost și rămâne specialitatea sa”",
+          "link": "https://www.mediafax.ro/politic/psd-critica-decizia-aur-de-a-contesta-bugetul-pe-2027-la-curtea-constitutionala-scandalul-a-fost-si-ramane-specialitatea-sa-23865897",
+          "source": "Mediafax",
+          "date": "2026-12-26T15:16:04+00:00"
+        }
+      ],
+      "id": "t28"
+    },
+    {
+      "title": "478 de suspecţi arestați de către poliţiştii din China, Myanmar şi Thailanda în regiunea Myawaddy, centru de escrocherii prin telecomunicaţii",
+      "summary": "Poliţiştii din Poliţiştii din China, Myanmar şi Thailanda au arestat 478 de suspecţi în regiunea Myawaddy, centru de escrocherii prin telecomunicaţii, a anunţat vineri ministerul securităţii publice de la Beijing, conform agenţiei de știri Xinhua, citate de Agerpres.",
+      "date": "2026-12-26T15:15:02+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "478 de suspecţi arestați de către poliţiştii din China, Myanmar şi Thailanda în regiunea Myawaddy, centru de escrocherii prin telecomunicaţii",
+          "link": "https://www.g4media.ro/478-de-suspecti-arestati-de-catre-politistii-din-china-myanmar-si-thailanda-in-regiunea-myawaddy-centru-de-escrocherii-prin-telecomunicatii.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-26T15:15:02+00:00"
+        }
+      ],
+      "id": "t29"
+    },
+    {
+      "title": "Pakistanul interzice postului Al Jazeera să-și desfășoare activitatea în țară, într-o măsură care „subminează libertatea presei”",
+      "summary": "Al Jazeera a anunțat că guvernul pakistanez i-a închis biroul din Islamabad, după ce autoritățile și-au exprimat nemulțumirea față de modul în care postul de televiziune deținut de Qatar a relatat despre un atac recent al separatiștilor, conform The Guardian.",
+      "date": "2026-12-26T15:08:20+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Pakistanul interzice postului Al Jazeera să-și desfășoare activitatea în țară, într-o măsură care „subminează libertatea presei”",
+          "link": "https://www.g4media.ro/pakistanul-interzice-postului-al-jazeera-sa-si-desfasoare-activitatea-in-tara-intr-o-masura-care-submineaza-libertatea-presei.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-26T15:08:20+00:00"
+        }
+      ],
+      "id": "t30"
+    },
+    {
+      "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+      "summary": "Teheranul se pregătește pentru o confruntare prelungită cu administrația Trump, pe măsură ce presiunea economică crește. Ar putea blocada SUA să forțeze Iranul să încheie un acord? Sau va declanșa o nouă rundă de escaladare militară?",
+      "date": "2026-12-26T15:06:00+00:00",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "items": [
+        {
+          "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+          "link": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "date": "2026-12-26T15:06:00+00:00"
+        }
+      ],
+      "id": "t31"
+    },
+    {
+      "title": "PSD: Condamnăm populismul iresponsabil al AUR, care atacă bugetul pentru 2027 din care se plătesc pensii și alocații mai mari",
+      "summary": "Social-democrații au precizat sâmbătă că decizia partidului extremist AUR de a ataca bugetul de stat pe 2027 la Curtea Constituțională înseamnă austeritate și nesiguranță pentru români.",
+      "date": "2026-12-26T15:05:25+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "PSD: Condamnăm populismul iresponsabil al AUR, care atacă bugetul pentru 2027 din care se plătesc pensii și alocații mai mari",
+          "link": "https://www.g4media.ro/psd-condamnam-populismul-iresponsabil-al-aur-care-ataca-bugetul-pentru-2027-din-care-se-platesc-pensii-si-alocatii-mai-mari.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-26T15:05:25+00:00"
+        }
+      ],
+      "id": "t32"
+    },
+    {
+      "title": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
+      "summary": "Potrivit lui Hakkanen, presupusa încălcare a spațiului aerian rus a avut loc în Golful Finlandei, în partea de sud a țării, în largul coastei orașului Porvoo.",
+      "date": "2026-12-26T15:01:42+00:00",
+      "sources": [
+        "Kyiv Independent"
+      ],
+      "items": [
+        {
+          "title": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
+          "link": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
+          "source": "Kyiv Independent",
+          "date": "2026-12-26T15:01:42+00:00"
+        }
+      ],
+      "id": "t33"
+    },
+    {
+      "title": "Aston Villa deschide Boxing Day cu o victorie în fața lui Leeds United / Trupa lui Unai Emery e neînvinsă de 13 etape",
+      "summary": "Aston Villa a deschis etapa a 17-a din Premier League de tradiționalul Boxing Day cu o victorie pe teren propriu în fața lui Leeds United, sâmbătă, scor 2-0. Tot ce trebuie să știi despre Boxing Day în fotbal Nicolas Jackson a deschis scorul în minutul 16.",
+      "date": "2026-12-26T15:00:12+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Aston Villa deschide Boxing Day cu o victorie în fața lui Leeds United / Trupa lui Unai Emery e neînvinsă de 13 etape",
+          "link": "https://www.g4media.ro/aston-villa-deschide-boxing-day-cu-o-victorie-in-fata-lui-leeds-united-trupa-lui-unai-emery-e-neinvinsa-de-13-etape.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-26T15:00:12+00:00"
+        }
+      ],
+      "id": "t34"
+    },
+    {
+      "title": "Vine fiscul: Democrații iau măsuri pentru a se asigura că libertatea de exprimare nu este gratuită",
+      "summary": "Acești membri încearcă să garanteze că libertatea de exprimare nu este gratuită pentru mulți dintre cetățenii țării noastre.",
+      "date": "2026-12-26T15:00:00+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "Vine fiscul: Democrații iau măsuri pentru a se asigura că libertatea de exprimare nu este gratuită",
+          "link": "https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/",
+          "source": "The Hill",
+          "date": "2026-12-26T15:00:00+00:00"
+        }
+      ],
+      "id": "t35"
+    },
+    {
+      "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+      "summary": "Ministerul de Interne al Irakului a dispus o intervenție masivă a forțelor de securitate în capitala țării, după ce o miliție susținută de Iran a amenințat sâmbătă Ambasada SUA din Bagdad.",
+      "date": "2026-12-26T14:58:04+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+          "link": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+          "source": "The Hill",
+          "date": "2026-12-26T14:58:04+00:00"
+        }
+      ],
+      "id": "t36"
+    },
+    {
+      "title": "STUDIU: Modernizarea stâlpilor de electricitate din nord-estul Bulgariei a dus la reducerea mortalităţii păsărilor cu 92%",
+      "summary": "Modernizarea stâlpilor de electricitate din nord-estul Bulgariei a dus la reducerea mortalităţii păsărilor cu 92%, potrivit unui studiu de teren realizat de Societatea Bulgară pentru Protecţia Păsărilor, a anunţat organizaţia de mediu, scrie Agerpres.",
+      "date": "2026-12-26T14:48:29+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "STUDIU: Modernizarea stâlpilor de electricitate din nord-estul Bulgariei a dus la reducerea mortalităţii păsărilor cu 92%",
+          "link": "https://www.g4media.ro/studiu-modernizarea-stalpilor-de-electricitate-din-nord-estul-bulgariei-a-dus-la-reducerea-mortalitatii-pasarilor-cu-92.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-26T14:48:29+00:00"
+        }
+      ],
+      "id": "t37"
+    },
+    {
+      "title": "FOTO AI-ul începe să ia joburile mecanicilor. A fost lansat robotul care schimbă roțile",
+      "summary": "Un start-up european a dezvoltat un „physical AI”, adică un robot echipat cu inteligență artificială, capabil nu doar să execute mișcări repetitive, cum eram obișnuiți deja, ci și să ia decizii în contextul unor situații specifice.",
+      "date": "2026-12-26T14:43:49+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "FOTO AI-ul începe să ia joburile mecanicilor. A fost lansat robotul care schimbă roțile",
+          "link": "https://hotnews.ro/foto-ai-ul-incepe-sa-ia-joburile-mecanicilor-a-fost-lansat-robotul-care-schimba-rotile-2442609",
+          "source": "HotNews.ro",
+          "date": "2026-12-26T14:43:49+00:00"
+        }
+      ],
+      "id": "t38"
+    },
+    {
+      "title": "VIDEO 300 de persoane s-au autoevacuat dintr-un hipermarket din București, în urma acționării involuntare a unui buton de alarmare",
+      "summary": "Aproximativ 300 de persoane s-au autoevacuat sâmbătă din mallul Sun Plaza de pe șoseaua Olteniței/ Sector 4 din București, după ce a fost declanșată alarma de incendiu și evacuare în urma acționării involuntare a unui buton de alarmare. Știre în curs de actualizare © G4Media.ro .",
+      "date": "2026-12-26T14:43:08+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "VIDEO 300 de persoane s-au autoevacuat dintr-un hipermarket din București, în urma acționării involuntare a unui buton de alarmare",
+          "link": "https://www.g4media.ro/video-300-de-persoane-s-au-autoevacuat-dintr-un-hipermarket-din-bucuresti-in-urma-actionarii-involuntare-a-unui-buton-de-alarmare.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-26T14:43:08+00:00"
+        }
+      ],
+      "id": "t39"
+    },
+    {
+      "title": "Thai prime minister Anutin visits Hong Kong’s Che Kung Temple on private trip",
+      "summary": "Prim-ministrul Thailandei a vizitat Templul Che Kung din Hong Kong în timpul unei călătorii private de Crăciun în oraș. Un videoclip care circulă pe rețelele de socializare îl arată pe Anutin Charnvirakul ținând o bețișor gigantic de tămâie pentru a-și aduce omagiile la templul din Sha Tin.",
+      "date": "2026-12-26T14:42:32+00:00",
+      "sources": [
+        "South China Morning Post – China"
+      ],
+      "items": [
+        {
+          "title": "Thai prime minister Anutin visits Hong Kong’s Che Kung Temple on private trip",
+          "link": "https://www.scmp.com/news/hong-kong/article/3379412/thai-prime-minister-anutin-visits-hong-kongs-che-kung-temple-private-trip",
+          "source": "South China Morning Post – China",
+          "date": "2026-12-26T14:42:32+00:00"
+        }
+      ],
+      "id": "t40"
+    },
+    {
+      "title": "Amazon pierde tot mai mult teren în fața Starlink în cursa pentru internetul prin satelit",
+      "summary": "Amazon pierde tot mai mult teren în fața Starlink, serviciul de internet prin satelit al companiei SpaceX, deținută de Elon Musk, din cauza dificultăților întâmpinate în lansarea sateliților pe orbită, scrie Financial Times.",
+      "date": "2026-12-26T14:34:51+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Amazon pierde tot mai mult teren în fața Starlink în cursa pentru internetul prin satelit",
+          "link": "https://www.mediafax.ro/economic/amazon-pierde-tot-mai-mult-teren-in-fata-starlink-in-cursa-pentru-internetul-prin-satelit-23865891",
+          "source": "Mediafax",
+          "date": "2026-12-26T14:34:51+00:00"
+        }
+      ],
+      "id": "t41"
+    },
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "summary": "Kali Linux a lansat versiunea 2026.4, ultima sa actualizare a anului, introducând cinci noi instrumente de hacking, mediul desktop GNOME 51, numeroase actualizări de securitate și îmbunătățirea suportului Kali NetHunter pentru smartwatch-uri. [...]",
+      "date": "2026-12-26T14:31:40+00:00",
+      "sources": [
+        "BleepingComputer"
+      ],
+      "items": [
+        {
+          "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+          "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+          "source": "BleepingComputer",
+          "date": "2026-12-26T14:31:40+00:00"
+        }
+      ],
+      "id": "t42"
+    },
+    {
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "summary": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
+      "date": "2026-12-26T14:30:37+00:00",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "items": [
+        {
+          "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-26T14:30:37+00:00"
+        }
+      ],
+      "id": "t43"
+    },
+    {
+      "title": "🚀BOMBE GHIDATE pentru regiunea Harkov.",
+      "summary": "🚀BOMBE GHIDATE pentru regiunea Harkov.",
+      "date": "2026-12-26T14:27:01+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🚀BOMBE GHIDATE pentru regiunea Harkov.",
+          "link": "https://t.me/kpszsu/107700",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-26T14:27:01+00:00"
+        }
+      ],
+      "id": "t44"
+    },
+    {
+      "title": "A doua ieșire în spațiu pentru repararea defecțiunii de pe Stația Internațională. Un dispozitiv nu a putut fi demontat din prima încercare",
+      "summary": "Doi astronauţi de pe Staţia Spaţială Internaţională (ISS) vor efectua o a doua ieşire extravehiculară duminică pentru a continua repararea unui sistem de răcire defect al laboratorului orbital, informează AFP, preluată de Agerpres. Ieşirea va fi transmisă în direct pe site-ul Nasa.gov.",
+      "date": "2026-12-26T14:24:36+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "A doua ieșire în spațiu pentru repararea defecțiunii de pe Stația Internațională. Un dispozitiv nu a putut fi demontat din prima încercare",
+          "link": "https://hotnews.ro/a-doua-iesire-in-spatiu-pentru-repararea-defectiunii-de-pe-statia-internationala-un-dispozitiv-nu-a-putut-fi-demontat-din-prima-incercare-2442593",
+          "source": "HotNews.ro",
+          "date": "2026-12-26T14:24:36+00:00"
+        }
+      ],
+      "id": "t45"
+    },
+    {
+      "title": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched",
+      "summary": "Iranul a promis că va distruge infrastructura IA a SUA dacă vor fi reluate atacurile împotriva Republicii Islamice, lucru pe care președintele Trump a declarat că îl ia în considerare, în timp ce războiul se apropie de pragul de 10 luni.",
+      "date": "2026-12-26T14:24:21+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched",
+          "link": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+          "source": "The Hill",
+          "date": "2026-12-26T14:24:21+00:00"
+        }
+      ],
+      "id": "t46"
+    },
+    {
+      "title": "Trump, despre o posibilă implicare a Moscovei în exploziile din Serbia: „De ce ar fi Rusia? De ce ar fi cineva pe care l-am cunoaște?”",
+      "summary": "Președintele american Donald Trump a declarat că nu știe nimic despre o eventuală implicare a Rusiei în exploziile de la fabrica de armament Prva Iskra, situată în apropierea orașului Belgrad, relatează Associated Press, conform Meduza.",
+      "date": "2026-12-26T14:18:23+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Trump, despre o posibilă implicare a Moscovei în exploziile din Serbia: „De ce ar fi Rusia? De ce ar fi cineva pe care l-am cunoaște?”",
+          "link": "https://www.digi24.ro/stiri/externe/sua/trump-despre-o-posibila-implicare-a-moscovei-in-exploziile-din-serbia-de-ce-ar-fi-rusia-de-ce-ar-fi-cineva-pe-care-l-am-cunoaste-4095577",
+          "source": "Digi24",
+          "date": "2026-12-26T14:18:23+00:00"
+        }
+      ],
+      "id": "t47"
+    },
+    {
+      "title": "Val de caniculă de Crăciun. Țara unde s-au înregistrat 36,6 de grade Celsius, record al ultimilor 83 de ani",
+      "summary": "Autoritățile din Brazilia au emis mai multe alerte sanitare și de vreme extremă, după un val de căldură neobișnuit de puternic pentru această perioadă.",
+      "date": "2026-12-26T14:17:23+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Val de caniculă de Crăciun. Țara unde s-au înregistrat 36,6 de grade Celsius, record al ultimilor 83 de ani",
+          "link": "https://hotnews.ro/val-de-canicula-istoric-de-craciun-tara-unde-s-au-inregistrat-366-de-grade-celsius-record-al-ultimilor-83-de-ani-2442573",
+          "source": "HotNews.ro",
+          "date": "2026-12-26T14:17:23+00:00"
+        }
+      ],
+      "id": "t48"
+    },
+    {
+      "title": "America de Sud se confruntă cu fenomenul meteorologic El Niño",
+      "summary": "Oficialii ecuadorieni spun că cel puțin 17 persoane au murit în urma alunecărilor de teren provocate de ploile torențiale asociate fenomenului meteorologic El Niño.",
+      "date": "2026-12-26T14:17:16+00:00",
+      "sources": [
+        "France 24 (EN)"
+      ],
+      "items": [
+        {
+          "title": "America de Sud se confruntă cu fenomenul meteorologic El Niño",
+          "link": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+          "source": "France 24 (EN)",
+          "date": "2026-12-26T14:17:16+00:00"
+        }
+      ],
+      "id": "t49"
+    },
+    {
+      "title": "Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre",
+      "summary": "Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson est toujours en soins intensifs.",
+      "date": "2026-12-26T14:05:56+00:00",
+      "sources": [
+        "Le Monde"
+      ],
+      "items": [
+        {
+          "title": "Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html",
+          "source": "Le Monde",
+          "date": "2026-12-26T14:05:56+00:00"
+        }
+      ],
+      "id": "t50"
+    },
+    {
+      "title": "Opt ani de închisoare pentru doi euro. O rusoaică merge după gratii pentru că „a sponsorizat terorismul”",
+      "summary": "Anna Medvedeva, o locuitoare din regiunea Riazan, a fost găsită vinovată de finanțarea terorismului (art. 205.1, alin. 1.1 din Codul Penal al Federației Ruse) și condamnată la 8 ani de închisoare pentru postările sale plătite pe Telegram.",
+      "date": "2026-12-26T13:43:07+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Opt ani de închisoare pentru doi euro. O rusoaică merge după gratii pentru că „a sponsorizat terorismul”",
+          "link": "https://www.digi24.ro/stiri/externe/rusia/opt-ani-de-inchisoare-pentru-doi-euro-o-rusoaica-merge-dupa-gratii-pentru-ca-a-sponsorizat-terorismul-4095507",
+          "source": "Digi24",
+          "date": "2026-12-26T13:43:07+00:00"
+        }
+      ],
+      "id": "t51"
+    },
+    {
+      "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+      "summary": "Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours.",
+      "date": "2026-12-26T13:29:38+00:00",
+      "sources": [
+        "Le Monde"
+      ],
+      "items": [
+        {
+          "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+          "link": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
+          "source": "Le Monde",
+          "date": "2026-12-26T13:29:38+00:00"
+        }
+      ],
+      "id": "t52"
+    },
+    {
+      "title": "Ninsori abundente în Japonia: Peste 200 de zboruri au fost anulate pe fondul condițiilor meteo",
+      "summary": "Companiile aeriene din Japonia au fost forțate să anuleze peste 200 de zboruri în cursul zilei de sâmbătă, pe fondul avertizării meteo de viscol. Meteorologii avertizează că episoadele de ninsoare abundentă ar putea continua și duminică.",
+      "date": "2026-12-26T13:28:05+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Ninsori abundente în Japonia: Peste 200 de zboruri au fost anulate pe fondul condițiilor meteo",
+          "link": "https://www.mediafax.ro/stirile-zilei/ninsori-abundente-in-japonia-peste-200-de-zboruri-au-fost-anulate-pe-fondul-conditiilor-meteo-23865889",
+          "source": "Mediafax",
+          "date": "2026-12-26T13:28:05+00:00"
+        }
+      ],
+      "id": "t53"
+    },
+    {
+      "title": "Inconștiență pe munte în ziua de Crăciun. Turiști salvați în apropierea Vârfului Omu după ce s-au aventurat fără echipament adecvat",
+      "summary": "Doi turişti au fost salvaţi din zona Vârfului Omu de către salvamontiştii din Prahova. Ei se aventuraseră vineri în apropiere de Vârful Omu fără echipamentul adecvat. După ce au înnoptat la Stația Meteo, cei doi au cerut ajutorul salvatorilor montani.",
+      "date": "2026-12-26T13:23:20+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Inconștiență pe munte în ziua de Crăciun. Turiști salvați în apropierea Vârfului Omu după ce s-au aventurat fără echipament adecvat",
+          "link": "https://www.digi24.ro/stiri/actualitate/social/inconstienta-pe-munte-in-ziua-de-craciun-turisti-salvati-in-apropierea-varfului-omu-dupa-ce-s-au-aventurat-fara-echipament-adecvat-4095515",
+          "source": "Digi24",
+          "date": "2026-12-26T13:23:20+00:00"
+        }
+      ],
+      "id": "t54"
+    },
+    {
+      "title": "Curtea Constituțională a stabilit când va analiza sesizarea AUR privind bugetul pe 2027",
+      "summary": "Curtea Constituțională a României (CCR) a stabilit termenul de judecată pentru sesizarea AUR privind bugetul de stat pe 2027.",
+      "date": "2026-12-26T13:16:20+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Curtea Constituțională a stabilit când va analiza sesizarea AUR privind bugetul pe 2027",
+          "link": "https://www.mediafax.ro/politic/curtea-constitutionala-a-stabilit-cand-va-analiza-sesizarea-aur-privind-bugetul-pe-2027-23865886",
+          "source": "Mediafax",
+          "date": "2026-12-26T13:16:20+00:00"
+        }
+      ],
+      "id": "t55"
     },
     {
       "title": "O navă militară americană, observată în apropierea Cubei, pe fondul temerilor privind o intervenție militară",
@@ -294,7 +980,7 @@
           "date": "2026-12-26T08:39:35+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t56"
     },
     {
       "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
@@ -311,7 +997,7 @@
           "date": "2026-12-26T08:38:19+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t57"
     },
     {
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -328,7 +1014,7 @@
           "date": "2026-12-26T08:34:20+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t58"
     },
     {
       "title": "Cum va fi vremea de Revelion. Informații meteo actualizate de la șefa ANM",
@@ -345,7 +1031,7 @@
           "date": "2026-12-26T08:33:46+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t59"
     },
     {
       "title": "🏍 UAV cu propulsie reactivă din apele Mării Negre, îndreptat spre regiunea Mîkolaiv (Oceakov)",
@@ -362,381 +1048,7 @@
           "date": "2026-12-26T08:32:59+00:00"
         }
       ],
-      "id": "t20"
-    },
-    {
-      "title": "🏍 UAV cu reacție în regiunea orașului Hmilnik, îndreptându-se spre regiunea Hmelnițki.",
-      "summary": "🏍 UAV cu reacție în regiunea orașului Hmilnik, îndreptându-se spre regiunea Hmelnițki.",
-      "date": "2026-12-26T08:32:16+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🏍 UAV cu reacție în regiunea orașului Hmilnik, îndreptându-se spre regiunea Hmelnițki.",
-          "link": "https://t.me/kpszsu/107619",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-26T08:32:16+00:00"
-        }
-      ],
-      "id": "t21"
-    },
-    {
-      "title": "La ce vârstă ia creierul tău cele mai bune decizii? Dragoș Cîrneci demontează miturile despre inteligență și vârstă",
-      "summary": "Capacitatea creierului uman de a asimila rapid informații noi este mai mare până în jurul vârstei de 32 de ani, însă abilitatea de a analiza situații complicate și de a lua decizii complexe se dezvoltă ulterior, explică Dragoș Cîrneci, psiholog și specialist în neuroștiințe, într-un interviu acordat Digi24.",
-      "date": "2026-12-26T08:26:36+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "La ce vârstă ia creierul tău cele mai bune decizii? Dragoș Cîrneci demontează miturile despre inteligență și vârstă",
-          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/la-ce-varsta-creierul-tau-ia-cele-mai-bune-decizii-dragos-cirneci-demonteaza-miturile-despre-inteligenta-si-varsta-4094933",
-          "source": "Digi24",
-          "date": "2026-12-26T08:26:36+00:00"
-        }
-      ],
-      "id": "t22"
-    },
-    {
-      "title": "🚀Muniție rătăcitoare „Banderol” în zona Korotych (regiunea Harkov), direcția sud.",
-      "summary": "🚀Muniție aeriană „Banderol” în zona Korotych (regiunea Harkov), direcția sud.",
-      "date": "2026-12-26T08:25:55+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🚀Muniție rătăcitoare „Banderol” în zona Korotych (regiunea Harkov), direcția sud.",
-          "link": "https://t.me/kpszsu/107617",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-26T08:25:55+00:00"
-        }
-      ],
-      "id": "t23"
-    },
-    {
-      "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-      "summary": "Inundațiile și alunecările de teren au ucis cel puțin 17 persoane în regiunea Esmeraldas din nord-vestul Ecuadorului, în urma ploilor torențiale asociate fenomenului meteorologic El Niño, au declarat vineri oficiali guvernamentali.",
-      "date": "2026-12-26T08:25:23+00:00",
-      "sources": [
-        "France 24 (EN)"
-      ],
-      "items": [
-        {
-          "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-          "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-          "source": "France 24 (EN)",
-          "date": "2026-12-26T08:25:23+00:00"
-        }
-      ],
-      "id": "t24"
-    },
-    {
-      "title": "Maldivele Europei, în pericol. Una dintre cele mai populare zone turistice, introdusă pe lista destinațiilor nerecomandate",
-      "summary": "Una dintre cele mai populare zone turistice din Europa a fost introdusă pe o listă a destinațiilor nerecomandate turiștilor. Asta din cauza turismului excesiv și a problemelor pe care acesta le provoacă. În plus, prețurile au explodat și infrastructura turistică s-a dezvoltat haotic, spun experții.",
-      "date": "2026-12-26T08:24:21+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Maldivele Europei, în pericol. Una dintre cele mai populare zone turistice, introdusă pe lista destinațiilor nerecomandate",
-          "link": "https://www.mediafax.ro/turism/maldivele-europei-in-pericol-una-dintre-cele-mai-populare-zone-turistice-introdusa-pe-lista-destinatiilor-nerecomandate-23865798",
-          "source": "Mediafax",
-          "date": "2026-12-26T08:24:21+00:00"
-        }
-      ],
-      "id": "t25"
-    },
-    {
-      "title": "🏍 UAV cu reacție în zona orașului Borispol, în direcția Kievului.",
-      "summary": "🏍 UAV cu reacție în zona Borispol, în direcția Kievului.",
-      "date": "2026-12-26T08:24:06+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🏍 UAV cu reacție în zona orașului Borispol, în direcția Kievului.",
-          "link": "https://t.me/kpszsu/107616",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-26T08:24:06+00:00"
-        }
-      ],
-      "id": "t26"
-    },
-    {
-      "title": "Seria de cutremure continuă în Vrancea și sâmbătă, după un val de nouă seisme în prima zi de Crăciun",
-      "summary": "Seria de cutremure din Vrancea continuă şi sâmbătă, fiind înregistrate deja două. Cu o zi în urmă, specialiştii au anunţat că s-au produs, în total, nouă cutremure.",
-      "date": "2026-12-26T08:22:44+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Seria de cutremure continuă în Vrancea și sâmbătă, după un val de nouă seisme în prima zi de Crăciun",
-          "link": "https://www.digi24.ro/stiri/actualitate/seria-de-cutremure-continua-in-vrancea-si-sambata-dupa-un-val-de-noua-seisme-in-prima-zi-de-craciun-4095201",
-          "source": "Digi24",
-          "date": "2026-12-26T08:22:44+00:00"
-        }
-      ],
-      "id": "t27"
-    },
-    {
-      "title": "Cuba și elementele de bază ale unei lovituri de stat",
-      "summary": "În timp ce presa internațională relatează insistent despre o posibilă intervenție a SUA în Cuba, iar China avertizează împotriva acesteia, ambele părți ar putea dori să revină la elementele de bază ale unei lovituri de stat, nucleul dur al schimbării de regim în orice țară și în orice situație.",
-      "date": "2026-12-26T08:22:23+00:00",
-      "sources": [
-        "Asia Times"
-      ],
-      "items": [
-        {
-          "title": "Cuba și elementele de bază ale unei lovituri de stat",
-          "link": "https://asiatimes.com/2026/12/cuba-and-the-basics-of-a-coup-detat/",
-          "source": "Asia Times",
-          "date": "2026-12-26T08:22:23+00:00"
-        }
-      ],
-      "id": "t28"
-    },
-    {
-      "title": "De ce se joacă o etapă din Premier League în a doua zi de Crăciun: totul despre Boxing Day / Ce meciuri sunt programate astăzi",
-      "summary": "În timp ce alte campionate se află încă în sărbătoarea Crăciunului, în Premier League va avea loc tradiționalul Boxing Day, pe 26 decembrie. Sir Alex Ferguson repeta adesea că titlul de Premier League poate fi pierdut încă de Crăciun.",
-      "date": "2026-12-26T08:19:09+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "De ce se joacă o etapă din Premier League în a doua zi de Crăciun: totul despre Boxing Day / Ce meciuri sunt programate astăzi",
-          "link": "https://www.g4media.ro/de-ce-se-joaca-o-etapa-din-premier-league-in-a-doua-zi-de-craciun-totul-despre-boxing-day-ce-meciuri-sunt-programate-astazi.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-26T08:19:09+00:00"
-        }
-      ],
-      "id": "t29"
-    },
-    {
-      "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-      "summary": "Spre deosebire de New York, Paris sau alte orașe mari care funcționează după orarul de sărbători, Londra își închide întreaga rețea de transport public. Oamenii care mențin orașul în funcțiune trebuie să se deplaseze în continuare.",
-      "date": "2026-12-26T08:11:54+00:00",
-      "sources": [
-        "The New York Times – World"
-      ],
-      "items": [
-        {
-          "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-          "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-          "source": "The New York Times – World",
-          "date": "2026-12-26T08:11:54+00:00"
-        }
-      ],
-      "id": "t30"
-    },
-    {
-      "title": "„Aproape nemaiauzit”. Cum încearcă Italia să salveze o subspecie unică de cerbi de la dispariție",
-      "summary": "Cerbul de Mesola, care trăiește doar în Italia, ajunsese la numai 300 de exemplare. Un proiect prin care se încearcă formarea unei populații sălbatice în Calabria dă însă semne de reușită: primii pui de cerb s-au născut în celălalt capăt al țării, scrie The Guardian.",
-      "date": "2026-12-26T08:10:22+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "„Aproape nemaiauzit”. Cum încearcă Italia să salveze o subspecie unică de cerbi de la dispariție",
-          "link": "https://hotnews.ro/aproape-nemaiauzit-cum-incearca-italia-sa-salveze-o-subspecie-unica-de-cerbi-de-la-disparitie-2442331",
-          "source": "HotNews.ro",
-          "date": "2026-12-26T08:10:22+00:00"
-        }
-      ],
-      "id": "t31"
-    },
-    {
-      "title": "Russians hit nine-storey apartment block in Zaporizhzhia: four injured, people may be trapped in flats",
-      "summary": "Rușii au lovit un bloc de locuințe cu nouă etaje din districtul Khortytskyi din Zaporijia în dimineața zilei de 26 decembrie, rănind patru persoane.",
-      "date": "2026-12-26T08:03:00+00:00",
-      "sources": [
-        "Ukrainska Pravda (EN)"
-      ],
-      "items": [
-        {
-          "title": "Russians hit nine-storey apartment block in Zaporizhzhia: four injured, people may be trapped in flats",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069492/",
-          "source": "Ukrainska Pravda (EN)",
-          "date": "2026-12-26T08:03:00+00:00"
-        }
-      ],
-      "id": "t32"
-    },
-    {
-      "title": "VIDEO | Ping-Pong de Crăciun: Alexandru Rogobete, amintire savuroasă din copilărie. Cum l-a demascat pe Moș Crăciun",
-      "summary": "În ediția specială de Crăciun a proiectului Ping-Pong, ministrul Sănătății, Alexandru Rogobete, vorbește despre amintirile din copilărie, bucuriile simple ale sărbătorilor și felul în care se pregătește pentru această perioadă a anului.",
-      "date": "2026-12-26T08:00:02+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "VIDEO | Ping-Pong de Crăciun: Alexandru Rogobete, amintire savuroasă din copilărie. Cum l-a demascat pe Moș Crăciun",
-          "link": "https://www.mediafax.ro/stirile-zilei/video-ping-pong-de-craciun-alexandru-rogobete-amintire-savuroasa-din-copilarie-cum-l-a-demascat-pe-mos-craciun-23853472",
-          "source": "Mediafax",
-          "date": "2026-12-26T08:00:02+00:00"
-        }
-      ],
-      "id": "t33"
-    },
-    {
-      "title": "Val de urgențe la Ambulanța București-Ilfov după masa de sărbători: peste 1.500 de intervenții într-o singură zi",
-      "summary": "Peste 1.500 de oameni au sunat în ultimele 24 de ore la ambulanță în București - Ilfov, cele mai multe apeluri fiind cazuri de urgență. Potrivit managerului Serviciul de Ambulanță București-Ilfov Alis Grasu, numărul apelurilor este cu 15% mai mare față de Crăciunul trecut.",
-      "date": "2026-12-26T07:56:26+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Val de urgențe la Ambulanța București-Ilfov după masa de sărbători: peste 1.500 de intervenții într-o singură zi",
-          "link": "https://www.digi24.ro/stiri/actualitate/social/val-de-urgente-la-ambulanta-bucuresti-ilfov-dupa-masa-de-sarbatori-peste-1-500-de-interventii-intr-o-singura-zi-4095197",
-          "source": "Digi24",
-          "date": "2026-12-26T07:56:26+00:00"
-        }
-      ],
-      "id": "t34"
-    },
-    {
-      "title": "Licitație de aproape 1 miliard de lei pentru refacerea brațului Bala al Dunării. Proiectul, esențial după seceta care a afectat Centrala de la Cernavodă",
-      "summary": "Autoritățile pregătesc lucrări de aproape un miliard de lei la brațul Bala al Dunării, pentru a asigura navigația și debitul necesar pe Dunărea Veche, după ce seceta a afectat inclusiv funcționarea Centralei de la Cernavodă.",
-      "date": "2026-12-26T07:51:24+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Licitație de aproape 1 miliard de lei pentru refacerea brațului Bala al Dunării. Proiectul, esențial după seceta care a afectat Centrala de la Cernavodă",
-          "link": "https://www.mediafax.ro/social/licitatie-de-aproape-1-miliard-de-lei-pentru-refacerea-bratului-bala-al-dunarii-proiectul-esential-dupa-seceta-care-a-afectat-centrala-de-la-cernavoda-23865792",
-          "source": "Mediafax",
-          "date": "2026-12-26T07:51:24+00:00"
-        }
-      ],
-      "id": "t35"
-    },
-    {
-      "title": "Vreme extremă în SUA de Crăciun: pene de curent, ninsori și haos pe aeroporturi. Avertizări de inundații în mai multe state",
-      "summary": "Furtunile de iarnă au pus în pericol sărbătorile de Crăciun în întreaga SUA, vânturile puternice, zăpada și ploaia lăsând sute de mii de oameni fără curent electric și perturbând planurile de călătorie, scrie BBC.",
-      "date": "2026-12-26T07:51:06+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Vreme extremă în SUA de Crăciun: pene de curent, ninsori și haos pe aeroporturi. Avertizări de inundații în mai multe state",
-          "link": "https://www.digi24.ro/stiri/externe/vreme-extrema-in-sua-de-craciun-pene-de-curent-ninsori-si-haos-pe-aeroporturi-avertizari-de-inundatii-in-mai-multe-state-4095213",
-          "source": "Digi24",
-          "date": "2026-12-26T07:51:06+00:00"
-        }
-      ],
-      "id": "t36"
-    },
-    {
-      "title": "Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite",
-      "summary": "Les flammes, éteintes depuis, ont gagné le premier étage du bâtiment, vendredi. La municipalité de Porto Belo n’a pas précisé si les victimes étaient toutes des pensionnaires de l’établissement.",
-      "date": "2026-12-26T07:45:02+00:00",
-      "sources": [
-        "Le Monde"
-      ],
-      "items": [
-        {
-          "title": "Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite",
-          "link": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html",
-          "source": "Le Monde",
-          "date": "2026-12-26T07:45:02+00:00"
-        }
-      ],
-      "id": "t37"
-    },
-    {
-      "title": "Un important sportiv român își amintește că nu a avut brad de Crăciun până la 20 de ani. „Abia atunci am înțeles ce greu le-a fost părinților”",
-      "summary": "Fostul internațional Bănel Nicoliță a povestit pentru GOLAZO.ro cum arătau sărbătorile de iarnă în casa părintească de la Făurei, într-o copilărie marcată de sărăcie. „Masa de Crăciun nu ne-a lipsit niciodată. Mulțumesc mamei și chiar și tatălui, au făcut sacrificii ca să nu ne lipsească nimic de Crăciun.",
-      "date": "2026-12-26T07:26:32+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Un important sportiv român își amintește că nu a avut brad de Crăciun până la 20 de ani. „Abia atunci am înțeles ce greu le-a fost părinților”",
-          "link": "https://hotnews.ro/un-important-sportiv-roman-isi-aminteste-ca-nu-a-avut-brad-de-craciun-pana-la-20-de-ani-abia-atunci-am-inteles-ce-greu-le-a-fost-parintilor-2442328",
-          "source": "HotNews.ro",
-          "date": "2026-12-26T07:26:32+00:00"
-        }
-      ],
-      "id": "t38"
-    },
-    {
-      "title": "Regizorul Denis Villeneuve explică de ce l-a ales pe Robert Pattinson pentru rolul lui James Bond",
-      "summary": "Regizorul Denis Villeneuve a explicat de ce l-a ales pe Robert Pattinson pentru a-l interpreta pe James Bond, invocând spontaneitatea actorului britanic, creativitatea și disponibilitatea acestuia de a-și asuma riscuri în rolurile sale, relatează The Hollywood Reporter.",
-      "date": "2026-12-26T07:00:57+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Regizorul Denis Villeneuve explică de ce l-a ales pe Robert Pattinson pentru rolul lui James Bond",
-          "link": "https://www.g4media.ro/regizorul-denis-villeneuve-explica-de-ce-l-a-ales-pe-robert-pattinson-pentru-rolul-lui-james-bond.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-26T07:00:57+00:00"
-        }
-      ],
-      "id": "t39"
-    },
-    {
-      "title": "Un dispozitiv purtabil care stimulează un nerv din zona gâtului ar putea ajuta la reducerea cantității de mâncare consumate",
-      "summary": "Cercetătorii de la Universitatea Cornell din Statele Unite dezvoltă un dispozitiv care ar putea ajuta oamenii să mănânce mai puțin prin stimularea electrică ușoară a nervului vag, scrie Euronews.com.",
-      "date": "2026-12-26T06:40:46+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Un dispozitiv purtabil care stimulează un nerv din zona gâtului ar putea ajuta la reducerea cantității de mâncare consumate",
-          "link": "https://www.g4media.ro/un-dispozitiv-purtabil-care-stimuleaza-un-nerv-din-zona-gatului-ar-putea-ajuta-la-reducerea-cantitatii-de-mancare-consumate.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-26T06:40:46+00:00"
-        }
-      ],
-      "id": "t40"
-    },
-    {
-      "title": "Un Moș Crăciun uriaș, realizat din nisip și 13.000 de flori, a stabilit un record mondial în India",
-      "summary": "Un artist indian a realizat o sculptură uriașă reprezentându-l pe Moș Crăciun, folosind nisip și 13.000 de flori proaspete. Instalația, cu o lungime de 39,6 metri, a fost recunoscută drept record mondial și reprezintă al 25-lea record obținut de artist.",
-      "date": "2026-12-26T00:29:18+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Un Moș Crăciun uriaș, realizat din nisip și 13.000 de flori, a stabilit un record mondial în India",
-          "link": "https://www.mediafax.ro/life-inedit/un-mos-craciun-urias-realizat-din-nisip-si-13-000-de-flori-a-stabilit-un-record-mondial-in-india-23865715",
-          "source": "Mediafax",
-          "date": "2026-12-26T00:29:18+00:00"
-        }
-      ],
-      "id": "t41"
-    },
-    {
-      "title": "Două femei au primit o nouă șansă la viață de Crăciun, în urma unor transplanturi renale. Medic: „A fost un miracol”",
-      "summary": "Două femei, în vârstă de 59 și 63 de ani, din județele Brașov și Bacău, au beneficiat de transplanturi renale chiar în ziua de Crăciun, la Spitalul „Dr. C. I. Parhon” din Iași. Intervențiile au fost posibile după ce familia unui donator din Bistrița și-a dat acordul pentru donarea organelor.",
-      "date": "2026-12-25T22:48:23+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Două femei au primit o nouă șansă la viață de Crăciun, în urma unor transplanturi renale. Medic: „A fost un miracol”",
-          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/doua-femei-au-primit-o-noua-sansa-la-viata-de-craciun-in-urma-unor-transplanturi-renale-medic-a-fost-un-miracol-4095089",
-          "source": "Digi24",
-          "date": "2026-12-25T22:48:23+00:00"
-        }
-      ],
-      "id": "t42"
+      "id": "t60"
     }
   ]
 }
