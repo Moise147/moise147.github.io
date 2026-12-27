@@ -1,8 +1,70 @@
 {
-  "generated": "2026-12-27T16:39:51.917363+00:00",
+  "generated": "2026-12-27T21:04:51.275404+00:00",
   "day": "2026-12-27",
   "count": 60,
   "topics": [
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Candidatul Listei Studenților, Radomir Saičić, a obținut 83,7% din voturi, potrivit datelor preliminare ale institutului de sondare a opiniei publice CRTA.",
+      "date": "2026-12-27T20:57:47+00:00",
+      "sources": [
+        "Al Jazeera",
+        "BBC News – World",
+        "France 24 (EN)",
+        "South China Morning Post – China"
+      ],
+      "items": [
+        {
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2026-12-27T20:57:47+00:00"
+        },
+        {
+          "title": "Serbia’s student-backed Saicic projected to win presidential election",
+          "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-27T20:50:19+00:00"
+        },
+        {
+          "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+          "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+          "source": "France 24 (EN)",
+          "date": "2026-12-27T20:41:01+00:00"
+        },
+        {
+          "title": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election",
+          "link": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+          "source": "South China Morning Post – China",
+          "date": "2026-12-27T20:36:36+00:00"
+        }
+      ],
+      "id": "t1"
+    },
+    {
+      "title": "A treia zi de Crăciun: De ce curele de „detox” și antrenamentele intense nu ajută după excese",
+      "summary": "După trei zile consecutive de mese copioase, consum de alcool și somn insuficient, organismul resimte efectele cumulate ale exceselor.",
+      "date": "2026-12-27T20:20:26+00:00",
+      "sources": [
+        "G4Media.ro",
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "A treia zi de Crăciun: De ce curele de „detox” și antrenamentele intense nu ajută după excese",
+          "link": "https://www.g4media.ro/a-treia-zi-de-craciun-de-ce-curele-de-detox-si-antrenamentele-intense-nu-ajuta-dupa-excese.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T20:20:26+00:00"
+        },
+        {
+          "title": "Sfatul unui medic pentru a treia zi de Crăciun: curele de „detox” și antrenamentele la sală nu ajută",
+          "link": "https://www.mediafax.ro/sanatate/sfatul-unui-medic-pentru-a-treia-zi-de-craciun-curele-de-detox-si-antrenamentele-la-sala-nu-ajuta-23866104",
+          "source": "Mediafax",
+          "date": "2026-12-27T09:03:55+00:00"
+        }
+      ],
+      "id": "t2"
+    },
     {
       "title": "Premierul britanic îndeamnă Europa să deblocheze activele rusești înghețate pentru a sprijini Kievul",
       "summary": "Premierul britanic Andy Burnham a cerut statelor europene să găsească soluții pentru folosirea activelor rusești înghețate în sprijinul Ucrainei. „Rusia trebuie să plătească pentru pagubele pe care le provoacă.",
@@ -25,7 +87,7 @@
           "date": "2026-12-27T08:54:45+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t3"
     },
     {
       "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
@@ -49,7 +111,7 @@
           "date": "2026-12-27T16:17:30+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t4"
     },
     {
       "title": "Ceață pe Autostrada A1 București-Pitești / Vizibilitatea scade până la 50 de metri",
@@ -73,7 +135,7 @@
           "date": "2026-12-27T15:43:43+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t5"
     },
     {
       "title": "Clashes erupt at anti-government protests in Israel",
@@ -97,7 +159,7 @@
           "date": "2026-12-26T22:42:03+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t6"
     },
     {
       "title": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
@@ -114,7 +176,7 @@
           "date": "2026-12-27T16:34:37+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t7"
     },
     {
       "title": "Premieră în războiul din Ucraina. Kievul a atacat o fabrică de armament din Rusia folosind exclusiv rachete de producție proprie",
@@ -131,7 +193,7 @@
           "date": "2026-12-27T16:36:25+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t8"
     },
     {
       "title": "Zelenski anunță o premieră: Ucraina a lovit Rusia exclusiv cu rachete proprii",
@@ -148,7 +210,7 @@
           "date": "2026-12-27T15:45:59+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t9"
     },
     {
       "title": "In addition to the Russian Geran-5 jet-drone violating Poland's airspace, multiple more Geran-5s entered Moldovan Airspace, with one crashin",
@@ -165,7 +227,24 @@
           "date": "2026-12-27T09:06:39+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t10"
+    },
+    {
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "summary": "Luptele au continuat să se intensifice în orașul asediat, iar oficialii cer o protecție mai strictă.",
+      "date": "2026-12-27T20:37:26+00:00",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "items": [
+        {
+          "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+          "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-27T20:37:26+00:00"
+        }
+      ],
+      "id": "t11"
     },
     {
       "title": "Alertă la granița României. Trei drone au pătruns în spațiul aerian al Republicii Moldova. Fragmente au fost găsite pe un câmp",
@@ -182,7 +261,7 @@
           "date": "2026-12-27T08:32:03+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t12"
     },
     {
       "title": "🏍 Drone cu reacție deasupra orașului Zaporijia.",
@@ -199,7 +278,7 @@
           "date": "2026-12-27T16:20:47+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t13"
     },
     {
       "title": "Premierul Slovaciei merge la Moscova, susține liderul opoziției. „Nu are mandat să pupe inelul lui Putin”",
@@ -216,7 +295,7 @@
           "date": "2026-12-27T16:05:13+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t14"
     },
     {
       "title": "Angajații din UE ar putea avea dreptul să nu mai răspundă la apelurile și mesajele de serviciu în afara programului de lucru",
@@ -233,7 +312,7 @@
           "date": "2026-12-27T15:53:41+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t15"
     },
     {
       "title": "Aseară, dronele ucrainene au atacat bazele aeriene Krymsk și Khanskaya din ținutul Krasnodar și Republica Adygea.",
@@ -250,7 +329,7 @@
           "date": "2026-12-27T09:03:45+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t16"
     },
     {
       "title": "În plus, Rusia a atacat substații electrice de 330 kV și 110 kV din orașele Ternopil, Krivoi Rog, Dubo, Lipoveț și Dun.",
@@ -267,7 +346,7 @@
           "date": "2026-12-27T08:59:20+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t17"
     },
     {
       "title": "🏍 Drone cu reacție în nordul regiunii Dnipropetrovsk, direcția de zbor spre vest.",
@@ -284,7 +363,58 @@
           "date": "2026-12-26T22:33:47+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t18"
+    },
+    {
+      "title": "HOROSCOP 28 decembrie 2026. Zodiile care pot avea câștiguri financiare neașteptate și oportunități importante în carieră",
+      "summary": "În ziua de 28 decembrie 2026, Taurii ar putea obține profituri neașteptate din afaceri, în timp ce Racii au șansa de a recupera bani pe care îi așteaptă de mai mult timp. Fecioarele pot beneficia de pe urma unor investiții mai vechi și au o zi favorabilă pentru lansarea unor proiecte noi.",
+      "date": "2026-12-27T20:43:48+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "HOROSCOP 28 decembrie 2026. Zodiile care pot avea câștiguri financiare neașteptate și oportunități importante în carieră",
+          "link": "https://www.mediafax.ro/horoscop/horoscop-28-decembrie-2026-zodiile-care-pot-avea-castiguri-financiare-neasteptate-si-oportunitati-importante-in-cariera-23866290",
+          "source": "Mediafax",
+          "date": "2026-12-27T20:43:48+00:00"
+        }
+      ],
+      "id": "t19"
+    },
+    {
+      "title": "Drona rusească prăbușită în Polonia este, cel mai probabil, de tip Geran-5, anunță procurorii polonezi",
+      "summary": "Drona rusească care a încălcat sâmbătă spațiul aerian al Poloniei și s-a prăbușit pe teritoriul acestei țări este, cel mai probabil, de tip Geran-5, a anunțat duminică Parchetul Districtual din Lublin, responsabil de investigarea incidentului.",
+      "date": "2026-12-27T20:17:07+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Drona rusească prăbușită în Polonia este, cel mai probabil, de tip Geran-5, anunță procurorii polonezi",
+          "link": "https://www.digi24.ro/stiri/externe/ue/drona-ruseasca-prabusita-in-polonia-este-cel-mai-probabil-de-tip-geran-5-anunta-procurorii-polonezi-4096687",
+          "source": "Digi24",
+          "date": "2026-12-27T20:17:07+00:00"
+        }
+      ],
+      "id": "t20"
+    },
+    {
+      "title": "Ministrul Investițiilor și Proiectelor Europene: România ar putea recupera o parte importantă din cele 2,17 miliarde de euro blocate din PNRR",
+      "summary": "România ar putea recupera „o sumă importantă” din cele 2,17 miliarde de euro suspendate de Comisia Europeană în cadrul Planului Național de Redresare și Reziliență (PNRR), însă nu întreaga sumă, a declarat duminică seara ministrul Investițiilor și Proiectelor Europene, Mihai Ghigiu, scrie Mediafax.",
+      "date": "2026-12-27T19:45:02+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Ministrul Investițiilor și Proiectelor Europene: România ar putea recupera o parte importantă din cele 2,17 miliarde de euro blocate din PNRR",
+          "link": "https://www.g4media.ro/ministrul-investitiilor-si-proiectelor-europene-romania-ar-putea-recupera-o-parte-importanta-din-cele-217-miliarde-de-euro-blocate-din-pnrr.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T19:45:02+00:00"
+        }
+      ],
+      "id": "t21"
     },
     {
       "title": "Fico a plecat la Moscova pentru o nouă întâlnire cu Putin, susține opoziția slovacă",
@@ -301,7 +431,7 @@
           "date": "2026-12-27T16:29:52+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t22"
     },
     {
       "title": "Iaurtul grecesc a adus exporturi de 640 de milioane de euro în 2026 / Cum stă România la produsele alimentare",
@@ -318,7 +448,7 @@
           "date": "2026-12-27T16:25:54+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t23"
     },
     {
       "title": "România în 2040: Județele în care copiii vor deveni o raritate și cele în care seniorii vor fi de 4 ori mai numeroși decât cei mici",
@@ -335,7 +465,7 @@
           "date": "2026-12-27T16:17:34+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t24"
     },
     {
       "title": "Premierul slovac Robert Fico a plecat la Moscova pentru discuții cu Putin, afirmă liderul opoziției",
@@ -352,7 +482,7 @@
           "date": "2026-12-27T16:14:40+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t25"
     },
     {
       "title": "🏍 Regiunea Odesa: O dronă cu reacție din apele Mării Negre, îndreptându-se spre Limanka.",
@@ -369,7 +499,7 @@
           "date": "2026-12-27T16:13:18+00:00"
         }
       ],
-      "id": "t20"
+      "id": "t26"
     },
     {
       "title": "Vodafone, ținta unui atac cibernetic înainte de Crăciun / Datele a aproape 25.000 de clienți ar fi fost accesate",
@@ -386,7 +516,7 @@
           "date": "2026-12-27T16:09:41+00:00"
         }
       ],
-      "id": "t21"
+      "id": "t27"
     },
     {
       "title": "Șeful armatei din Uganda, care a promis să îi trimită trupe lui Putin pentru apărarea Moscovei, amenință să își ucidă toți adversarii",
@@ -403,7 +533,7 @@
           "date": "2026-12-27T09:00:46+00:00"
         }
       ],
-      "id": "t22"
+      "id": "t28"
     },
     {
       "title": "Electrolux anunță că 18.000 de clienți riscă să fie afectați după ce hackerii au atacat 5 dintre magazinele sale online",
@@ -420,7 +550,7 @@
           "date": "2026-12-27T08:20:18+00:00"
         }
       ],
-      "id": "t23"
+      "id": "t29"
     },
     {
       "title": "Bubuituri puternice în Vrancea. MApN spune că a ridicat două avioane F-16 după o țintă detectată lângă România",
@@ -437,7 +567,7 @@
           "date": "2026-12-27T08:05:29+00:00"
         }
       ],
-      "id": "t24"
+      "id": "t30"
     },
     {
       "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
@@ -454,7 +584,7 @@
           "date": "2026-12-27T01:45:48+00:00"
         }
       ],
-      "id": "t25"
+      "id": "t31"
     },
     {
       "title": "Ultima dată, 2 rachete de croazieră „Neptun” au zburat acolo cu succes variabil.",
@@ -471,7 +601,7 @@
           "date": "2026-12-26T22:38:59+00:00"
         }
       ],
-      "id": "t26"
+      "id": "t32"
     },
     {
       "title": "A fost atacată întreprinderea „Electrodetal”. Aceasta produce conectori care leagă plăcile de circuite și blocurile electronice ale rachetelor. Potrivit Direcției Generale de Informații a Ministerului Apărării al Ucrainei, fabrica este implicată",
@@ -488,50 +618,46 @@
           "date": "2026-12-26T22:37:17+00:00"
         }
       ],
-      "id": "t27"
+      "id": "t33"
     },
     {
-      "title": "Iranul anunță că alte patru petroliere au lovit mine marine în Strâmtoarea Ormuz",
-      "summary": "Forțele armate iraniene au anunțat duminică faptul că alte patru petroliere au lovit mine marine și au luat foc în zona Strâmtorii Ormuz, pe fondul intensificării incidentelor maritime din regiune.",
-      "date": "2026-12-27T16:38:35+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Iranul anunță că alte patru petroliere au lovit mine marine în Strâmtoarea Ormuz",
-          "link": "https://www.g4media.ro/iranul-anunta-ca-alte-patru-petroliere-au-lovit-mine-marine-in-stramtoarea-ormuz.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-27T16:38:35+00:00"
-        }
-      ],
-      "id": "t28"
-    },
-    {
-      "title": "Israeli shelling damages water pumping station in southern Syria",
-      "summary": "Nu a fost imediat clar dacă a existat vreo legătură între acest incident și bombardamentul care a avariat stația de pompare, situată în apropierea zonei de operațiuni a Israelului.",
-      "date": "2026-12-27T16:36:56+00:00",
-      "sources": [
-        "The Hindu – International"
-      ],
-      "items": [
-        {
-          "title": "Israeli shelling damages water pumping station in southern Syria",
-          "link": "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece",
-          "source": "The Hindu – International",
-          "date": "2026-12-27T16:36:56+00:00"
-        }
-      ],
-      "id": "t29"
-    },
-    {
-      "title": "🏍 Regiunea Odesa: UAV cu propulsie cu reacție spre Krasnosilka/Odesa.",
-      "summary": "🏍 Regiunea Odesa: UAV cu reacție către Krasnosilka/Odesa.",
-      "date": "2026-12-27T16:34:14+00:00",
+      "title": "🏍 UAV cu reacție în regiunea Cerkasy, trecând de Monastyryșce în direcția regiunii Vinnytsia (Dașiv/Nemyriv).",
+      "summary": "🏍 UAV cu reacție în regiunea Cerkasy, trecând de Monastyryșce în direcția regiunii Vinnytsia (Dașiv/Nemyriv).",
+      "date": "2026-12-27T21:04:27+00:00",
       "sources": [
         "Forțele Aeriene ale Ucrainei"
       ],
       "items": [
+        {
+          "title": "🏍 UAV cu reacție în regiunea Cerkasy, trecând de Monastyryșce în direcția regiunii Vinnytsia (Dașiv/Nemyriv).",
+          "link": "https://t.me/kpszsu/108138",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T21:04:27+00:00"
+        },
+        {
+          "title": "🏍 Regiunea Cerkasi: O dronă cu reacție se îndreaptă spre Mankivka.",
+          "link": "https://t.me/kpszsu/108137",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T20:53:40+00:00"
+        },
+        {
+          "title": "🏍 Regiunea Cerkasy: UAV cu reacție pe direcția către Kalynopil.",
+          "link": "https://t.me/kpszsu/108136",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T20:48:06+00:00"
+        },
+        {
+          "title": "🏍 Regiunea Kirovohrad: O dronă cu reacție se îndreaptă spre Kapitanivka.",
+          "link": "https://t.me/kpszsu/108135",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T20:41:44+00:00"
+        },
+        {
+          "title": "🏍 Regiunea Kirovohrad: o dronă cu reacție spre Znamianka, direcția nord-vest",
+          "link": "https://t.me/kpszsu/108134",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T20:35:28+00:00"
+        },
         {
           "title": "🏍 Regiunea Odesa: UAV cu propulsie cu reacție spre Krasnosilka/Odesa.",
           "link": "https://t.me/kpszsu/108064",
@@ -587,514 +713,446 @@
           "date": "2026-12-27T09:12:05+00:00"
         }
       ],
-      "id": "t30"
-    },
-    {
-      "title": "INTERVIU cu scriitorul care explică istoria României pe înțelesul copiilor. De la Regele Mihai și până în prezent, prin „experiențele altor copii, fără să-i copleșesc cu cruzime și fără să ascund nedreptatea”",
-      "summary": "„Bicicleta regelui” este un roman care spune povestea unei biciclete primite în dar de Regele Mihai, care trece apoi prin aproape un secol de istorie românească. Totul este scris pe înțelesul celor mici. Într-un interviu acordat HotNews, scriitorul și scenaristul Mihai Mănescu explică simbolurile alese.",
-      "date": "2026-12-27T16:33:29+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "INTERVIU cu scriitorul care explică istoria României pe înțelesul copiilor. De la Regele Mihai și până în prezent, prin „experiențele altor copii, fără să-i copleșesc cu cruzime și fără să ascund nedreptatea”",
-          "link": "https://hotnews.ro/interviu-cu-scriitorul-care-explica-istoria-romaniei-pe-intelesul-copiilor-de-la-regele-mihai-si-pana-in-prezent-prin-experientele-altor-copii-fara-sa-i-coplesesc-cu-cruzime-si-fara-sa-asc-2436113",
-          "source": "HotNews.ro",
-          "date": "2026-12-27T16:33:29+00:00"
-        }
-      ],
-      "id": "t31"
-    },
-    {
-      "title": "Ministrul Apărării a vizitat portul militar Tulcea și Farul de aterizare de la Sulina. Ce măsuri de securitate au fost analizate",
-      "summary": "Ministrul Apărării Naționale, Ștefan-Radu Oprea, a vizitat duminică portul militar Tulcea și Farul de aterizare de la Sulina, unde a evaluat activitatea Forțelor Navale și măsurile de adaptare la actualul context de securitate din zona Deltei Dunării.",
-      "date": "2026-12-27T16:32:58+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Ministrul Apărării a vizitat portul militar Tulcea și Farul de aterizare de la Sulina. Ce măsuri de securitate au fost analizate",
-          "link": "https://www.digi24.ro/stiri/actualitate/ministrul-apararii-a-vizitat-portul-militar-tulcea-si-farul-de-aterizare-de-la-sulina-ce-masuri-de-securitate-au-fost-analizate-4096485",
-          "source": "Digi24",
-          "date": "2026-12-27T16:32:58+00:00"
-        }
-      ],
-      "id": "t32"
-    },
-    {
-      "title": "Fonduri europene 2027: Nou program startup, cu ajutoare de câte 50.000-300.000 EUR pe firmă. Schema publicată în Monitorul Oficial",
-      "summary": "Antreprenorii români vor putea obține, în anul 2027, noi ajutoare de tip startup, de câte 50.000-300.000 EUR, pentru a înființa firme în 3 județe, printr-o nouă schemă pe fonduri europene, publicată recent în Monitorul Oficial. Citește mai departe pe StartupCafe.",
-      "date": "2026-12-27T16:31:57+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Fonduri europene 2027: Nou program startup, cu ajutoare de câte 50.000-300.000 EUR pe firmă. Schema publicată în Monitorul Oficial",
-          "link": "https://hotnews.ro/fonduri-europene-2027-nou-program-startup-cu-ajutoare-de-cate-50-000-300-000-eur-pe-firma-schema-publicata-in-monitorul-oficial-2443192",
-          "source": "HotNews.ro",
-          "date": "2026-12-27T16:31:57+00:00"
-        }
-      ],
-      "id": "t33"
-    },
-    {
-      "title": "« Marcello Mastroianni, irrésistiblement libre », sur France.tv : les mille facettes d’un géant du septième art",
-      "summary": "Jean-Frédéric Thibault consacre à l’acteur italien aux 140 films un documentaire qui donne toute sa place à sa complexité.",
-      "date": "2026-12-27T16:30:19+00:00",
-      "sources": [
-        "Le Monde"
-      ],
-      "items": [
-        {
-          "title": "« Marcello Mastroianni, irrésistiblement libre », sur France.tv : les mille facettes d’un géant du septième art",
-          "link": "https://www.lemonde.fr/televisions-radio/article/2026/12/27/marcello-mastroianni-irresistiblement-libre-sur-france-tv-les-mille-facettes-d-un-geant-du-septieme-art_6825892_1655027.html",
-          "source": "Le Monde",
-          "date": "2026-12-27T16:30:19+00:00"
-        }
-      ],
       "id": "t34"
     },
     {
-      "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
-      "summary": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht geht? Von Antonia Marquardt.",
-      "date": "2026-12-27T16:28:14+00:00",
+      "title": "Cele mai bune albume și melodii din 2026 / Olivia Rodrigo și Tinashe, în fruntea clasamentelor",
+      "summary": "Muzica pop experimentală, cu influențe electronice și abordări care ies din tiparele comerciale, a fost una dintre principalele tendințe ale anului 2026, potrivit unui clasament realizat de BBC pe baza a peste 40 de topuri publicate de reviste și critici muzicali din întreaga lume.",
+      "date": "2026-12-27T21:00:09+00:00",
       "sources": [
-        "Tagesschau (DE)"
+        "G4Media.ro"
       ],
       "items": [
         {
-          "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
-          "link": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
-          "source": "Tagesschau (DE)",
-          "date": "2026-12-27T16:28:14+00:00"
+          "title": "Cele mai bune albume și melodii din 2026 / Olivia Rodrigo și Tinashe, în fruntea clasamentelor",
+          "link": "https://www.g4media.ro/cele-mai-bune-albume-si-melodii-din-2026-olivia-rodrigo-si-tinashe-in-fruntea-clasamentelor.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T21:00:09+00:00"
         }
       ],
       "id": "t35"
     },
     {
-      "title": "Un copil de 14 ani a murit din cauza gripei, la Spitalul Marie Curie din Capitală, la doar două zile de la apariția primelor simptome",
-      "summary": "Un băiat în vârstă de 14 ani a murit la Spitalul Marie Curie din București, în urma unor complicații cardiace provocate de gripa de tip A. Copilul a fost adus de părinți la spital în stare foarte gravă, iar după numai patru ore inima acestuia s-a oprit.",
-      "date": "2026-12-27T16:28:10+00:00",
+      "title": "Finalul epocii Vučić: ce a spus fostul președinte din Serbia după alegerile prezidențiale pe care le-a boicotat",
+      "summary": "Aleksandar Vučić, care a dominat politica sârbă în ultimii 14 ani ca prim-ministru și președinte, a indicat spre prezența slabă la vot, în primul mesaj după alegerile care consfințesc schimbarea deplină a puterii de la Belgrad.",
+      "date": "2026-12-27T20:59:59+00:00",
       "sources": [
-        "Digi24"
+        "HotNews.ro"
       ],
       "items": [
         {
-          "title": "Un copil de 14 ani a murit din cauza gripei, la Spitalul Marie Curie din Capitală, la doar două zile de la apariția primelor simptome",
-          "link": "https://www.digi24.ro/stiri/un-copil-de-14-ani-a-murit-din-cauza-gripei-la-spitalul-marie-curie-din-capitala-la-doar-doua-zile-de-la-aparitia-primelor-simptome-4096475",
-          "source": "Digi24",
-          "date": "2026-12-27T16:28:10+00:00"
+          "title": "Finalul epocii Vučić: ce a spus fostul președinte din Serbia după alegerile prezidențiale pe care le-a boicotat",
+          "link": "https://hotnews.ro/finalul-epocii-vucic-ce-a-spus-fostul-presedinte-din-serbia-dupa-alegerile-prezidentiale-pe-care-le-a-boicotat-2443348",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T20:59:59+00:00"
         }
       ],
       "id": "t36"
     },
     {
-      "title": "Israel attacks warehouse, Hezbollah military facility in east Lebanon — IDF",
-      "summary": "Potrivit Forțelor de Apărare ale Israelului, „instalația conținea un lansator gata de tragere și numeroase arme”.",
-      "date": "2026-12-27T16:27:23+00:00",
+      "title": "Russian premier offers condolences to figure skating coach Tarasova’s family",
+      "summary": "Mihail Mișustin a descris-o pe Tatiana Tarasova drept „o antrenoare remarcabilă, o persoană cu o energie inepuizabilă și o voință de neclintit, dedicată cu abnegație meseriei sale”",
+      "date": "2026-12-27T20:52:00+00:00",
       "sources": [
         "TASS (EN)"
       ],
       "items": [
         {
-          "title": "Israel attacks warehouse, Hezbollah military facility in east Lebanon — IDF",
-          "link": "https://tass.com/world/2241705",
+          "title": "Russian premier offers condolences to figure skating coach Tarasova’s family",
+          "link": "https://tass.com/society/2241741",
           "source": "TASS (EN)",
-          "date": "2026-12-27T16:27:23+00:00"
+          "date": "2026-12-27T20:52:00+00:00"
         }
       ],
       "id": "t37"
     },
     {
-      "title": "„Nașul IA” avertizează că IA are puține motive să „ne păstreze în preajmă”",
-      "summary": "Geoffrey Hinton, laureat al Premiului Nobel, cunoscut sub numele de „nașul IA”, a avertizat într-un interviu de duminică că experții spun că 2027 ar putea fi anul în care inteligența artificială (IA) „preia controlul”.",
-      "date": "2026-12-27T16:24:31+00:00",
+      "title": "Trump vrea să interzică transferurile de bani din SUA către o țară din Africa",
+      "summary": "Președintele american Donald Trump a anunțat că va interzice transferurile de bani din SUA către o țară din Africa.",
+      "date": "2026-12-27T20:49:02+00:00",
       "sources": [
-        "The Hill"
+        "Mediafax"
       ],
       "items": [
         {
-          "title": "„Nașul IA” avertizează că IA are puține motive să „ne păstreze în preajmă”",
-          "link": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/",
-          "source": "The Hill",
-          "date": "2026-12-27T16:24:31+00:00"
+          "title": "Trump vrea să interzică transferurile de bani din SUA către o țară din Africa",
+          "link": "https://www.mediafax.ro/externe/trump-vrea-sa-interzica-transferurile-de-bani-din-sua-catre-o-tara-din-africa-23866291",
+          "source": "Mediafax",
+          "date": "2026-12-27T20:49:02+00:00"
         }
       ],
       "id": "t38"
     },
     {
-      "title": "Serbia votes in presidential election after opposition ends Vucic's 14-year political dominance",
-      "summary": "Sârbii s-au prezentat la urne pe 27 decembrie pentru a alege un nou președinte, la două luni după ce o mișcare de opoziție condusă de studenți a îndepărtat de la putere Partidul Progresist Sârb (SNS) în urma alegerilor parlamentare, punând astfel capăt dominației sale de lungă durată.",
-      "date": "2026-12-27T16:23:40+00:00",
+      "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+      "summary": "Gadi Eisenkot a devenit noul lider al Israelului în urmă cu două săptămâni, promițând să aducă stabilitate după ani de război. Rivalul său, acum în opoziție, spune că va lupta la fiecare pas.",
+      "date": "2026-12-27T20:48:54+00:00",
       "sources": [
-        "Kyiv Independent"
+        "The New York Times – World"
       ],
       "items": [
         {
-          "title": "Serbia votes in presidential election after opposition ends Vucic's 14-year political dominance",
-          "link": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/",
-          "source": "Kyiv Independent",
-          "date": "2026-12-27T16:23:40+00:00"
+          "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+          "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-27T20:48:54+00:00"
         }
       ],
       "id": "t39"
     },
     {
-      "title": "Israel anunță că va continua atacurile „cu mână de fier și fără milă” / Hezbollah avertizează asupra unei escaladări regionale",
-      "summary": "Ministrul israelian al Apărării, Avigdor Liberman, a declarat că armata va continua operațiunile împotriva adversarilor Israelului, după atacurile asupra Libanului, și a avertizat că răspunsul militar va fi mai ferm, relatează Sky News.",
-      "date": "2026-12-27T16:22:48+00:00",
+      "title": "Alegerile din Serbia: Radomir Saicic câştigător al alegerilor prezidenţiale (Sondaj)",
+      "summary": "Radomir Saicic este pe cale să câştige alegerile prezidenţiale din Serbia, boicotate de principalul partid de opoziţie şi umbrite de o explozie mortală produsă la o fabrică de muniţie în această lună, a anunţat duminică institutul de sondare Crta, potrivit Reuters.",
+      "date": "2026-12-27T20:47:13+00:00",
       "sources": [
-        "G4Media.ro"
+        "Digi24"
       ],
       "items": [
         {
-          "title": "Israel anunță că va continua atacurile „cu mână de fier și fără milă” / Hezbollah avertizează asupra unei escaladări regionale",
-          "link": "https://www.g4media.ro/israel-anunta-ca-va-continua-atacurile-cu-mana-de-fier-si-fara-mila-hezbollah-avertizeaza-asupra-unei-escaladari-regionale.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-27T16:22:48+00:00"
+          "title": "Alegerile din Serbia: Radomir Saicic câştigător al alegerilor prezidenţiale (Sondaj)",
+          "link": "https://www.digi24.ro/stiri/externe/alegerile-din-serbia-radomir-saicic-castigator-al-alegerilor-prezidentiale-sondaj-4096705",
+          "source": "Digi24",
+          "date": "2026-12-27T20:47:13+00:00"
         }
       ],
       "id": "t40"
     },
     {
-      "title": "Iranul anunță că își va continua programul nuclear „mai intens decât înainte”, în ciuda atacurilor asupra instalațiilor sale",
-      "summary": "Iranul anunță că își va continua programul nuclear „mai intens decât înainte”, în ciuda atacurilor americano-israeliene care au avariat instalațiile de îmbogățire a uraniului.",
-      "date": "2026-12-27T16:21:30+00:00",
+      "title": "Explicațiile psihologului: De ce ne fascinează explicațiile simple și cum devin ele o armă a manipulării în era certitudinilor false",
+      "summary": "Oamenii sunt atrași de explicațiile simple, de răspunsurile categorice și de persoanele care le oferă certitudini într-o lume tot mai complexă. Psihologul Dragoș Cîrneci, specialist în neuroștiințe, a explicat, la Digi24, că această preferință pentru simplificare ne poate transforma în ținte ale manipulării.",
+      "date": "2026-12-27T20:46:45+00:00",
       "sources": [
-        "Mediafax"
+        "Digi24"
       ],
       "items": [
         {
-          "title": "Iranul anunță că își va continua programul nuclear „mai intens decât înainte”, în ciuda atacurilor asupra instalațiilor sale",
-          "link": "https://www.mediafax.ro/externe/iranul-anunta-ca-isi-va-continua-programul-nuclear-mai-intens-decat-inainte-in-ciuda-atacurilor-asupra-instalatiilor-sale-23866217",
-          "source": "Mediafax",
-          "date": "2026-12-27T16:21:30+00:00"
+          "title": "Explicațiile psihologului: De ce ne fascinează explicațiile simple și cum devin ele o armă a manipulării în era certitudinilor false",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/explicatiile-psihologului-de-ce-ne-fascineaza-explicatiile-simple-si-cum-devin-ele-o-arma-a-manipularii-in-era-certitudinilor-false-4096701",
+          "source": "Digi24",
+          "date": "2026-12-27T20:46:45+00:00"
         }
       ],
       "id": "t41"
     },
     {
-      "title": "Operatorul Librăriilor Cărturești a reușit să convingă magistrații să anuleze o amendă pentru înțelegere anticoncurențială",
-      "summary": "Compania Direct Client Services, care operează Librăriile Cărturești, a reușit să convingă magistrații Curții de Apel București (CAB) să anuleze o decizie a Consiliului Concurenței din anul 2024, prin care a primit o amendă de 3,98 milioane de lei, relevă datele Profit.ro.",
-      "date": "2026-12-27T16:14:09+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Operatorul Librăriilor Cărturești a reușit să convingă magistrații să anuleze o amendă pentru înțelegere anticoncurențială",
-          "link": "https://hotnews.ro/operatorul-librariilor-carturesti-a-reusit-sa-convinga-magistratii-sa-anuleze-o-amenda-pentru-intelegere-anticoncurentiala-2443167",
-          "source": "HotNews.ro",
-          "date": "2026-12-27T16:14:09+00:00"
-        }
-      ],
-      "id": "t42"
-    },
-    {
-      "title": "„Europa se confruntă cu o triplă provocare, de care nu s-a mai lovit niciodată până acum”. Avertismentul unui influent istoric",
-      "summary": "China, Rusia și SUA provoacă Europa într-un mod fără precedent, spune Timothy Garton Ash, istoric la Universitatea Oxford. Europa se confruntă cu o triplă provocare, din punct de vedere economic, militar și politic, a explicat istoricul Timothy Garton Ash, într-un interviu acordat publicației spaniole El Pais.",
-      "date": "2026-12-27T16:05:15+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "„Europa se confruntă cu o triplă provocare, de care nu s-a mai lovit niciodată până acum”. Avertismentul unui influent istoric",
-          "link": "https://hotnews.ro/europa-se-confrunta-cu-o-tripla-provocare-de-care-nu-s-a-mai-lovit-niciodata-pana-acum-avertismentul-unui-influent-istoric-2443032",
-          "source": "HotNews.ro",
-          "date": "2026-12-27T16:05:15+00:00"
-        }
-      ],
-      "id": "t43"
-    },
-    {
-      "title": "Teheranul anunță că își va continua activitățile nucleare „mai puternic decât înainte”, în pofida atacurilor americano-israeliene",
-      "summary": "Iranul își va continua activitățile nucleare „mai puternic decât înainte\" și exclude orice negociere privind transferul în străinătate al stocului său de uraniu îmbogățit, a declarat duminică Mohammad Eslami, șeful Organizației pentru Energie Atomică din Iran.",
-      "date": "2026-12-27T16:03:55+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Teheranul anunță că își va continua activitățile nucleare „mai puternic decât înainte”, în pofida atacurilor americano-israeliene",
-          "link": "https://www.digi24.ro/stiri/externe/teheranul-anunta-ca-isi-va-continua-activitatile-nucleare-mai-puternic-decat-inainte-in-pofida-atacurilor-americano-israeliene-4096465",
-          "source": "Digi24",
-          "date": "2026-12-27T16:03:55+00:00"
-        }
-      ],
-      "id": "t44"
-    },
-    {
-      "title": "Un copil român de 10 ani, din Italia, și-a salvat mama după ce a sunat la poliție. Tatăl său a fost arestat",
-      "summary": "Un băiat român în vârstă de numai 10 ani a alertat autoritățile italiene după ce tatăl său ar fi amenințat-o cu moartea pe mama copilului. Bărbatul, un cetățean român de 40 de ani, a fost arestat de carabinieri. Femeia le-a mărturisit anchetatorilor că era victima unor violențe fizice și verbale repetate.",
-      "date": "2026-12-27T16:03:16+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Un copil român de 10 ani, din Italia, și-a salvat mama după ce a sunat la poliție. Tatăl său a fost arestat",
-          "link": "https://www.digi24.ro/stiri/externe/mapamond/un-copil-roman-de-10-ani-din-italia-si-a-salvat-mama-dupa-ce-a-sunat-la-politie-tatal-sau-a-fost-arestat-4096467",
-          "source": "Digi24",
-          "date": "2026-12-27T16:03:16+00:00"
-        }
-      ],
-      "id": "t45"
-    },
-    {
-      "title": "💣 Puncte de colectare umanitară în regiunea Zaporijia",
-      "summary": "💣 Puncte de colectare umanitară în regiunea Zaporijia",
-      "date": "2026-12-27T09:22:14+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "💣 Puncte de colectare umanitară în regiunea Zaporijia",
-          "link": "https://t.me/kpszsu/107936",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-27T09:22:14+00:00"
-        }
-      ],
-      "id": "t46"
-    },
-    {
-      "title": "Explozie într-un bloc din Suceava: mai multe persoane au fost duse la spital după ce au suferit arsuri. Mărturiile locatarilor",
-      "summary": "O explozie a avut loc, duminică, într-un bloc din municipiul Suceava, deflagraţia nefiind urmată de incendiu. Trei persoane au arsuri, iar o alta primeşte îngrijiri medicale după ce a suferit un atac de panică.",
-      "date": "2026-12-27T09:18:17+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Explozie într-un bloc din Suceava: mai multe persoane au fost duse la spital după ce au suferit arsuri. Mărturiile locatarilor",
-          "link": "https://www.digi24.ro/stiri/explozie-intr-un-bloc-de-locuinte-din-suceava-mai-multe-persoane-au-fost-duse-la-spital-dupa-ce-au-suferit-arsuri-4095931",
-          "source": "Digi24",
-          "date": "2026-12-27T09:18:17+00:00"
-        }
-      ],
-      "id": "t47"
-    },
-    {
-      "title": "Turcia l-a plasat pe liderul Hamas sub protecție, de teama unui asasinat din partea Israelului",
-      "summary": "Turcia l-a plasat pe șeful Hamas sub o protecție strictă și i-a restricționat comunicațiile în ultimele săptămâni ale mandatului premierului israelian Benjamin Netanyahu, din cauza temerilor privind o tentativă de asasinat, a declarat pentru BBC un oficial palestinian familiarizat cu această măsură, scrie BBC.",
-      "date": "2026-12-27T09:17:37+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Turcia l-a plasat pe liderul Hamas sub protecție, de teama unui asasinat din partea Israelului",
-          "link": "https://www.g4media.ro/turcia-l-a-plasat-pe-liderul-hamas-sub-protectie-de-teama-unui-asasinat-din-partea-israelului.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-27T09:17:37+00:00"
-        }
-      ],
-      "id": "t48"
-    },
-    {
-      "title": "Proiect: Parcările supermarketurilor, puse la dispoziție gratuit pe timpul nopții. Ce se va întâmpla cu parcările magazinelor non-stop",
-      "summary": "Un proiect de lege depus recent la Senat ar putea face ca parcările magazinelor să fie puse la dispoziția șoferilor gratuit pe timp de noapte. Conform inițiativei, ar fi vorba de magazinele cu o suprafață mai mare de 150 de metri pătrați.",
-      "date": "2026-12-27T09:16:04+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Proiect: Parcările supermarketurilor, puse la dispoziție gratuit pe timpul nopții. Ce se va întâmpla cu parcările magazinelor non-stop",
-          "link": "https://www.digi24.ro/stiri/actualitate/social/proiect-parcarile-supermarketurilor-puse-la-dispozitie-gratuit-pe-timpul-noptii-ce-se-va-intampla-cu-parcarile-magazinelor-non-stop-4095997",
-          "source": "Digi24",
-          "date": "2026-12-27T09:16:04+00:00"
-        }
-      ],
-      "id": "t49"
-    },
-    {
-      "title": "De ce a fost interzis Crăciunul în Maldive? Țara a dat înapoi după criticile din SUA",
-      "summary": "Guvernul Maldivelor a revenit asupra interdicției de a sărbători Crăciunul și Anul Nou la câteva zile după anunțarea măsurii, care a stârnit critici din partea unei oficiale americane, scrie AFP.",
-      "date": "2026-12-27T09:15:43+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "De ce a fost interzis Crăciunul în Maldive? Țara a dat înapoi după criticile din SUA",
-          "link": "https://hotnews.ro/de-ce-a-fost-interzis-craciunul-in-maldive-tara-a-dat-inapoi-dupa-criticile-din-sua-2442948",
-          "source": "HotNews.ro",
-          "date": "2026-12-27T09:15:43+00:00"
-        }
-      ],
-      "id": "t50"
-    },
-    {
-      "title": "„Divorțul secolului” din Coreea de Sud s-a încheiat: acord de despăgubire de peste 700 de milioane de dolari",
-      "summary": "O dispută aprigă în instanță privind divorțul președintelui uneia dintre cele mai mari companii din Coreea de Sud a luat sfârșit, după ce Curtea Supremă a țării a respins recursul acestuia împotriva hotărârii privind partajul bunurilor cu fosta sa soție, relatează BBC.",
-      "date": "2026-12-27T09:14:09+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "„Divorțul secolului” din Coreea de Sud s-a încheiat: acord de despăgubire de peste 700 de milioane de dolari",
-          "link": "https://www.g4media.ro/divortul-secolului-din-coreea-de-sud-s-a-incheiat-acord-de-despagubire-de-peste-700-de-milioane-de-dolari.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-27T09:14:09+00:00"
-        }
-      ],
-      "id": "t51"
-    },
-    {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "date": "2026-12-27T09:13:58+00:00",
-      "sources": [
-        "BBC News – World"
-      ],
-      "items": [
-        {
-          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "date": "2026-12-27T09:13:58+00:00"
-        }
-      ],
-      "id": "t52"
-    },
-    {
-      "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
-      "summary": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
-      "date": "2026-12-27T09:13:39+00:00",
-      "sources": [
-        "Tagesschau (DE)"
-      ],
-      "items": [
-        {
-          "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
-          "source": "Tagesschau (DE)",
-          "date": "2026-12-27T09:13:39+00:00"
-        }
-      ],
-      "id": "t53"
-    },
-    {
-      "title": "Una dintre cele mai cunoscute crime nerezolvate revine în prim-plan prin noi tehnologii ADN și o miniserie Netflix",
-      "summary": "La 30 de ani după ce fetița de șase ani JonBenét Ramsey a fost găsită moartă în casa familiei sale din Boulder, Colorado, autoritățile spun că progresele în tehnologia ADN readuc speranța că pot rezolva crima.",
-      "date": "2026-12-27T09:12:54+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Una dintre cele mai cunoscute crime nerezolvate revine în prim-plan prin noi tehnologii ADN și o miniserie Netflix",
-          "link": "https://www.mediafax.ro/stirile-zilei/una-dintre-cele-mai-cunoscute-crime-nerezolvate-revine-in-prim-plan-prin-noi-tehnologii-adn-si-o-miniserie-netflix-23866107",
-          "source": "Mediafax",
-          "date": "2026-12-27T09:12:54+00:00"
-        }
-      ],
-      "id": "t54"
-    },
-    {
-      "title": "Four killed in helicopter crash in Nepal",
-      "summary": "A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.",
-      "date": "2026-12-27T09:12:00+00:00",
-      "sources": [
-        "Deutsche Welle"
-      ],
-      "items": [
-        {
-          "title": "Four killed in helicopter crash in Nepal",
-          "link": "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "date": "2026-12-27T09:12:00+00:00"
-        }
-      ],
-      "id": "t55"
-    },
-    {
-      "title": "Sfatul unui medic pentru a treia zi de Crăciun: curele de „detox” și antrenamentele la sală nu ajută",
-      "summary": "Trei zile de Crăciun pot da peste cap organismul unui om care a consumat mâncare și alcool în cantități mai mari decât de obicei. Unii specialiști numesc starea „mahmureala” culinară și recomandă o vizită la medic. Totodată, ei spun că postul negru, „detox-ul” și sala nu ajută.",
-      "date": "2026-12-27T09:03:55+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Sfatul unui medic pentru a treia zi de Crăciun: curele de „detox” și antrenamentele la sală nu ajută",
-          "link": "https://www.mediafax.ro/sanatate/sfatul-unui-medic-pentru-a-treia-zi-de-craciun-curele-de-detox-si-antrenamentele-la-sala-nu-ajuta-23866104",
-          "source": "Mediafax",
-          "date": "2026-12-27T09:03:55+00:00"
-        }
-      ],
-      "id": "t56"
-    },
-    {
-      "title": "Apeluri la 112 în Vrancea după ce două avioane au depășit viteza sunetului în zonă: explicațiile MApN și ale ISU",
-      "summary": "Mai mulți oameni din județul Vrancea au sunat duminică dimineață la 112 pentru a raporta zgomote puternice în tot județul.",
-      "date": "2026-12-27T09:01:12+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Apeluri la 112 în Vrancea după ce două avioane au depășit viteza sunetului în zonă: explicațiile MApN și ale ISU",
-          "link": "https://www.digi24.ro/stiri/actualitate/reactia-isu-vrancea-dupa-ce-oamenii-au-sunat-la-112-sa-raporteze-mai-multe-zgomote-puternice-in-judet-4095923",
-          "source": "Digi24",
-          "date": "2026-12-27T09:01:12+00:00"
-        }
-      ],
-      "id": "t57"
-    },
-    {
-      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-      "summary": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
-      "date": "2026-12-27T09:00:30+00:00",
+      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "summary": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+      "date": "2026-12-27T20:45:19+00:00",
       "sources": [
         "Al Jazeera"
       ],
       "items": [
         {
-          "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-          "link": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+          "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+          "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
           "source": "Al Jazeera",
-          "date": "2026-12-27T09:00:30+00:00"
+          "date": "2026-12-27T20:45:19+00:00"
         }
       ],
-      "id": "t58"
+      "id": "t42"
     },
     {
-      "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
-      "summary": "Unii dezvoltatori chinezi de tehnologie, inclusiv o echipă de cercetare în domeniul inteligenței artificiale din cadrul Ant Group, au luat măsuri pentru a restricționa accesul Anthropic la software-ul, modelele de IA și conținutul online ale acestora, precum și utilizarea acestora, pe fondul unei reacții globale împotr…",
-      "date": "2026-12-27T08:59:17+00:00",
+      "title": "CFR Cluj și-a găsit antrenor. Cine vine să salveze echipa din Gruia: „Am insistat foarte mult să-l aducem”",
+      "summary": "Antrenorul croat Sandro Perkovic (42 de ani) este aproape de a o prelua pe CFR Cluj în a doua parte a sezonului din SuperLiga, după plecarea lui Marius Șumudică. Tehnicianul ar urma să semneze un contract pe doi ani și jumătate cu clubul clujean. Ioan Varga, patronul echipei din Gruia, a confirmat că părțile sunt …",
+      "date": "2026-12-27T20:42:59+00:00",
       "sources": [
-        "South China Morning Post – China"
+        "HotNews.ro"
       ],
       "items": [
         {
-          "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
-          "link": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
-          "source": "South China Morning Post – China",
-          "date": "2026-12-27T08:59:17+00:00"
+          "title": "CFR Cluj și-a găsit antrenor. Cine vine să salveze echipa din Gruia: „Am insistat foarte mult să-l aducem”",
+          "link": "https://hotnews.ro/cfr-cluj-si-a-gasit-antrenor-cine-vine-sa-salveze-echipa-din-gruia-am-insistat-foarte-mult-sa-l-aducem-2443333",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T20:42:59+00:00"
         }
       ],
-      "id": "t59"
+      "id": "t43"
     },
     {
-      "title": "China a finalizat primul test cu pilot al unui avion de pasageri complet electric",
-      "summary": "Inginerii chinezi au finalizat primul zbor de testare cu pilot la bord al unui nou avion de pasageri complet electric, care ar putea permite, în viitor, efectuarea unor zboruri interne cu emisii zero, transmite LiveScience.",
-      "date": "2026-12-27T08:56:37+00:00",
+      "title": "Argentina vrea să atragă companiile de inteligență artificială prin taxe mici și dereglementare",
+      "summary": "Guvernul președintelui argentinian Javier Milei încearcă să transforme țara într-o destinație atractivă pentru companiile de inteligență artificială, mizând pe taxe reduse, reglementări minime și acces la energie pentru construirea unor centre de date, relatează Politico.",
+      "date": "2026-12-27T20:40:12+00:00",
       "sources": [
         "G4Media.ro"
       ],
       "items": [
         {
-          "title": "China a finalizat primul test cu pilot al unui avion de pasageri complet electric",
-          "link": "https://www.g4media.ro/china-a-finalizat-primul-test-cu-pilot-al-unui-avion-de-pasageri-complet-electric.html",
+          "title": "Argentina vrea să atragă companiile de inteligență artificială prin taxe mici și dereglementare",
+          "link": "https://www.g4media.ro/argentina-vrea-sa-atraga-companiile-de-inteligenta-artificiala-prin-taxe-mici-si-dereglementare.html",
           "source": "G4Media.ro",
-          "date": "2026-12-27T08:56:37+00:00"
+          "date": "2026-12-27T20:40:12+00:00"
+        }
+      ],
+      "id": "t44"
+    },
+    {
+      "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+      "summary": "Acuzația vine în urma ciocnirilor din apropierea graniței cu Etiopia, ceea ce stârnește temeri că războiul civil din Sudan, care durează de aproape patru ani, s-ar putea extinde și mai mult în regiune.",
+      "date": "2026-12-27T20:38:54+00:00",
+      "sources": [
+        "Euronews"
+      ],
+      "items": [
+        {
+          "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+          "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+          "source": "Euronews",
+          "date": "2026-12-27T20:38:54+00:00"
+        }
+      ],
+      "id": "t45"
+    },
+    {
+      "title": "Houthis deliver strikes on facilities in Riyadh, Jeddah, Jizan",
+      "summary": "Purtătorul de cuvânt militar al mișcării, Yahya Saree, a declarat că atacul asupra Riadului a vizat o centrală electrică și o instalație a cărei identitate nu a fost dezvăluită.",
+      "date": "2026-12-27T20:37:01+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Houthis deliver strikes on facilities in Riyadh, Jeddah, Jizan",
+          "link": "https://tass.com/world/2241739",
+          "source": "TASS (EN)",
+          "date": "2026-12-27T20:37:01+00:00"
+        }
+      ],
+      "id": "t46"
+    },
+    {
+      "title": "În curând vom prezenta pe canal nu o victorie imaginară, deocamdată nici măcar nu putem să ne lăudăm, dar vom prezenta, sper.",
+      "summary": "În curând vom prezenta pe canal nu o victorie imaginară, deocamdată nici măcar nu putem să ne lăudăm, dar vom prezenta, sper.",
+      "date": "2026-12-27T20:36:23+00:00",
+      "sources": [
+        "Kiber Boroshno"
+      ],
+      "items": [
+        {
+          "title": "În curând vom prezenta pe canal nu o victorie imaginară, deocamdată nici măcar nu putem să ne lăudăm, dar vom prezenta, sper.",
+          "link": "https://t.me/kiber_boroshno/13916",
+          "source": "Kiber Boroshno",
+          "date": "2026-12-27T20:36:23+00:00"
+        }
+      ],
+      "id": "t47"
+    },
+    {
+      "title": "A treia busculadă în Nigeria în numai două zile. Încă 12 persoane și-au pierdut viața",
+      "summary": "O busculadă s-a soldat cu 12 morți în sud-estul Nigeriei, a treia tragedie de acest tip care are loc de vineri încoace, informează AFP, citând poliția nigeriană. Zeci de persoane au murit călcate în picioare în cele trei busculade, două dintre ele având loc la adunări pentru distribuirea de alimente.",
+      "date": "2026-12-27T20:35:32+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "A treia busculadă în Nigeria în numai două zile. Încă 12 persoane și-au pierdut viața",
+          "link": "https://hotnews.ro/a-treia-busculada-in-nigeria-in-numai-doua-zile-inca-12-persoane-si-au-pierdut-viata-2443308",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T20:35:32+00:00"
+        }
+      ],
+      "id": "t48"
+    },
+    {
+      "title": "Serbia și-a ales primul președinte după era Vucic. Radomir Saičić este câștigătorul scrutinului, potrivit primelor estimări",
+      "summary": "Peste 6,4 milioane de cetățeni din Serbia au fost așteptați duminică la urne pentru a-și alege următorul președinte. Secțiile de votare s-au închis la ora 20:00, ora locală, iar primele estimări au început deja să fie anunțate.",
+      "date": "2026-12-27T20:29:08+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Serbia și-a ales primul președinte după era Vucic. Radomir Saičić este câștigătorul scrutinului, potrivit primelor estimări",
+          "link": "https://www.mediafax.ro/externe/serbia-si-a-ales-primul-presedinte-dupa-era-vucic-radomir-saicic-declarat-castigatorul-scrutinului-23866283",
+          "source": "Mediafax",
+          "date": "2026-12-27T20:29:08+00:00"
+        }
+      ],
+      "id": "t49"
+    },
+    {
+      "title": "Cine este Radomir Saicic, noul președinte al Serbiei. Candidatul studenților pune capăt erei de 14 ani a lui Aleksandar Vucic",
+      "summary": "„Vrem ca Serbia să fie o țară la care ceilalți să privească cu admirație”, a spus Radomir Saicic, după ce a câștigat, potrivit primelor estimări, alegerile prezidențiale de duminică și a devenit primul președinte al Serbiei ales după ce Aleksandar Vucic a dominat timp de 14 ani politica sârbă.",
+      "date": "2026-12-27T20:26:53+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Cine este Radomir Saicic, noul președinte al Serbiei. Candidatul studenților pune capăt erei de 14 ani a lui Aleksandar Vucic",
+          "link": "https://hotnews.ro/radomir-saicic-noul-presedinte-al-serbiei-2443155",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T20:26:53+00:00"
+        }
+      ],
+      "id": "t50"
+    },
+    {
+      "title": "Un bărbat a câștigat 1.000 de dolari la un pariu. A rămas fără cuvinte când un camion cu 20.000 de monede a oprit în fața casei sale",
+      "summary": "Un american în vârstă de 41 de ani, care a câștigat un pariu de 1.000 de dolari cu vărul său, a avut parte de o surpriză de proporții atunci când acesta și-a achitat datoria. În loc să-i transfere banii în cont, ruda sa i-a trimis acasă un camion care transporta 20.000 de monede de cinci cenți.",
+      "date": "2026-12-27T20:22:41+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Un bărbat a câștigat 1.000 de dolari la un pariu. A rămas fără cuvinte când un camion cu 20.000 de monede a oprit în fața casei sale",
+          "link": "https://www.digi24.ro/stiri/externe/sua/un-barbat-a-castigat-1-000-de-dolari-la-un-pariu-a-ramas-fara-cuvinte-cand-un-camion-cu-20-000-de-monede-a-oprit-in-fata-casei-sale-4096689",
+          "source": "Digi24",
+          "date": "2026-12-27T20:22:41+00:00"
+        }
+      ],
+      "id": "t51"
+    },
+    {
+      "title": "Aproape o tonă de explozibili din Al Doilea Război Mondial, descoperită în trei garaje din Polonia. Peste 50 de locuitori au fost evacuați",
+      "summary": "Aproape o tonă de proiectile și explozibili din Al Doilea Război Mondial a fost descoperită în trei garaje din orașul polonez Torun, după moartea unui bărbat de 49 de ani într-o explozie.",
+      "date": "2026-12-27T20:22:03+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Aproape o tonă de explozibili din Al Doilea Război Mondial, descoperită în trei garaje din Polonia. Peste 50 de locuitori au fost evacuați",
+          "link": "https://www.mediafax.ro/externe/aproape-o-tona-de-explozibili-din-al-doilea-razboi-mondial-descoperita-in-trei-garaje-din-polonia-peste-50-de-locuitori-au-fost-evacuati-23866282",
+          "source": "Mediafax",
+          "date": "2026-12-27T20:22:03+00:00"
+        }
+      ],
+      "id": "t52"
+    },
+    {
+      "title": "BREAKING | Radomir Šaicić, candidatul susținut de studenți, câștigă alegerile prezidențiale din Serbia cu 83,7% din voturi (rezultate preliminare)",
+      "summary": "Radomir Šaicić, candidatul grupului cetățenesc „Studenții câștigă din nou”, și-a revendicat victoria în alegerile prezidențiale din Serbia, după ce ar fi obținut 86,6% din voturi, potrivit rezultatelor preliminare anunțate de reprezentanții mișcării studențești, scrie Danas.",
+      "date": "2026-12-27T20:19:09+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "BREAKING | Radomir Šaicić, candidatul susținut de studenți, câștigă alegerile prezidențiale din Serbia cu 83,7% din voturi (rezultate preliminare)",
+          "link": "https://www.g4media.ro/breaking-alegeri-prezidentiale-in-serbia-radomir-saicic-candidatul-sustinut-de-studenti-isi-revendica-victoria-cu-866-din-voturi.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T20:19:09+00:00"
+        }
+      ],
+      "id": "t53"
+    },
+    {
+      "title": "O femeie a născut într-un avion. Copilul a primit cadou zboruri gratuite pentru următorii 25 de ani, cu o condiție",
+      "summary": "Un băiețel care a venit pe lume în timpul unui zbor transatlantic a primit un cadou neobișnuit din partea companiei aeriene.",
+      "date": "2026-12-27T20:08:46+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "O femeie a născut într-un avion. Copilul a primit cadou zboruri gratuite pentru următorii 25 de ani, cu o condiție",
+          "link": "https://www.mediafax.ro/social/o-femeie-a-nascut-intr-un-avion-copilul-a-primit-cadou-zboruri-gratuite-pentru-urmatorii-25-de-ani-cu-o-conditie-23866273",
+          "source": "Mediafax",
+          "date": "2026-12-27T20:08:46+00:00"
+        }
+      ],
+      "id": "t54"
+    },
+    {
+      "title": "„The Odyssey”, „Spider-Man” și „Hamnet”, printre cele mai apreciate filme din 2026 / Ce seriale au atras publicul?",
+      "summary": "Anul 2026 a adus numeroase producții apreciate atât în cinematografe, cât și pe platformele de streaming. „The Odyssey”, regizat de Christopher Nolan, noul film „Spider-Man”, horror-ul independent „Obsession” și drama „Hamnet” s-au numărat printre titlurile care au atras atenția publicului și a criticilor.",
+      "date": "2026-12-27T20:00:41+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "„The Odyssey”, „Spider-Man” și „Hamnet”, printre cele mai apreciate filme din 2026 / Ce seriale au atras publicul?",
+          "link": "https://www.g4media.ro/the-odyssey-spider-man-si-hamnet-printre-cele-mai-apreciate-filme-din-2026-ce-seriale-au-atras-publicul.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T20:00:41+00:00"
+        }
+      ],
+      "id": "t55"
+    },
+    {
+      "title": "Accidentări pe pârtiile din Sinaia: Patru turiști au ajuns la spital. Recomandările salvamontiștilor",
+      "summary": "Patru turiști care s-au aflat în acest weekend pe domeniul schiabil al stațiunii Sinaia au ajuns la spital, după ce s-au accidentat. Salvamontiștii le recomandă celor care practică sporturi de iarnă să își adapteze viteza la condițiile de pe pârtie.",
+      "date": "2026-12-27T19:56:39+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Accidentări pe pârtiile din Sinaia: Patru turiști au ajuns la spital. Recomandările salvamontiștilor",
+          "link": "https://www.mediafax.ro/social/accidentari-pe-partiile-din-sinaia-patru-turisti-au-ajuns-la-spital-recomandarile-salvamontistilor-23866277",
+          "source": "Mediafax",
+          "date": "2026-12-27T19:56:39+00:00"
+        }
+      ],
+      "id": "t56"
+    },
+    {
+      "title": "Alegeri în Serbia. Candidatul Bogoljub Karic, de negăsit în noaptea scrutinului prezidențial",
+      "summary": "Omul de afaceri este unul dintre cei trei candidați înscriși în cursa prezidențială de duminică din Serbia, alături de favoritul studenților Radomir Saicic și de ministrul de interne Ivica Dacic.",
+      "date": "2026-12-27T19:56:13+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Alegeri în Serbia. Candidatul Bogoljub Karic, de negăsit în noaptea scrutinului prezidențial",
+          "link": "https://hotnews.ro/alegeri-in-serbia-candidatul-bogoljub-karic-de-negasit-in-noaptea-scrutinului-prezidential-2443295",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T19:56:13+00:00"
+        }
+      ],
+      "id": "t57"
+    },
+    {
+      "title": "Elon Musk extinde programul prin care oferă gratuit acțiuni SpaceX copiilor americani. Care sunt condițiile",
+      "summary": "Inițiativa face parte dintr-un program lansat la finalul acestui an în Statele Unite, prin care părinții pot deschide conturi de economii și investiții pentru copiii lor.",
+      "date": "2026-12-27T19:43:00+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Elon Musk extinde programul prin care oferă gratuit acțiuni SpaceX copiilor americani. Care sunt condițiile",
+          "link": "https://hotnews.ro/elon-musk-extinde-programul-prin-care-ofera-gratuit-actiuni-spacex-copiilor-americani-care-sunt-conditiile-2443281",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T19:43:00+00:00"
+        }
+      ],
+      "id": "t58"
+    },
+    {
+      "title": "Iranul anunță că alte patru petroliere au lovit mine marine în Strâmtoarea Ormuz",
+      "summary": "Forțele armate iraniene au anunțat duminică faptul că alte patru petroliere au lovit mine marine și au luat foc în zona Strâmtorii Ormuz, pe fondul intensificării incidentelor maritime din regiune.",
+      "date": "2026-12-27T16:38:35+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Iranul anunță că alte patru petroliere au lovit mine marine în Strâmtoarea Ormuz",
+          "link": "https://www.g4media.ro/iranul-anunta-ca-alte-patru-petroliere-au-lovit-mine-marine-in-stramtoarea-ormuz.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T16:38:35+00:00"
+        }
+      ],
+      "id": "t59"
+    },
+    {
+      "title": "Israeli shelling damages water pumping station in southern Syria",
+      "summary": "Nu a fost imediat clar dacă a existat vreo legătură între acest incident și bombardamentul care a avariat stația de pompare, situată în apropierea zonei de operațiuni a Israelului.",
+      "date": "2026-12-27T16:36:56+00:00",
+      "sources": [
+        "The Hindu – International"
+      ],
+      "items": [
+        {
+          "title": "Israeli shelling damages water pumping station in southern Syria",
+          "link": "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece",
+          "source": "The Hindu – International",
+          "date": "2026-12-27T16:36:56+00:00"
         }
       ],
       "id": "t60"

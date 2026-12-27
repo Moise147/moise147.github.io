@@ -1,64 +1,59 @@
 {
   "news": [
     {
-      "title": "Premieră în Ucraina: atac asupra unei fabrici rusești cu rachete proprii",
-      "summary": "Președintele Volodimir Zelenski a anunțat că Ucraina a lovit pentru prima dată cu succes un obiectiv al industriei militare ruse folosind exclusiv sisteme de rachete dezvoltate pe plan intern. Ținta a fost fabrica Elektrodetal din regiunea Briansk, care produce componente pentru rachetele Iskander și Kinjal.",
-      "category": "război",
-      "importance": 9,
-      "status": "confirmed",
-      "date": "2026-12-27T16:36:25+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/premiera-in-razboiul-din-ucraina-kievul-a-atacat-o-fabrica-de-armament-din-rusia-folosind-exclusiv-rachete-de-productie-proprie-4096489"
-        },
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/zelenski-anunta-o-premiera-ucraina-a-lovit-rusia-exclusiv-cu-rachete-proprii-23866208"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Tensiuni în Orientul Mijlociu: petroliere lovite de mine și poziții nucleare iraniene",
-      "summary": "Patru petroliere au lovit mine marine în Strâmtoarea Ormuz, în timp ce Teheranul a anunțat că își va continua programul nuclear „mai intens decât înainte”, în pofida atacurilor americano-israeliene care au avariat instalațiile de îmbogățire a uraniului.",
-      "category": "externe",
+      "title": "Radomir Saicic este câștigătorul alegerilor prezidențiale din Serbia",
+      "summary": "Candidatul susținut de mișcarea studențească, Radomir Saicic, a câștigat alegerile prezidențiale din Serbia cu un scor covârșitor, conform primelor estimări și rezultate preliminare. Scrutinul marchează sfârșitul erei de 14 ani a lui Aleksandar Vučić în politica sârbă.",
+      "category": "politică",
       "importance": 8,
       "status": "confirmed",
-      "date": "2026-12-27T16:38:35+00:00",
+      "date": "2026-12-27T20:59:59+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
+          "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/iranul-anunta-ca-alte-patru-petroliere-au-lovit-mine-marine-in-stramtoarea-ormuz.html"
+          "link": "https://hotnews.ro/finalul-epocii-vucic-ce-a-spus-fostul-presedinte-din-serbia-dupa-alegerile-prezidentiale-pe-care-le-a-boicotat-2443348"
         },
         {
-          "name": "Mediafax",
+          "name": "BBC News – World",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/iranul-anunta-ca-isi-va-continua-programul-nuclear-mai-intens-decat-inainte-in-ciuda-atacurilor-asupra-instalatiilor-sale-23866217"
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "kind": "rss",
+          "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
         },
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/teheranul-anunta-ca-isi-va-continua-activitatile-nucleare-mai-puternic-decat-inainte-in-pofida-atacurilor-americano-israeliene-4096465"
+          "link": "https://www.digi24.ro/stiri/externe/alegerile-din-serbia-radomir-saicic-castigator-al-alegerilor-prezidentiale-sondaj-4096705"
         }
       ],
       "ai": true
     },
     {
-      "title": "Ministrul Apărării a evaluat măsurile de securitate și sistemul anti-dronă la Tulcea și Sulina",
-      "summary": "Ministrul Apărării Naționale a vizitat portul militar Tulcea și Sulina pentru a evalua activitatea Forțelor Navale și eficiența sistemului anti-dronă MEROPS, destinat detectării amenințărilor aeriene în zona Deltei Dunării.",
+      "title": "Drona căzută în Polonia este, cel mai probabil, de tip Geran-5",
+      "summary": "Parchetul Districtual din Lublin a anunțat că drona rusească care a încălcat spațiul aerian al Poloniei și s-a prăbușit este, cel mai probabil, un aparat de tip Geran-5, anchetatorii excluzând ipoteza unei rachete de croazieră.",
       "category": "securitate",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-27T16:32:58+00:00",
+      "date": "2026-12-27T20:17:07+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/ue/drona-ruseasca-prabusita-in-polonia-este-cel-mai-probabil-de-tip-geran-5-anunta-procurorii-polonezi-4096687"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Ministrul Apărării a evaluat măsurile de securitate în Delta Dunării",
+      "summary": "Ministrul Apărării Naționale, Ștefan-Radu Oprea, a vizitat portul militar Tulcea și Sulina pentru a evalua măsurile de securitate și eficiența sistemului anti-dronă MEROPS în zona Deltei Dunării.",
+      "category": "România",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-27T20:56:55+00:00",
       "sources": [
         {
           "name": "Digi24",
@@ -69,129 +64,23 @@
       "ai": true
     },
     {
-      "title": "Premierul slovac Robert Fico a mers la Moscova pentru discuții cu Putin",
-      "summary": "Premierul Slovaciei, Robert Fico, s-a deplasat la Moscova pentru a se întâlni cu președintele rus Vladimir Putin, potrivit opoziției slovace. Aceasta ar fi a cincea întrevedere dintre cei doi de la declanșarea invaziei Rusiei în Ucraina.",
-      "category": "securitate",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-27T16:29:52+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/fico-a-fi-plecat-la-moscova-pentru-o-noua-intalnire-cu-putin-sustine-opozitia-slovaca.html"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/premierul-slovac-robert-fico-a-plecat-la-moscova-pentru-discutii-cu-putin-afirma-liderul-opozitiei-23866213"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/premierul-slovaciei-merge-la-moscova-sustine-liderul-opozitiei-nu-are-mandat-sa-pupe-inelul-lui-putin-2443154"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Premierul britanic îndeamnă Europa să deblocheze activele rusești înghețate",
-      "summary": "Premierul britanic a cerut statelor europene să găsească soluții pentru utilizarea activelor rusești înghețate în sprijinul Ucrainei, subliniind că Rusia trebuie să plătească pentru pagubele provocate.",
-      "category": "război",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-27T16:29:58+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/premierul-britanic-indeamna-europa-sa-deblocheze-activele-rusesti-inghetate-pentru-a-sprijini-kievul-23866218"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Atac cibernetic asupra Vodafone: datele a zeci de mii de clienți, compromise",
-      "summary": "Vodafone a fost vizată de un atac cibernetic în care au fost accesate informații despre aproape 25.000 de clienți din Marea Britanie. Compania a identificat accesul neautorizat și a dezactivat sistemele afectate.",
-      "category": "cyber",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-27T16:09:41+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/vodafone-tinta-unui-atac-cibernetic-inainte-de-craciun-datele-a-aproape-25-000-de-clienti-ar-fi-fost-accesate.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Comisia Europeană propune dreptul la deconectare pentru angajații din UE",
-      "summary": "Comisia Europeană propune introducerea dreptului la deconectare, permițând angajaților să nu răspundă la apeluri sau mesaje de serviciu în afara programului, alături de măsuri privind utilizarea inteligenței artificiale la locul de muncă.",
-      "category": "politică",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-27T15:53:41+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/economie/angajatii-din-ue-ar-putea-avea-dreptul-sa-nu-mai-raspunda-la-apelurile-si-mesajele-de-serviciu-in-afara-programului-de-lucru-4096451"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Un adolescent de 14 ani a murit din cauza gripei de tip A la București",
-      "summary": "Un băiat de 14 ani a decedat la Spitalul Marie Curie din Capitală în urma unor complicații cardiace provocate de gripa de tip A, la doar două zile de la apariția primelor simptome.",
-      "category": "România",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-27T16:28:10+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/un-copil-de-14-ani-a-murit-din-cauza-gripei-la-spitalul-marie-curie-din-capitala-la-doar-doua-zile-de-la-aparitia-primelor-simptome-4096475"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Serbia organizează alegeri prezidențiale după schimbările politice recente",
-      "summary": "Sârbii s-au prezentat la urne pentru a alege un nou președinte, la două luni după ce o mișcare de opoziție condusă de studenți a îndepărtat de la putere partidul dominant la alegerile parlamentare.",
-      "category": "externe",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-27T16:23:40+00:00",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Librăriile Cărturești au obținut anularea unei amenzi a Consiliului Concurenței",
-      "summary": "Compania Direct Client Services, operatorul Librăriilor Cărturești, a reușit la Curtea de Apel București anularea unei amenzi de aproape 4 milioane de lei aplicate anterior de Consiliul Concurenței.",
+      "title": "România ar putea recupera o parte din banii blocați din PNRR",
+      "summary": "Ministrul Investițiilor și Proiectelor Europene, Mihai Ghigiu, a declarat că România ar putea recupera o sumă importantă din cele 2,17 miliarde de euro suspendate de Comisia Europeană din PNRR. Guvernul are termen până la 11 februarie 2027 pentru a transmite documentația necesară.",
       "category": "economie",
-      "importance": 6,
+      "importance": 7,
       "status": "single",
-      "date": "2026-12-27T16:14:09+00:00",
+      "date": "2026-12-27T19:45:02+00:00",
       "sources": [
         {
-          "name": "HotNews.ro",
+          "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/operatorul-librariilor-carturesti-a-reusit-sa-convinga-magistratii-sa-anuleze-o-amenda-pentru-intelegere-anticoncurentiala-2443167"
+          "link": "https://www.g4media.ro/ministrul-investitiilor-si-proiectelor-europene-romania-ar-putea-recupera-o-parte-importanta-din-cele-217-miliarde-de-euro-blocate-din-pnrr.html"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-27T16:39:51.917363+00:00",
+  "script_run_time": "2026-12-27T21:04:51.275404+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -203,7 +92,7 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 42,
+    "candidates": 43,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -217,8 +106,8 @@
       },
       "South Front": {
         "ok": true,
-        "found": 8,
-        "used": 6
+        "found": 6,
+        "used": 5
       },
       "Kiber Boroshno": {
         "ok": true,
@@ -227,7 +116,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 26,
+        "found": 24,
         "used": 6
       },
       "The Guardian – World": {
@@ -283,7 +172,7 @@
       "The Moscow Times": {
         "ok": true,
         "found": 40,
-        "used": 3
+        "used": 2
       },
       "Meduza (EN)": {
         "ok": true,
@@ -413,7 +302,7 @@
       "Asia Times": {
         "ok": true,
         "found": 20,
-        "used": 2
+        "used": 4
       },
       "Yonhap (Coreea de Sud)": {
         "ok": true,
