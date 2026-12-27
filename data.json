@@ -1,175 +1,102 @@
 {
   "news": [
     {
-      "title": "Proteste violente în Israel: zeci de polițiști răniți la demonstrațiile anti-guvernamentale",
-      "summary": "Zeci de polițiști au fost răniți și zeci de persoane au fost arestate în urma confruntărilor violente din Tel Aviv, unde susținătorii de dreapta ai fostului premier Benjamin Netanyahu au protestat împotriva noului guvern condus de Gadi Eisenkot. Fostul premier a îndemnat la continuarea protestelor până la căderea Executivului.",
-      "category": "politică",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-27T01:54:06+00:00",
-      "sources": [
-        {
-          "name": "Tagesschau (DE)",
-          "kind": "rss",
-          "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
-        },
-        {
-          "name": "TASS (EN)",
-          "kind": "rss",
-          "link": "https://tass.com/world/2241577"
-        },
-        {
-          "name": "Al Jazeera",
-          "kind": "rss",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/proteste-violente-in-israel-cu-zeci-de-politisti-raniti-sustinatorii-lui-netanyahu-cer-inlaturarea-noului-guvern-23865990"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Atac ucrainean asupra unei uzine rusești de componente pentru rachete",
-      "summary": "Potrivit informațiilor Direcției Generale de Informații a Ucrainei, o întreprindere din Rusia care produce conectori electronici pentru rachetele de croazieră Iskander-K și Kinjal a fost vizată de un atac. Localizată la peste 100 de kilometri de linia frontului, instalația ar fi fost lovită.",
-      "category": "război",
-      "importance": 8,
-      "status": "unverified",
-      "date": "2026-12-26T22:38:59+00:00",
-      "sources": [
-        {
-          "name": "Kiber Boroshno",
-          "kind": "telegram",
-          "link": "https://t.me/kiber_boroshno/13909"
-        },
-        {
-          "name": "Kiber Boroshno",
-          "kind": "telegram",
-          "link": "https://t.me/kiber_boroshno/13908"
-        },
-        {
-          "name": "Kiber Boroshno",
-          "kind": "telegram",
-          "link": "https://t.me/kiber_boroshno/13907"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "O dronă rusească a încălcat spațiul aerian al Poloniei",
-      "summary": "Spațiul aerian al Poloniei a fost încălcat sâmbătă de o dronă rusească, conform unui anunț făcut de armata poloneză pe platforma X. Incidentul survine pe fondul tensiunilor regionale generate de războiul din Ucraina.",
+      "title": "Drone rusești în spațiul aerian al Republicii Moldova și avioane F-16 ridicate în Vrancea",
+      "summary": "Mai multe drone rusești au pătruns în spațiul aerian al Republicii Moldova în timpul unor atacuri masive, fragmente ale acestora fiind descoperite pe un câmp. În paralel, zgomote puternice au fost raportate în județul Vrancea, Ministerul Apărării confirmând că două avioane F-16 ale Forțelor Aeriene Turce au spart bariera sunetului în cadrul unei misiuni de interceptare în apropierea graniței.",
       "category": "securitate",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-26T20:47:37+00:00",
+      "importance": 9,
+      "status": "confirmed",
+      "date": "2026-12-27T09:06:39+00:00",
       "sources": [
+        {
+          "name": "AMK Mapping",
+          "kind": "telegram",
+          "link": "https://t.me/AMK_Mapping/42573"
+        },
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/ue/o-noua-drona-ruseasca-a-intrat-in-spatiul-aerian-al-poloniei-unde-s-ar-fi-prabusit-4095791"
+          "link": "https://www.digi24.ro/stiri/actualitate/reactia-isu-vrancea-dupa-ce-oamenii-au-sunat-la-112-sa-raporteze-mai-multe-zgomote-puternice-in-judet-4095923"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/alerta-la-granita-romaniei-trei-drone-au-patruns-in-spatiul-aerian-al-republicii-moldova-fragmente-au-fost-gasite-pe-un-camp-4095975"
         }
       ],
       "ai": true
     },
     {
-      "title": "Opoziție politică față de o potențială intervenție a SUA în Cuba și transport confiscat",
-      "summary": "Donald Trump se confruntă cu avertismente din partea membrilor Congresului privind ilegalitatea unei acțiuni militare în Cuba fără aprobarea legislativului. Între timp, Republica Dominicană a confiscat un transport de motorină destinat Cubei, cu sprijinul autorităților americane.",
+      "title": "Premierul britanic îndeamnă UE să folosească activele rusești înghețate",
+      "summary": "Premierul britanic Andy Burnham face presiuni asupra aliaților europeni să adopte măsuri inovatoare pentru a debloca activele rusești înghețate. Scopul este utilizarea acestor miliarde de euro pentru a finanța efortul de război al Ucrainei.",
+      "category": "război",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-27T08:54:45+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/premierul-britanic-pune-presiune-pe-uniunea-europeana-sa-foloseasca-activele-rusesti-care-deocamdata-sunt-doar-inghetate.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Turcia l-a plasat pe liderul Hamas sub protecție strictă",
+      "summary": "Autoritățile turce l-au mutat pe șeful Hamas, Khalil al-Hayya, sub o protecție strictă și i-au restricționat comunicațiile de teamă unei tentative de asasinat din partea Israelului. Măsura a fost luată în ultimele săptămâni ale mandatului premierului israelian Benjamin Netanyahu.",
       "category": "externe",
       "importance": 7,
       "status": "single",
-      "date": "2026-12-27T02:09:05+00:00",
+      "date": "2026-12-27T09:17:37+00:00",
       "sources": [
         {
-          "name": "Mediafax",
+          "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/trump-avertizat-chiar-de-republicani-sa-nu-atace-cuba-un-razboi-fara-aprobarea-congresului-ilegal-23866004"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/republica-dominicana-a-confiscat-un-transport-de-motorina-destinat-cubei-tara-in-plina-criza-de-combustibil-23865987"
+          "link": "https://www.g4media.ro/turcia-l-a-plasat-pe-liderul-hamas-sub-protectie-de-teama-unui-asasinat-din-partea-israelului.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Aeroportul din Beirut a suspendat zborurile din cauza protestelor Hezbollah",
-      "summary": "Compania aeriană națională a Libanului a anulat numeroase zboruri după ce susținătorii grupării Hezbollah au blocat din nou accesul către aeroportul din Beirut. Acțiunea face parte dintr-o serie de proteste prelungite împotriva guvernului, marcând una dintre cele mai grave crize interne recente.",
+      "title": "Proteste violente și ciocniri cu poliția la mitingul pro-Netanyahu din Israel",
+      "summary": "Susținători de dreapta ai fostului premier israelian Benjamin Netanyahu au blocat o autostradă principală din Tel Aviv și s-au încăierat cu poliția, forțele de ordine intervenind cu grenade de disppersie pentru a sparge baricadele.",
       "category": "externe",
       "importance": 7,
       "status": "confirmed",
-      "date": "2026-12-27T01:53:44+00:00",
+      "date": "2026-12-27T09:13:58+00:00",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "kind": "rss",
-          "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
-        },
         {
           "name": "BBC News – World",
           "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Armata israeliană a vizat un lider senior al Hezbollah în Liban",
-      "summary": "Forțele armate israeliene au efectuat un atac avându-l ca țintă pe Bilal Abu Issa, descris drept șef de stat-major al grupării Hezbollah în Liban. Gruparea militantă nu a oferit o reacție imediată.",
-      "category": "externe",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-26T22:26:50+00:00",
-      "sources": [
+          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "name": "The New York Times – World",
           "kind": "rss",
-          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Gruparea Kataeb Hezbollah din Irak revendică un atac asupra unei baze americane din Kuweit",
-      "summary": "Gruparea armată Kataeb Hezbollah a revendicat un atac îndreptat împotriva unei baze militare americane din Kuweit, primul de acest fel de la instituirea unui armistițiu anterior între Iran și SUA.",
-      "category": "securitate",
+      "title": "Electrolux: 18.000 de clienți afectați de un atac cibernetic",
+      "summary": "Producătorul suedez Electrolux Group a anunțat că datele a circa 18.000 de clienți, inclusiv detalii ale cardurilor de credit, ar putea fi compromise în urma unui atac cibernetic bazat pe un script malițios plasat pe cinci magazine online din Australia.",
+      "category": "cyber",
       "importance": 7,
       "status": "single",
-      "date": "2026-12-26T21:30:47+00:00",
+      "date": "2026-12-27T08:20:18+00:00",
       "sources": [
-        {
-          "name": "The Hindu – International",
-          "kind": "rss",
-          "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Surpare pe un drum național din Bacău, în zona Slănic Moldova",
-      "summary": "O porțiune de aproximativ 12 metri din terasamentul DN 12B, din localitatea Slănic Moldova, s-a surpat din cauza unei alunecări de teren. Traficul rutier se desfășoară alternativ pe o singură bandă, într-o zonă intens frecventată de turiști în perioada sărbătorilor.",
-      "category": "România",
-      "importance": 6,
-      "status": "confirmed",
-      "date": "2026-12-26T21:37:03+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/evenimente/surpare-pe-un-drum-national-din-bacau-o-banda-de-circulatie-a-fost-afectata-iar-traficul-se-desfasoara-alternativ-4095795"
-        },
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/drumul-national-spre-slanic-moldova-s-a-surpat-pe-o-portiune-de-12-metri-circulatia-a-fost-restrictionata-2442793"
+          "link": "https://hotnews.ro/electrolux-anunta-ca-18-000-de-clienti-risca-sa-fie-afectati-dupa-un-atac-cibernetic-asupra-a-5-dintre-magazinele-sale-online-din-australia-2442923"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-27T02:37:53.465175+00:00",
+  "script_run_time": "2026-12-27T09:29:27.645495+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -181,16 +108,16 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 37,
+    "candidates": 43,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 19,
+        "found": 20,
         "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 14,
+        "found": 12,
         "used": 6
       },
       "South Front": {
@@ -205,7 +132,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 31,
+        "found": 32,
         "used": 6
       },
       "The Guardian – World": {
@@ -270,7 +197,7 @@
       },
       "TASS (EN)": {
         "ok": true,
-        "found": 40,
+        "found": 36,
         "used": 6
       },
       "RBC News": {
@@ -296,7 +223,7 @@
       "EUobserver": {
         "ok": true,
         "found": 20,
-        "used": 3
+        "used": 4
       },
       "Tagesschau (DE)": {
         "ok": true,
@@ -336,7 +263,7 @@
       "NPR – World": {
         "ok": true,
         "found": 10,
-        "used": 5
+        "used": 6
       },
       "The New York Times – World": {
         "ok": true,
@@ -376,7 +303,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 0
+        "used": 6
       },
       "South China Morning Post – China": {
         "ok": true,
@@ -391,7 +318,7 @@
       "Asia Times": {
         "ok": true,
         "found": 20,
-        "used": 2
+        "used": 1
       },
       "Yonhap (Coreea de Sud)": {
         "ok": true,

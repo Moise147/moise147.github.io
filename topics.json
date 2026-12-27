@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27T02:37:53.465175+00:00",
+  "generated": "2026-12-27T09:29:27.645495+00:00",
   "day": "2026-12-27",
-  "count": 26,
+  "count": 59,
   "topics": [
     {
       "title": "Clashes erupt at anti-government protests in Israel",
@@ -28,6 +28,108 @@
       "id": "t1"
     },
     {
+      "title": "In addition to the Russian Geran-5 jet-drone violating Poland's airspace, multiple more Geran-5s entered Moldovan Airspace, with one crashin",
+      "summary": "In addition to the Russian Geran-5 jet-drone violating Poland's airspace, multiple more Geran-5s entered Moldovan Airspace, with one crashing near the village of Grozniţa, around 13 km from the border with Ukraine.",
+      "date": "2026-12-27T09:06:39+00:00",
+      "sources": [
+        "AMK Mapping"
+      ],
+      "items": [
+        {
+          "title": "In addition to the Russian Geran-5 jet-drone violating Poland's airspace, multiple more Geran-5s entered Moldovan Airspace, with one crashin",
+          "link": "https://t.me/AMK_Mapping/42573",
+          "source": "AMK Mapping",
+          "date": "2026-12-27T09:06:39+00:00"
+        }
+      ],
+      "id": "t2"
+    },
+    {
+      "title": "Alertă la granița României. Trei drone au pătruns în spațiul aerian al Republicii Moldova. Fragmente au fost găsite pe un câmp",
+      "summary": "Trei drone au pătruns în spațiul aerian al Republicii Moldova, în contextul atacurilor masive ale Rusei asupra Ucrainei, anunță autoritățile de peste Prut. Fragmentele uneia dintre ele, care a intrat azi noapte în țara vecină, au fost găsite pe un câmp din nordul țării.",
+      "date": "2026-12-27T08:32:03+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Alertă la granița României. Trei drone au pătruns în spațiul aerian al Republicii Moldova. Fragmente au fost găsite pe un câmp",
+          "link": "https://www.digi24.ro/stiri/externe/alerta-la-granita-romaniei-trei-drone-au-patruns-in-spatiul-aerian-al-republicii-moldova-fragmente-au-fost-gasite-pe-un-camp-4095975",
+          "source": "Digi24",
+          "date": "2026-12-27T08:32:03+00:00"
+        }
+      ],
+      "id": "t3"
+    },
+    {
+      "title": "🏍 Drone cu propulsie cu reacție în regiunea Kirovohrad, îndreptate spre Haivoron, Holovanivsk",
+      "summary": "🏍 Drone cu propulsie cu reacție în regiunea Kirovohrad, îndreptate spre Haivoron, Holovanivsk",
+      "date": "2026-12-27T09:12:05+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 Drone cu propulsie cu reacție în regiunea Kirovohrad, îndreptate spre Haivoron, Holovanivsk",
+          "link": "https://t.me/kpszsu/107934",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T09:12:05+00:00"
+        }
+      ],
+      "id": "t4"
+    },
+    {
+      "title": "Aseară, dronele ucrainene au atacat bazele aeriene Krymsk și Khanskaya din ținutul Krasnodar și Republica Adygea.",
+      "summary": "Noaptea trecută, dronele ucrainene au atacat bazele aeriene Krymsk și Khanskaya din ținutul Krasnodar și Republica Adîgea. În prezent, nu există detalii privind daunele provocate.",
+      "date": "2026-12-27T09:03:45+00:00",
+      "sources": [
+        "AMK Mapping"
+      ],
+      "items": [
+        {
+          "title": "Aseară, dronele ucrainene au atacat bazele aeriene Krymsk și Khanskaya din ținutul Krasnodar și Republica Adygea.",
+          "link": "https://t.me/AMK_Mapping/42571",
+          "source": "AMK Mapping",
+          "date": "2026-12-27T09:03:45+00:00"
+        }
+      ],
+      "id": "t5"
+    },
+    {
+      "title": "În plus, Rusia a atacat substații electrice de 330 kV și 110 kV din orașele Ternopil, Krivoi Rog, Dubo, Lipoveț și Dun.",
+      "summary": "În plus, Rusia a atacat substații electrice de 330 kV și 110 kV din orașele Ternopil, Krivoi Rog, Dubo, Lipoveț și Dunăivți cu drone cu reacție Geran-4/5. De asemenea, au fost efectuate atacuri asupra unor locații din regiunile Liov, Volânia, Cernăuți, Cernigov, Jitomir, Harkov, Hmelnițki și Vinița.",
+      "date": "2026-12-27T08:59:20+00:00",
+      "sources": [
+        "AMK Mapping"
+      ],
+      "items": [
+        {
+          "title": "În plus, Rusia a atacat substații electrice de 330 kV și 110 kV din orașele Ternopil, Krivoi Rog, Dubo, Lipoveț și Dun.",
+          "link": "https://t.me/AMK_Mapping/42568",
+          "source": "AMK Mapping",
+          "date": "2026-12-27T08:59:20+00:00"
+        }
+      ],
+      "id": "t6"
+    },
+    {
+      "title": "Premierul britanic pune presiune pe Uniunea Europeană să folosească activele rusești care deocamdată sunt doar înghețate",
+      "summary": "Andy Burnham afirmă că deblocarea activelor rusești ar putea schimba radical situația pentru Ucraina. Prim-ministrul britanic îndeamnă aliații europeni să găsească modalități „inovatoare” de a elibera miliardele înghețate, scrie The Times.",
+      "date": "2026-12-27T08:54:45+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Premierul britanic pune presiune pe Uniunea Europeană să folosească activele rusești care deocamdată sunt doar înghețate",
+          "link": "https://www.g4media.ro/premierul-britanic-pune-presiune-pe-uniunea-europeana-sa-foloseasca-activele-rusesti-care-deocamdata-sunt-doar-inghetate.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T08:54:45+00:00"
+        }
+      ],
+      "id": "t7"
+    },
+    {
       "title": "🏍 Drone cu reacție în nordul regiunii Dnipropetrovsk, direcția de zbor spre vest.",
       "summary": "🏍 Drone cu reacție în nordul regiunii Dnipropetrovsk, direcția vest.",
       "date": "2026-12-26T22:33:47+00:00",
@@ -42,7 +144,58 @@
           "date": "2026-12-26T22:33:47+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t8"
+    },
+    {
+      "title": "Șeful armatei din Uganda, care a promis să îi trimită trupe lui Putin pentru apărarea Moscovei, amenință să își ucidă toți adversarii",
+      "summary": "Șeful armatei din Uganda, generalul Muhoozi Kainerugaba, care este și fiul și potențialul succesor al liderului autocrat al țării, Yoweri Museveni, și-a construit o imagine publică scandaloasă, spunând pe rețelele sociale că își va tortura și umili adversarii.",
+      "date": "2026-12-27T09:00:46+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Șeful armatei din Uganda, care a promis să îi trimită trupe lui Putin pentru apărarea Moscovei, amenință să își ucidă toți adversarii",
+          "link": "https://www.digi24.ro/stiri/externe/seful-armatei-din-uganda-care-a-promis-sa-ii-trimita-trupe-lui-putin-pentru-apararea-moscovei-ameninta-sa-isi-ucida-toti-adversarii-4091341",
+          "source": "Digi24",
+          "date": "2026-12-27T09:00:46+00:00"
+        }
+      ],
+      "id": "t9"
+    },
+    {
+      "title": "Electrolux anunță că 18.000 de clienți riscă să fie afectați după ce hackerii au atacat 5 dintre magazinele sale online",
+      "summary": "Producătorul suedez de electrocasnice Electrolux Group a anunțat că aproximativ 18.000 de clienți riscă să fie afectați de un atac cibernetic în urma căruia hackerii ar fi putut fura date, inclusiv detaliile cardurilor lor de credit, de la cinci dintre magazinele sale online din Australia.",
+      "date": "2026-12-27T08:20:18+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Electrolux anunță că 18.000 de clienți riscă să fie afectați după ce hackerii au atacat 5 dintre magazinele sale online",
+          "link": "https://hotnews.ro/electrolux-anunta-ca-18-000-de-clienti-risca-sa-fie-afectati-dupa-un-atac-cibernetic-asupra-a-5-dintre-magazinele-sale-online-din-australia-2442923",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T08:20:18+00:00"
+        }
+      ],
+      "id": "t10"
+    },
+    {
+      "title": "Bubuituri puternice în Vrancea. MApN spune că a ridicat două avioane F-16 după o țintă detectată lângă România",
+      "summary": "Mai multe persoane au sunat duminică la numărul unic de urgență 112 să anunțe zgomote puternice în mai multe zone ale judeţului Vrancea. ISU a anunțat că nu sunt incidente care să necesite intervenția pompierilor.",
+      "date": "2026-12-27T08:05:29+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Bubuituri puternice în Vrancea. MApN spune că a ridicat două avioane F-16 după o țintă detectată lângă România",
+          "link": "https://hotnews.ro/bubuituri-puternice-in-vrancea-mapn-spune-ca-a-ridicat-doua-avioane-f-16-dupa-o-tinta-detectata-langa-romania-2442895",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T08:05:29+00:00"
+        }
+      ],
+      "id": "t11"
     },
     {
       "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
@@ -59,7 +212,7 @@
           "date": "2026-12-27T01:45:48+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t12"
     },
     {
       "title": "Ultima dată, 2 rachete de croazieră „Neptun” au zburat acolo cu succes variabil.",
@@ -76,7 +229,7 @@
           "date": "2026-12-26T22:38:59+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t13"
     },
     {
       "title": "A fost atacată întreprinderea „Electrodetal”. Aceasta produce conectori care leagă plăcile de circuite și blocurile electronice ale rachetelor. Potrivit Direcției Generale de Informații a Ministerului Apărării al Ucrainei, fabrica este implicată",
@@ -93,7 +246,433 @@
           "date": "2026-12-26T22:37:17+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t14"
+    },
+    {
+      "title": "🏍 Regiunea Odesa: UAV cu reacție pe direcția Mayaki/Biliaivka.",
+      "summary": "🏍 Regiunea Odesa: UAV cu reacție pe direcția Mayaky/Biliaivka.",
+      "date": "2026-12-27T09:28:56+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 Regiunea Odesa: UAV cu reacție pe direcția Mayaki/Biliaivka.",
+          "link": "https://t.me/kpszsu/107939",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T09:28:56+00:00"
+        },
+        {
+          "title": "🏍 Regiunea Nikolaev: Drone cu reacție se îndreaptă spre Tokarivka.",
+          "link": "https://t.me/kpszsu/107938",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T09:27:26+00:00"
+        },
+        {
+          "title": "🏍 Regiunea Vinnița: UAV cu reacție pe direcția către Iliînți/Lipoveț",
+          "link": "https://t.me/kpszsu/107937",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T09:26:27+00:00"
+        },
+        {
+          "title": "🏍 Regiunea Vinnița: O dronă cu propulsie cu reacție se îndreaptă spre Teplik.",
+          "link": "https://t.me/kpszsu/107935",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T09:18:40+00:00"
+        }
+      ],
+      "id": "t15"
+    },
+    {
+      "title": "💣 Puncte de colectare umanitară în regiunea Zaporijia",
+      "summary": "💣 Puncte de colectare umanitară în regiunea Zaporijia",
+      "date": "2026-12-27T09:22:14+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "💣 Puncte de colectare umanitară în regiunea Zaporijia",
+          "link": "https://t.me/kpszsu/107936",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T09:22:14+00:00"
+        }
+      ],
+      "id": "t16"
+    },
+    {
+      "title": "Explozie într-un bloc din Suceava: mai multe persoane au fost duse la spital după ce au suferit arsuri. Mărturiile locatarilor",
+      "summary": "O explozie a avut loc, duminică, într-un bloc din municipiul Suceava, deflagraţia nefiind urmată de incendiu. Trei persoane au arsuri, iar o alta primeşte îngrijiri medicale după ce a suferit un atac de panică.",
+      "date": "2026-12-27T09:18:17+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Explozie într-un bloc din Suceava: mai multe persoane au fost duse la spital după ce au suferit arsuri. Mărturiile locatarilor",
+          "link": "https://www.digi24.ro/stiri/explozie-intr-un-bloc-de-locuinte-din-suceava-mai-multe-persoane-au-fost-duse-la-spital-dupa-ce-au-suferit-arsuri-4095931",
+          "source": "Digi24",
+          "date": "2026-12-27T09:18:17+00:00"
+        }
+      ],
+      "id": "t17"
+    },
+    {
+      "title": "Turcia l-a plasat pe liderul Hamas sub protecție, de teama unui asasinat din partea Israelului",
+      "summary": "Turcia l-a plasat pe șeful Hamas sub o protecție strictă și i-a restricționat comunicațiile în ultimele săptămâni ale mandatului premierului israelian Benjamin Netanyahu, din cauza temerilor privind o tentativă de asasinat, a declarat pentru BBC un oficial palestinian familiarizat cu această măsură, scrie BBC.",
+      "date": "2026-12-27T09:17:37+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Turcia l-a plasat pe liderul Hamas sub protecție, de teama unui asasinat din partea Israelului",
+          "link": "https://www.g4media.ro/turcia-l-a-plasat-pe-liderul-hamas-sub-protectie-de-teama-unui-asasinat-din-partea-israelului.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T09:17:37+00:00"
+        }
+      ],
+      "id": "t18"
+    },
+    {
+      "title": "Proiect: Parcările supermarketurilor, puse la dispoziție gratuit pe timpul nopții. Ce se va întâmpla cu parcările magazinelor non-stop",
+      "summary": "Un proiect de lege depus recent la Senat ar putea face ca parcările magazinelor să fie puse la dispoziția șoferilor gratuit pe timp de noapte. Conform inițiativei, ar fi vorba de magazinele cu o suprafață mai mare de 150 de metri pătrați.",
+      "date": "2026-12-27T09:16:04+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Proiect: Parcările supermarketurilor, puse la dispoziție gratuit pe timpul nopții. Ce se va întâmpla cu parcările magazinelor non-stop",
+          "link": "https://www.digi24.ro/stiri/actualitate/social/proiect-parcarile-supermarketurilor-puse-la-dispozitie-gratuit-pe-timpul-noptii-ce-se-va-intampla-cu-parcarile-magazinelor-non-stop-4095997",
+          "source": "Digi24",
+          "date": "2026-12-27T09:16:04+00:00"
+        }
+      ],
+      "id": "t19"
+    },
+    {
+      "title": "De ce a fost interzis Crăciunul în Maldive? Țara a dat înapoi după criticile din SUA",
+      "summary": "Guvernul Maldivelor a revenit asupra interdicției de a sărbători Crăciunul și Anul Nou la câteva zile după anunțarea măsurii, care a stârnit critici din partea unei oficiale americane, scrie AFP.",
+      "date": "2026-12-27T09:15:43+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "De ce a fost interzis Crăciunul în Maldive? Țara a dat înapoi după criticile din SUA",
+          "link": "https://hotnews.ro/de-ce-a-fost-interzis-craciunul-in-maldive-tara-a-dat-inapoi-dupa-criticile-din-sua-2442948",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T09:15:43+00:00"
+        }
+      ],
+      "id": "t20"
+    },
+    {
+      "title": "„Divorțul secolului” din Coreea de Sud s-a încheiat: acord de despăgubire de peste 700 de milioane de dolari",
+      "summary": "O dispută aprigă în instanță privind divorțul președintelui uneia dintre cele mai mari companii din Coreea de Sud a luat sfârșit, după ce Curtea Supremă a țării a respins recursul acestuia împotriva hotărârii privind partajul bunurilor cu fosta sa soție, relatează BBC.",
+      "date": "2026-12-27T09:14:09+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "„Divorțul secolului” din Coreea de Sud s-a încheiat: acord de despăgubire de peste 700 de milioane de dolari",
+          "link": "https://www.g4media.ro/divortul-secolului-din-coreea-de-sud-s-a-incheiat-acord-de-despagubire-de-peste-700-de-milioane-de-dolari.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T09:14:09+00:00"
+        }
+      ],
+      "id": "t21"
+    },
+    {
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "date": "2026-12-27T09:13:58+00:00",
+      "sources": [
+        "BBC News – World"
+      ],
+      "items": [
+        {
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2026-12-27T09:13:58+00:00"
+        }
+      ],
+      "id": "t22"
+    },
+    {
+      "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+      "summary": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
+      "date": "2026-12-27T09:13:39+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
+          "source": "Tagesschau (DE)",
+          "date": "2026-12-27T09:13:39+00:00"
+        }
+      ],
+      "id": "t23"
+    },
+    {
+      "title": "Una dintre cele mai cunoscute crime nerezolvate revine în prim-plan prin noi tehnologii ADN și o miniserie Netflix",
+      "summary": "La 30 de ani după ce fetița de șase ani JonBenét Ramsey a fost găsită moartă în casa familiei sale din Boulder, Colorado, autoritățile spun că progresele în tehnologia ADN readuc speranța că pot rezolva crima.",
+      "date": "2026-12-27T09:12:54+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Una dintre cele mai cunoscute crime nerezolvate revine în prim-plan prin noi tehnologii ADN și o miniserie Netflix",
+          "link": "https://www.mediafax.ro/stirile-zilei/una-dintre-cele-mai-cunoscute-crime-nerezolvate-revine-in-prim-plan-prin-noi-tehnologii-adn-si-o-miniserie-netflix-23866107",
+          "source": "Mediafax",
+          "date": "2026-12-27T09:12:54+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "Four killed in helicopter crash in Nepal",
+      "summary": "A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.",
+      "date": "2026-12-27T09:12:00+00:00",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "items": [
+        {
+          "title": "Four killed in helicopter crash in Nepal",
+          "link": "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "date": "2026-12-27T09:12:00+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "Sfatul unui medic pentru a treia zi de Crăciun: curele de „detox” și antrenamentele la sală nu ajută",
+      "summary": "Trei zile de Crăciun pot da peste cap organismul unui om care a consumat mâncare și alcool în cantități mai mari decât de obicei. Unii specialiști numesc starea „mahmureala” culinară și recomandă o vizită la medic. Totodată, ei spun că postul negru, „detox-ul” și sala nu ajută.",
+      "date": "2026-12-27T09:03:55+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Sfatul unui medic pentru a treia zi de Crăciun: curele de „detox” și antrenamentele la sală nu ajută",
+          "link": "https://www.mediafax.ro/sanatate/sfatul-unui-medic-pentru-a-treia-zi-de-craciun-curele-de-detox-si-antrenamentele-la-sala-nu-ajuta-23866104",
+          "source": "Mediafax",
+          "date": "2026-12-27T09:03:55+00:00"
+        }
+      ],
+      "id": "t26"
+    },
+    {
+      "title": "Apeluri la 112 în Vrancea după ce două avioane au depășit viteza sunetului în zonă: explicațiile MApN și ale ISU",
+      "summary": "Mai mulți oameni din județul Vrancea au sunat duminică dimineață la 112 pentru a raporta zgomote puternice în tot județul.",
+      "date": "2026-12-27T09:01:12+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Apeluri la 112 în Vrancea după ce două avioane au depășit viteza sunetului în zonă: explicațiile MApN și ale ISU",
+          "link": "https://www.digi24.ro/stiri/actualitate/reactia-isu-vrancea-dupa-ce-oamenii-au-sunat-la-112-sa-raporteze-mai-multe-zgomote-puternice-in-judet-4095923",
+          "source": "Digi24",
+          "date": "2026-12-27T09:01:12+00:00"
+        }
+      ],
+      "id": "t27"
+    },
+    {
+      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+      "summary": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
+      "date": "2026-12-27T09:00:30+00:00",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "items": [
+        {
+          "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+          "link": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-27T09:00:30+00:00"
+        }
+      ],
+      "id": "t28"
+    },
+    {
+      "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+      "summary": "Unii dezvoltatori chinezi de tehnologie, inclusiv o echipă de cercetare în domeniul inteligenței artificiale din cadrul Ant Group, au luat măsuri pentru a restricționa accesul Anthropic la software-ul, modelele de IA și conținutul online ale acestora, precum și utilizarea acestora, pe fondul unei reacții globale împotr…",
+      "date": "2026-12-27T08:59:17+00:00",
+      "sources": [
+        "South China Morning Post – China"
+      ],
+      "items": [
+        {
+          "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+          "link": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+          "source": "South China Morning Post – China",
+          "date": "2026-12-27T08:59:17+00:00"
+        }
+      ],
+      "id": "t29"
+    },
+    {
+      "title": "China a finalizat primul test cu pilot al unui avion de pasageri complet electric",
+      "summary": "Inginerii chinezi au finalizat primul zbor de testare cu pilot la bord al unui nou avion de pasageri complet electric, care ar putea permite, în viitor, efectuarea unor zboruri interne cu emisii zero, transmite LiveScience.",
+      "date": "2026-12-27T08:56:37+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "China a finalizat primul test cu pilot al unui avion de pasageri complet electric",
+          "link": "https://www.g4media.ro/china-a-finalizat-primul-test-cu-pilot-al-unui-avion-de-pasageri-complet-electric.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T08:56:37+00:00"
+        }
+      ],
+      "id": "t30"
+    },
+    {
+      "title": "Ernesto Colnago, legendarul mecanic al ciclismului ultimelor decenii, s-a stins din viață – numele care a stat în spatele bicicletelor lui Eddy Merckx, Giuseppe Saronni și Tadej Pogacar",
+      "summary": "Ernesto Colnago, legendarul mecanic care a stat în spatele succeselor marilor campioni ai ciclismului, precum Eddy Merckx, Giuseppe Saronni sau Tadej Pogacar, s-a stins din viață sâmbătă seară la vârsta de 94 de ani.",
+      "date": "2026-12-27T08:43:39+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Ernesto Colnago, legendarul mecanic al ciclismului ultimelor decenii, s-a stins din viață – numele care a stat în spatele bicicletelor lui Eddy Merckx, Giuseppe Saronni și Tadej Pogacar",
+          "link": "https://www.g4media.ro/ernesto-colnago-legendarul-mecanic-al-ciclismului-ultimelor-decenii-s-a-stins-din-viata-numele-care-a-stat-in-spatele-bicicletelor-lui-eddy-merckx-giuseppe-saronni-si-tadej-pogacar.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T08:43:39+00:00"
+        }
+      ],
+      "id": "t31"
+    },
+    {
+      "title": "Accident spectaculos în Bistrița-Năsăud. O mașină a ajuns în albia unui pârâu",
+      "summary": "Accident spectaculos în Bistrița-Năsăud. O mașină scăpată de sub control a ajuns în albia unui pârâu. Se pare că șoferul a reușit să iasă din mașină înainte de sosirea echipelor de intervenție.",
+      "date": "2026-12-27T08:39:25+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Accident spectaculos în Bistrița-Năsăud. O mașină a ajuns în albia unui pârâu",
+          "link": "https://www.mediafax.ro/social/accident-spectaculos-in-bistrita-nasaud-o-masina-a-ajuns-in-albia-unui-parau-23866096",
+          "source": "Mediafax",
+          "date": "2026-12-27T08:39:25+00:00"
+        }
+      ],
+      "id": "t32"
+    },
+    {
+      "title": "Patru persoane și-au pierdut viața în urma prăbuşirii unui elicopter în Nepal",
+      "summary": "Patru persoane au murit în urma prăbuşirii unui elicopter în centrul Nepalului, duminică, în timp ce transporta echipamente pentru un proiect hidroenergetic, a anunţat poliţia într-un comunicat, scrie Agerpres. La locul accidentului au fost găsite patru cadavre, iar aeronava însăşi era complet arsă, potrivit poliţiei.",
+      "date": "2026-12-27T08:38:06+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Patru persoane și-au pierdut viața în urma prăbuşirii unui elicopter în Nepal",
+          "link": "https://www.g4media.ro/patru-persoane-si-au-pierdut-viata-in-urma-prabusirii-unui-elicopter-in-nepal.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T08:38:06+00:00"
+        }
+      ],
+      "id": "t33"
+    },
+    {
+      "title": "Alegeri prezidențiale în Serbia, după 14 ani sub partidul lui Vucic. Cine este favoritul",
+      "summary": "Sârbii sunt chemați duminică la urne pentru a-și alege președintele în cadrul unui scrutin care ar trebui să confirme dominația „Listei Studenților”, care deține majoritatea în Parlament din noiembrie, pe fondul misterului legat de exploziile de la fabrică de armament de lângă Belgrad, notează AFP.",
+      "date": "2026-12-27T08:33:29+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Alegeri prezidențiale în Serbia, după 14 ani sub partidul lui Vucic. Cine este favoritul",
+          "link": "https://hotnews.ro/alegeri-prezidentiale-in-serbia-dupa-14-ani-sub-partidul-lui-vucic-cine-este-favoritul-2442880",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T08:33:29+00:00"
+        }
+      ],
+      "id": "t34"
+    },
+    {
+      "title": "Unul dintre cele mai cunoscute branduri românești și-a cerut insolvența în Ajunul Crăciunului",
+      "summary": "Societatea Națională Plafar, producător și comerciant de plante medicinale și aromatice, aflat sub controlul statului, și-a cerut insolvența în Ajun de Crăciun, scrie site-ul Profit.ro. Anul trecut, compania a ajuns la datorii totale de peste 5 milioane lei.",
+      "date": "2026-12-27T08:33:22+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Unul dintre cele mai cunoscute branduri românești și-a cerut insolvența în Ajunul Crăciunului",
+          "link": "https://hotnews.ro/unul-dintre-cele-mai-cunoscute-branduri-romanesti-si-a-cerut-insolventa-in-ajunul-craciunului-2442931",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T08:33:22+00:00"
+        }
+      ],
+      "id": "t35"
+    },
+    {
+      "title": "VIDEO | Ping-Pong de Crăciun cu Nicu Ștefănuță: Fac clătite foarte, foarte bune",
+      "summary": "Nicu Ștefănuță a vorbit, în interviul Ping-Pong de Crăciun pentru Mediafax, despre tradițiile de sărbători, amintirile din copilărie și viața de familie.",
+      "date": "2026-12-27T08:00:40+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "VIDEO | Ping-Pong de Crăciun cu Nicu Ștefănuță: Fac clătite foarte, foarte bune",
+          "link": "https://www.mediafax.ro/stirile-zilei/video-ping-pong-de-craciun-cu-nicu-stefanuta-fac-clatite-foarte-foarte-bune-23844872",
+          "source": "Mediafax",
+          "date": "2026-12-27T08:00:40+00:00"
+        }
+      ],
+      "id": "t36"
+    },
+    {
+      "title": "Turism în ianuarie. Experții recomandă un oraș cu o mare comunitate de români și temperatura de 15°C",
+      "summary": "Recomandarea experților în turism pentru luna ianuarie este un oraș cu o mare comunitate de români și temperatura de 15°C. Este vorba despre Nicosia, capitala istorică a Ciprului, care intră în topul turistic datorită climei prietenoase în mijlocul iernii, aspectului spectaculos și prețurilor accesibile.",
+      "date": "2026-12-27T07:50:07+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Turism în ianuarie. Experții recomandă un oraș cu o mare comunitate de români și temperatura de 15°C",
+          "link": "https://www.mediafax.ro/turism/turism-in-ianuarie-expertii-recomanda-un-oras-cu-o-mare-comunitate-de-romani-si-temperatura-de-15c-23866055",
+          "source": "Mediafax",
+          "date": "2026-12-27T07:50:07+00:00"
+        }
+      ],
+      "id": "t37"
+    },
+    {
+      "title": "Profiturile dintr-un domeniu-cheie din China au încetinit neașteptat în ultimele luni, chiar dacă boom-ul AI s-a resimțit din plin",
+      "summary": "Datele oficiale privind profiturile industriale din China au depășit mulți alți indicatori economici în acest an, dar redresarea rămâne inegală și se bazează în mare măsură pe exporturi și pe producția de înaltă tehnologie.",
+      "date": "2026-12-27T07:37:45+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Profiturile dintr-un domeniu-cheie din China au încetinit neașteptat în ultimele luni, chiar dacă boom-ul AI s-a resimțit din plin",
+          "link": "https://hotnews.ro/profiturile-dintr-un-domeniu-cheie-din-china-au-incetinit-neasteptat-in-ultimele-luni-chiar-daca-boom-ul-ai-s-a-resimtit-din-plin-2442877",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T07:37:45+00:00"
+        }
+      ],
+      "id": "t38"
     },
     {
       "title": "Atlas Air joint venture opens heavy maintenance hangar at Incheon airport",
@@ -110,7 +689,7 @@
           "date": "2026-12-27T02:23:03+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t39"
     },
     {
       "title": "Trump, avertizat chiar de republicani să nu atace Cuba. Un război fără aprobarea Congresului, ilegal",
@@ -127,7 +706,7 @@
           "date": "2026-12-27T02:09:05+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t40"
     },
     {
       "title": "Erneut Proteste gegen Regierung in Israel",
@@ -144,7 +723,7 @@
           "date": "2026-12-27T01:54:06+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t41"
     },
     {
       "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
@@ -161,7 +740,7 @@
           "date": "2026-12-27T01:53:44+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t42"
     },
     {
       "title": "Police detained 29 protesters in Tel Aviv — press service",
@@ -178,7 +757,7 @@
           "date": "2026-12-27T01:52:01+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t43"
     },
     {
       "title": "Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march",
@@ -195,7 +774,7 @@
           "date": "2026-12-27T01:42:16+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t44"
     },
     {
       "title": "A mărturisit că și-a ucis familia. Tragedie în SUA, la o zi după Crăciun: trei copii au murit, alți doi sunt grav răniți",
@@ -212,7 +791,7 @@
           "date": "2026-12-27T01:32:10+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t45"
     },
     {
       "title": "Proteste violente în Israel, cu zeci de polițiști răniți. Susținătorii lui Netanyahu cer înlăturarea noului guvern",
@@ -229,7 +808,7 @@
           "date": "2026-12-27T00:51:41+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t46"
     },
     {
       "title": "Republica Dominicană a confiscat un transport de motorină destinat Cubei. Țara, în plină criză de combustibil",
@@ -246,7 +825,7 @@
           "date": "2026-12-26T23:54:22+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t47"
     },
     {
       "title": "Locul unde natura are întâietate în fața luminilor de Crăciun. Sărbătorile urmează calendarul viețuitoarelor",
@@ -263,7 +842,7 @@
           "date": "2026-12-26T23:23:03+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t48"
     },
     {
       "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
@@ -280,7 +859,7 @@
           "date": "2026-12-26T23:03:13+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t49"
     },
     {
       "title": "Ciocniri violente în Israel între sprijinitorii opoziției de dreapta și forțele de ordine. Șeful opoziției parlamentare, Benjamin Netanyahu, l-a calificat pe ministrul securității naționale, Yair Golan drept “dictator”. Premierul Gadi Eisenkot a condamnat incitarea la violență",
@@ -297,7 +876,7 @@
           "date": "2026-12-26T22:45:03+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t50"
     },
     {
       "title": "„Nu mai avem unde să punem bolnavii”. Mărturia unui medic din Timișoara, în plin sezon gripal",
@@ -314,7 +893,7 @@
           "date": "2026-12-26T22:34:41+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t51"
     },
     {
       "title": "Totul a ajuns în prealabil, vom vedea prin satelit cât de precis.",
@@ -331,7 +910,7 @@
           "date": "2026-12-26T22:30:57+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t52"
     },
     {
       "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
@@ -348,7 +927,7 @@
           "date": "2026-12-26T22:27:05+00:00"
         }
       ],
-      "id": "t20"
+      "id": "t53"
     },
     {
       "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
@@ -365,7 +944,7 @@
           "date": "2026-12-26T22:26:50+00:00"
         }
       ],
-      "id": "t21"
+      "id": "t54"
     },
     {
       "title": "Un secretar general interimar care să conducă ONU la începutul anului 2027",
@@ -382,7 +961,7 @@
           "date": "2026-12-26T22:21:34+00:00"
         }
       ],
-      "id": "t22"
+      "id": "t55"
     },
     {
       "title": "(Yearender) S. Korean stocks see record rally, sharp reversal in 2026",
@@ -399,7 +978,7 @@
           "date": "2026-12-26T22:00:16+00:00"
         }
       ],
-      "id": "t23"
+      "id": "t56"
     },
     {
       "title": "Cornyn launches a Substack as he prepares to exit Senate",
@@ -416,7 +995,7 @@
           "date": "2026-12-26T22:00:15+00:00"
         }
       ],
-      "id": "t24"
+      "id": "t57"
     },
     {
       "title": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next",
@@ -433,7 +1012,7 @@
           "date": "2026-12-26T22:00:12+00:00"
         }
       ],
-      "id": "t25"
+      "id": "t58"
     },
     {
       "title": "(Yearender) Global influence of Korean pop culture expands into heritage, tourism in 2026",
@@ -450,7 +1029,7 @@
           "date": "2026-12-26T22:00:11+00:00"
         }
       ],
-      "id": "t26"
+      "id": "t59"
     }
   ]
 }
