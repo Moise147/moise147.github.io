@@ -1,8 +1,32 @@
 {
-  "generated": "2026-12-26T23:06:20.211350+00:00",
+  "generated": "2026-12-27T02:37:53.465175+00:00",
   "day": "2026-12-27",
-  "count": 15,
+  "count": 26,
   "topics": [
+    {
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+      "date": "2026-12-27T01:37:04+00:00",
+      "sources": [
+        "Al Jazeera",
+        "The New York Times – World"
+      ],
+      "items": [
+        {
+          "title": "Clashes erupt at anti-government protests in Israel",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-27T01:37:04+00:00"
+        },
+        {
+          "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-26T22:42:03+00:00"
+        }
+      ],
+      "id": "t1"
+    },
     {
       "title": "🏍 Drone cu reacție în nordul regiunii Dnipropetrovsk, direcția de zbor spre vest.",
       "summary": "🏍 Drone cu reacție în nordul regiunii Dnipropetrovsk, direcția vest.",
@@ -18,7 +42,24 @@
           "date": "2026-12-26T22:33:47+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t2"
+    },
+    {
+      "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+      "summary": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
+      "date": "2026-12-27T01:45:48+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+          "link": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+          "source": "Tagesschau (DE)",
+          "date": "2026-12-27T01:45:48+00:00"
+        }
+      ],
+      "id": "t3"
     },
     {
       "title": "Ultima dată, 2 rachete de croazieră „Neptun” au zburat acolo cu succes variabil.",
@@ -35,7 +76,7 @@
           "date": "2026-12-26T22:38:59+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t4"
     },
     {
       "title": "A fost atacată întreprinderea „Electrodetal”. Aceasta produce conectori care leagă plăcile de circuite și blocurile electronice ale rachetelor. Potrivit Direcției Generale de Informații a Ministerului Apărării al Ucrainei, fabrica este implicată",
@@ -52,7 +93,177 @@
           "date": "2026-12-26T22:37:17+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t5"
+    },
+    {
+      "title": "Atlas Air joint venture opens heavy maintenance hangar at Incheon airport",
+      "summary": "SEOUL, Dec. 27 (Yonhap) -- A joint venture between U.S. cargo carrier Atlas Air ...",
+      "date": "2026-12-27T02:23:03+00:00",
+      "sources": [
+        "Yonhap (Coreea de Sud)"
+      ],
+      "items": [
+        {
+          "title": "Atlas Air joint venture opens heavy maintenance hangar at Incheon airport",
+          "link": "https://en.yna.co.kr/view/AEN20261227000800320",
+          "source": "Yonhap (Coreea de Sud)",
+          "date": "2026-12-27T02:23:03+00:00"
+        }
+      ],
+      "id": "t6"
+    },
+    {
+      "title": "Trump, avertizat chiar de republicani să nu atace Cuba. Un război fără aprobarea Congresului, ilegal",
+      "summary": "După ce a sugerat, în Ajunul Crăciunului, că o intervenție militară americană în Cuba ar putea fi iminentă, Donald Trump se confruntă cu opoziție chiar în propriul partid. Republicanii și democrații l-au avertizat că declanșarea unui război fără aprobarea Congresului ar fi ilegală.",
+      "date": "2026-12-27T02:09:05+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Trump, avertizat chiar de republicani să nu atace Cuba. Un război fără aprobarea Congresului, ilegal",
+          "link": "https://www.mediafax.ro/externe/trump-avertizat-chiar-de-republicani-sa-nu-atace-cuba-un-razboi-fara-aprobarea-congresului-ilegal-23866004",
+          "source": "Mediafax",
+          "date": "2026-12-27T02:09:05+00:00"
+        }
+      ],
+      "id": "t7"
+    },
+    {
+      "title": "Erneut Proteste gegen Regierung in Israel",
+      "summary": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+      "date": "2026-12-27T01:54:06+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "Erneut Proteste gegen Regierung in Israel",
+          "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+          "source": "Tagesschau (DE)",
+          "date": "2026-12-27T01:54:06+00:00"
+        }
+      ],
+      "id": "t8"
+    },
+    {
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "date": "2026-12-27T01:53:44+00:00",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "items": [
+        {
+          "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+          "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-27T01:53:44+00:00"
+        }
+      ],
+      "id": "t9"
+    },
+    {
+      "title": "Police detained 29 protesters in Tel Aviv — press service",
+      "summary": "Rioters used \"severe violence\" against police personnel, leaving 31 law enforcement officers injured during the clashes",
+      "date": "2026-12-27T01:52:01+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Police detained 29 protesters in Tel Aviv — press service",
+          "link": "https://tass.com/world/2241577",
+          "source": "TASS (EN)",
+          "date": "2026-12-27T01:52:01+00:00"
+        }
+      ],
+      "id": "t10"
+    },
+    {
+      "title": "Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march",
+      "summary": "SEOUL, Dec. 27 (Yonhap) -- Students at two more South Korean universities have a...",
+      "date": "2026-12-27T01:42:16+00:00",
+      "sources": [
+        "Yonhap (Coreea de Sud)"
+      ],
+      "items": [
+        {
+          "title": "Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march",
+          "link": "https://en.yna.co.kr/view/AEN20261227000700315",
+          "source": "Yonhap (Coreea de Sud)",
+          "date": "2026-12-27T01:42:16+00:00"
+        }
+      ],
+      "id": "t11"
+    },
+    {
+      "title": "A mărturisit că și-a ucis familia. Tragedie în SUA, la o zi după Crăciun: trei copii au murit, alți doi sunt grav răniți",
+      "summary": "O tragedie familială s-a petrecut la o zi după Crăciun, în statul american Florida. O femeie și trei copii au fost uciși prin înjunghiere, iar alți doi copii sunt internați în stare critică.",
+      "date": "2026-12-27T01:32:10+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "A mărturisit că și-a ucis familia. Tragedie în SUA, la o zi după Crăciun: trei copii au murit, alți doi sunt grav răniți",
+          "link": "https://www.mediafax.ro/externe/a-marturisit-ca-si-a-ucis-familia-tragedie-in-sua-la-o-zi-dupa-craciun-trei-copii-au-murit-alti-doi-sunt-grav-raniti-23865999",
+          "source": "Mediafax",
+          "date": "2026-12-27T01:32:10+00:00"
+        }
+      ],
+      "id": "t12"
+    },
+    {
+      "title": "Proteste violente în Israel, cu zeci de polițiști răniți. Susținătorii lui Netanyahu cer înlăturarea noului guvern",
+      "summary": "Zeci de polițiști au fost răniți sâmbătă seara, la Tel Aviv, în confruntările cu manifestanții care contestă noul guvern al Israelului. Fostul premier Benjamin Netanyahu le-a transmis susținătorilor săi că protestele vor continua până la căderea Executivului condus de Gadi Eisenkot.",
+      "date": "2026-12-27T00:51:41+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Proteste violente în Israel, cu zeci de polițiști răniți. Susținătorii lui Netanyahu cer înlăturarea noului guvern",
+          "link": "https://www.mediafax.ro/externe/proteste-violente-in-israel-cu-zeci-de-politisti-raniti-sustinatorii-lui-netanyahu-cer-inlaturarea-noului-guvern-23865990",
+          "source": "Mediafax",
+          "date": "2026-12-27T00:51:41+00:00"
+        }
+      ],
+      "id": "t13"
+    },
+    {
+      "title": "Republica Dominicană a confiscat un transport de motorină destinat Cubei. Țara, în plină criză de combustibil",
+      "summary": "Autoritățile din Republica Dominicană au confiscat sâmbătă un transport de motorină destinat Cubei, din cauza unor nereguli în documentele de transport. Operațiunea s-a desfășurat cu sprijinul autorităților americane.",
+      "date": "2026-12-26T23:54:22+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Republica Dominicană a confiscat un transport de motorină destinat Cubei. Țara, în plină criză de combustibil",
+          "link": "https://www.mediafax.ro/externe/republica-dominicana-a-confiscat-un-transport-de-motorina-destinat-cubei-tara-in-plina-criza-de-combustibil-23865987",
+          "source": "Mediafax",
+          "date": "2026-12-26T23:54:22+00:00"
+        }
+      ],
+      "id": "t14"
+    },
+    {
+      "title": "Locul unde natura are întâietate în fața luminilor de Crăciun. Sărbătorile urmează calendarul viețuitoarelor",
+      "summary": "În timp ce orașele din întreaga lume se întrec în spectacole de lumini în apropierea Crăciunului, pe o insulă din Japonia, locuitorii aleg să amâne aprinderea decorațiunilor festive. Nu din lipsă de resurse, ci din respect pentru viețuitoarele cu care împart acest colț de lume.",
+      "date": "2026-12-26T23:23:03+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Locul unde natura are întâietate în fața luminilor de Crăciun. Sărbătorile urmează calendarul viețuitoarelor",
+          "link": "https://www.mediafax.ro/life-inedit/locul-unde-natura-are-intaietate-in-fata-luminilor-de-craciun-sarbatorile-urmeaza-calendarul-vietuitoarelor-23865813",
+          "source": "Mediafax",
+          "date": "2026-12-26T23:23:03+00:00"
+        }
+      ],
+      "id": "t15"
     },
     {
       "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
@@ -69,7 +280,7 @@
           "date": "2026-12-26T23:03:13+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t16"
     },
     {
       "title": "Ciocniri violente în Israel între sprijinitorii opoziției de dreapta și forțele de ordine. Șeful opoziției parlamentare, Benjamin Netanyahu, l-a calificat pe ministrul securității naționale, Yair Golan drept “dictator”. Premierul Gadi Eisenkot a condamnat incitarea la violență",
@@ -86,24 +297,7 @@
           "date": "2026-12-26T22:45:03+00:00"
         }
       ],
-      "id": "t5"
-    },
-    {
-      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-      "summary": "Mulțimi uriașe de susținători de dreapta ai lui Benjamin Netanyahu, fostul prim-ministru, au blocat o autostradă din Tel Aviv și s-au încăierat cu poliția.",
-      "date": "2026-12-26T22:42:03+00:00",
-      "sources": [
-        "The New York Times – World"
-      ],
-      "items": [
-        {
-          "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-          "source": "The New York Times – World",
-          "date": "2026-12-26T22:42:03+00:00"
-        }
-      ],
-      "id": "t6"
+      "id": "t17"
     },
     {
       "title": "„Nu mai avem unde să punem bolnavii”. Mărturia unui medic din Timișoara, în plin sezon gripal",
@@ -120,7 +314,7 @@
           "date": "2026-12-26T22:34:41+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t18"
     },
     {
       "title": "Totul a ajuns în prealabil, vom vedea prin satelit cât de precis.",
@@ -137,7 +331,7 @@
           "date": "2026-12-26T22:30:57+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t19"
     },
     {
       "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
@@ -154,7 +348,7 @@
           "date": "2026-12-26T22:27:05+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t20"
     },
     {
       "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
@@ -171,7 +365,7 @@
           "date": "2026-12-26T22:26:50+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t21"
     },
     {
       "title": "Un secretar general interimar care să conducă ONU la începutul anului 2027",
@@ -188,7 +382,7 @@
           "date": "2026-12-26T22:21:34+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t22"
     },
     {
       "title": "(Yearender) S. Korean stocks see record rally, sharp reversal in 2026",
@@ -205,7 +399,7 @@
           "date": "2026-12-26T22:00:16+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t23"
     },
     {
       "title": "Cornyn launches a Substack as he prepares to exit Senate",
@@ -222,7 +416,7 @@
           "date": "2026-12-26T22:00:15+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t24"
     },
     {
       "title": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next",
@@ -239,7 +433,7 @@
           "date": "2026-12-26T22:00:12+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t25"
     },
     {
       "title": "(Yearender) Global influence of Korean pop culture expands into heritage, tourism in 2026",
@@ -256,7 +450,7 @@
           "date": "2026-12-26T22:00:11+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t26"
     }
   ]
 }

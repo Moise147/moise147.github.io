@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-26T23:06:20.211350+00:00",
+  "updated": "2026-12-27T02:37:53.465175+00:00",
   "translations": {
-    "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss": {
-      "title": "Gaza’s Christians mark fourth Christmas amid genocide",
-      "text": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
-      "date": "2026-12-25T01:54:25.668781+00:00"
-    },
-    "https://tass.com/world/2240949": {
-      "title": "Trump says US to decide in coming weeks whether military action in Cuba necessary",
-      "text": "The US president responded \"I don’t know\" when asked whether Cuban leadership could change due to US military involvement",
-      "date": "2026-12-25T01:54:25.668781+00:00"
-    },
-    "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html": {
-      "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
-      "text": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Apelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
-      "date": "2026-12-25T01:54:25.668781+00:00"
-    },
-    "https://en.yna.co.kr/view/AEN20261224008400315": {
-      "title": "'Tender Gaze' brings together candid self-portraits of 72 artists",
-      "text": "JEJU, South Korea, Dec. 25 (Yonhap) -- As British painter Celia Paul was quoted ...",
-      "date": "2026-12-25T01:54:25.668781+00:00"
-    },
     "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379338/insurer-aia-files-police-report-over-alleged-dark-web-sale-3m-customers-data": {
       "title": "Insurer AIA files police report over alleged dark web sale of 3m customers’ data",
       "text": "Furnizorul de asigurări AIA Hong Kong a declarat că a depus o plângere la poliție cu privire la informațiile care circulă online, potrivit cărora datele a până la trei milioane dintre clienții săi sunt vândute pe dark web, afirmând că nu a găsit nicio dovadă care să susțină aceste acuzații.\n„Suntem la curent cu rapoartele recente de pe internet care susțin că datele clienților AIA Hong Kong sunt vândute pe dark web”, a declarat compania într-un anunț publicat pe site-ul său vineri.\n„Pe baza investigației noastre de până acum, nu am găsit nicio dovadă care să...",
@@ -535,6 +515,41 @@
       "title": "(Yearender) Global influence of Korean pop culture expands into heritage, tourism in 2026",
       "text": "SEOUL, Dec. 27 (Yonhap) -- Korean culture broadened its global appeal in 2026, e...",
       "date": "2026-12-26T23:06:20.211350+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261227000800320": {
+      "title": "Atlas Air joint venture opens heavy maintenance hangar at Incheon airport",
+      "text": "SEOUL, Dec. 27 (Yonhap) -- A joint venture between U.S. cargo carrier Atlas Air ...",
+      "date": "2026-12-27T02:37:53.465175+00:00"
+    },
+    "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html": {
+      "title": "Erneut Proteste gegen Regierung in Israel",
+      "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+      "date": "2026-12-27T02:37:53.465175+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss": {
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "text": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "date": "2026-12-27T02:37:53.465175+00:00"
+    },
+    "https://tass.com/world/2241577": {
+      "title": "Police detained 29 protesters in Tel Aviv — press service",
+      "text": "Rioters used \"severe violence\" against police personnel, leaving 31 law enforcement officers injured during the clashes",
+      "date": "2026-12-27T02:37:53.465175+00:00"
+    },
+    "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html": {
+      "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+      "text": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
+      "date": "2026-12-27T02:37:53.465175+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261227000700315": {
+      "title": "Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march",
+      "text": "SEOUL, Dec. 27 (Yonhap) -- Students at two more South Korean universities have a...",
+      "date": "2026-12-27T02:37:53.465175+00:00"
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss": {
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "text": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+      "date": "2026-12-27T02:37:53.465175+00:00"
     }
   },
   "archived": {
@@ -1529,7 +1544,20 @@
     "https://en.yna.co.kr/view/AEN20261222005500320": "2026-12-26T23:06:20.211350+00:00",
     "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/": "2026-12-26T23:06:20.211350+00:00",
     "https://en.yna.co.kr/view/AEN20261222005300320": "2026-12-26T23:06:20.211350+00:00",
-    "https://en.yna.co.kr/view/AEN20261222008100315": "2026-12-26T23:06:20.211350+00:00"
+    "https://en.yna.co.kr/view/AEN20261222008100315": "2026-12-26T23:06:20.211350+00:00",
+    "https://www.mediafax.ro/externe/trump-avertizat-chiar-de-republicani-sa-nu-atace-cuba-un-razboi-fara-aprobarea-congresului-ilegal-23866004": "2026-12-27T02:37:53.465175+00:00",
+    "https://www.mediafax.ro/externe/a-marturisit-ca-si-a-ucis-familia-tragedie-in-sua-la-o-zi-dupa-craciun-trei-copii-au-murit-alti-doi-sunt-grav-raniti-23865999": "2026-12-27T02:37:53.465175+00:00",
+    "https://www.mediafax.ro/externe/proteste-violente-in-israel-cu-zeci-de-politisti-raniti-sustinatorii-lui-netanyahu-cer-inlaturarea-noului-guvern-23865990": "2026-12-27T02:37:53.465175+00:00",
+    "https://www.mediafax.ro/externe/republica-dominicana-a-confiscat-un-transport-de-motorina-destinat-cubei-tara-in-plina-criza-de-combustibil-23865987": "2026-12-27T02:37:53.465175+00:00",
+    "https://www.mediafax.ro/life-inedit/locul-unde-natura-are-intaietate-in-fata-luminilor-de-craciun-sarbatorile-urmeaza-calendarul-vietuitoarelor-23865813": "2026-12-27T02:37:53.465175+00:00",
+    "https://www.mediafax.ro/sport/edi-iordanescu-mesaj-pentru-romani-din-anglia-drumul-pe-care-am-pornit-este-cumplit-de-greu-23865983": "2026-12-27T02:37:53.465175+00:00",
+    "https://en.yna.co.kr/view/AEN20261227000800320": "2026-12-27T02:37:53.465175+00:00",
+    "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html": "2026-12-27T02:37:53.465175+00:00",
+    "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss": "2026-12-27T02:37:53.465175+00:00",
+    "https://tass.com/world/2241577": "2026-12-27T02:37:53.465175+00:00",
+    "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html": "2026-12-27T02:37:53.465175+00:00",
+    "https://en.yna.co.kr/view/AEN20261227000700315": "2026-12-27T02:37:53.465175+00:00",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss": "2026-12-27T02:37:53.465175+00:00"
   },
   "last_digest_date": "2026-12-26",
   "alerted": {},
