@@ -1,81 +1,6 @@
 {
-  "updated": "2026-12-27T09:29:27.645495+00:00",
+  "updated": "2026-12-27T16:39:51.917363+00:00",
   "translations": {
-    "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget": {
-      "title": "Japan approves a record €77.3 billion defence budget",
-      "text": "Activitatea militară în creștere a Chinei în apropierea sud-vestului Japoniei și în Pacific a alarmat oficialii japonezi din domeniul apărării și a determinat apeluri la intensificarea apărării.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://tass.com/world/2241331": {
-      "title": "Japan includes provision on relations with Russia in its national security strategy",
-      "text": "În același timp, noua strategie de securitate națională, la fel ca versiunea din 2022, afirmă că Tokyo va continua să depună eforturi pentru soluționarea problemei suveranității asupra „Teritoriilor de Nord”",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://tass.com/society/2241329": {
-      "title": "Over 5,200 Russians complete training in field of unmanned aerial systems in 2026",
-      "text": "Peste 550 de școli și colegii predau competențe profesionale în acest domeniu, iar 42 de universități au integrat module educaționale specializate în programele lor curriculare.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss": {
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "text": "Nord-estul a fost cel mai grav afectat, iar până acum aproximativ 1.500 de zboruri au fost întârziate și alte 350 au fost anulate.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html": {
-      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-      "text": "Președintele Alexander Stubb a declarat că acesta nu pare să fi fost un atac deliberat. Nu a fost prima dată când războiul ruso-ucrainean s-a extins în alte țări.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html": {
-      "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
-      "text": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/": {
-      "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
-      "text": "În discursul său de Crăciun, Papa Leo al XIV-lea a subliniat suferința copiilor din Ucraina, Gaza și Sudan pe fondul războiului și al crizelor umanitare, îndemnând la „trezirea” conștiinței. „Să ne trezim, să ne ridicăm și să ne redobândim conștiința a ceea ce înseamnă să fii om și să acționezi cu umanitate”, a spus papa...",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss": {
-      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "text": "Autoritățile investighează o încălcare gravă a securității datelor, care afectează numele, datele de naștere și informațiile din pașapoartele călătorilor.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss": {
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "text": "Pontiful a vorbit despre întunericul conflictelor în desfășurare, precum și despre cel trăit de persoanele singure și fără adăpost.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/": {
-      "title": "Russian drone attack injures at least 3 in Kherson Oblast despite ceasefire, officials say",
-      "text": "Atacul are loc pe fondul continuării loviturilor rusești în timpul unui armistițiu temporar de Crăciun negociat de SUA.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html": {
-      "title": "Kirchen rufen zu mehr Mitgefühl auf",
-      "text": "Mehr Zusammenhalt, weniger Ausgrenzung - dazu haben die Kirchen zu Weihnachten aufgerufen. Der Vorsitzende der Deutschen Bischofskonferenz beklagte gesellschaftliche Kälte und zunehmende sprachliche Verrohung.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/": {
-      "title": "Washingtonul și-a relaxat reglementările privind armamentul și a exclus motorul pe care Germania dorește să îl înlocuiască",
-      "text": "Berlinul a alocat fonduri pentru studierea alternativelor la motorul proiectat de americani, utilizat în racheta de croazieră Taurus Neo, pentru a evita restricțiile privind controlul exporturilor impuse de SUA.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html": {
-      "title": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
-      "text": "Ces combats surviennent au lendemain d’une déclaration du premier ministre éthiopien, Abiy Ahmed, affirmant que son gouvernement avait ordonné aux combattants des FSR de « se tenir à l’écart » de la frontière entre le Soudan et son pays.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://tass.com/world/2241321": {
-      "title": "UKMTO raportează un atac asupra unui tanc petrolier în largul coastei Arabiei Saudite",
-      "text": "UKMTO a adăugat că incendiul a fost stins și că toți membrii echipajului sunt în siguranță.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
-    "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html": {
-      "title": "De Crăciun, Papa Leo spune omenirii să „redescopere sensul vieții”",
-      "text": "În timpul și după Liturghia de Crăciun a Vaticanului, Leo al XIV-lea a subliniat situația dificilă a copiilor din zonele de război și a avertizat cu privire la inteligența artificială.",
-      "date": "2026-12-25T16:37:51.802139+00:00"
-    },
     "https://www.cnn.com/audio/podcasts/the-assignment/episodes/42a2f0e2-066a-4675-82ff-afe2016a0bb5": {
       "title": "Podcast: One country musician is calling for other artists to oppose assault rifles",
       "text": "",
@@ -540,6 +465,81 @@
       "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
       "text": "Unii dezvoltatori chinezi de tehnologie, inclusiv o echipă de cercetare în domeniul inteligenței artificiale din cadrul Ant Group, au luat măsuri pentru a restricționa accesul Anthropic la software-ul, modelele de IA și conținutul online ale acestora, precum și utilizarea acestora, pe fondul unei reacții globale împotriva deciziei companiei americane de a restricționa cercetarea în domeniul IA utilizând Claude.\nMarți, echipa de cercetare în domeniul IA a Ant Group, InclusionAI, a aplicat o nouă licență software modelului său de bază RefineICL-2 pentru date tabulare, excluzând Anthropic și afiliații săi de la utilizarea...",
       "date": "2026-12-27T09:29:27.645495+00:00"
+    },
+    "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece": {
+      "title": "Israeli shelling damages water pumping station in southern Syria",
+      "text": "Nu a fost imediat clar dacă a existat vreo legătură între acest incident și bombardamentul care a avariat stația de pompare, situată în apropierea zonei de operațiuni a Israelului.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/": {
+      "title": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+      "text": "Evoluții-cheie în perioada 26-27 decembrie: Ucraina a lovit o uzină rusească exclusiv cu rachete ucrainene pentru prima dată, Zelensky afirmă că Rusia pregătește atacuri „masive” asupra Ucrainei înainte de armistițiul de Anul Nou, Zelensky afirmă că o dronă rusească suspectă s-a prăbușit și a explodat în Moldova, lângă granița cu Ucraina, în timpul unui atac nocturn.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://t.me/kpszsu/108064": {
+      "title": "🏍 Regiunea Odesa: UAV cu propulsie cu reacție spre Krasnosilka/Odesa.",
+      "text": "🏍 Regiunea Odesa: UAV cu reacție către Krasnosilka/Odesa.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://www.lemonde.fr/televisions-radio/article/2026/12/27/marcello-mastroianni-irresistiblement-libre-sur-france-tv-les-mille-facettes-d-un-geant-du-septieme-art_6825892_1655027.html": {
+      "title": "« Marcello Mastroianni, irrésistiblement libre », sur France.tv : les mille facettes d’un géant du septième art",
+      "text": "Jean-Frédéric Thibault consacre à l’acteur italien aux 140 films un documentaire qui donne toute sa place à sa complexité.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": {
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html": {
+      "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
+      "text": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht geht? Von Antonia Marquardt.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://tass.com/world/2241705": {
+      "title": "Israel attacks warehouse, Hezbollah military facility in east Lebanon — IDF",
+      "text": "Potrivit Forțelor de Apărare ale Israelului, „instalația conținea un lansator gata de tragere și numeroase arme”.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/": {
+      "title": "„Nașul IA” avertizează că IA are puține motive să „ne păstreze în preajmă”",
+      "text": "Geoffrey Hinton, laureat al Premiului Nobel, cunoscut sub numele de „nașul IA”, a avertizat într-un interviu de duminică că experții spun că 2027 ar putea fi anul în care inteligența artificială (IA) „preia controlul”.  Când a fost întrebat de prezentatorul emisiunii „This Week” de la ABC, George Stephanopoulos, cum ar putea arăta o preluare a controlului de către IA, Hinton a spus: „Ar putea lua multe forme, dar dacă IA devine...",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/": {
+      "title": "Serbia votes in presidential election after opposition ends Vucic's 14-year political dominance",
+      "text": "Sârbii s-au prezentat la urne pe 27 decembrie pentru a alege un nou președinte, la două luni după ce o mișcare de opoziție condusă de studenți a îndepărtat de la putere Partidul Progresist Sârb (SNS) în urma alegerilor parlamentare, punând astfel capăt dominației sale de lungă durată.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://t.me/kpszsu/108063": {
+      "title": "🏍 Drone cu reacție deasupra orașului Zaporijia.",
+      "text": "🏍 Drone cu reacție deasupra orașului Zaporijjea.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://t.me/kpszsu/108062": {
+      "title": "🏍 O dronă cu reacție se îndreaptă spre Dnipro dinspre est.",
+      "text": "🏍 O dronă cu reacție se îndreaptă spre Dnipro dinspre est.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss": {
+      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+      "text": "Susținătorii Hezbollah s-au adunat la înmormântarea șefului Statului Major militar ucis într-un atac israelian.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://t.me/kpszsu/108061": {
+      "title": "🏍 Regiunea Liov: O dronă cu reacție se îndreaptă spre Kamianka-Buzka.",
+      "text": "🏍 Regiunea Liov: UAV cu reacție în direcția Kamianka-Buzka.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://t.me/kpszsu/108060": {
+      "title": "🏍 Kiev: O dronă cu reacție se îndreaptă spre Troieșcina.",
+      "text": "🏍 Kiev: O dronă cu reacție se îndreaptă spre Troieshchyna.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
+    },
+    "https://t.me/kpszsu/108059": {
+      "title": "🏍 Regiunea Odesa: O dronă cu reacție din apele Mării Negre, îndreptându-se spre Limanka.",
+      "text": "🏍 Regiunea Odesa: O dronă cu reacție din apele Mării Negre, îndreptându-se spre Limanka.",
+      "date": "2026-12-27T16:39:51.917363+00:00"
     }
   },
   "archived": {
@@ -1584,7 +1584,46 @@
     "https://t.me/AMK_Mapping/42571": "2026-12-27T09:29:27.645495+00:00",
     "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss": "2026-12-27T09:29:27.645495+00:00",
     "https://t.me/AMK_Mapping/42568": "2026-12-27T09:29:27.645495+00:00",
-    "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models": "2026-12-27T09:29:27.645495+00:00"
+    "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models": "2026-12-27T09:29:27.645495+00:00",
+    "https://www.g4media.ro/iranul-anunta-ca-alte-patru-petroliere-au-lovit-mine-marine-in-stramtoarea-ormuz.html": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.digi24.ro/stiri/externe/premiera-in-razboiul-din-ucraina-kievul-a-atacat-o-fabrica-de-armament-din-rusia-folosind-exclusiv-rachete-de-productie-proprie-4096489": "2026-12-27T16:39:51.917363+00:00",
+    "https://hotnews.ro/interviu-cu-scriitorul-care-explica-istoria-romaniei-pe-intelesul-copiilor-de-la-regele-mihai-si-pana-in-prezent-prin-experientele-altor-copii-fara-sa-i-coplesesc-cu-cruzime-si-fara-sa-asc-2436113": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.digi24.ro/stiri/actualitate/ministrul-apararii-a-vizitat-portul-militar-tulcea-si-farul-de-aterizare-de-la-sulina-ce-masuri-de-securitate-au-fost-analizate-4096485": "2026-12-27T16:39:51.917363+00:00",
+    "https://hotnews.ro/fonduri-europene-2027-nou-program-startup-cu-ajutoare-de-cate-50-000-300-000-eur-pe-firma-schema-publicata-in-monitorul-oficial-2443192": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.mediafax.ro/externe/premierul-britanic-indeamna-europa-sa-deblocheze-activele-rusesti-inghetate-pentru-a-sprijini-kievul-23866218": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.g4media.ro/fico-a-fi-plecat-la-moscova-pentru-o-noua-intalnire-cu-putin-sustine-opozitia-slovaca.html": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.digi24.ro/stiri/un-copil-de-14-ani-a-murit-din-cauza-gripei-la-spitalul-marie-curie-din-capitala-la-doar-doua-zile-de-la-aparitia-primelor-simptome-4096475": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.g4media.ro/ceata-pe-autostrada-a1-bucuresti-pitesti-vizibilitatea-scade-pana-la-50-de-metri.html": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.g4media.ro/iaurtul-grecesc-a-adus-exporturi-de-640-de-milioane-de-euro-in-2026-cum-sta-romania-la-produsele-alimentare.html": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.g4media.ro/israel-anunta-ca-va-continua-atacurile-cu-mana-de-fier-si-fara-mila-hezbollah-avertizeaza-asupra-unei-escaladari-regionale.html": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.mediafax.ro/externe/iranul-anunta-ca-isi-va-continua-programul-nuclear-mai-intens-decat-inainte-in-ciuda-atacurilor-asupra-instalatiilor-sale-23866217": "2026-12-27T16:39:51.917363+00:00",
+    "https://hotnews.ro/romania-in-2040-judetele-in-care-copiii-vor-deveni-o-raritate-si-cele-in-care-seniorii-vor-fi-de-4-ori-mai-numerosi-decat-cei-mici-2443170": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.mediafax.ro/externe/premierul-slovac-robert-fico-a-plecat-la-moscova-pentru-discutii-cu-putin-afirma-liderul-opozitiei-23866213": "2026-12-27T16:39:51.917363+00:00",
+    "https://hotnews.ro/operatorul-librariilor-carturesti-a-reusit-sa-convinga-magistratii-sa-anuleze-o-amenda-pentru-intelegere-anticoncurentiala-2443167": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.g4media.ro/vodafone-tinta-unui-atac-cibernetic-inainte-de-craciun-datele-a-aproape-25-000-de-clienti-ar-fi-fost-accesate.html": "2026-12-27T16:39:51.917363+00:00",
+    "https://hotnews.ro/europa-se-confrunta-cu-o-tripla-provocare-de-care-nu-s-a-mai-lovit-niciodata-pana-acum-avertismentul-unui-influent-istoric-2443032": "2026-12-27T16:39:51.917363+00:00",
+    "https://hotnews.ro/premierul-slovaciei-merge-la-moscova-sustine-liderul-opozitiei-nu-are-mandat-sa-pupe-inelul-lui-putin-2443154": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.digi24.ro/stiri/externe/teheranul-anunta-ca-isi-va-continua-activitatile-nucleare-mai-puternic-decat-inainte-in-pofida-atacurilor-americano-israeliene-4096465": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.mediafax.ro/sport/joao-pedro-hat-trick-chelsea-coventry-23866212": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.digi24.ro/stiri/externe/mapamond/un-copil-roman-de-10-ani-din-italia-si-a-salvat-mama-dupa-ce-a-sunat-la-politie-tatal-sau-a-fost-arestat-4096467": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.digi24.ro/stiri/economie/angajatii-din-ue-ar-putea-avea-dreptul-sa-nu-mai-raspunda-la-apelurile-si-mesajele-de-serviciu-in-afara-programului-de-lucru-4096451": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.mediafax.ro/externe/zelenski-anunta-o-premiera-ucraina-a-lovit-rusia-exclusiv-cu-rachete-proprii-23866208": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.mediafax.ro/social/ceata-pe-autostrada-a1-bucuresti-pitesti-vizibilitatea-scade-la-50-de-metri-23866209": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece": "2026-12-27T16:39:51.917363+00:00",
+    "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/": "2026-12-27T16:39:51.917363+00:00",
+    "https://t.me/kpszsu/108064": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.lemonde.fr/televisions-radio/article/2026/12/27/marcello-mastroianni-irresistiblement-libre-sur-france-tv-les-mille-facettes-d-un-geant-du-septieme-art_6825892_1655027.html": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html": "2026-12-27T16:39:51.917363+00:00",
+    "https://tass.com/world/2241705": "2026-12-27T16:39:51.917363+00:00",
+    "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/": "2026-12-27T16:39:51.917363+00:00",
+    "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/": "2026-12-27T16:39:51.917363+00:00",
+    "https://t.me/kpszsu/108063": "2026-12-27T16:39:51.917363+00:00",
+    "https://t.me/kpszsu/108062": "2026-12-27T16:39:51.917363+00:00",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss": "2026-12-27T16:39:51.917363+00:00",
+    "https://t.me/kpszsu/108061": "2026-12-27T16:39:51.917363+00:00",
+    "https://t.me/kpszsu/108060": "2026-12-27T16:39:51.917363+00:00",
+    "https://t.me/kpszsu/108059": "2026-12-27T16:39:51.917363+00:00"
   },
   "last_digest_date": "2026-12-26",
   "alerted": {},

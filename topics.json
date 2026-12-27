@@ -1,8 +1,80 @@
 {
-  "generated": "2026-12-27T09:29:27.645495+00:00",
+  "generated": "2026-12-27T16:39:51.917363+00:00",
   "day": "2026-12-27",
-  "count": 59,
+  "count": 60,
   "topics": [
+    {
+      "title": "Premierul britanic îndeamnă Europa să deblocheze activele rusești înghețate pentru a sprijini Kievul",
+      "summary": "Premierul britanic Andy Burnham a cerut statelor europene să găsească soluții pentru folosirea activelor rusești înghețate în sprijinul Ucrainei. „Rusia trebuie să plătească pentru pagubele pe care le provoacă.",
+      "date": "2026-12-27T16:29:58+00:00",
+      "sources": [
+        "G4Media.ro",
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Premierul britanic îndeamnă Europa să deblocheze activele rusești înghețate pentru a sprijini Kievul",
+          "link": "https://www.mediafax.ro/externe/premierul-britanic-indeamna-europa-sa-deblocheze-activele-rusesti-inghetate-pentru-a-sprijini-kievul-23866218",
+          "source": "Mediafax",
+          "date": "2026-12-27T16:29:58+00:00"
+        },
+        {
+          "title": "Premierul britanic pune presiune pe Uniunea Europeană să folosească activele rusești care deocamdată sunt doar înghețate",
+          "link": "https://www.g4media.ro/premierul-britanic-pune-presiune-pe-uniunea-europeana-sa-foloseasca-activele-rusesti-care-deocamdata-sunt-doar-inghetate.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T08:54:45+00:00"
+        }
+      ],
+      "id": "t1"
+    },
+    {
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "date": "2026-12-27T16:28:24+00:00",
+      "sources": [
+        "Al Jazeera",
+        "BBC News – World"
+      ],
+      "items": [
+        {
+          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2026-12-27T16:28:24+00:00"
+        },
+        {
+          "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-27T16:17:30+00:00"
+        }
+      ],
+      "id": "t2"
+    },
+    {
+      "title": "Ceață pe Autostrada A1 București-Pitești / Vizibilitatea scade până la 50 de metri",
+      "summary": "Circulația se desfășoară în condiții de ceață, duminică seara, pe un tronson al Autostrăzii A1 București-Pitești, unde vizibilitatea este redusă la 50-100 de metri. Traficul este aglomerat și pe sensul de mers către Capitală, potrivit Centrului Infotrafic al Poliției Române.",
+      "date": "2026-12-27T16:26:33+00:00",
+      "sources": [
+        "G4Media.ro",
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Ceață pe Autostrada A1 București-Pitești / Vizibilitatea scade până la 50 de metri",
+          "link": "https://www.g4media.ro/ceata-pe-autostrada-a1-bucuresti-pitesti-vizibilitatea-scade-pana-la-50-de-metri.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T16:26:33+00:00"
+        },
+        {
+          "title": "Ceață pe Autostrada A1 București-Pitești. Vizibilitatea scade la 50 de metri",
+          "link": "https://www.mediafax.ro/social/ceata-pe-autostrada-a1-bucuresti-pitesti-vizibilitatea-scade-la-50-de-metri-23866209",
+          "source": "Mediafax",
+          "date": "2026-12-27T15:43:43+00:00"
+        }
+      ],
+      "id": "t3"
+    },
     {
       "title": "Clashes erupt at anti-government protests in Israel",
       "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
@@ -25,7 +97,58 @@
           "date": "2026-12-26T22:42:03+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t4"
+    },
+    {
+      "title": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+      "summary": "Evoluții-cheie în perioada 26-27 decembrie: Ucraina a lovit o uzină rusească exclusiv cu rachete ucrainene pentru prima dată, Zelensky afirmă că Rusia pregătește atacuri „masive” asupra Ucrainei înainte de armistițiul de Anul Nou, Zelensky afirmă că o dronă rusească suspectă s-a prăbușit și a explodat în Moldova, lângă…",
+      "date": "2026-12-27T16:34:37+00:00",
+      "sources": [
+        "Kyiv Independent"
+      ],
+      "items": [
+        {
+          "title": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+          "link": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/",
+          "source": "Kyiv Independent",
+          "date": "2026-12-27T16:34:37+00:00"
+        }
+      ],
+      "id": "t5"
+    },
+    {
+      "title": "Premieră în războiul din Ucraina. Kievul a atacat o fabrică de armament din Rusia folosind exclusiv rachete de producție proprie",
+      "summary": "Ucraina a lovit pentru prima dată cu succes un obiectiv al industriei militare ruse folosind exclusiv sisteme de rachete dezvoltate pe plan intern, a anunțat duminică președintele Volodimir Zelenski.",
+      "date": "2026-12-27T16:36:25+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Premieră în războiul din Ucraina. Kievul a atacat o fabrică de armament din Rusia folosind exclusiv rachete de producție proprie",
+          "link": "https://www.digi24.ro/stiri/externe/premiera-in-razboiul-din-ucraina-kievul-a-atacat-o-fabrica-de-armament-din-rusia-folosind-exclusiv-rachete-de-productie-proprie-4096489",
+          "source": "Digi24",
+          "date": "2026-12-27T16:36:25+00:00"
+        }
+      ],
+      "id": "t6"
+    },
+    {
+      "title": "Zelenski anunță o premieră: Ucraina a lovit Rusia exclusiv cu rachete proprii",
+      "summary": "Ucraina a atacat o țintă militară de pe teritoriul Rusiei folosind exclusiv rachete dezvoltate pe plan intern, a anunțat duminică președintele ucrainean Volodimir Zelenski.",
+      "date": "2026-12-27T15:45:59+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Zelenski anunță o premieră: Ucraina a lovit Rusia exclusiv cu rachete proprii",
+          "link": "https://www.mediafax.ro/externe/zelenski-anunta-o-premiera-ucraina-a-lovit-rusia-exclusiv-cu-rachete-proprii-23866208",
+          "source": "Mediafax",
+          "date": "2026-12-27T15:45:59+00:00"
+        }
+      ],
+      "id": "t7"
     },
     {
       "title": "In addition to the Russian Geran-5 jet-drone violating Poland's airspace, multiple more Geran-5s entered Moldovan Airspace, with one crashin",
@@ -42,7 +165,7 @@
           "date": "2026-12-27T09:06:39+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t8"
     },
     {
       "title": "Alertă la granița României. Trei drone au pătruns în spațiul aerian al Republicii Moldova. Fragmente au fost găsite pe un câmp",
@@ -59,24 +182,58 @@
           "date": "2026-12-27T08:32:03+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t9"
     },
     {
-      "title": "🏍 Drone cu propulsie cu reacție în regiunea Kirovohrad, îndreptate spre Haivoron, Holovanivsk",
-      "summary": "🏍 Drone cu propulsie cu reacție în regiunea Kirovohrad, îndreptate spre Haivoron, Holovanivsk",
-      "date": "2026-12-27T09:12:05+00:00",
+      "title": "🏍 Drone cu reacție deasupra orașului Zaporijia.",
+      "summary": "🏍 Drone cu reacție deasupra orașului Zaporijjea.",
+      "date": "2026-12-27T16:20:47+00:00",
       "sources": [
         "Forțele Aeriene ale Ucrainei"
       ],
       "items": [
         {
-          "title": "🏍 Drone cu propulsie cu reacție în regiunea Kirovohrad, îndreptate spre Haivoron, Holovanivsk",
-          "link": "https://t.me/kpszsu/107934",
+          "title": "🏍 Drone cu reacție deasupra orașului Zaporijia.",
+          "link": "https://t.me/kpszsu/108063",
           "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-27T09:12:05+00:00"
+          "date": "2026-12-27T16:20:47+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t10"
+    },
+    {
+      "title": "Premierul Slovaciei merge la Moscova, susține liderul opoziției. „Nu are mandat să pupe inelul lui Putin”",
+      "summary": "Liderul principalului partid de opoziție din Slovacia a afirmat că premierul Robert Fico a plecat la Moscova să se întâlnească cu președintele Vladimir Putin, ceea ce ar reprezenta a cincea întrevedere dintre cei doi de la declanșarea invaziei Rusiei în Ucraina, în februarie 2022.",
+      "date": "2026-12-27T16:05:13+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Premierul Slovaciei merge la Moscova, susține liderul opoziției. „Nu are mandat să pupe inelul lui Putin”",
+          "link": "https://hotnews.ro/premierul-slovaciei-merge-la-moscova-sustine-liderul-opozitiei-nu-are-mandat-sa-pupe-inelul-lui-putin-2443154",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T16:05:13+00:00"
+        }
+      ],
+      "id": "t11"
+    },
+    {
+      "title": "Angajații din UE ar putea avea dreptul să nu mai răspundă la apelurile și mesajele de serviciu în afara programului de lucru",
+      "summary": "Comisia Europeană propune introducerea dreptului la deconectare pentru angajații din Uniunea Europeană, astfel încât aceștia să nu fie obligați să răspundă la apeluri, mesaje sau e-mailuri de serviciu în afara programului de lucru.",
+      "date": "2026-12-27T15:53:41+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Angajații din UE ar putea avea dreptul să nu mai răspundă la apelurile și mesajele de serviciu în afara programului de lucru",
+          "link": "https://www.digi24.ro/stiri/economie/angajatii-din-ue-ar-putea-avea-dreptul-sa-nu-mai-raspunda-la-apelurile-si-mesajele-de-serviciu-in-afara-programului-de-lucru-4096451",
+          "source": "Digi24",
+          "date": "2026-12-27T15:53:41+00:00"
+        }
+      ],
+      "id": "t12"
     },
     {
       "title": "Aseară, dronele ucrainene au atacat bazele aeriene Krymsk și Khanskaya din ținutul Krasnodar și Republica Adygea.",
@@ -93,7 +250,7 @@
           "date": "2026-12-27T09:03:45+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t13"
     },
     {
       "title": "În plus, Rusia a atacat substații electrice de 330 kV și 110 kV din orașele Ternopil, Krivoi Rog, Dubo, Lipoveț și Dun.",
@@ -110,24 +267,7 @@
           "date": "2026-12-27T08:59:20+00:00"
         }
       ],
-      "id": "t6"
-    },
-    {
-      "title": "Premierul britanic pune presiune pe Uniunea Europeană să folosească activele rusești care deocamdată sunt doar înghețate",
-      "summary": "Andy Burnham afirmă că deblocarea activelor rusești ar putea schimba radical situația pentru Ucraina. Prim-ministrul britanic îndeamnă aliații europeni să găsească modalități „inovatoare” de a elibera miliardele înghețate, scrie The Times.",
-      "date": "2026-12-27T08:54:45+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Premierul britanic pune presiune pe Uniunea Europeană să folosească activele rusești care deocamdată sunt doar înghețate",
-          "link": "https://www.g4media.ro/premierul-britanic-pune-presiune-pe-uniunea-europeana-sa-foloseasca-activele-rusesti-care-deocamdata-sunt-doar-inghetate.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-27T08:54:45+00:00"
-        }
-      ],
-      "id": "t7"
+      "id": "t14"
     },
     {
       "title": "🏍 Drone cu reacție în nordul regiunii Dnipropetrovsk, direcția de zbor spre vest.",
@@ -144,7 +284,109 @@
           "date": "2026-12-26T22:33:47+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t15"
+    },
+    {
+      "title": "Fico a plecat la Moscova pentru o nouă întâlnire cu Putin, susține opoziția slovacă",
+      "summary": "Premierul slovac Robert Fico a plecat duminică spre Moscova, unde ar urma să se întâlnească luni cu președintele rus Vladimir Putin, potrivit informațiilor publicate de presa slovacă și confirmate de liderul principalului partid de opoziție, relatează Reuters.",
+      "date": "2026-12-27T16:29:52+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Fico a plecat la Moscova pentru o nouă întâlnire cu Putin, susține opoziția slovacă",
+          "link": "https://www.g4media.ro/fico-a-fi-plecat-la-moscova-pentru-o-noua-intalnire-cu-putin-sustine-opozitia-slovaca.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T16:29:52+00:00"
+        }
+      ],
+      "id": "t16"
+    },
+    {
+      "title": "Iaurtul grecesc a adus exporturi de 640 de milioane de euro în 2026 / Cum stă România la produsele alimentare",
+      "summary": "Iaurtul grecesc a depășit uleiul de măsline în valoarea exporturilor, iar brânza feta se apropie de pragul de un miliard de euro.",
+      "date": "2026-12-27T16:25:54+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Iaurtul grecesc a adus exporturi de 640 de milioane de euro în 2026 / Cum stă România la produsele alimentare",
+          "link": "https://www.g4media.ro/iaurtul-grecesc-a-adus-exporturi-de-640-de-milioane-de-euro-in-2026-cum-sta-romania-la-produsele-alimentare.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T16:25:54+00:00"
+        }
+      ],
+      "id": "t17"
+    },
+    {
+      "title": "România în 2040: Județele în care copiii vor deveni o raritate și cele în care seniorii vor fi de 4 ori mai numeroși decât cei mici",
+      "summary": "În 2040, România ar putea avea aproape 4,6 milioane de persoane de peste 65 de ani și doar 2,1 milioane de copii sub 15 ani. În 28 dintre cele 41 de județe, seniorii vor fi de cel puțin două ori mai numeroși decât copiii, iar în șapte județe, de peste trei ori mai numeroși, arată …",
+      "date": "2026-12-27T16:17:34+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "România în 2040: Județele în care copiii vor deveni o raritate și cele în care seniorii vor fi de 4 ori mai numeroși decât cei mici",
+          "link": "https://hotnews.ro/romania-in-2040-judetele-in-care-copiii-vor-deveni-o-raritate-si-cele-in-care-seniorii-vor-fi-de-4-ori-mai-numerosi-decat-cei-mici-2443170",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T16:17:34+00:00"
+        }
+      ],
+      "id": "t18"
+    },
+    {
+      "title": "Premierul slovac Robert Fico a plecat la Moscova pentru discuții cu Putin, afirmă liderul opoziției",
+      "summary": "Premierul Slovaciei, Robert Fico, a plecat duminică la Moscova pentru a se întâlni cu președintele rus Vladimir Putin, a anunțat liderul principalului partid de opoziție.",
+      "date": "2026-12-27T16:14:40+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Premierul slovac Robert Fico a plecat la Moscova pentru discuții cu Putin, afirmă liderul opoziției",
+          "link": "https://www.mediafax.ro/externe/premierul-slovac-robert-fico-a-plecat-la-moscova-pentru-discutii-cu-putin-afirma-liderul-opozitiei-23866213",
+          "source": "Mediafax",
+          "date": "2026-12-27T16:14:40+00:00"
+        }
+      ],
+      "id": "t19"
+    },
+    {
+      "title": "🏍 Regiunea Odesa: O dronă cu reacție din apele Mării Negre, îndreptându-se spre Limanka.",
+      "summary": "🏍 Regiunea Odesa: O dronă cu reacție din apele Mării Negre, îndreptându-se spre Limanka.",
+      "date": "2026-12-27T16:13:18+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 Regiunea Odesa: O dronă cu reacție din apele Mării Negre, îndreptându-se spre Limanka.",
+          "link": "https://t.me/kpszsu/108059",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T16:13:18+00:00"
+        }
+      ],
+      "id": "t20"
+    },
+    {
+      "title": "Vodafone, ținta unui atac cibernetic înainte de Crăciun / Datele a aproape 25.000 de clienți ar fi fost accesate",
+      "summary": "Vodafone a fost vizată de un atac cibernetic înainte de Crăciun, în urma căruia ar fi putut fi compromise informații despre zeci de mii de clienți din Marea Britanie, scrie Sky News.",
+      "date": "2026-12-27T16:09:41+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Vodafone, ținta unui atac cibernetic înainte de Crăciun / Datele a aproape 25.000 de clienți ar fi fost accesate",
+          "link": "https://www.g4media.ro/vodafone-tinta-unui-atac-cibernetic-inainte-de-craciun-datele-a-aproape-25-000-de-clienti-ar-fi-fost-accesate.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T16:09:41+00:00"
+        }
+      ],
+      "id": "t21"
     },
     {
       "title": "Șeful armatei din Uganda, care a promis să îi trimită trupe lui Putin pentru apărarea Moscovei, amenință să își ucidă toți adversarii",
@@ -161,7 +403,7 @@
           "date": "2026-12-27T09:00:46+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t22"
     },
     {
       "title": "Electrolux anunță că 18.000 de clienți riscă să fie afectați după ce hackerii au atacat 5 dintre magazinele sale online",
@@ -178,7 +420,7 @@
           "date": "2026-12-27T08:20:18+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t23"
     },
     {
       "title": "Bubuituri puternice în Vrancea. MApN spune că a ridicat două avioane F-16 după o țintă detectată lângă România",
@@ -195,7 +437,7 @@
           "date": "2026-12-27T08:05:29+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t24"
     },
     {
       "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
@@ -212,7 +454,7 @@
           "date": "2026-12-27T01:45:48+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t25"
     },
     {
       "title": "Ultima dată, 2 rachete de croazieră „Neptun” au zburat acolo cu succes variabil.",
@@ -229,7 +471,7 @@
           "date": "2026-12-26T22:38:59+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t26"
     },
     {
       "title": "A fost atacată întreprinderea „Electrodetal”. Aceasta produce conectori care leagă plăcile de circuite și blocurile electronice ale rachetelor. Potrivit Direcției Generale de Informații a Ministerului Apărării al Ucrainei, fabrica este implicată",
@@ -246,16 +488,74 @@
           "date": "2026-12-26T22:37:17+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t27"
     },
     {
-      "title": "🏍 Regiunea Odesa: UAV cu reacție pe direcția Mayaki/Biliaivka.",
-      "summary": "🏍 Regiunea Odesa: UAV cu reacție pe direcția Mayaky/Biliaivka.",
-      "date": "2026-12-27T09:28:56+00:00",
+      "title": "Iranul anunță că alte patru petroliere au lovit mine marine în Strâmtoarea Ormuz",
+      "summary": "Forțele armate iraniene au anunțat duminică faptul că alte patru petroliere au lovit mine marine și au luat foc în zona Strâmtorii Ormuz, pe fondul intensificării incidentelor maritime din regiune.",
+      "date": "2026-12-27T16:38:35+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Iranul anunță că alte patru petroliere au lovit mine marine în Strâmtoarea Ormuz",
+          "link": "https://www.g4media.ro/iranul-anunta-ca-alte-patru-petroliere-au-lovit-mine-marine-in-stramtoarea-ormuz.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T16:38:35+00:00"
+        }
+      ],
+      "id": "t28"
+    },
+    {
+      "title": "Israeli shelling damages water pumping station in southern Syria",
+      "summary": "Nu a fost imediat clar dacă a existat vreo legătură între acest incident și bombardamentul care a avariat stația de pompare, situată în apropierea zonei de operațiuni a Israelului.",
+      "date": "2026-12-27T16:36:56+00:00",
+      "sources": [
+        "The Hindu – International"
+      ],
+      "items": [
+        {
+          "title": "Israeli shelling damages water pumping station in southern Syria",
+          "link": "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece",
+          "source": "The Hindu – International",
+          "date": "2026-12-27T16:36:56+00:00"
+        }
+      ],
+      "id": "t29"
+    },
+    {
+      "title": "🏍 Regiunea Odesa: UAV cu propulsie cu reacție spre Krasnosilka/Odesa.",
+      "summary": "🏍 Regiunea Odesa: UAV cu reacție către Krasnosilka/Odesa.",
+      "date": "2026-12-27T16:34:14+00:00",
       "sources": [
         "Forțele Aeriene ale Ucrainei"
       ],
       "items": [
+        {
+          "title": "🏍 Regiunea Odesa: UAV cu propulsie cu reacție spre Krasnosilka/Odesa.",
+          "link": "https://t.me/kpszsu/108064",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T16:34:14+00:00"
+        },
+        {
+          "title": "🏍 O dronă cu reacție se îndreaptă spre Dnipro dinspre est.",
+          "link": "https://t.me/kpszsu/108062",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T16:17:59+00:00"
+        },
+        {
+          "title": "🏍 Regiunea Liov: O dronă cu reacție se îndreaptă spre Kamianka-Buzka.",
+          "link": "https://t.me/kpszsu/108061",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T16:17:04+00:00"
+        },
+        {
+          "title": "🏍 Kiev: O dronă cu reacție se îndreaptă spre Troieșcina.",
+          "link": "https://t.me/kpszsu/108060",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T16:14:23+00:00"
+        },
         {
           "title": "🏍 Regiunea Odesa: UAV cu reacție pe direcția Mayaki/Biliaivka.",
           "link": "https://t.me/kpszsu/107939",
@@ -279,9 +579,270 @@
           "link": "https://t.me/kpszsu/107935",
           "source": "Forțele Aeriene ale Ucrainei",
           "date": "2026-12-27T09:18:40+00:00"
+        },
+        {
+          "title": "🏍 Drone cu propulsie cu reacție în regiunea Kirovohrad, îndreptate spre Haivoron, Holovanivsk",
+          "link": "https://t.me/kpszsu/107934",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-27T09:12:05+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t30"
+    },
+    {
+      "title": "INTERVIU cu scriitorul care explică istoria României pe înțelesul copiilor. De la Regele Mihai și până în prezent, prin „experiențele altor copii, fără să-i copleșesc cu cruzime și fără să ascund nedreptatea”",
+      "summary": "„Bicicleta regelui” este un roman care spune povestea unei biciclete primite în dar de Regele Mihai, care trece apoi prin aproape un secol de istorie românească. Totul este scris pe înțelesul celor mici. Într-un interviu acordat HotNews, scriitorul și scenaristul Mihai Mănescu explică simbolurile alese.",
+      "date": "2026-12-27T16:33:29+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "INTERVIU cu scriitorul care explică istoria României pe înțelesul copiilor. De la Regele Mihai și până în prezent, prin „experiențele altor copii, fără să-i copleșesc cu cruzime și fără să ascund nedreptatea”",
+          "link": "https://hotnews.ro/interviu-cu-scriitorul-care-explica-istoria-romaniei-pe-intelesul-copiilor-de-la-regele-mihai-si-pana-in-prezent-prin-experientele-altor-copii-fara-sa-i-coplesesc-cu-cruzime-si-fara-sa-asc-2436113",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T16:33:29+00:00"
+        }
+      ],
+      "id": "t31"
+    },
+    {
+      "title": "Ministrul Apărării a vizitat portul militar Tulcea și Farul de aterizare de la Sulina. Ce măsuri de securitate au fost analizate",
+      "summary": "Ministrul Apărării Naționale, Ștefan-Radu Oprea, a vizitat duminică portul militar Tulcea și Farul de aterizare de la Sulina, unde a evaluat activitatea Forțelor Navale și măsurile de adaptare la actualul context de securitate din zona Deltei Dunării.",
+      "date": "2026-12-27T16:32:58+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Ministrul Apărării a vizitat portul militar Tulcea și Farul de aterizare de la Sulina. Ce măsuri de securitate au fost analizate",
+          "link": "https://www.digi24.ro/stiri/actualitate/ministrul-apararii-a-vizitat-portul-militar-tulcea-si-farul-de-aterizare-de-la-sulina-ce-masuri-de-securitate-au-fost-analizate-4096485",
+          "source": "Digi24",
+          "date": "2026-12-27T16:32:58+00:00"
+        }
+      ],
+      "id": "t32"
+    },
+    {
+      "title": "Fonduri europene 2027: Nou program startup, cu ajutoare de câte 50.000-300.000 EUR pe firmă. Schema publicată în Monitorul Oficial",
+      "summary": "Antreprenorii români vor putea obține, în anul 2027, noi ajutoare de tip startup, de câte 50.000-300.000 EUR, pentru a înființa firme în 3 județe, printr-o nouă schemă pe fonduri europene, publicată recent în Monitorul Oficial. Citește mai departe pe StartupCafe.",
+      "date": "2026-12-27T16:31:57+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Fonduri europene 2027: Nou program startup, cu ajutoare de câte 50.000-300.000 EUR pe firmă. Schema publicată în Monitorul Oficial",
+          "link": "https://hotnews.ro/fonduri-europene-2027-nou-program-startup-cu-ajutoare-de-cate-50-000-300-000-eur-pe-firma-schema-publicata-in-monitorul-oficial-2443192",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T16:31:57+00:00"
+        }
+      ],
+      "id": "t33"
+    },
+    {
+      "title": "« Marcello Mastroianni, irrésistiblement libre », sur France.tv : les mille facettes d’un géant du septième art",
+      "summary": "Jean-Frédéric Thibault consacre à l’acteur italien aux 140 films un documentaire qui donne toute sa place à sa complexité.",
+      "date": "2026-12-27T16:30:19+00:00",
+      "sources": [
+        "Le Monde"
+      ],
+      "items": [
+        {
+          "title": "« Marcello Mastroianni, irrésistiblement libre », sur France.tv : les mille facettes d’un géant du septième art",
+          "link": "https://www.lemonde.fr/televisions-radio/article/2026/12/27/marcello-mastroianni-irresistiblement-libre-sur-france-tv-les-mille-facettes-d-un-geant-du-septieme-art_6825892_1655027.html",
+          "source": "Le Monde",
+          "date": "2026-12-27T16:30:19+00:00"
+        }
+      ],
+      "id": "t34"
+    },
+    {
+      "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
+      "summary": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht geht? Von Antonia Marquardt.",
+      "date": "2026-12-27T16:28:14+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
+          "link": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
+          "source": "Tagesschau (DE)",
+          "date": "2026-12-27T16:28:14+00:00"
+        }
+      ],
+      "id": "t35"
+    },
+    {
+      "title": "Un copil de 14 ani a murit din cauza gripei, la Spitalul Marie Curie din Capitală, la doar două zile de la apariția primelor simptome",
+      "summary": "Un băiat în vârstă de 14 ani a murit la Spitalul Marie Curie din București, în urma unor complicații cardiace provocate de gripa de tip A. Copilul a fost adus de părinți la spital în stare foarte gravă, iar după numai patru ore inima acestuia s-a oprit.",
+      "date": "2026-12-27T16:28:10+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Un copil de 14 ani a murit din cauza gripei, la Spitalul Marie Curie din Capitală, la doar două zile de la apariția primelor simptome",
+          "link": "https://www.digi24.ro/stiri/un-copil-de-14-ani-a-murit-din-cauza-gripei-la-spitalul-marie-curie-din-capitala-la-doar-doua-zile-de-la-aparitia-primelor-simptome-4096475",
+          "source": "Digi24",
+          "date": "2026-12-27T16:28:10+00:00"
+        }
+      ],
+      "id": "t36"
+    },
+    {
+      "title": "Israel attacks warehouse, Hezbollah military facility in east Lebanon — IDF",
+      "summary": "Potrivit Forțelor de Apărare ale Israelului, „instalația conținea un lansator gata de tragere și numeroase arme”.",
+      "date": "2026-12-27T16:27:23+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Israel attacks warehouse, Hezbollah military facility in east Lebanon — IDF",
+          "link": "https://tass.com/world/2241705",
+          "source": "TASS (EN)",
+          "date": "2026-12-27T16:27:23+00:00"
+        }
+      ],
+      "id": "t37"
+    },
+    {
+      "title": "„Nașul IA” avertizează că IA are puține motive să „ne păstreze în preajmă”",
+      "summary": "Geoffrey Hinton, laureat al Premiului Nobel, cunoscut sub numele de „nașul IA”, a avertizat într-un interviu de duminică că experții spun că 2027 ar putea fi anul în care inteligența artificială (IA) „preia controlul”.",
+      "date": "2026-12-27T16:24:31+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "„Nașul IA” avertizează că IA are puține motive să „ne păstreze în preajmă”",
+          "link": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/",
+          "source": "The Hill",
+          "date": "2026-12-27T16:24:31+00:00"
+        }
+      ],
+      "id": "t38"
+    },
+    {
+      "title": "Serbia votes in presidential election after opposition ends Vucic's 14-year political dominance",
+      "summary": "Sârbii s-au prezentat la urne pe 27 decembrie pentru a alege un nou președinte, la două luni după ce o mișcare de opoziție condusă de studenți a îndepărtat de la putere Partidul Progresist Sârb (SNS) în urma alegerilor parlamentare, punând astfel capăt dominației sale de lungă durată.",
+      "date": "2026-12-27T16:23:40+00:00",
+      "sources": [
+        "Kyiv Independent"
+      ],
+      "items": [
+        {
+          "title": "Serbia votes in presidential election after opposition ends Vucic's 14-year political dominance",
+          "link": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/",
+          "source": "Kyiv Independent",
+          "date": "2026-12-27T16:23:40+00:00"
+        }
+      ],
+      "id": "t39"
+    },
+    {
+      "title": "Israel anunță că va continua atacurile „cu mână de fier și fără milă” / Hezbollah avertizează asupra unei escaladări regionale",
+      "summary": "Ministrul israelian al Apărării, Avigdor Liberman, a declarat că armata va continua operațiunile împotriva adversarilor Israelului, după atacurile asupra Libanului, și a avertizat că răspunsul militar va fi mai ferm, relatează Sky News.",
+      "date": "2026-12-27T16:22:48+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Israel anunță că va continua atacurile „cu mână de fier și fără milă” / Hezbollah avertizează asupra unei escaladări regionale",
+          "link": "https://www.g4media.ro/israel-anunta-ca-va-continua-atacurile-cu-mana-de-fier-si-fara-mila-hezbollah-avertizeaza-asupra-unei-escaladari-regionale.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-27T16:22:48+00:00"
+        }
+      ],
+      "id": "t40"
+    },
+    {
+      "title": "Iranul anunță că își va continua programul nuclear „mai intens decât înainte”, în ciuda atacurilor asupra instalațiilor sale",
+      "summary": "Iranul anunță că își va continua programul nuclear „mai intens decât înainte”, în ciuda atacurilor americano-israeliene care au avariat instalațiile de îmbogățire a uraniului.",
+      "date": "2026-12-27T16:21:30+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Iranul anunță că își va continua programul nuclear „mai intens decât înainte”, în ciuda atacurilor asupra instalațiilor sale",
+          "link": "https://www.mediafax.ro/externe/iranul-anunta-ca-isi-va-continua-programul-nuclear-mai-intens-decat-inainte-in-ciuda-atacurilor-asupra-instalatiilor-sale-23866217",
+          "source": "Mediafax",
+          "date": "2026-12-27T16:21:30+00:00"
+        }
+      ],
+      "id": "t41"
+    },
+    {
+      "title": "Operatorul Librăriilor Cărturești a reușit să convingă magistrații să anuleze o amendă pentru înțelegere anticoncurențială",
+      "summary": "Compania Direct Client Services, care operează Librăriile Cărturești, a reușit să convingă magistrații Curții de Apel București (CAB) să anuleze o decizie a Consiliului Concurenței din anul 2024, prin care a primit o amendă de 3,98 milioane de lei, relevă datele Profit.ro.",
+      "date": "2026-12-27T16:14:09+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Operatorul Librăriilor Cărturești a reușit să convingă magistrații să anuleze o amendă pentru înțelegere anticoncurențială",
+          "link": "https://hotnews.ro/operatorul-librariilor-carturesti-a-reusit-sa-convinga-magistratii-sa-anuleze-o-amenda-pentru-intelegere-anticoncurentiala-2443167",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T16:14:09+00:00"
+        }
+      ],
+      "id": "t42"
+    },
+    {
+      "title": "„Europa se confruntă cu o triplă provocare, de care nu s-a mai lovit niciodată până acum”. Avertismentul unui influent istoric",
+      "summary": "China, Rusia și SUA provoacă Europa într-un mod fără precedent, spune Timothy Garton Ash, istoric la Universitatea Oxford. Europa se confruntă cu o triplă provocare, din punct de vedere economic, militar și politic, a explicat istoricul Timothy Garton Ash, într-un interviu acordat publicației spaniole El Pais.",
+      "date": "2026-12-27T16:05:15+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "„Europa se confruntă cu o triplă provocare, de care nu s-a mai lovit niciodată până acum”. Avertismentul unui influent istoric",
+          "link": "https://hotnews.ro/europa-se-confrunta-cu-o-tripla-provocare-de-care-nu-s-a-mai-lovit-niciodata-pana-acum-avertismentul-unui-influent-istoric-2443032",
+          "source": "HotNews.ro",
+          "date": "2026-12-27T16:05:15+00:00"
+        }
+      ],
+      "id": "t43"
+    },
+    {
+      "title": "Teheranul anunță că își va continua activitățile nucleare „mai puternic decât înainte”, în pofida atacurilor americano-israeliene",
+      "summary": "Iranul își va continua activitățile nucleare „mai puternic decât înainte\" și exclude orice negociere privind transferul în străinătate al stocului său de uraniu îmbogățit, a declarat duminică Mohammad Eslami, șeful Organizației pentru Energie Atomică din Iran.",
+      "date": "2026-12-27T16:03:55+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Teheranul anunță că își va continua activitățile nucleare „mai puternic decât înainte”, în pofida atacurilor americano-israeliene",
+          "link": "https://www.digi24.ro/stiri/externe/teheranul-anunta-ca-isi-va-continua-activitatile-nucleare-mai-puternic-decat-inainte-in-pofida-atacurilor-americano-israeliene-4096465",
+          "source": "Digi24",
+          "date": "2026-12-27T16:03:55+00:00"
+        }
+      ],
+      "id": "t44"
+    },
+    {
+      "title": "Un copil român de 10 ani, din Italia, și-a salvat mama după ce a sunat la poliție. Tatăl său a fost arestat",
+      "summary": "Un băiat român în vârstă de numai 10 ani a alertat autoritățile italiene după ce tatăl său ar fi amenințat-o cu moartea pe mama copilului. Bărbatul, un cetățean român de 40 de ani, a fost arestat de carabinieri. Femeia le-a mărturisit anchetatorilor că era victima unor violențe fizice și verbale repetate.",
+      "date": "2026-12-27T16:03:16+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Un copil român de 10 ani, din Italia, și-a salvat mama după ce a sunat la poliție. Tatăl său a fost arestat",
+          "link": "https://www.digi24.ro/stiri/externe/mapamond/un-copil-roman-de-10-ani-din-italia-si-a-salvat-mama-dupa-ce-a-sunat-la-politie-tatal-sau-a-fost-arestat-4096467",
+          "source": "Digi24",
+          "date": "2026-12-27T16:03:16+00:00"
+        }
+      ],
+      "id": "t45"
     },
     {
       "title": "💣 Puncte de colectare umanitară în regiunea Zaporijia",
@@ -298,7 +859,7 @@
           "date": "2026-12-27T09:22:14+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t46"
     },
     {
       "title": "Explozie într-un bloc din Suceava: mai multe persoane au fost duse la spital după ce au suferit arsuri. Mărturiile locatarilor",
@@ -315,7 +876,7 @@
           "date": "2026-12-27T09:18:17+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t47"
     },
     {
       "title": "Turcia l-a plasat pe liderul Hamas sub protecție, de teama unui asasinat din partea Israelului",
@@ -332,7 +893,7 @@
           "date": "2026-12-27T09:17:37+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t48"
     },
     {
       "title": "Proiect: Parcările supermarketurilor, puse la dispoziție gratuit pe timpul nopții. Ce se va întâmpla cu parcările magazinelor non-stop",
@@ -349,7 +910,7 @@
           "date": "2026-12-27T09:16:04+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t49"
     },
     {
       "title": "De ce a fost interzis Crăciunul în Maldive? Țara a dat înapoi după criticile din SUA",
@@ -366,7 +927,7 @@
           "date": "2026-12-27T09:15:43+00:00"
         }
       ],
-      "id": "t20"
+      "id": "t50"
     },
     {
       "title": "„Divorțul secolului” din Coreea de Sud s-a încheiat: acord de despăgubire de peste 700 de milioane de dolari",
@@ -383,7 +944,7 @@
           "date": "2026-12-27T09:14:09+00:00"
         }
       ],
-      "id": "t21"
+      "id": "t51"
     },
     {
       "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
@@ -400,7 +961,7 @@
           "date": "2026-12-27T09:13:58+00:00"
         }
       ],
-      "id": "t22"
+      "id": "t52"
     },
     {
       "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
@@ -417,7 +978,7 @@
           "date": "2026-12-27T09:13:39+00:00"
         }
       ],
-      "id": "t23"
+      "id": "t53"
     },
     {
       "title": "Una dintre cele mai cunoscute crime nerezolvate revine în prim-plan prin noi tehnologii ADN și o miniserie Netflix",
@@ -434,7 +995,7 @@
           "date": "2026-12-27T09:12:54+00:00"
         }
       ],
-      "id": "t24"
+      "id": "t54"
     },
     {
       "title": "Four killed in helicopter crash in Nepal",
@@ -451,7 +1012,7 @@
           "date": "2026-12-27T09:12:00+00:00"
         }
       ],
-      "id": "t25"
+      "id": "t55"
     },
     {
       "title": "Sfatul unui medic pentru a treia zi de Crăciun: curele de „detox” și antrenamentele la sală nu ajută",
@@ -468,7 +1029,7 @@
           "date": "2026-12-27T09:03:55+00:00"
         }
       ],
-      "id": "t26"
+      "id": "t56"
     },
     {
       "title": "Apeluri la 112 în Vrancea după ce două avioane au depășit viteza sunetului în zonă: explicațiile MApN și ale ISU",
@@ -485,7 +1046,7 @@
           "date": "2026-12-27T09:01:12+00:00"
         }
       ],
-      "id": "t27"
+      "id": "t57"
     },
     {
       "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
@@ -502,7 +1063,7 @@
           "date": "2026-12-27T09:00:30+00:00"
         }
       ],
-      "id": "t28"
+      "id": "t58"
     },
     {
       "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
@@ -519,7 +1080,7 @@
           "date": "2026-12-27T08:59:17+00:00"
         }
       ],
-      "id": "t29"
+      "id": "t59"
     },
     {
       "title": "China a finalizat primul test cu pilot al unui avion de pasageri complet electric",
@@ -536,500 +1097,7 @@
           "date": "2026-12-27T08:56:37+00:00"
         }
       ],
-      "id": "t30"
-    },
-    {
-      "title": "Ernesto Colnago, legendarul mecanic al ciclismului ultimelor decenii, s-a stins din viață – numele care a stat în spatele bicicletelor lui Eddy Merckx, Giuseppe Saronni și Tadej Pogacar",
-      "summary": "Ernesto Colnago, legendarul mecanic care a stat în spatele succeselor marilor campioni ai ciclismului, precum Eddy Merckx, Giuseppe Saronni sau Tadej Pogacar, s-a stins din viață sâmbătă seară la vârsta de 94 de ani.",
-      "date": "2026-12-27T08:43:39+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Ernesto Colnago, legendarul mecanic al ciclismului ultimelor decenii, s-a stins din viață – numele care a stat în spatele bicicletelor lui Eddy Merckx, Giuseppe Saronni și Tadej Pogacar",
-          "link": "https://www.g4media.ro/ernesto-colnago-legendarul-mecanic-al-ciclismului-ultimelor-decenii-s-a-stins-din-viata-numele-care-a-stat-in-spatele-bicicletelor-lui-eddy-merckx-giuseppe-saronni-si-tadej-pogacar.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-27T08:43:39+00:00"
-        }
-      ],
-      "id": "t31"
-    },
-    {
-      "title": "Accident spectaculos în Bistrița-Năsăud. O mașină a ajuns în albia unui pârâu",
-      "summary": "Accident spectaculos în Bistrița-Năsăud. O mașină scăpată de sub control a ajuns în albia unui pârâu. Se pare că șoferul a reușit să iasă din mașină înainte de sosirea echipelor de intervenție.",
-      "date": "2026-12-27T08:39:25+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Accident spectaculos în Bistrița-Năsăud. O mașină a ajuns în albia unui pârâu",
-          "link": "https://www.mediafax.ro/social/accident-spectaculos-in-bistrita-nasaud-o-masina-a-ajuns-in-albia-unui-parau-23866096",
-          "source": "Mediafax",
-          "date": "2026-12-27T08:39:25+00:00"
-        }
-      ],
-      "id": "t32"
-    },
-    {
-      "title": "Patru persoane și-au pierdut viața în urma prăbuşirii unui elicopter în Nepal",
-      "summary": "Patru persoane au murit în urma prăbuşirii unui elicopter în centrul Nepalului, duminică, în timp ce transporta echipamente pentru un proiect hidroenergetic, a anunţat poliţia într-un comunicat, scrie Agerpres. La locul accidentului au fost găsite patru cadavre, iar aeronava însăşi era complet arsă, potrivit poliţiei.",
-      "date": "2026-12-27T08:38:06+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Patru persoane și-au pierdut viața în urma prăbuşirii unui elicopter în Nepal",
-          "link": "https://www.g4media.ro/patru-persoane-si-au-pierdut-viata-in-urma-prabusirii-unui-elicopter-in-nepal.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-27T08:38:06+00:00"
-        }
-      ],
-      "id": "t33"
-    },
-    {
-      "title": "Alegeri prezidențiale în Serbia, după 14 ani sub partidul lui Vucic. Cine este favoritul",
-      "summary": "Sârbii sunt chemați duminică la urne pentru a-și alege președintele în cadrul unui scrutin care ar trebui să confirme dominația „Listei Studenților”, care deține majoritatea în Parlament din noiembrie, pe fondul misterului legat de exploziile de la fabrică de armament de lângă Belgrad, notează AFP.",
-      "date": "2026-12-27T08:33:29+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Alegeri prezidențiale în Serbia, după 14 ani sub partidul lui Vucic. Cine este favoritul",
-          "link": "https://hotnews.ro/alegeri-prezidentiale-in-serbia-dupa-14-ani-sub-partidul-lui-vucic-cine-este-favoritul-2442880",
-          "source": "HotNews.ro",
-          "date": "2026-12-27T08:33:29+00:00"
-        }
-      ],
-      "id": "t34"
-    },
-    {
-      "title": "Unul dintre cele mai cunoscute branduri românești și-a cerut insolvența în Ajunul Crăciunului",
-      "summary": "Societatea Națională Plafar, producător și comerciant de plante medicinale și aromatice, aflat sub controlul statului, și-a cerut insolvența în Ajun de Crăciun, scrie site-ul Profit.ro. Anul trecut, compania a ajuns la datorii totale de peste 5 milioane lei.",
-      "date": "2026-12-27T08:33:22+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Unul dintre cele mai cunoscute branduri românești și-a cerut insolvența în Ajunul Crăciunului",
-          "link": "https://hotnews.ro/unul-dintre-cele-mai-cunoscute-branduri-romanesti-si-a-cerut-insolventa-in-ajunul-craciunului-2442931",
-          "source": "HotNews.ro",
-          "date": "2026-12-27T08:33:22+00:00"
-        }
-      ],
-      "id": "t35"
-    },
-    {
-      "title": "VIDEO | Ping-Pong de Crăciun cu Nicu Ștefănuță: Fac clătite foarte, foarte bune",
-      "summary": "Nicu Ștefănuță a vorbit, în interviul Ping-Pong de Crăciun pentru Mediafax, despre tradițiile de sărbători, amintirile din copilărie și viața de familie.",
-      "date": "2026-12-27T08:00:40+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "VIDEO | Ping-Pong de Crăciun cu Nicu Ștefănuță: Fac clătite foarte, foarte bune",
-          "link": "https://www.mediafax.ro/stirile-zilei/video-ping-pong-de-craciun-cu-nicu-stefanuta-fac-clatite-foarte-foarte-bune-23844872",
-          "source": "Mediafax",
-          "date": "2026-12-27T08:00:40+00:00"
-        }
-      ],
-      "id": "t36"
-    },
-    {
-      "title": "Turism în ianuarie. Experții recomandă un oraș cu o mare comunitate de români și temperatura de 15°C",
-      "summary": "Recomandarea experților în turism pentru luna ianuarie este un oraș cu o mare comunitate de români și temperatura de 15°C. Este vorba despre Nicosia, capitala istorică a Ciprului, care intră în topul turistic datorită climei prietenoase în mijlocul iernii, aspectului spectaculos și prețurilor accesibile.",
-      "date": "2026-12-27T07:50:07+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Turism în ianuarie. Experții recomandă un oraș cu o mare comunitate de români și temperatura de 15°C",
-          "link": "https://www.mediafax.ro/turism/turism-in-ianuarie-expertii-recomanda-un-oras-cu-o-mare-comunitate-de-romani-si-temperatura-de-15c-23866055",
-          "source": "Mediafax",
-          "date": "2026-12-27T07:50:07+00:00"
-        }
-      ],
-      "id": "t37"
-    },
-    {
-      "title": "Profiturile dintr-un domeniu-cheie din China au încetinit neașteptat în ultimele luni, chiar dacă boom-ul AI s-a resimțit din plin",
-      "summary": "Datele oficiale privind profiturile industriale din China au depășit mulți alți indicatori economici în acest an, dar redresarea rămâne inegală și se bazează în mare măsură pe exporturi și pe producția de înaltă tehnologie.",
-      "date": "2026-12-27T07:37:45+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Profiturile dintr-un domeniu-cheie din China au încetinit neașteptat în ultimele luni, chiar dacă boom-ul AI s-a resimțit din plin",
-          "link": "https://hotnews.ro/profiturile-dintr-un-domeniu-cheie-din-china-au-incetinit-neasteptat-in-ultimele-luni-chiar-daca-boom-ul-ai-s-a-resimtit-din-plin-2442877",
-          "source": "HotNews.ro",
-          "date": "2026-12-27T07:37:45+00:00"
-        }
-      ],
-      "id": "t38"
-    },
-    {
-      "title": "Atlas Air joint venture opens heavy maintenance hangar at Incheon airport",
-      "summary": "SEOUL, Dec. 27 (Yonhap) -- A joint venture between U.S. cargo carrier Atlas Air ...",
-      "date": "2026-12-27T02:23:03+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "Atlas Air joint venture opens heavy maintenance hangar at Incheon airport",
-          "link": "https://en.yna.co.kr/view/AEN20261227000800320",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-27T02:23:03+00:00"
-        }
-      ],
-      "id": "t39"
-    },
-    {
-      "title": "Trump, avertizat chiar de republicani să nu atace Cuba. Un război fără aprobarea Congresului, ilegal",
-      "summary": "După ce a sugerat, în Ajunul Crăciunului, că o intervenție militară americană în Cuba ar putea fi iminentă, Donald Trump se confruntă cu opoziție chiar în propriul partid. Republicanii și democrații l-au avertizat că declanșarea unui război fără aprobarea Congresului ar fi ilegală.",
-      "date": "2026-12-27T02:09:05+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Trump, avertizat chiar de republicani să nu atace Cuba. Un război fără aprobarea Congresului, ilegal",
-          "link": "https://www.mediafax.ro/externe/trump-avertizat-chiar-de-republicani-sa-nu-atace-cuba-un-razboi-fara-aprobarea-congresului-ilegal-23866004",
-          "source": "Mediafax",
-          "date": "2026-12-27T02:09:05+00:00"
-        }
-      ],
-      "id": "t40"
-    },
-    {
-      "title": "Erneut Proteste gegen Regierung in Israel",
-      "summary": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
-      "date": "2026-12-27T01:54:06+00:00",
-      "sources": [
-        "Tagesschau (DE)"
-      ],
-      "items": [
-        {
-          "title": "Erneut Proteste gegen Regierung in Israel",
-          "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
-          "source": "Tagesschau (DE)",
-          "date": "2026-12-27T01:54:06+00:00"
-        }
-      ],
-      "id": "t41"
-    },
-    {
-      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-      "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
-      "date": "2026-12-27T01:53:44+00:00",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "items": [
-        {
-          "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-          "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-          "source": "Al Jazeera",
-          "date": "2026-12-27T01:53:44+00:00"
-        }
-      ],
-      "id": "t42"
-    },
-    {
-      "title": "Police detained 29 protesters in Tel Aviv — press service",
-      "summary": "Rioters used \"severe violence\" against police personnel, leaving 31 law enforcement officers injured during the clashes",
-      "date": "2026-12-27T01:52:01+00:00",
-      "sources": [
-        "TASS (EN)"
-      ],
-      "items": [
-        {
-          "title": "Police detained 29 protesters in Tel Aviv — press service",
-          "link": "https://tass.com/world/2241577",
-          "source": "TASS (EN)",
-          "date": "2026-12-27T01:52:01+00:00"
-        }
-      ],
-      "id": "t43"
-    },
-    {
-      "title": "Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march",
-      "summary": "SEOUL, Dec. 27 (Yonhap) -- Students at two more South Korean universities have a...",
-      "date": "2026-12-27T01:42:16+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march",
-          "link": "https://en.yna.co.kr/view/AEN20261227000700315",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-27T01:42:16+00:00"
-        }
-      ],
-      "id": "t44"
-    },
-    {
-      "title": "A mărturisit că și-a ucis familia. Tragedie în SUA, la o zi după Crăciun: trei copii au murit, alți doi sunt grav răniți",
-      "summary": "O tragedie familială s-a petrecut la o zi după Crăciun, în statul american Florida. O femeie și trei copii au fost uciși prin înjunghiere, iar alți doi copii sunt internați în stare critică.",
-      "date": "2026-12-27T01:32:10+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "A mărturisit că și-a ucis familia. Tragedie în SUA, la o zi după Crăciun: trei copii au murit, alți doi sunt grav răniți",
-          "link": "https://www.mediafax.ro/externe/a-marturisit-ca-si-a-ucis-familia-tragedie-in-sua-la-o-zi-dupa-craciun-trei-copii-au-murit-alti-doi-sunt-grav-raniti-23865999",
-          "source": "Mediafax",
-          "date": "2026-12-27T01:32:10+00:00"
-        }
-      ],
-      "id": "t45"
-    },
-    {
-      "title": "Proteste violente în Israel, cu zeci de polițiști răniți. Susținătorii lui Netanyahu cer înlăturarea noului guvern",
-      "summary": "Zeci de polițiști au fost răniți sâmbătă seara, la Tel Aviv, în confruntările cu manifestanții care contestă noul guvern al Israelului. Fostul premier Benjamin Netanyahu le-a transmis susținătorilor săi că protestele vor continua până la căderea Executivului condus de Gadi Eisenkot.",
-      "date": "2026-12-27T00:51:41+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Proteste violente în Israel, cu zeci de polițiști răniți. Susținătorii lui Netanyahu cer înlăturarea noului guvern",
-          "link": "https://www.mediafax.ro/externe/proteste-violente-in-israel-cu-zeci-de-politisti-raniti-sustinatorii-lui-netanyahu-cer-inlaturarea-noului-guvern-23865990",
-          "source": "Mediafax",
-          "date": "2026-12-27T00:51:41+00:00"
-        }
-      ],
-      "id": "t46"
-    },
-    {
-      "title": "Republica Dominicană a confiscat un transport de motorină destinat Cubei. Țara, în plină criză de combustibil",
-      "summary": "Autoritățile din Republica Dominicană au confiscat sâmbătă un transport de motorină destinat Cubei, din cauza unor nereguli în documentele de transport. Operațiunea s-a desfășurat cu sprijinul autorităților americane.",
-      "date": "2026-12-26T23:54:22+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Republica Dominicană a confiscat un transport de motorină destinat Cubei. Țara, în plină criză de combustibil",
-          "link": "https://www.mediafax.ro/externe/republica-dominicana-a-confiscat-un-transport-de-motorina-destinat-cubei-tara-in-plina-criza-de-combustibil-23865987",
-          "source": "Mediafax",
-          "date": "2026-12-26T23:54:22+00:00"
-        }
-      ],
-      "id": "t47"
-    },
-    {
-      "title": "Locul unde natura are întâietate în fața luminilor de Crăciun. Sărbătorile urmează calendarul viețuitoarelor",
-      "summary": "În timp ce orașele din întreaga lume se întrec în spectacole de lumini în apropierea Crăciunului, pe o insulă din Japonia, locuitorii aleg să amâne aprinderea decorațiunilor festive. Nu din lipsă de resurse, ci din respect pentru viețuitoarele cu care împart acest colț de lume.",
-      "date": "2026-12-26T23:23:03+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Locul unde natura are întâietate în fața luminilor de Crăciun. Sărbătorile urmează calendarul viețuitoarelor",
-          "link": "https://www.mediafax.ro/life-inedit/locul-unde-natura-are-intaietate-in-fata-luminilor-de-craciun-sarbatorile-urmeaza-calendarul-vietuitoarelor-23865813",
-          "source": "Mediafax",
-          "date": "2026-12-26T23:23:03+00:00"
-        }
-      ],
-      "id": "t48"
-    },
-    {
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-      "summary": "Călătorii au fost nevoiți să-și care bagajele pe jos în mijlocul celei mai grave confruntări dintre Hezbollah și guvern din ultimii ani.",
-      "date": "2026-12-26T23:03:13+00:00",
-      "sources": [
-        "BBC News – World"
-      ],
-      "items": [
-        {
-          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-          "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "date": "2026-12-26T23:03:13+00:00"
-        }
-      ],
-      "id": "t49"
-    },
-    {
-      "title": "Ciocniri violente în Israel între sprijinitorii opoziției de dreapta și forțele de ordine. Șeful opoziției parlamentare, Benjamin Netanyahu, l-a calificat pe ministrul securității naționale, Yair Golan drept “dictator”. Premierul Gadi Eisenkot a condamnat incitarea la violență",
-      "summary": "Pentru a treia zi consecutiv, demonstranții s-au ciocnit cu forțele de ordine la Tel Aviv, unde poliția a folosit tunuri cu apă, polițiștii fiind asaltați cu bețe, sticle și alte obiecte.",
-      "date": "2026-12-26T22:45:03+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Ciocniri violente în Israel între sprijinitorii opoziției de dreapta și forțele de ordine. Șeful opoziției parlamentare, Benjamin Netanyahu, l-a calificat pe ministrul securității naționale, Yair Golan drept “dictator”. Premierul Gadi Eisenkot a condamnat incitarea la violență",
-          "link": "https://www.g4media.ro/ciocniri-violente-in-israel-intre-sprijinitorii-opozitiei-de-dreapta-si-fortele-de-ordine-seful-opozitiei-parlamentare-benjamin-netanyahu-l-a-calificat-pe-ministrul-securitatii-nationale-yair-gola.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-26T22:45:03+00:00"
-        }
-      ],
-      "id": "t50"
-    },
-    {
-      "title": "„Nu mai avem unde să punem bolnavii”. Mărturia unui medic din Timișoara, în plin sezon gripal",
-      "summary": "Medici epuizați, pacienți în stare gravă și paturi greu de găsit. Un medic de la Spitalul de Boli Infecțioase „Victor Babeș” din Timișoara, aflat la a șasea gardă în 14 zile, trage un semnal de alarmă în plin sezon gripal.",
-      "date": "2026-12-26T22:34:41+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "„Nu mai avem unde să punem bolnavii”. Mărturia unui medic din Timișoara, în plin sezon gripal",
-          "link": "https://www.mediafax.ro/sanatate/nu-mai-avem-unde-sa-punem-bolnavii-marturia-unui-medic-din-timisoara-in-plin-sezon-gripal-23865976",
-          "source": "Mediafax",
-          "date": "2026-12-26T22:34:41+00:00"
-        }
-      ],
-      "id": "t51"
-    },
-    {
-      "title": "Totul a ajuns în prealabil, vom vedea prin satelit cât de precis.",
-      "summary": "Totul a ajuns în prealabil, vom vedea prin satelit cât de precis.",
-      "date": "2026-12-26T22:30:57+00:00",
-      "sources": [
-        "Kiber Boroshno"
-      ],
-      "items": [
-        {
-          "title": "Totul a ajuns în prealabil, vom vedea prin satelit cât de precis.",
-          "link": "https://t.me/kiber_boroshno/13907",
-          "source": "Kiber Boroshno",
-          "date": "2026-12-26T22:30:57+00:00"
-        }
-      ],
-      "id": "t52"
-    },
-    {
-      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-      "summary": "Oficialii au atribuit această măsură încălcărilor reglementărilor. Aceasta a urmat criticilor guvernului cu privire la modul în care rețeaua de știri a relatat despre un atac soldat cu victime la un proiect minier din Pakistan.",
-      "date": "2026-12-26T22:27:05+00:00",
-      "sources": [
-        "The New York Times – World"
-      ],
-      "items": [
-        {
-          "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-          "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-          "source": "The New York Times – World",
-          "date": "2026-12-26T22:27:05+00:00"
-        }
-      ],
-      "id": "t53"
-    },
-    {
-      "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
-      "summary": "Armata israeliană a declarat că a efectuat un atac împotriva lui Bilal Abu Issa, șeful de stat-major al Hezbollah. Gruparea militantă nu a comentat imediat.",
-      "date": "2026-12-26T22:26:50+00:00",
-      "sources": [
-        "The New York Times – World"
-      ],
-      "items": [
-        {
-          "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
-          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
-          "source": "The New York Times – World",
-          "date": "2026-12-26T22:26:50+00:00"
-        }
-      ],
-      "id": "t54"
-    },
-    {
-      "title": "Un secretar general interimar care să conducă ONU la începutul anului 2027",
-      "summary": "The UN names its first female Secretary-General — but only for two months.",
-      "date": "2026-12-26T22:21:34+00:00",
-      "sources": [
-        "NPR – World"
-      ],
-      "items": [
-        {
-          "title": "Un secretar general interimar care să conducă ONU la începutul anului 2027",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
-          "source": "NPR – World",
-          "date": "2026-12-26T22:21:34+00:00"
-        }
-      ],
-      "id": "t55"
-    },
-    {
-      "title": "(Yearender) S. Korean stocks see record rally, sharp reversal in 2026",
-      "summary": "SEOUL, Dec. 27 (Yonhap) -- The South Korean stock market saw unprecedented highs...",
-      "date": "2026-12-26T22:00:16+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "(Yearender) S. Korean stocks see record rally, sharp reversal in 2026",
-          "link": "https://en.yna.co.kr/view/AEN20261222005500320",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-26T22:00:16+00:00"
-        }
-      ],
-      "id": "t56"
-    },
-    {
-      "title": "Cornyn launches a Substack as he prepares to exit Senate",
-      "summary": "Senatorul aflat la final de mandat, John Cornyn (R-Texas), a lansat un Substack și a scris prima sa notă pe platformă, exprimându-și intenția de a împărtăși „lecții”, precum și „preocupări” și „semnale de avertizare” după ce va părăsi Senatul.",
-      "date": "2026-12-26T22:00:15+00:00",
-      "sources": [
-        "The Hill"
-      ],
-      "items": [
-        {
-          "title": "Cornyn launches a Substack as he prepares to exit Senate",
-          "link": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
-          "source": "The Hill",
-          "date": "2026-12-26T22:00:15+00:00"
-        }
-      ],
-      "id": "t57"
-    },
-    {
-      "title": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next",
-      "summary": "SEUL, 27 decembrie (Yonhap) -- Coreea de Sud, unul dintre cei mai mari beneficiari ai ...",
-      "date": "2026-12-26T22:00:12+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next",
-          "link": "https://en.yna.co.kr/view/AEN20261222005300320",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-26T22:00:12+00:00"
-        }
-      ],
-      "id": "t58"
-    },
-    {
-      "title": "(Yearender) Global influence of Korean pop culture expands into heritage, tourism in 2026",
-      "summary": "SEOUL, Dec. 27 (Yonhap) -- Korean culture broadened its global appeal in 2026, e...",
-      "date": "2026-12-26T22:00:11+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "(Yearender) Global influence of Korean pop culture expands into heritage, tourism in 2026",
-          "link": "https://en.yna.co.kr/view/AEN20261222008100315",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-26T22:00:11+00:00"
-        }
-      ],
-      "id": "t59"
+      "id": "t60"
     }
   ]
 }

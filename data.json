@@ -1,102 +1,197 @@
 {
   "news": [
     {
-      "title": "Drone rusești în spațiul aerian al Republicii Moldova și avioane F-16 ridicate în Vrancea",
-      "summary": "Mai multe drone rusești au pătruns în spațiul aerian al Republicii Moldova în timpul unor atacuri masive, fragmente ale acestora fiind descoperite pe un câmp. În paralel, zgomote puternice au fost raportate în județul Vrancea, Ministerul Apărării confirmând că două avioane F-16 ale Forțelor Aeriene Turce au spart bariera sunetului în cadrul unei misiuni de interceptare în apropierea graniței.",
-      "category": "securitate",
+      "title": "Premieră în Ucraina: atac asupra unei fabrici rusești cu rachete proprii",
+      "summary": "Președintele Volodimir Zelenski a anunțat că Ucraina a lovit pentru prima dată cu succes un obiectiv al industriei militare ruse folosind exclusiv sisteme de rachete dezvoltate pe plan intern. Ținta a fost fabrica Elektrodetal din regiunea Briansk, care produce componente pentru rachetele Iskander și Kinjal.",
+      "category": "război",
       "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-27T09:06:39+00:00",
+      "date": "2026-12-27T16:36:25+00:00",
       "sources": [
         {
-          "name": "AMK Mapping",
-          "kind": "telegram",
-          "link": "https://t.me/AMK_Mapping/42573"
-        },
-        {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/reactia-isu-vrancea-dupa-ce-oamenii-au-sunat-la-112-sa-raporteze-mai-multe-zgomote-puternice-in-judet-4095923"
+          "link": "https://www.digi24.ro/stiri/externe/premiera-in-razboiul-din-ucraina-kievul-a-atacat-o-fabrica-de-armament-din-rusia-folosind-exclusiv-rachete-de-productie-proprie-4096489"
         },
         {
-          "name": "Digi24",
+          "name": "Kyiv Independent",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/alerta-la-granita-romaniei-trei-drone-au-patruns-in-spatiul-aerian-al-republicii-moldova-fragmente-au-fost-gasite-pe-un-camp-4095975"
+          "link": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/zelenski-anunta-o-premiera-ucraina-a-lovit-rusia-exclusiv-cu-rachete-proprii-23866208"
         }
       ],
       "ai": true
     },
     {
-      "title": "Premierul britanic îndeamnă UE să folosească activele rusești înghețate",
-      "summary": "Premierul britanic Andy Burnham face presiuni asupra aliaților europeni să adopte măsuri inovatoare pentru a debloca activele rusești înghețate. Scopul este utilizarea acestor miliarde de euro pentru a finanța efortul de război al Ucrainei.",
-      "category": "război",
+      "title": "Tensiuni în Orientul Mijlociu: petroliere lovite de mine și poziții nucleare iraniene",
+      "summary": "Patru petroliere au lovit mine marine în Strâmtoarea Ormuz, în timp ce Teheranul a anunțat că își va continua programul nuclear „mai intens decât înainte”, în pofida atacurilor americano-israeliene care au avariat instalațiile de îmbogățire a uraniului.",
+      "category": "externe",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-27T16:38:35+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/iranul-anunta-ca-alte-patru-petroliere-au-lovit-mine-marine-in-stramtoarea-ormuz.html"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/iranul-anunta-ca-isi-va-continua-programul-nuclear-mai-intens-decat-inainte-in-ciuda-atacurilor-asupra-instalatiilor-sale-23866217"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/teheranul-anunta-ca-isi-va-continua-activitatile-nucleare-mai-puternic-decat-inainte-in-pofida-atacurilor-americano-israeliene-4096465"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Ministrul Apărării a evaluat măsurile de securitate și sistemul anti-dronă la Tulcea și Sulina",
+      "summary": "Ministrul Apărării Naționale a vizitat portul militar Tulcea și Sulina pentru a evalua activitatea Forțelor Navale și eficiența sistemului anti-dronă MEROPS, destinat detectării amenințărilor aeriene în zona Deltei Dunării.",
+      "category": "securitate",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-27T08:54:45+00:00",
+      "date": "2026-12-27T16:32:58+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.g4media.ro/premierul-britanic-pune-presiune-pe-uniunea-europeana-sa-foloseasca-activele-rusesti-care-deocamdata-sunt-doar-inghetate.html"
+          "link": "https://www.digi24.ro/stiri/actualitate/ministrul-apararii-a-vizitat-portul-militar-tulcea-si-farul-de-aterizare-de-la-sulina-ce-masuri-de-securitate-au-fost-analizate-4096485"
         }
       ],
       "ai": true
     },
     {
-      "title": "Turcia l-a plasat pe liderul Hamas sub protecție strictă",
-      "summary": "Autoritățile turce l-au mutat pe șeful Hamas, Khalil al-Hayya, sub o protecție strictă și i-au restricționat comunicațiile de teamă unei tentative de asasinat din partea Israelului. Măsura a fost luată în ultimele săptămâni ale mandatului premierului israelian Benjamin Netanyahu.",
-      "category": "externe",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-27T09:17:37+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/turcia-l-a-plasat-pe-liderul-hamas-sub-protectie-de-teama-unui-asasinat-din-partea-israelului.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Proteste violente și ciocniri cu poliția la mitingul pro-Netanyahu din Israel",
-      "summary": "Susținători de dreapta ai fostului premier israelian Benjamin Netanyahu au blocat o autostradă principală din Tel Aviv și s-au încăierat cu poliția, forțele de ordine intervenind cu grenade de disppersie pentru a sparge baricadele.",
-      "category": "externe",
-      "importance": 7,
+      "title": "Premierul slovac Robert Fico a mers la Moscova pentru discuții cu Putin",
+      "summary": "Premierul Slovaciei, Robert Fico, s-a deplasat la Moscova pentru a se întâlni cu președintele rus Vladimir Putin, potrivit opoziției slovace. Aceasta ar fi a cincea întrevedere dintre cei doi de la declanșarea invaziei Rusiei în Ucraina.",
+      "category": "securitate",
+      "importance": 8,
       "status": "confirmed",
-      "date": "2026-12-27T09:13:58+00:00",
+      "date": "2026-12-27T16:29:52+00:00",
       "sources": [
         {
-          "name": "BBC News – World",
+          "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.g4media.ro/fico-a-fi-plecat-la-moscova-pentru-o-noua-intalnire-cu-putin-sustine-opozitia-slovaca.html"
         },
         {
-          "name": "The New York Times – World",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+          "link": "https://www.mediafax.ro/externe/premierul-slovac-robert-fico-a-plecat-la-moscova-pentru-discutii-cu-putin-afirma-liderul-opozitiei-23866213"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/premierul-slovaciei-merge-la-moscova-sustine-liderul-opozitiei-nu-are-mandat-sa-pupe-inelul-lui-putin-2443154"
         }
       ],
       "ai": true
     },
     {
-      "title": "Electrolux: 18.000 de clienți afectați de un atac cibernetic",
-      "summary": "Producătorul suedez Electrolux Group a anunțat că datele a circa 18.000 de clienți, inclusiv detalii ale cardurilor de credit, ar putea fi compromise în urma unui atac cibernetic bazat pe un script malițios plasat pe cinci magazine online din Australia.",
+      "title": "Premierul britanic îndeamnă Europa să deblocheze activele rusești înghețate",
+      "summary": "Premierul britanic a cerut statelor europene să găsească soluții pentru utilizarea activelor rusești înghețate în sprijinul Ucrainei, subliniind că Rusia trebuie să plătească pentru pagubele provocate.",
+      "category": "război",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-27T16:29:58+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/premierul-britanic-indeamna-europa-sa-deblocheze-activele-rusesti-inghetate-pentru-a-sprijini-kievul-23866218"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Atac cibernetic asupra Vodafone: datele a zeci de mii de clienți, compromise",
+      "summary": "Vodafone a fost vizată de un atac cibernetic în care au fost accesate informații despre aproape 25.000 de clienți din Marea Britanie. Compania a identificat accesul neautorizat și a dezactivat sistemele afectate.",
       "category": "cyber",
       "importance": 7,
       "status": "single",
-      "date": "2026-12-27T08:20:18+00:00",
+      "date": "2026-12-27T16:09:41+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/vodafone-tinta-unui-atac-cibernetic-inainte-de-craciun-datele-a-aproape-25-000-de-clienti-ar-fi-fost-accesate.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Comisia Europeană propune dreptul la deconectare pentru angajații din UE",
+      "summary": "Comisia Europeană propune introducerea dreptului la deconectare, permițând angajaților să nu răspundă la apeluri sau mesaje de serviciu în afara programului, alături de măsuri privind utilizarea inteligenței artificiale la locul de muncă.",
+      "category": "politică",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-27T15:53:41+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/economie/angajatii-din-ue-ar-putea-avea-dreptul-sa-nu-mai-raspunda-la-apelurile-si-mesajele-de-serviciu-in-afara-programului-de-lucru-4096451"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Un adolescent de 14 ani a murit din cauza gripei de tip A la București",
+      "summary": "Un băiat de 14 ani a decedat la Spitalul Marie Curie din Capitală în urma unor complicații cardiace provocate de gripa de tip A, la doar două zile de la apariția primelor simptome.",
+      "category": "România",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-27T16:28:10+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/un-copil-de-14-ani-a-murit-din-cauza-gripei-la-spitalul-marie-curie-din-capitala-la-doar-doua-zile-de-la-aparitia-primelor-simptome-4096475"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Serbia organizează alegeri prezidențiale după schimbările politice recente",
+      "summary": "Sârbii s-au prezentat la urne pentru a alege un nou președinte, la două luni după ce o mișcare de opoziție condusă de studenți a îndepărtat de la putere partidul dominant la alegerile parlamentare.",
+      "category": "externe",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-27T16:23:40+00:00",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Librăriile Cărturești au obținut anularea unei amenzi a Consiliului Concurenței",
+      "summary": "Compania Direct Client Services, operatorul Librăriilor Cărturești, a reușit la Curtea de Apel București anularea unei amenzi de aproape 4 milioane de lei aplicate anterior de Consiliul Concurenței.",
+      "category": "economie",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-27T16:14:09+00:00",
       "sources": [
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/electrolux-anunta-ca-18-000-de-clienti-risca-sa-fie-afectati-dupa-un-atac-cibernetic-asupra-a-5-dintre-magazinele-sale-online-din-australia-2442923"
+          "link": "https://hotnews.ro/operatorul-librariilor-carturesti-a-reusit-sa-convinga-magistratii-sa-anuleze-o-amenda-pentru-intelegere-anticoncurentiala-2443167"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-27T09:29:27.645495+00:00",
+  "script_run_time": "2026-12-27T16:39:51.917363+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -108,31 +203,31 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 43,
+    "candidates": 42,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 20,
+        "found": 19,
         "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 12,
+        "found": 13,
         "used": 6
       },
       "South Front": {
         "ok": true,
-        "found": 7,
+        "found": 8,
         "used": 6
       },
       "Kiber Boroshno": {
         "ok": true,
-        "found": 17,
+        "found": 16,
         "used": 6
       },
       "BBC News – World": {
         "ok": true,
-        "found": 32,
+        "found": 26,
         "used": 6
       },
       "The Guardian – World": {
@@ -178,7 +273,7 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 3
+        "used": 2
       },
       "The Record (cyber)": {
         "ok": true,
@@ -188,16 +283,16 @@
       "The Moscow Times": {
         "ok": true,
         "found": 40,
-        "used": 2
+        "used": 3
       },
       "Meduza (EN)": {
         "ok": true,
         "found": 30,
-        "used": 1
+        "used": 0
       },
       "TASS (EN)": {
         "ok": true,
-        "found": 36,
+        "found": 40,
         "used": 6
       },
       "RBC News": {
@@ -223,7 +318,7 @@
       "EUobserver": {
         "ok": true,
         "found": 20,
-        "used": 4
+        "used": 3
       },
       "Tagesschau (DE)": {
         "ok": true,
@@ -303,7 +398,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 3
       },
       "South China Morning Post – China": {
         "ok": true,
@@ -318,7 +413,7 @@
       "Asia Times": {
         "ok": true,
         "found": 20,
-        "used": 1
+        "used": 2
       },
       "Yonhap (Coreea de Sud)": {
         "ok": true,
