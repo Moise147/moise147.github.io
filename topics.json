@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28T08:14:40.028482+00:00",
+  "generated": "2026-12-28T19:13:15.828016+00:00",
   "day": "2026-12-28",
-  "count": 53,
+  "count": 60,
   "topics": [
     {
       "title": "Trump anunță că SUA au lansat un „atac de precizie” împotriva Cubei",
@@ -79,47 +79,110 @@
       "id": "t4"
     },
     {
-      "title": "Mesajul lui Nicuşor Dan după alegerile prezidențiale din Serbia. Președintele l-a invitat pe Radomir Saicic la Bucureşti",
-      "summary": "Preşedintele Nicuşor Dan l-a felicitat pe noul preşedinte al Serbiei, Radomir Saičić, şi l-a invitat la Bucureşti în 2027, „pentru a deschide un nou capitol în relaţiile bilaterale”. Nicuşor Dan reafirmă sprijinul faţă de aderarea Serbiei la UE.",
-      "date": "2026-12-28T08:11:13+00:00",
+      "title": "Analiza vizuală contrazice afirmația lui Trump conform căreia dronele cubaneze reprezentau o amenințare",
+      "summary": "Experții în armament afirmă că imaginile publicate de președintele Trump par să fie ale unor sisteme cu rază scurtă și medie de acțiune, care nu este probabil să prezinte un risc imediat pentru securitatea teritoriului continental al Statelor Unite.",
+      "date": "2026-12-28T19:06:00+00:00",
       "sources": [
-        "Digi24"
+        "The New York Times – World"
       ],
       "items": [
         {
-          "title": "Mesajul lui Nicuşor Dan după alegerile prezidențiale din Serbia. Președintele l-a invitat pe Radomir Saicic la Bucureşti",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/mesajul-lui-nicusor-dan-dupa-alegerile-prezidentiale-din-serbia-presedintele-l-a-invitat-pe-radomir-saicic-la-bucuresti-4096999",
-          "source": "Digi24",
-          "date": "2026-12-28T08:11:13+00:00"
+          "title": "Analiza vizuală contrazice afirmația lui Trump conform căreia dronele cubaneze reprezentau o amenințare",
+          "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-28T19:06:00+00:00"
         }
       ],
       "id": "t5"
     },
     {
-      "title": "🏍Zaporojia: o dronă cu reacție deasupra orașului!",
-      "summary": "🏍Zaporojia: dronă cu reacție deasupra orașului!",
-      "date": "2026-12-28T08:06:57+00:00",
+      "title": "Tupeu rusesc: Ambasadorul Rusiei la București declară că „tocmai NATO reprezintă o amenințare pentru România”",
+      "summary": "Ambasada Federației Ruse în România a publicat luni pe Facebook declarații ale lui Vladimir Lipaev făcute în cadrul unui interviu acordat în urmă cu o săptămână publicației românești „Economistul” că NATO este „un bloc agresiv și expansionist”, iar apartenența Bucureștiului la Alianța Nord-Atlantică „reprezintă o ameni…",
+      "date": "2026-12-28T18:41:04+00:00",
       "sources": [
-        "Forțele Aeriene ale Ucrainei"
+        "Digi24"
       ],
       "items": [
         {
-          "title": "🏍Zaporojia: o dronă cu reacție deasupra orașului!",
-          "link": "https://t.me/kpszsu/108252",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-28T08:06:57+00:00"
+          "title": "Tupeu rusesc: Ambasadorul Rusiei la București declară că „tocmai NATO reprezintă o amenințare pentru România”",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/tupeu-rusesc-ambasadorul-rusiei-la-bucuresti-declara-ca-tocmai-nato-reprezinta-o-amenintare-pentru-romania-4098007",
+          "source": "Digi24",
+          "date": "2026-12-28T18:41:04+00:00"
         }
       ],
       "id": "t6"
     },
     {
-      "title": "🏍 Regiunea Herson: o dronă cu reacție a trecut pe lângă Velyka Oleksandrivka în direcția nord-vest",
-      "summary": "🏍 Regiunea Herson: o dronă cu reacție a trecut pe lângă Velyka Oleksandrivka în direcția nord-vest",
-      "date": "2026-12-28T07:58:32+00:00",
+      "title": "Guvernul alocă 300 de milioane de lei pentru arme destinate Ucrainei și împarte peste 1,7 miliarde de lei din fondul de rezervă",
+      "summary": "Guvernul a aprobat luni, în ședință extraordinară, o contribuție de 300 de milioane de lei la mecanismul NATO de achiziție de armament pentru Ucraina și alocări de peste 1,7 miliarde de lei din Fondul de rezervă pentru ministere și autorități locale, potrivit unei informări de presă a Executivului.",
+      "date": "2026-12-28T18:34:00+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Guvernul alocă 300 de milioane de lei pentru arme destinate Ucrainei și împarte peste 1,7 miliarde de lei din fondul de rezervă",
+          "link": "https://www.mediafax.ro/politic/guvernul-aloca-300-de-milioane-de-lei-pentru-arme-destinate-ucrainei-si-imparte-peste-17-miliarde-de-lei-din-fondul-de-rezerva-23866841",
+          "source": "Mediafax",
+          "date": "2026-12-28T18:34:00+00:00"
+        }
+      ],
+      "id": "t7"
+    },
+    {
+      "title": "În cazul Finlandei, Putin recunoaște incidentul cu racheta de croazieră care a invadat spațiul aerian al acestei țări: „Facem tot posibilul pentru ca astfel de incidente să nu se mai repete în viitor”",
+      "summary": "Preşedintele rus Vladimir Putin a recunoscut luni că o rachetă de croazieră rusească a pătruns în spaţiul aerian al Finlandei şi este pentru prima oară când iese public și promite că „va lua măsuri care să prevină astfel de situaţii în viitor”.",
+      "date": "2026-12-28T18:16:41+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "În cazul Finlandei, Putin recunoaște incidentul cu racheta de croazieră care a invadat spațiul aerian al acestei țări: „Facem tot posibilul pentru ca astfel de incidente să nu se mai repete în viitor”",
+          "link": "https://www.g4media.ro/in-cazul-finlandei-putin-recunoaste-incidentul-cu-racheta-de-croaziera-care-a-invadat-spatiul-aerian-al-acestei-tari-facem-tot-posibilul-pentru-ca-astfel-de-incidente-sa-nu-se-mai-repete-in.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-28T18:16:41+00:00"
+        }
+      ],
+      "id": "t8"
+    },
+    {
+      "title": "Potrivit oficialilor occidentali, Rusia „regresează” în ceea ce privește echipamentele și desfășoară tancuri din perioada de după al Doilea Război Mondial",
+      "summary": "• Jailed Wall Street Journal reporter Evan Gershkovich denied detention appeal in Moscow • Putin visits Russian troops at military headquarters in Kherson • Watch moment WSJ journalist appears in Russian court",
+      "date": "2026-12-28T19:13:15.828016+00:00",
+      "sources": [
+        "CNN – Top Stories"
+      ],
+      "items": [
+        {
+          "title": "Potrivit oficialilor occidentali, Rusia „regresează” în ceea ce privește echipamentele și desfășoară tancuri din perioada de după al Doilea Război Mondial",
+          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html",
+          "source": "CNN – Top Stories",
+          "date": "2026-12-28T19:13:15.828016+00:00"
+        }
+      ],
+      "id": "t9"
+    },
+    {
+      "title": "🏍 Regiunea Jitomir: o dronă cu reacție a trecut pe lângă Horodnytsia, îndreptându-se spre regiunea Rivne",
+      "summary": "🏍 Regiunea Jitomir: o dronă cu reacție a trecut pe lângă Horodnytsia, îndreptându-se spre regiunea Rivne",
+      "date": "2026-12-28T19:12:04+00:00",
       "sources": [
         "Forțele Aeriene ale Ucrainei"
       ],
       "items": [
+        {
+          "title": "🏍 Regiunea Jitomir: o dronă cu reacție a trecut pe lângă Horodnytsia, îndreptându-se spre regiunea Rivne",
+          "link": "https://t.me/kpszsu/108414",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-28T19:12:04+00:00"
+        },
+        {
+          "title": "🏍 O dronă cu propulsie cu reacție a trecut pe lângă Vilniansk, îndreptându-se spre Zaporijia.",
+          "link": "https://t.me/kpszsu/108413",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-28T19:09:06+00:00"
+        },
         {
           "title": "🏍 Regiunea Herson: o dronă cu reacție a trecut pe lângă Velyka Oleksandrivka în direcția nord-vest",
           "link": "https://t.me/kpszsu/108250",
@@ -127,16 +190,39 @@
           "date": "2026-12-28T07:58:32+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t10"
     },
     {
-      "title": "🏍 Regiunea Dnipropetrovsk: o dronă cu reacție la Petropavlivka",
-      "summary": "🏍 Regiunea Dnipropetrovsk: dronă cu reacție asupra localității Petropavlivka",
-      "date": "2026-12-28T07:57:18+00:00",
+      "title": "European leaders condemn US attack on Cuba, Ukraine highlights Havana's support for Russia",
+      "summary": "Liderii europeni au condamnat atacul militar al SUA asupra Cubei din 28 decembrie, mai mulți punând sub semnul întrebării legalitatea acestuia în temeiul dreptului internațional.",
+      "date": "2026-12-28T19:09:12+00:00",
+      "sources": [
+        "Kyiv Independent"
+      ],
+      "items": [
+        {
+          "title": "European leaders condemn US attack on Cuba, Ukraine highlights Havana's support for Russia",
+          "link": "https://kyivindependent.com/european-leaders-condemn-us-attack-on-cuba-ukraine-highlights-havanas-support-for-russia/",
+          "source": "Kyiv Independent",
+          "date": "2026-12-28T19:09:12+00:00"
+        }
+      ],
+      "id": "t11"
+    },
+    {
+      "title": "🏍 Regiunea Kiev: O dronă cu reacție traversează zona de excludere a centralei nucleare de la Cernobîl, îndreptându-se spre vest",
+      "summary": "🏍 Regiunea Kiev: O dronă cu reacție traversează zona de excludere a centralei nucleare de la Cernobîl, îndreptându-se spre vest",
+      "date": "2026-12-28T19:05:20+00:00",
       "sources": [
         "Forțele Aeriene ale Ucrainei"
       ],
       "items": [
+        {
+          "title": "🏍 Regiunea Kiev: O dronă cu reacție traversează zona de excludere a centralei nucleare de la Cernobîl, îndreptându-se spre vest",
+          "link": "https://t.me/kpszsu/108412",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-28T19:05:20+00:00"
+        },
         {
           "title": "🏍 Regiunea Dnipropetrovsk: o dronă cu reacție la Petropavlivka",
           "link": "https://t.me/kpszsu/108249",
@@ -162,7 +248,149 @@
           "date": "2026-12-28T00:45:43+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t12"
+    },
+    {
+      "title": "🏍Mikolaiv: dronă cu reacție deasupra orașului",
+      "summary": "🏍Mikolaiv: dronă cu reacție deasupra orașului",
+      "date": "2026-12-28T19:04:43+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍Mikolaiv: dronă cu reacție deasupra orașului",
+          "link": "https://t.me/kpszsu/108411",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-28T19:04:43+00:00"
+        },
+        {
+          "title": "🏍Zaporojia: o dronă cu reacție deasupra orașului!",
+          "link": "https://t.me/kpszsu/108252",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-28T08:06:57+00:00"
+        }
+      ],
+      "id": "t13"
+    },
+    {
+      "title": "Dan Neculăescu, după atacul SUA în Cuba: România susţine aspiraţiile poporului cubanez de a trăi în pace",
+      "summary": "Ministrul Afacerilor Externe, Dan Neculăescu, afirmă, în contextul atacului SUA în Cuba, că România rămâne angajată faţă de dreptul internaţional şi principiile Cartei ONU.",
+      "date": "2026-12-28T19:03:34+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Dan Neculăescu, după atacul SUA în Cuba: România susţine aspiraţiile poporului cubanez de a trăi în pace",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/dan-neculaescu-dupa-atacul-sua-in-cuba-romania-ramane-angajata-fata-de-dreptul-international-si-principiile-cartei-onu-4098095",
+          "source": "Digi24",
+          "date": "2026-12-28T19:03:34+00:00"
+        }
+      ],
+      "id": "t14"
+    },
+    {
+      "title": "Șapte litri de apă, câteva baterii și o mulțime de întrebări.",
+      "summary": "O presupusă rachetă rusească în spațiul aerian finlandez accentuează o întrebare care depășește starea de pregătire militară: cât de pregătite sunt gospodăriile europene în cazul în care pierd serviciile de care depind?",
+      "date": "2026-12-28T19:01:00+00:00",
+      "sources": [
+        "EUobserver"
+      ],
+      "items": [
+        {
+          "title": "Șapte litri de apă, câteva baterii și o mulțime de întrebări.",
+          "link": "https://euobserver.com/261892/seven-litres-of-water-a-few-batteries-and-plenty-of-questions/",
+          "source": "EUobserver",
+          "date": "2026-12-28T19:01:00+00:00"
+        }
+      ],
+      "id": "t15"
+    },
+    {
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "summary": "Springer Nature, care, conform relatărilor, găzduiește peste 13% din articolele științifice din lume, a declarat într-un comunicat de presă de duminică că nu există dovezi că documentele de cercetare ar fi fost afectate de breșă.",
+      "date": "2026-12-28T18:59:00+00:00",
+      "sources": [
+        "The Record (cyber)"
+      ],
+      "items": [
+        {
+          "title": "Cyberattack disrupts access to hundreds of scientific journals",
+          "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+          "source": "The Record (cyber)",
+          "date": "2026-12-28T18:59:00+00:00"
+        }
+      ],
+      "id": "t16"
+    },
+    {
+      "title": "Guvernul a alocat în ședință extraordinară sume din Fondul de rezervă pentru mai multe ministere și consilii județene",
+      "summary": "Guvernul s-a reunit, luni, în şedinţă, pe ordinea de zi aflându-se alocarea unor sume din Fondul de rezervă pentru mai multe ministere şi unităţi administrativ-teritoriale, dar şi aprobarea contribuţiei voluntare către mecanismul Prioritised Ukraine Requirement List şi pentru Muzeul Victimelor Comunismului din Washingt…",
+      "date": "2026-12-28T18:22:24+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Guvernul a alocat în ședință extraordinară sume din Fondul de rezervă pentru mai multe ministere și consilii județene",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/guvernul-intra-in-sedinta-extraordinara-incepand-cu-ora-1830-4097901",
+          "source": "Digi24",
+          "date": "2026-12-28T18:22:24+00:00"
+        }
+      ],
+      "id": "t17"
+    },
+    {
+      "title": "700 de prizonieri ucraineni de război ar urma să fie eliberați pe 30 decembrie, în cadrul unui nou schimb cu Rusia",
+      "summary": "Aproximativ 700 de prizonieri de război ucraineni ar urma să se întoarcă acasă pe 30 decembrie, în cadrul unui nou schimb de prizonieri între Ucraina și Rusia, a anunțat duminică, 28 decembrie, negociatorul ucrainean David Arakhamia, liderul grupului parlamentar al partidului Slujitorul Poporului.",
+      "date": "2026-12-28T18:18:17+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "700 de prizonieri ucraineni de război ar urma să fie eliberați pe 30 decembrie, în cadrul unui nou schimb cu Rusia",
+          "link": "https://www.mediafax.ro/externe/700-de-prizonieri-ucraineni-de-razboi-ar-urma-sa-fie-eliberati-pe-30-decembrie-in-cadrul-unui-nou-schimb-cu-rusia-23866836",
+          "source": "Mediafax",
+          "date": "2026-12-28T18:18:17+00:00"
+        }
+      ],
+      "id": "t18"
+    },
+    {
+      "title": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
+      "summary": "Lors d’un appel à son initiative avec son homologue finlandais, Alexandre Stubb, le président de la Russie a « présenté ses excuses » à la Finlande. Le missile identifié comme russe par Helsinki, avait été abattu dans son espace aérien le 23 décembre.",
+      "date": "2026-12-28T17:39:37+00:00",
+      "sources": [
+        "Le Monde"
+      ],
+      "items": [
+        {
+          "title": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
+          "link": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html",
+          "source": "Le Monde",
+          "date": "2026-12-28T17:39:37+00:00"
+        }
+      ],
+      "id": "t19"
+    },
+    {
+      "title": "Mesajul lui Nicuşor Dan după alegerile prezidențiale din Serbia. Președintele l-a invitat pe Radomir Saicic la Bucureşti",
+      "summary": "Preşedintele Nicuşor Dan l-a felicitat pe noul preşedinte al Serbiei, Radomir Saičić, şi l-a invitat la Bucureşti în 2027, „pentru a deschide un nou capitol în relaţiile bilaterale”. Nicuşor Dan reafirmă sprijinul faţă de aderarea Serbiei la UE.",
+      "date": "2026-12-28T08:11:13+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Mesajul lui Nicuşor Dan după alegerile prezidențiale din Serbia. Președintele l-a invitat pe Radomir Saicic la Bucureşti",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/mesajul-lui-nicusor-dan-dupa-alegerile-prezidentiale-din-serbia-presedintele-l-a-invitat-pe-radomir-saicic-la-bucuresti-4096999",
+          "source": "Digi24",
+          "date": "2026-12-28T08:11:13+00:00"
+        }
+      ],
+      "id": "t20"
     },
     {
       "title": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
@@ -179,7 +407,7 @@
           "date": "2026-12-28T07:54:52+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t21"
     },
     {
       "title": "Nicușor Dan îl invită în România pe noul președinte al Serbiei. Mesajul transmis liderului de la Belgrad",
@@ -196,7 +424,7 @@
           "date": "2026-12-28T07:53:59+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t22"
     },
     {
       "title": "Nicușor Dan îl felicită pe președinte ales al Serbiei, Radomir Saičić: „Aș fi încântat să vă primesc în România anul viitor, în 2027, pentru a deschide un nou capitol în relațiile noastre bilaterale”",
@@ -213,7 +441,7 @@
           "date": "2026-12-28T07:45:44+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t23"
     },
     {
       "title": "Bilanț complicat pentru al doilea an de mandat al lui Donald Trump: Cum a marcat 2026 politica externă a administrației Trump",
@@ -230,7 +458,7 @@
           "date": "2026-12-28T07:32:01+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t24"
     },
     {
       "title": "Vremea în ianuarie 2027, în Europa și România. Se conturează o lună mai caldă decât normalul, cu o posibilă prăbușire a temperaturilor în ultima decadă",
@@ -247,7 +475,466 @@
           "date": "2026-12-28T07:25:16+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t25"
+    },
+    {
+      "title": "Podcast: One country musician is calling for other artists to oppose assault rifles",
+      "summary": "Podcast: One country musician is calling for other artists to oppose assault rifles",
+      "date": "2026-12-28T19:13:15.828016+00:00",
+      "sources": [
+        "CNN – Top Stories"
+      ],
+      "items": [
+        {
+          "title": "Podcast: One country musician is calling for other artists to oppose assault rifles",
+          "link": "https://www.cnn.com/audio/podcasts/the-assignment/episodes/42a2f0e2-066a-4675-82ff-afe2016a0bb5",
+          "source": "CNN – Top Stories",
+          "date": "2026-12-28T19:13:15.828016+00:00"
+        }
+      ],
+      "id": "t26"
+    },
+    {
+      "title": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
+      "summary": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
+      "date": "2026-12-28T19:13:15.828016+00:00",
+      "sources": [
+        "CNN – Top Stories"
+      ],
+      "items": [
+        {
+          "title": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "source": "CNN – Top Stories",
+          "date": "2026-12-28T19:13:15.828016+00:00"
+        }
+      ],
+      "id": "t27"
+    },
+    {
+      "title": "Președintele cubanez Miguel Diaz-Canel acuză SUA că vor „exterminarea” țării sale: „Fie ca viitorul poporului nostru să nu fie moartea”",
+      "summary": "Președintele Cubei, Miguel Diaz-Canel, acuză guvernul Statelor Unite că urmărește „exterminarea” țării sale și afirmă că Havana nu va renunța la apărarea suveranității naționale.",
+      "date": "2026-12-28T19:10:47+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Președintele cubanez Miguel Diaz-Canel acuză SUA că vor „exterminarea” țării sale: „Fie ca viitorul poporului nostru să nu fie moartea”",
+          "link": "https://www.digi24.ro/stiri/externe/mapamond/presedintele-cubanez-miguel-diaz-canel-acuza-sua-ca-vor-exterminarea-tarii-sale-fie-ca-viitorul-poporului-nostru-sa-nu-fie-moartea-4098061",
+          "source": "Digi24",
+          "date": "2026-12-28T19:10:47+00:00"
+        }
+      ],
+      "id": "t28"
+    },
+    {
+      "title": "US President Trump says ready for talks with Havana",
+      "summary": "Pe 28 decembrie, Trump a anunțat că a ordonat armatei SUA să atace Cuba",
+      "date": "2026-12-28T19:10:33+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "US President Trump says ready for talks with Havana",
+          "link": "https://tass.com/world/2242477",
+          "source": "TASS (EN)",
+          "date": "2026-12-28T19:10:33+00:00"
+        }
+      ],
+      "id": "t29"
+    },
+    {
+      "title": "Trump, către guvernul din Cuba: „Nu am terminat”",
+      "summary": "Președintele american Donald Trump a declarat că atacul lansat asupra Cubei în noaptea de duminică spre luni a fost „un succes absolut” și că pentru regimul de la Havana „cel mai nesăbuit lucru” ar fi „să încerce să riposteze”.",
+      "date": "2026-12-28T19:06:38+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Trump, către guvernul din Cuba: „Nu am terminat”",
+          "link": "https://hotnews.ro/trump-catre-guvernul-din-cuba-nu-am-terminat-2444221",
+          "source": "HotNews.ro",
+          "date": "2026-12-28T19:06:38+00:00"
+        }
+      ],
+      "id": "t30"
+    },
+    {
+      "title": "Unclear What Comes Next For Cuba’s Leaders",
+      "summary": "După ce Nicolás Maduro a fost înlăturat din funcția de președinte al Venezuelei în ianuarie, oficialii americani au prezis că liderii comuniști ai Cubei vor urma în curând. Ei se agață de putere.",
+      "date": "2026-12-28T19:05:49+00:00",
+      "sources": [
+        "The New York Times – World"
+      ],
+      "items": [
+        {
+          "title": "Unclear What Comes Next For Cuba’s Leaders",
+          "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-28T19:05:49+00:00"
+        }
+      ],
+      "id": "t31"
+    },
+    {
+      "title": "Mutarea făcută de Cuba după atacul SUA. „Nu trebuie să i se permită”",
+      "summary": "Reprezentantul permanent al Cubei la Organizația Națiunilor Unite, Ernesto Soberón Guzmán, a cerut luni convocarea unor reuniuni de urgență atât ale Consiliului de Securitate al ONU, cât și ale Adunării Generale, în urma atacului lansat în zori de Statele Unite asupra Cubei, informează Reuters.",
+      "date": "2026-12-28T19:02:45+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Mutarea făcută de Cuba după atacul SUA. „Nu trebuie să i se permită”",
+          "link": "https://hotnews.ro/mutarea-facuta-de-cuba-dupa-atacul-sua-nu-trebuie-sa-i-se-permita-2444223",
+          "source": "HotNews.ro",
+          "date": "2026-12-28T19:02:45+00:00"
+        }
+      ],
+      "id": "t32"
+    },
+    {
+      "title": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
+      "summary": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
+      "date": "2026-12-28T19:02:28+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
+          "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
+          "source": "Tagesschau (DE)",
+          "date": "2026-12-28T19:02:28+00:00"
+        }
+      ],
+      "id": "t33"
+    },
+    {
+      "title": "Copiile piratate ale serialului Harry Potter de la HBO din Rusia conțin reclame inserate de IA pentru comerciantul online Wildberries, de la peisaje până la replicile personajelor.",
+      "summary": "Copiile piratate ale primelor două episoade din serialul „Harry Potter” de la HBO conțin reclame pentru piața online rusă Wildberries, care au fost inserate folosind IA.",
+      "date": "2026-12-28T19:02:00+00:00",
+      "sources": [
+        "Meduza (EN)"
+      ],
+      "items": [
+        {
+          "title": "Copiile piratate ale serialului Harry Potter de la HBO din Rusia conțin reclame inserate de IA pentru comerciantul online Wildberries, de la peisaje până la replicile personajelor.",
+          "link": "https://meduza.io/en/news/2026/12/28/pirated-copies-of-hbo-s-harry-potter-series-in-russia-contain-ai-inserted-ads-for-online-retailer-wildberries-from-the-scenery-to-the-characters-lines",
+          "source": "Meduza (EN)",
+          "date": "2026-12-28T19:02:00+00:00"
+        }
+      ],
+      "id": "t34"
+    },
+    {
+      "title": "Disney este primul studio care a depăşit pragul de 6 miliarde de dolari în box-office-ul global din 2026",
+      "summary": "Studioul hollywoodian Disney a atins o bornă importantă în box-office înainte de sfârşitul anului 2026, pe măsură ce filmul „Avengers: Doomsday” îşi continuă dominaţia în America de Nord şi în alte părţi ale lumii, informează luni publicaţia The Hollywood Reporter conform Agerpres.",
+      "date": "2026-12-28T19:01:46+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Disney este primul studio care a depăşit pragul de 6 miliarde de dolari în box-office-ul global din 2026",
+          "link": "https://www.g4media.ro/disney-este-primul-studio-care-a-depasit-pragul-de-6-miliarde-de-dolari-in-box-office-ul-global-din-2026.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-28T19:01:46+00:00"
+        }
+      ],
+      "id": "t35"
+    },
+    {
+      "title": "🏍 Regiunea Cerkasi: UAV cu propulsie reactivă în direcția orașului Uman.",
+      "summary": "🏍 Regiunea Cerkasi: UAV cu propulsie reactivă în direcția Uman.",
+      "date": "2026-12-28T19:01:29+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 Regiunea Cerkasi: UAV cu propulsie reactivă în direcția orașului Uman.",
+          "link": "https://t.me/kpszsu/108410",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-28T19:01:29+00:00"
+        }
+      ],
+      "id": "t36"
+    },
+    {
+      "title": "Liveblog zu US-Angriff: ++ Díaz-Canel greift \"Minderheit in Florida\" an ++",
+      "summary": "Der kubanischen Präsident Díaz-Canel hat einer \"Minderheit in Florida\" vorgeworfen, über den Umgang der USA mit seinem Land bestimmen zu wollen. EU-Kommissionschefin von der Leyen hat nach dem US-Angriff die Einhaltung des Völkerrechts gefordert.",
+      "date": "2026-12-28T18:59:07+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "Liveblog zu US-Angriff: ++ Díaz-Canel greift \"Minderheit in Florida\" an ++",
+          "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+          "source": "Tagesschau (DE)",
+          "date": "2026-12-28T18:59:07+00:00"
+        }
+      ],
+      "id": "t37"
+    },
+    {
+      "title": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
+      "summary": "Cel puțin o persoană a fost rănită, au declarat locuitorii și angajații complexului industrial.",
+      "date": "2026-12-28T18:58:09+00:00",
+      "sources": [
+        "The New York Times – World"
+      ],
+      "items": [
+        {
+          "title": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
+          "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-28T18:58:09+00:00"
+        }
+      ],
+      "id": "t38"
+    },
+    {
+      "title": "Liveblog: Mindestens zwei Tote nach Hauseinsturz in Leverkusen",
+      "summary": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Bisher gibt es mindestens zwei Tote und vier Verletzte, mehrere Menschen werden noch vermisst. Die Unglücksursache ist unklar. Alle Infos im Liveblog,",
+      "date": "2026-12-28T18:58:00+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "Liveblog: Mindestens zwei Tote nach Hauseinsturz in Leverkusen",
+          "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+          "source": "Tagesschau (DE)",
+          "date": "2026-12-28T18:58:00+00:00"
+        }
+      ],
+      "id": "t39"
+    },
+    {
+      "title": "Dan Neculăescu, după atacul din Havana: Echipa este pregătită să ofere asistență",
+      "summary": "Ministrul de Externe, Dan Neculăescu, a transmis într-un mesaj publicat pe X, că autoritățile române sunt în contact cu partenerii europeni, iar echipa consulară de la Havana este „pregătită să ofere asistență dacă va fi necesar”.",
+      "date": "2026-12-28T18:50:12+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Dan Neculăescu, după atacul din Havana: Echipa este pregătită să ofere asistență",
+          "link": "https://www.mediafax.ro/politic/dan-neculaescu-dupa-atacul-din-havana-echipa-este-pregatita-sa-ofere-asistenta-23866837",
+          "source": "Mediafax",
+          "date": "2026-12-28T18:50:12+00:00"
+        }
+      ],
+      "id": "t40"
+    },
+    {
+      "title": "Procurorii Ştefan şi Niţă, judecaţi pentru corupţie, revin la serviciu şi pot face anchete cu brăţări de supraveghere la picior",
+      "summary": "Procurorii Gigi Ştefan şi Teodor Niţă, judecaţi pentru săvârşirea unor multiple fapte de corupţie, se pot întoarce în funcţiile deţinute la Parchetul de pe lângă Curtea de Apel Constanţa, după ce Secţia pentru procurori a CSM a constatat luni încetarea perioadei în care aceştia au fost suspendaţi.",
+      "date": "2026-12-28T18:48:01+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Procurorii Ştefan şi Niţă, judecaţi pentru corupţie, revin la serviciu şi pot face anchete cu brăţări de supraveghere la picior",
+          "link": "https://www.digi24.ro/stiri/actualitate/justitie/procurorii-stefan-si-nita-judecati-pentru-coruptie-revin-la-serviciu-si-pot-face-anchete-cu-bratari-de-supraveghere-la-picior-4098079",
+          "source": "Digi24",
+          "date": "2026-12-28T18:48:01+00:00"
+        }
+      ],
+      "id": "t41"
+    },
+    {
+      "title": "Un bărbat și o femeie, găsiți morți într-un apartament din București. Fiica femeii alertase Poliția după ce mama sa fusese amenințată",
+      "summary": "O femeie de 49 de ani și fostul său concubin, în vârstă de 53 de ani, au fost găsiți morți, luni, într-un apartament din Sectorul 4 al Capitalei. Procurorii și polițiștii Serviciului Omoruri au preluat ancheta.",
+      "date": "2026-12-28T18:44:35+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Un bărbat și o femeie, găsiți morți într-un apartament din București. Fiica femeii alertase Poliția după ce mama sa fusese amenințată",
+          "link": "https://www.mediafax.ro/social/un-barbat-si-o-femeie-gasiti-morti-intr-un-apartament-din-bucuresti-fiica-femeii-alertase-politia-dupa-ce-mama-sa-fusese-amenintata-23866833",
+          "source": "Mediafax",
+          "date": "2026-12-28T18:44:35+00:00"
+        }
+      ],
+      "id": "t42"
+    },
+    {
+      "title": "Guvernul a suplimentat în ședința de luni bugetele a cinci ministere / Cea mai mare sumă, de 845 de milioane lei, merge către programele de investiţii locale / Banii alocați provin din Fondul de rezervă bugetară",
+      "summary": "În şedinţa extraordinară desfășurată luni, Guvernul PSD-Luca Niculescu a decis să suplimenteze bugetele a cinci ministere. Este vorba despre ministerele Dezvoltării, Investiţiilor şi Proiectelor Europene, Mediului, Finanţelor şi Afacerilor Externe. Sumele alocate provin din Fondul de rezervă bugetară.",
+      "date": "2026-12-28T18:39:52+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Guvernul a suplimentat în ședința de luni bugetele a cinci ministere / Cea mai mare sumă, de 845 de milioane lei, merge către programele de investiţii locale / Banii alocați provin din Fondul de rezervă bugetară",
+          "link": "https://www.g4media.ro/guvernul-psd-luca-niculescu-a-suplimentat-in-sedinta-de-luni-bugetele-a-cinci-ministere-cea-mai-mare-suma-merge-catre-programele-nationale-de-investitii-in-comunitatile-locale-banii-sunt-alocati-d.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-28T18:39:52+00:00"
+        }
+      ],
+      "id": "t43"
+    },
+    {
+      "title": "Serialul polițist cu Ethan Hawke s-a întors în streaming cu un scor perfect de la cel mai cunoscut agregator de recenzii",
+      "summary": "Când „The Lowdown” („Informații confidențiale”), serialul polițist cu Ethan Hawke în rolul principal, a avut premiera anul trecut, acesta a prins aproape toate clasamentele de referință pentru cele mai bune serii apărute în 2025.",
+      "date": "2026-12-28T18:38:16+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Serialul polițist cu Ethan Hawke s-a întors în streaming cu un scor perfect de la cel mai cunoscut agregator de recenzii",
+          "link": "https://hotnews.ro/serialul-politist-cu-ethan-hawke-s-a-intors-in-streaming-cu-un-scor-perfect-de-la-cel-mai-cunoscut-agregator-de-recenzii-2444003",
+          "source": "HotNews.ro",
+          "date": "2026-12-28T18:38:16+00:00"
+        }
+      ],
+      "id": "t44"
+    },
+    {
+      "title": "Cluj-Napoca continuă sterilizarea gratuită a câinilor și pisicilor și în 2027 / Se cere inclusiv o campanie pentru responsabilizarea proprietarilor de animale",
+      "summary": "Programul multianual de sterilizare gratuită a câinilor și pisicilor de rasă comună, cu stăpân domiciliat în Cluj-Napoca, va continua și în 2027, relatează ActualdeCluj.",
+      "date": "2026-12-28T18:34:37+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Cluj-Napoca continuă sterilizarea gratuită a câinilor și pisicilor și în 2027 / Se cere inclusiv o campanie pentru responsabilizarea proprietarilor de animale",
+          "link": "https://www.g4media.ro/cluj-napoca-continua-sterilizarea-gratuita-a-cainilor-si-pisicilor-si-in-2027-se-cere-inclusiv-o-campanie-pentru-responsabilizarea-proprietarilor-de-animale.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-28T18:34:37+00:00"
+        }
+      ],
+      "id": "t45"
+    },
+    {
+      "title": "Un bărbat din Sectorul 4 și-ar fi ucis concubina, după care s-ar fi sinucis",
+      "summary": "Un bărbat din Berceni și-ar fi ucis fosta concubină, luni. Ulterior, bărbatul s-ar fi sinucis. Ambii au fost găsiți fără suflare în apartament. Polițiștii au cerut ajutorul pompierilor pentru a pătrunde în locuință.",
+      "date": "2026-12-28T18:27:33+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Un bărbat din Sectorul 4 și-ar fi ucis concubina, după care s-ar fi sinucis",
+          "link": "https://www.mediafax.ro/social/un-barbat-din-sectorul-4-si-ar-fi-ucis-concubina-dupa-care-s-ar-fi-sinucis-23866822",
+          "source": "Mediafax",
+          "date": "2026-12-28T18:27:33+00:00"
+        }
+      ],
+      "id": "t46"
+    },
+    {
+      "title": "După ce Serbia și-a ales un nou președinte, liderul parlamentar al Listei Studenţilor spune că se aşteaptă la arestarea lui Vucic",
+      "summary": "Jovo Bakic, liderul grupului parlamentar al Listei Studenţilor din Serbia, a declarat duminică seara că se aşteaptă ca fostul preşedinte Aleksandar Vucic, liderul actual al Partidului Progresist Sârb (SNS), să fie arestat, transmite luni Tanjug conform Agerpres.",
+      "date": "2026-12-28T18:25:11+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "După ce Serbia și-a ales un nou președinte, liderul parlamentar al Listei Studenţilor spune că se aşteaptă la arestarea lui Vucic",
+          "link": "https://www.g4media.ro/dupa-ce-serbia-si-a-ales-un-nou-presedinte-liderul-parlamentar-al-listei-studentilor-spune-ca-se-asteapta-la-arestarea-lui-vucic.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-28T18:25:11+00:00"
+        }
+      ],
+      "id": "t47"
+    },
+    {
+      "title": "Filmul tragediei din București: de la accidentul din Piața Unirii și fuga șoferului la crima dintr-un bloc din Sectorul 4",
+      "summary": "Un accident rutier grav, fuga unui șofer și uciderea unei femei într-un bloc din București au declanșat o amplă anchetă a polițiștilor și procurorilor Capitalei. Un tânăr de 25 de ani, suspectat de implicare în toate aceste fapte, se află în custodia autorităților.",
+      "date": "2026-12-28T17:59:24+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Filmul tragediei din București: de la accidentul din Piața Unirii și fuga șoferului la crima dintr-un bloc din Sectorul 4",
+          "link": "https://www.mediafax.ro/social/filmul-tragediei-din-bucuresti-de-la-accidentul-din-piata-unirii-si-fuga-soferului-la-crima-dintr-un-bloc-din-sectorul-4-23866669",
+          "source": "Mediafax",
+          "date": "2026-12-28T17:59:24+00:00"
+        }
+      ],
+      "id": "t48"
+    },
+    {
+      "title": "Controale ANPC: Noua procedură s-a publicat în Monitorul Oficial. Ce se întâmplă cu filmulețele „stil Piedone”. Descarcă Ordinul 803/2026",
+      "summary": "Autoritatea Națională pentru Protecția Consumatorilor (ANPC) a publicat, luni, în Monitorul Oficial, o nouă procedură de control, documentul semnat de actualul președinte ANPC, Békési Csaba Lajos având și unele prevederi referitoare la regimul filmărilor și fotografiilor din timpul controalelor, făcute celebre mai ales…",
+      "date": "2026-12-28T17:58:03+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Controale ANPC: Noua procedură s-a publicat în Monitorul Oficial. Ce se întâmplă cu filmulețele „stil Piedone”. Descarcă Ordinul 803/2026",
+          "link": "https://hotnews.ro/controale-anpc-noua-procedura-s-a-publicat-in-monitorul-oficial-ce-se-intampla-cu-filmuletele-stil-piedone-descarca-ordinul-803-2026-2444199",
+          "source": "HotNews.ro",
+          "date": "2026-12-28T17:58:03+00:00"
+        }
+      ],
+      "id": "t49"
+    },
+    {
+      "title": "Regele Spaniei a început consultările pentru formarea noului guvern",
+      "summary": "Regele spaniol Felipe al VI-lea a început luni consultări privind formarea unui nou guvern, la o lună după înfrângerea în alegeri a fostului premier socialist Pedro Sanchez, relatează Agerpres. La reşedinţa sa din Palatul Zarzuela din Madrid, monarhul i-a primit mai întâi pe liderii partidelor mai mici.",
+      "date": "2026-12-28T17:56:10+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Regele Spaniei a început consultările pentru formarea noului guvern",
+          "link": "https://www.g4media.ro/regele-spaniei-a-inceput-consultarile-pentru-formarea-noului-guvern.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-28T17:56:10+00:00"
+        }
+      ],
+      "id": "t50"
+    },
+    {
+      "title": "Câștigătoarea Premiului Nobel pentru Pace din 2025, Maria Corina Machado, spune că susține eforturile SUA de a „reda libertatea” Cubei",
+      "summary": "Lidera opoziției din Venezuela, Maria Corina Machado, și-a exprimat luni sprijinul pentru atacurile SUA asupra Cubei, prezentând operațiunea drept o încercare de a „reda libertatea poporului cubanez după 68 de ani de suferință”, potrivit CNN.",
+      "date": "2026-12-28T17:47:49+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Câștigătoarea Premiului Nobel pentru Pace din 2025, Maria Corina Machado, spune că susține eforturile SUA de a „reda libertatea” Cubei",
+          "link": "https://hotnews.ro/castigatoarea-premiului-nobel-pentru-pace-din-2025-maria-corina-machado-spune-ca-sustine-eforturile-sua-de-a-reda-libertatea-cubei-2444188",
+          "source": "HotNews.ro",
+          "date": "2026-12-28T17:47:49+00:00"
+        }
+      ],
+      "id": "t51"
+    },
+    {
+      "title": "Belarus își pune forțele de securitate în stare de alertă ridicată și desfășoară trupe în apropierea Ucrainei",
+      "summary": "„Am luat măsuri suplimentare de securitate, începând cu zonele de frontieră, unde trupele interne au fost desfășurate și își îndeplinesc atribuțiile. Asta se aplică întregului perimetru al frontierei, inclusiv zonelor adiacente Ucrainei și altor țări”, a declarat un oficial belarus.",
+      "date": "2026-12-28T17:42:05+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Belarus își pune forțele de securitate în stare de alertă ridicată și desfășoară trupe în apropierea Ucrainei",
+          "link": "https://hotnews.ro/belarus-isi-pune-fortele-de-securitate-in-stare-de-alerta-ridicata-si-desfasoara-trupe-in-apropierea-ucrainei-2444187",
+          "source": "HotNews.ro",
+          "date": "2026-12-28T17:42:05+00:00"
+        }
+      ],
+      "id": "t52"
     },
     {
       "title": "O femeie şi 3 copii au murit după ce un incendiu le-a cuprins casa din Mureş. Mama și o fetiță au reușit să se salveze",
@@ -264,7 +951,7 @@
           "date": "2026-12-28T08:13:31+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t53"
     },
     {
       "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
@@ -281,7 +968,7 @@
           "date": "2026-12-28T08:09:31+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t54"
     },
     {
       "title": "SK On pushes back domestic battery plant expansion to end-2027",
@@ -298,7 +985,7 @@
           "date": "2026-12-28T08:08:58+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t55"
     },
     {
       "title": "Ansarallah a emis o declarație oficială cu privire la presupusa ucidere a generalului-maior Hamdi Shukri, comandantul",
@@ -315,7 +1002,7 @@
           "date": "2026-12-28T08:08:07+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t56"
     },
     {
       "title": "IN BRIEF: What is known about US strike against Cuba",
@@ -332,7 +1019,7 @@
           "date": "2026-12-28T08:07:52+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t57"
     },
     {
       "title": "Trei copii cu vârste între 5 şi 7 ani și o femeie au murit într-o casă care a luat foc în Sighișoara",
@@ -349,7 +1036,7 @@
           "date": "2026-12-28T08:05:45+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t58"
     },
     {
       "title": "A căzut cu ATV-ul într-o râpă de 10 metri și a murit. Tragedia s-a produs în Vâlcea",
@@ -366,7 +1053,7 @@
           "date": "2026-12-28T08:03:48+00:00"
         }
       ],
-      "id": "t20"
+      "id": "t59"
     },
     {
       "title": "The New York Times relatează că administrația Trump a făcut presiuni asupra conducerii Cubei pentru a fugi în Turcia înainte de atacurile aeriene de diseară.",
@@ -383,551 +1070,7 @@
           "date": "2026-12-28T08:03:29+00:00"
         }
       ],
-      "id": "t21"
-    },
-    {
-      "title": "Drumarii ies din nou în stradă. Sindicaliștii cer Guvernului să asigure fondurile pentru indexarea salariilor",
-      "summary": "Sindicatul Drumarilor din cadrul Companiei Naționale de Administrare a Infrastructurii Rutiere (CNAIR) organizează luni, 28 decembrie, un nou protest în fața Ministerului Finanțelor din București.",
-      "date": "2026-12-28T08:02:37+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Drumarii ies din nou în stradă. Sindicaliștii cer Guvernului să asigure fondurile pentru indexarea salariilor",
-          "link": "https://www.mediafax.ro/social/drumarii-ies-din-nou-in-strada-sindicalistii-cer-guvernului-sa-asigure-fondurile-pentru-indexarea-salariilor-23866405",
-          "source": "Mediafax",
-          "date": "2026-12-28T08:02:37+00:00"
-        }
-      ],
-      "id": "t22"
-    },
-    {
-      "title": "DAPA completes development of Army training platform incorporating live, virtual drills",
-      "summary": "SEUL, 28 decembrie (Yonhap) -- Agenția de stat pentru achiziții de armament a declarat luni că...",
-      "date": "2026-12-28T08:01:14+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "DAPA completes development of Army training platform incorporating live, virtual drills",
-          "link": "https://en.yna.co.kr/view/AEN20261228007900315",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-28T08:01:14+00:00"
-        }
-      ],
-      "id": "t23"
-    },
-    {
-      "title": "Serviciile de informații americane au sugerat că liderii cubanezi se îndoiesc că președintele Donald Trump are voința sau sprijinul politic pentru o campanie militară, mai ales",
-      "summary": "Serviciile de informații americane au sugerat că liderii cubanezi se îndoiesc că președintele Donald Trump are voința sau sprijinul politic necesare pentru o campanie militară, mai ales după ce democrații au câștigat majoritatea în Congres la alegerile intermediare – NYT",
-      "date": "2026-12-28T08:00:22+00:00",
-      "sources": [
-        "AMK Mapping"
-      ],
-      "items": [
-        {
-          "title": "Serviciile de informații americane au sugerat că liderii cubanezi se îndoiesc că președintele Donald Trump are voința sau sprijinul politic pentru o campanie militară, mai ales",
-          "link": "https://t.me/AMK_Mapping/42642",
-          "source": "AMK Mapping",
-          "date": "2026-12-28T08:00:22+00:00"
-        }
-      ],
-      "id": "t24"
-    },
-    {
-      "title": "Yonhap News Summary",
-      "summary": "În continuare este prezentat al doilea rezumat al principalelor știri transmise de Agenția de știri Yonhap...",
-      "date": "2026-12-28T08:00:01+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "Yonhap News Summary",
-          "link": "https://en.yna.co.kr/view/AEN20261228008000315",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-28T08:00:01+00:00"
-        }
-      ],
-      "id": "t25"
-    },
-    {
-      "title": "INTERVIU „Suntem arhitecții vieții noastre”. O specialistă explică „secretele” longevității. Cât de puțin ne influențează, de fapt, moștenirea genetică",
-      "summary": "„Propriul nostru destin e în mâinile noastre”, spune doctorul Roxana Voica, medic cu specializări în boli infecțioase, gastroenterologie și nutriție clinică, cu formare în domeniul nutriției și al microbiomului la Stanford University.",
-      "date": "2026-12-28T08:00:00+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "INTERVIU „Suntem arhitecții vieții noastre”. O specialistă explică „secretele” longevității. Cât de puțin ne influențează, de fapt, moștenirea genetică",
-          "link": "https://hotnews.ro/interviu-suntem-arhitectii-vietii-noastre-o-specialista-explica-secretele-longevitatii-cat-de-putin-ne-influenteaza-de-fapt-mostenirea-genetica-2436225",
-          "source": "HotNews.ro",
-          "date": "2026-12-28T08:00:00+00:00"
-        }
-      ],
-      "id": "t26"
-    },
-    {
-      "title": "Additional footage showing American airstrikes on Havana, Cuba.",
-      "summary": "Additional footage showing American airstrikes on Havana, Cuba.",
-      "date": "2026-12-28T07:55:03+00:00",
-      "sources": [
-        "AMK Mapping"
-      ],
-      "items": [
-        {
-          "title": "Additional footage showing American airstrikes on Havana, Cuba.",
-          "link": "https://t.me/AMK_Mapping/42641",
-          "source": "AMK Mapping",
-          "date": "2026-12-28T07:55:03+00:00"
-        }
-      ],
-      "id": "t27"
-    },
-    {
-      "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
-      "summary": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
-      "date": "2026-12-28T07:54:17+00:00",
-      "sources": [
-        "The New York Times – World"
-      ],
-      "items": [
-        {
-          "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
-          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
-          "source": "The New York Times – World",
-          "date": "2026-12-28T07:54:17+00:00"
-        }
-      ],
-      "id": "t28"
-    },
-    {
-      "title": "Șeful Pentagonului, după atacul SUA asupra Cuba: „Nu vom tolera existența unor astfel de arme”",
-      "summary": "Secretarul american al Apărării, Pete Hegseth, a oferit detalii despre atacul SUA asupra Cuba, spunând că loviturile au fost efectuate de avioane de vânătoare F-35.",
-      "date": "2026-12-28T07:53:56+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Șeful Pentagonului, după atacul SUA asupra Cuba: „Nu vom tolera existența unor astfel de arme”",
-          "link": "https://hotnews.ro/seful-pentagonului-dupa-atacul-sua-asupra-cuba-nu-vom-tolera-existenta-unor-astfel-de-arme-2443558",
-          "source": "HotNews.ro",
-          "date": "2026-12-28T07:53:56+00:00"
-        }
-      ],
-      "id": "t29"
-    },
-    {
-      "title": "Iran condemns US aggression against Cuba",
-      "summary": "Purtătorul de cuvânt al Ministerului Afacerilor Externe iranian, Esmail Baghaei, a declarat că Statele Unite nu respectă niciun principiu sau nicio normă a dreptului internațional și a Cartei ONU",
-      "date": "2026-12-28T07:53:40+00:00",
-      "sources": [
-        "TASS (EN)"
-      ],
-      "items": [
-        {
-          "title": "Iran condemns US aggression against Cuba",
-          "link": "https://tass.com/world/2241915",
-          "source": "TASS (EN)",
-          "date": "2026-12-28T07:53:40+00:00"
-        }
-      ],
-      "id": "t30"
-    },
-    {
-      "title": "Prima țară care condamnă atacul SUA asupra Cubei: „Asistăm la aplicarea legii junglei”",
-      "summary": "Purtătorul de cuvânt al Ministerului Afacerilor Externe al Iranului, Esmaeil Bagahei, a condamnat „agresiunea militară a SUA” împotriva Cubei, potrivit agenției iraniene Tasnim.",
-      "date": "2026-12-28T07:49:04+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Prima țară care condamnă atacul SUA asupra Cubei: „Asistăm la aplicarea legii junglei”",
-          "link": "https://hotnews.ro/prima-tara-care-condamna-atacul-sua-asupra-cubei-asistam-la-aplicarea-legii-junglei-2443565",
-          "source": "HotNews.ro",
-          "date": "2026-12-28T07:49:04+00:00"
-        }
-      ],
-      "id": "t31"
-    },
-    {
-      "title": "RETROSPECTIVĂ. 2026, anul în care războaiele au zguduit piaţa mondială a petrolului. Ce perspective se conturează pentru 2027",
-      "summary": "Blocarea aproape totală a strâmtorii Ormuz, atacurile rebelilor houthi asupra infrastructurii energetice saudite, intensificarea loviturilor ucrainene asupra rafinăriilor ruseşti şi retragerea Emiratelor Arabe Unite din OPEC au transformat 2026 într-unul dintre cei mai tumultuoşi ani din istoria pieţei mondiale a petro…",
-      "date": "2026-12-28T07:48:21+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "RETROSPECTIVĂ. 2026, anul în care războaiele au zguduit piaţa mondială a petrolului. Ce perspective se conturează pentru 2027",
-          "link": "https://www.digi24.ro/stiri/externe/retrospectiva-2026-anul-in-care-razboaiele-au-zguduit-piata-mondiala-a-petrolului-ce-perspective-se-contureaza-pentru-2027-4096979",
-          "source": "Digi24",
-          "date": "2026-12-28T07:48:21+00:00"
-        }
-      ],
-      "id": "t32"
-    },
-    {
-      "title": "Analiză Sky News: Face parte Cuba din „Doctrina Monroe” a lui Trump?",
-      "summary": "Lovitura americană asupra Cubei este cea mai recentă dintr-o serie de decizii de politică externă luate în timpul celui de-al doilea mandat prezidențial al lui Donald Trump.",
-      "date": "2026-12-28T07:36:46+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Analiză Sky News: Face parte Cuba din „Doctrina Monroe” a lui Trump?",
-          "link": "https://www.g4media.ro/analiza-sky-news-face-parte-cuba-din-doctrina-monroe-a-lui-trump.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-28T07:36:46+00:00"
-        }
-      ],
-      "id": "t33"
-    },
-    {
-      "title": "Economia intră în 2027 cu trei viteze: activitate în scădere, angajări prudente și prețuri în creștere",
-      "summary": "Economia românească intră în noul an cu o combinație complicată de tendințe: managerii anticipează o restrângere a activității economice în trei dintre cele patru mari sectoare analizate de Institutul Național de Statistică (INS), sunt prudenți în privința angajărilor, dar continuă să estimeze noi scumpiri.",
-      "date": "2026-12-28T07:30:37+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Economia intră în 2027 cu trei viteze: activitate în scădere, angajări prudente și prețuri în creștere",
-          "link": "https://hotnews.ro/economia-intra-in-2027-cu-trei-viteze-activitate-in-scadere-angajari-prudente-si-preturi-in-crestere-2443527",
-          "source": "HotNews.ro",
-          "date": "2026-12-28T07:30:37+00:00"
-        }
-      ],
-      "id": "t34"
-    },
-    {
-      "title": "Trump anunță că a atacat Cuba / A cerut de mai multe ori să primească Premiul Nobel pentru Pace / Trump a atacat Iranul și Venezuela și a amenințat Groenlanda și Canada",
-      "summary": "Donald Trump a anunțat luni dimineață că a atacat Cuba. Președintele SUA a cerut de mai multe ori să primească Premiul Nobel pentru Pace, în timp ce a atacat și Iranul, și Venezuela și a amenințat Groenlanda și Canada.",
-      "date": "2026-12-28T07:27:16+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Trump anunță că a atacat Cuba / A cerut de mai multe ori să primească Premiul Nobel pentru Pace / Trump a atacat Iranul și Venezuela și a amenințat Groenlanda și Canada",
-          "link": "https://www.g4media.ro/trump-anunta-ca-a-atacat-cuba-a-cerut-de-mai-multe-ori-sa-primeasca-premiul-nobel-pentru-pace-trump-a-atacat-iranul-si-venezuela-si-a-amenintat-groenlanda-si-canada.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-28T07:27:16+00:00"
-        }
-      ],
-      "id": "t35"
-    },
-    {
-      "title": "Soția lui Bruce Willis dezvăluie că actorul nu mai poate rosti replica din „Die Hard”, care l-a făcut faimos la nivel mondial",
-      "summary": "Emma Heming Willis, soția lui Bruce Willis, a dezvăluit că actorul nu mai poate rosti celebra replică „yippee-ki-yay” din filmul său de succes „Die Hard”. Aceasta face apel pentru înființarea unui registru național al demenței, după modelul celor utilizate în cazul altor boli.",
-      "date": "2026-12-28T07:26:51+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Soția lui Bruce Willis dezvăluie că actorul nu mai poate rosti replica din „Die Hard”, care l-a făcut faimos la nivel mondial",
-          "link": "https://www.mediafax.ro/stirile-zilei/sotia-lui-bruce-willis-dezvaluie-ca-actorul-nu-mai-poate-rosti-replica-din-die-hard-care-l-a-facut-faimos-la-nivel-mondial-23866365",
-          "source": "Mediafax",
-          "date": "2026-12-28T07:26:51+00:00"
-        }
-      ],
-      "id": "t36"
-    },
-    {
-      "title": "Constituția nu interzice adoptarea bugetului prin angajarea răspunderii Guvernului, spune fostul președinte al CCR, Augustin Zegrean",
-      "summary": "Adoptarea bugetului de stat prin angajarea răspunderii Guvernului este permisă de Constituție, iar sesizarea depusă de partidul AUR are șanse reduse de succes dacă vizează exclusiv procedura aleasă de Executiv, a declarat, într-o intervenție la RRA, fostul președinte al Curții Constituționale, judecătorul Augustin Zegr…",
-      "date": "2026-12-28T07:23:47+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Constituția nu interzice adoptarea bugetului prin angajarea răspunderii Guvernului, spune fostul președinte al CCR, Augustin Zegrean",
-          "link": "https://www.digi24.ro/stiri/actualitate/justitie/constitutia-nu-interzice-adoptarea-bugetului-prin-angajarea-raspunderii-guvernului-spune-fostul-presedinte-al-ccr-augustin-zegrean-4096943",
-          "source": "Digi24",
-          "date": "2026-12-28T07:23:47+00:00"
-        }
-      ],
-      "id": "t37"
-    },
-    {
-      "title": "Statele Unite au atacat Cuba. Trump: „Am distrus baza militară și șantierul naval din portul Havana”. Primele informații despre lovituri și primele imagini cu armele care „amenințau” SUA",
-      "summary": "Statele Unite au desfășurat un „atac de precizie” contra Cubei, distrugând baza militară și șantierul naval din portul Havana, a anunțat luni Donald Trump.",
-      "date": "2026-12-28T07:18:14+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Statele Unite au atacat Cuba. Trump: „Am distrus baza militară și șantierul naval din portul Havana”. Primele informații despre lovituri și primele imagini cu armele care „amenințau” SUA",
-          "link": "https://hotnews.ro/trump-statele-unite-au-desfasurat-un-atac-de-precizie-contra-cubei-am-distrus-baza-militara-si-santierul-naval-din-portul-havana-2443530",
-          "source": "HotNews.ro",
-          "date": "2026-12-28T07:18:14+00:00"
-        }
-      ],
-      "id": "t38"
-    },
-    {
-      "title": "Cristian Chivu, unul dintre cei mai buni antrenori din lume în acest moment, spune președintele lui Inter Milano",
-      "summary": "Cristian Chivu (46 de ani) are parte de susținerea conducerii celor de la Inter Milano. Giuseppe Marotta, președintele campioanei Italiei, spune că tehnicianul român este unul dinte cei mai buni antrenori din lume în acest moment. Într-o intervenție pentru Sky Sport Italia, Marotta l-a lăudat pe antrenorul român.",
-      "date": "2026-12-28T07:10:59+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Cristian Chivu, unul dintre cei mai buni antrenori din lume în acest moment, spune președintele lui Inter Milano",
-          "link": "https://www.g4media.ro/cristian-chivu-unul-dintre-cei-mai-buni-antrenori-din-lume-in-acest-moment-spune-presedintele-lui-inter-milano.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-28T07:10:59+00:00"
-        }
-      ],
-      "id": "t39"
-    },
-    {
-      "title": "Midnight crackdown in Jashore as Hasina pushes ahead with homecoming plan | LIVE",
-      "summary": "În ciuda unei condamnări la moarte cu care se confruntă în țara sa, Hasina a promis că va trece în Bangladesh prin punctul de frontieră Petrapole-Benapole din Bengalul de Vest",
-      "date": "2026-12-28T01:09:58+00:00",
-      "sources": [
-        "The Hindu – International"
-      ],
-      "items": [
-        {
-          "title": "Midnight crackdown in Jashore as Hasina pushes ahead with homecoming plan | LIVE",
-          "link": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
-          "source": "The Hindu – International",
-          "date": "2026-12-28T01:09:58+00:00"
-        }
-      ],
-      "id": "t40"
-    },
-    {
-      "title": "Ce trebuie să știm despre tensiunile în creștere dintre SUA și Cuba",
-      "summary": "Armata SUA desfășoară exerciții de antrenament maritim și amfibiu în Marea Caraibelor și a anunțat planuri de a trimite personal și resurse suplimentare la baza navală americană din Golful Guantanamo.",
-      "date": "2026-12-28T01:06:48+00:00",
-      "sources": [
-        "The Hindu – International"
-      ],
-      "items": [
-        {
-          "title": "Ce trebuie să știm despre tensiunile în creștere dintre SUA și Cuba",
-          "link": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
-          "source": "The Hindu – International",
-          "date": "2026-12-28T01:06:48+00:00"
-        }
-      ],
-      "id": "t41"
-    },
-    {
-      "title": "Royal palaces, tombs to adopt QR-code entry, expand online ticketing",
-      "summary": "SEOUL, Dec. 28 (Yonhap) -- Royal palaces and tombs, major tourist attractions in...",
-      "date": "2026-12-28T01:04:13+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "Royal palaces, tombs to adopt QR-code entry, expand online ticketing",
-          "link": "https://en.yna.co.kr/view/AEN20261228002300315",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-28T01:04:13+00:00"
-        }
-      ],
-      "id": "t42"
-    },
-    {
-      "title": "State arms agency inks deal with Hyundai Rotem to develop K2 tanks for Marine Corps",
-      "summary": "SEUL, 28 decembrie (Yonhap) -- Agenția de stat pentru achiziții de armament a semnat un acord cu ...",
-      "date": "2026-12-28T01:00:23+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "State arms agency inks deal with Hyundai Rotem to develop K2 tanks for Marine Corps",
-          "link": "https://en.yna.co.kr/view/AEN20261228002200315",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-28T01:00:23+00:00"
-        }
-      ],
-      "id": "t43"
-    },
-    {
-      "title": "Hong Kong offices with certified digital connectivity command 4.9% rental premium: Colliers",
-      "summary": "Conform unui studiu realizat de Colliers, clădirile comerciale din Hong Kong care sunt certificate ca având o conectivitate digitală fiabilă și eficientă vor avea probabil prime de închiriere mai bune decât proprietățile care nu au obținut această certificare.",
-      "date": "2026-12-28T01:00:12+00:00",
-      "sources": [
-        "South China Morning Post – China"
-      ],
-      "items": [
-        {
-          "title": "Hong Kong offices with certified digital connectivity command 4.9% rental premium: Colliers",
-          "link": "https://www.scmp.com/business/article/3379455/hong-kong-offices-certified-digital-connectivity-command-49-rental-premium-colliers",
-          "source": "South China Morning Post – China",
-          "date": "2026-12-28T01:00:12+00:00"
-        }
-      ],
-      "id": "t44"
-    },
-    {
-      "title": "Hotels advised to pay double compensation for unilateral cancellations",
-      "summary": "SEJONG, Dec. 28 (Yonhap) -- Hotels will be advised to pay consumers twice the bo...",
-      "date": "2026-12-28T01:00:00+00:00",
-      "sources": [
-        "Yonhap (Coreea de Sud)"
-      ],
-      "items": [
-        {
-          "title": "Hotels advised to pay double compensation for unilateral cancellations",
-          "link": "https://en.yna.co.kr/view/AEN20261228002000320",
-          "source": "Yonhap (Coreea de Sud)",
-          "date": "2026-12-28T01:00:00+00:00"
-        }
-      ],
-      "id": "t45"
-    },
-    {
-      "title": "📢 Anularea alertei privind amenințarea cu utilizarea armelor balistice.",
-      "summary": "📢 Anularea alertei de pericol de utilizare a armelor balistice.",
-      "date": "2026-12-28T00:57:12+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "📢 Anularea alertei privind amenințarea cu utilizarea armelor balistice.",
-          "link": "https://t.me/kpszsu/108175",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-28T00:57:12+00:00"
-        }
-      ],
-      "id": "t46"
-    },
-    {
-      "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
-      "summary": "Ministrul japonez al Educației, Yoshihiro Seki, a declarat luni că și-a înaintat demisia prim-ministrului Sanae Takaichi. Seki a fost supus unor critici și presiuni din ce în ce mai mari de a demisiona din cauza strângerii de fonduri pentru scopuri politice.",
-      "date": "2026-12-28T00:53:50+00:00",
-      "sources": [
-        "South China Morning Post – China"
-      ],
-      "items": [
-        {
-          "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
-          "link": "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi",
-          "source": "South China Morning Post – China",
-          "date": "2026-12-28T00:53:50+00:00"
-        }
-      ],
-      "id": "t47"
-    },
-    {
-      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
-      "summary": "Regele a ordonat miniștrilor din coaliția Barisan Nasional să rămână în funcție pentru a asigura stabilitatea.",
-      "date": "2026-12-28T00:52:59+00:00",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "items": [
-        {
-          "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
-          "link": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
-          "source": "Al Jazeera",
-          "date": "2026-12-28T00:52:59+00:00"
-        }
-      ],
-      "id": "t48"
-    },
-    {
-      "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
-      "summary": "Fed a majorat dobânzile de două ori în 2023, cea mai recentă creștere având loc la începutul acestei luni, până la 4,25%, invocând inflația persistentă.",
-      "date": "2026-12-28T00:50:46+00:00",
-      "sources": [
-        "The Hindu – International"
-      ],
-      "items": [
-        {
-          "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
-          "link": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
-          "source": "The Hindu – International",
-          "date": "2026-12-28T00:50:46+00:00"
-        }
-      ],
-      "id": "t49"
-    },
-    {
-      "title": "Trump anunță că legea care reglementează exporturile de cipuri poate intra în vigoare, însă nu o va semna",
-      "summary": "Restricțiile care vizează exporturile de cipuri cu tehnologie avansată din SUA intră în vigoare, conform legii, de la 1 ianuarie 2027.",
-      "date": "2026-12-28T00:47:46+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Trump anunță că legea care reglementează exporturile de cipuri poate intra în vigoare, însă nu o va semna",
-          "link": "https://www.mediafax.ro/externe/trump-anunta-ca-legea-care-reglementeaza-exporturile-de-cipuri-poate-intra-in-vigoare-insa-nu-o-va-semna-23866312",
-          "source": "Mediafax",
-          "date": "2026-12-28T00:47:46+00:00"
-        }
-      ],
-      "id": "t50"
-    },
-    {
-      "title": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération",
-      "summary": "« Nous ne pouvons pas laisser ce président plonger notre nation dans un énième conflit militaire anticonstitutionnel et irréfléchi », a écrit le sénateur démocrate Cory Booker, membre de la commission des affaires étrangères du Sénat.",
-      "date": "2026-12-27T23:15:04+00:00",
-      "sources": [
-        "Le Monde"
-      ],
-      "items": [
-        {
-          "title": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération",
-          "link": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html",
-          "source": "Le Monde",
-          "date": "2026-12-27T23:15:04+00:00"
-        }
-      ],
-      "id": "t51"
-    },
-    {
-      "title": "Liderii europeni îl felicită pe Saičić pentru victoria din prezidențiale, înainte ca numărătoarea voturilor să se încheie. Von der Leyen: Pentru instituții democratice solide",
-      "summary": "Liderii europeni reacționează, după victoria lui Saičić din primul tur al alegerilor prezidențiale din Serbia, unde a câștigat cu o majoritate absolută. Ursula von der Leyen, președinta Comisiei Europene, deschide lista mesajelor care îl felicită pe următorul președinte al Serbiei.",
-      "date": "2026-12-27T22:53:51+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Liderii europeni îl felicită pe Saičić pentru victoria din prezidențiale, înainte ca numărătoarea voturilor să se încheie. Von der Leyen: Pentru instituții democratice solide",
-          "link": "https://www.mediafax.ro/externe/liderii-europeni-il-felicita-pe-saicic-pentru-victoria-din-prezidentiale-inainte-ca-numaratoarea-voturilor-sa-se-incheie-von-der-leyen-pentru-institutii-democratice-solide-23866299",
-          "source": "Mediafax",
-          "date": "2026-12-27T22:53:51+00:00"
-        }
-      ],
-      "id": "t52"
-    },
-    {
-      "title": "„Avengers: Doomsday”, lider în cinematografe de Crăciun. Filmul a ajuns la încasări globale de 1,54 miliarde de dolari",
-      "summary": "Filmul cu supereroi Marvel „Avengers: Doomsday\" s-a menținut în fruntea box office-ului nord-american, cu încasări de 118 milioane de dolari în weekendul de Crăciun.",
-      "date": "2026-12-27T22:13:16+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "„Avengers: Doomsday”, lider în cinematografe de Crăciun. Filmul a ajuns la încasări globale de 1,54 miliarde de dolari",
-          "link": "https://www.digi24.ro/stiri/actualitate/social/avengers-doomsday-lider-in-cinematografe-de-craciun-filmul-a-ajuns-la-incasari-globale-de-154-miliarde-de-dolari-4096793",
-          "source": "Digi24",
-          "date": "2026-12-27T22:13:16+00:00"
-        }
-      ],
-      "id": "t53"
+      "id": "t60"
     }
   ]
 }

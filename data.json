@@ -1,117 +1,180 @@
 {
   "news": [
     {
-      "title": "SUA au lansat un atac militar de precizie împotriva Cubei",
-      "summary": "Statele Unite au efectuat un atac militar vizând o instalație militară și un șantier naval din portul Havana, președintele Donald Trump afirmând că operațiunea a distrus un program ofensiv de drone și rachete. Liderul american a avertizat că represaliile vor fi întâmpinate cu o forță copleșitoare, în timp ce comunitatea internațională a început să reacționeze, Iranul condamnând ferm acțiunea Washingtonului.",
+      "title": "Statele Unite au lansat atacuri aeriene în Cuba; Havana și liderii internaționali reacționează",
+      "summary": "Președintele SUA, Donald Trump, a anunțat un atac militar de precizie asupra unor ținte din Cuba, vizând facilități militare și industriale din Havana. Liderul cubanez Miguel Diaz-Canel a acuzat Washingtonul de dorința de „exterminare”, în timp ce autoritățile cubaneze au cerut reuniuni de urgență la ONU. Liderii europeni au cerut respectarea dreptului internațional, iar MAE român a transmis că România susține aspirațiile de pace și este pregătită să ofere asistență consulară.",
       "category": "externe",
-      "importance": 9,
+      "importance": 10,
       "status": "confirmed",
-      "date": "2026-12-28T08:13:09+00:00",
+      "date": "2026-12-28T19:10:47+00:00",
       "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/mapamond/presedintele-cubanez-miguel-diaz-canel-acuza-sua-ca-vor-exterminarea-tarii-sale-fie-ca-viitorul-poporului-nostru-sa-nu-fie-moartea-4098061"
+        },
+        {
+          "name": "TASS (EN)",
+          "kind": "rss",
+          "link": "https://tass.com/world/2242477"
+        },
         {
           "name": "Digi24",
           "kind": "rss",
           "link": "https://www.digi24.ro/stiri/externe/trump-anunta-ca-sua-au-lansat-un-atac-de-precizie-impotriva-cubei-4096959"
         },
         {
-          "name": "The New York Times – World",
+          "name": "Kyiv Independent",
           "kind": "rss",
-          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
-        },
-        {
-          "name": "TASS (EN)",
-          "kind": "rss",
-          "link": "https://tass.com/world/2241931"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/sua-au-atacat-cuba-ce-stim-pana-acum-despre-loviturile-americane-si-amenintarile-lui-donald-trump-23866404"
+          "link": "https://kyivindependent.com/european-leaders-condemn-us-attack-on-cuba-ukraine-highlights-havanas-support-for-russia/"
         }
       ],
       "ai": true
     },
     {
-      "title": "Președintele Nicușor Dan l-a felicitat pe noul președinte al Serbiei",
-      "summary": "Președintele României, Nicușor Dan, i-a transmis un mesaj de felicitare noului președinte ales al Serbiei, Radomir Saičić. Șeful statului l-a invitat la București în 2027 pentru a deschide un nou capitol în relațiile bilaterale și a reafirmat sprijinul pentru parcursul european al Serbiei.",
-      "category": "România",
-      "importance": 7,
+      "title": "Vladimir Putin a recunoscut că o rachetă rusă a pătruns în spațiul aerian al Finlandei",
+      "summary": "Președintele rus Vladimir Putin a recunoscut într-o convorbire cu omologul său finlandez, Alexander Stubb, că o rachetă de croazieră rusă a intrat în spațiul aerian al Finlandei, prezentând scuze și calificând incidentul drept o eroare tehnică. Evenimentul a amplificat discuțiile în Europa privind starea de pregătire a populației în fața unor posibile incidente de securitate.",
+      "category": "securitate",
+      "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-28T08:11:13+00:00",
+      "date": "2026-12-28T19:01:00+00:00",
       "sources": [
         {
-          "name": "Digi24",
+          "name": "EUobserver",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/mesajul-lui-nicusor-dan-dupa-alegerile-prezidentiale-din-serbia-presedintele-l-a-invitat-pe-radomir-saicic-la-bucuresti-4096999"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/politic/nicusor-dan-il-invita-in-romania-pe-noul-presedinte-al-serbiei-mesajul-transmis-liderului-de-la-belgrad-23866397"
+          "link": "https://euobserver.com/261892/seven-litres-of-water-a-few-batteries-and-plenty-of-questions/"
         },
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/nicusor-dan-il-felicita-pe-presedinte-ales-al-serbiei-radomir-saicic-as-fi-incantat-sa-va-primesc-in-romania-anul-viitor-in-2027-pentru-a-deschide-un-nou-capitol-in-relatiile-noastre-bila.html"
+          "link": "https://www.g4media.ro/in-cazul-finlandei-putin-recunoaste-incidentul-cu-racheta-de-croaziera-care-a-invadat-spatiul-aerian-al-acestei-tari-facem-tot-posibilul-pentru-ca-astfel-de-incidente-sa-nu-se-mai-repete-in.html"
+        },
+        {
+          "name": "Le Monde",
+          "kind": "rss",
+          "link": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Presiunile Moscovei asupra Serbiei, Armeniei și Republicii Moldova",
-      "summary": "O analiză publicată de presa internațională arată că Serbia, Armenia și Republica Moldova resimt din plin riscurile și consecințele economice și politice ale încercărilor de a se distanța de sfera de influență a Kremlinului.",
-      "category": "securitate",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-28T07:57:14+00:00",
+      "title": "Guvernul României a aprobat o contribuție de 300 de milioane de lei pentru înarmarea Ucrainei",
+      "summary": "Executivul de la București a aprobat, într-o ședință extraordinară, o contribuție de 300 de milioane de lei la mecanismul NATO de achiziție de armament pentru Ucraina. De asemenea, au fost suplimentate bugetele mai multor ministere din Fondul de rezervă bugetară.",
+      "category": "România",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-28T18:39:52+00:00",
       "sources": [
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/new-york-times-scaparea-din-stransa-imbratisare-a-moscovei-serbia-armenia-si-republica-moldova-simt-tot-mai-mult-pretul-distantarii-de-kremlin.html"
+          "link": "https://www.g4media.ro/guvernul-psd-luca-niculescu-a-suplimentat-in-sedinta-de-luni-bugetele-a-cinci-ministere-cea-mai-mare-suma-merge-catre-programele-nationale-de-investitii-in-comunitatile-locale-banii-sunt-alocati-d.html"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/politic/guvernul-aloca-300-de-milioane-de-lei-pentru-arme-destinate-ucrainei-si-imparte-peste-17-miliarde-de-lei-din-fondul-de-rezerva-23866841"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/guvernul-intra-in-sedinta-extraordinara-incepand-cu-ora-1830-4097901"
         }
       ],
       "ai": true
     },
     {
-      "title": "Germania a aprobat un nivel record de exporturi de armament în 2026",
-      "summary": "Guvernul federal german a aprobat în 2026 exporturi de armament în valoare de 20,71 miliarde de euro, cel mai ridicat nivel din istorie. Cel mai mare beneficiar al acestor livrări rămâne Ucraina, în timp ce exporturile către Israel continuă să genereze controverse.",
+      "title": "Un nou schimb de prizonieri între Ucraina și Rusia, programat pentru 30 decembrie",
+      "summary": "Aproximativ 700 de prizonieri de război ucraineni urmează să se întoarcă în Ucraina pe 30 decembrie, în cadrul unui nou schimb negociat cu partea rusă.",
+      "category": "război",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-28T18:18:17+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/700-de-prizonieri-ucraineni-de-razboi-ar-urma-sa-fie-eliberati-pe-30-decembrie-in-cadrul-unui-nou-schimb-cu-rusia-23866836"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Ambasadorul Rusiei la București susține că NATO reprezintă o amenințare pentru România",
+      "summary": "Ambasada Federației Ruse la București a publicat declarații ale ambsadorului Vladimir Lipaev în care acesta afirmă că NATO este un bloc agresiv și că apartenența României la Alianța Nord-Atlantică ar reprezenta o amenințare pentru țară.",
       "category": "securitate",
       "importance": 7,
       "status": "single",
-      "date": "2026-12-28T07:54:52+00:00",
-      "sources": [
-        {
-          "name": "Tagesschau (DE)",
-          "kind": "rss",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Tragedie în Mureș: O femeie și trei copii au murit într-un incendiu",
-      "summary": "O femeie de aproximativ 50 de ani și trei copii cu vârste între 5 și 7 ani și-au pierdut viața în urma unui incendiu violent izbucnit la o locuință din localitatea Angofa, județul Mureș. Mama copiilor și o altă fetiță au reușit să se salveze și au fost transportate la spital cu arsuri.",
-      "category": "România",
-      "importance": 6,
-      "status": "confirmed",
-      "date": "2026-12-28T08:13:31+00:00",
+      "date": "2026-12-28T18:41:04+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/o-femeie-si-3-copii-sunt-cautati-de-pompieri-dupa-ce-un-incendiu-le-a-cuprins-casa-din-mures-in-locuinta-se-aflau-6-persoane-4096871"
-        },
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/tupeu-rusesc-ambasadorul-rusiei-la-bucuresti-declara-ca-tocmai-nato-reprezinta-o-amenintare-pentru-romania-4098007"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Belarus își pune forțele de securitate în stare de alertă la frontiera cu Ucraina",
+      "summary": "Autoritățile din Belarus au anunțat luarea unor măsuri suplimentare de securitate și desfășurarea de trupe de-a lungul întregului perimetru al frontierei, inclusiv în zonele adiacente Ucrainei.",
+      "category": "securitate",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-28T17:42:05+00:00",
+      "sources": [
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/trei-copii-cu-varste-intre-5-si-7-ani-si-o-femeie-au-murit-intr-o-casa-care-a-luat-foc-in-sighisoara-2443587"
+          "link": "https://hotnews.ro/belarus-isi-pune-fortele-de-securitate-in-stare-de-alerta-ridicata-si-desfasoara-trupe-in-apropierea-ucrainei-2444187"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Atac cibernetic asupra editurii Springer Nature",
+      "summary": "Un incident cibernetic a perturbat accesul la sute de reviste științifice publicate de Springer Nature, deși compania a precizat că nu există dovezi că documentele de cercetare ar fi fost compromise.",
+      "category": "cyber",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-28T18:59:00+00:00",
+      "sources": [
+        {
+          "name": "The Record (cyber)",
+          "kind": "rss",
+          "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Crimă urmată de sinucidere în Sectorul 4 din București",
+      "summary": "O femeie de 49 de ani și fostul său concubin au fost găsiți morți într-un apartament din Sectorul 4 al Capitalei, ancheta fiind preluată de Serviciul Omoruri în urma unei sesizări făcute de fiica victimei.",
+      "category": "România",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-28T18:44:35+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/social/un-barbat-si-o-femeie-gasiti-morti-intr-un-apartament-din-bucuresti-fiica-femeii-alertase-politia-dupa-ce-mama-sa-fusese-amenintata-23866833"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/social/un-barbat-din-sectorul-4-si-ar-fi-ucis-concubina-dupa-care-s-ar-fi-sinucis-23866822"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/social/filmul-tragediei-din-bucuresti-de-la-accidentul-din-piata-unirii-si-fuga-soferului-la-crima-dintr-un-bloc-din-sectorul-4-23866669"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-28T08:14:40.028482+00:00",
+  "script_run_time": "2026-12-28T19:13:15.828016+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -123,31 +186,31 @@
   "stats": {
     "sources_ok": 34,
     "sources_total": 46,
-    "candidates": 43,
+    "candidates": 45,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 19,
+        "found": 20,
         "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 16,
+        "found": 19,
         "used": 6
       },
       "South Front": {
         "ok": true,
-        "found": 6,
-        "used": 3
+        "found": 7,
+        "used": 6
       },
       "Kiber Boroshno": {
         "ok": true,
-        "found": 18,
+        "found": 19,
         "used": 6
       },
       "BBC News – World": {
         "ok": true,
-        "found": 22,
+        "found": 23,
         "used": 6
       },
       "The Guardian – World": {
@@ -166,9 +229,9 @@
         "used": 6
       },
       "Euronews": {
-        "ok": true,
-        "found": 40,
-        "used": 6
+        "ok": false,
+        "found": 0,
+        "used": 0
       },
       "Kyiv Independent": {
         "ok": true,
@@ -193,22 +256,22 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 2
+        "used": 5
       },
       "The Record (cyber)": {
         "ok": true,
         "found": 5,
-        "used": 0
+        "used": 5
       },
       "The Moscow Times": {
         "ok": true,
         "found": 40,
-        "used": 2
+        "used": 6
       },
       "Meduza (EN)": {
         "ok": true,
         "found": 30,
-        "used": 0
+        "used": 6
       },
       "TASS (EN)": {
         "ok": true,
@@ -221,9 +284,9 @@
         "used": 0
       },
       "France 24 (EN)": {
-        "ok": false,
-        "found": 0,
-        "used": 0
+        "ok": true,
+        "found": 24,
+        "used": 6
       },
       "Le Monde": {
         "ok": true,
@@ -238,7 +301,7 @@
       "EUobserver": {
         "ok": true,
         "found": 20,
-        "used": 3
+        "used": 6
       },
       "Tagesschau (DE)": {
         "ok": true,
@@ -318,7 +381,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 5
       },
       "South China Morning Post – China": {
         "ok": true,
@@ -328,12 +391,12 @@
       "The Diplomat (Asia-Pacific/security)": {
         "ok": true,
         "found": 40,
-        "used": 1
+        "used": 6
       },
       "Asia Times": {
         "ok": true,
         "found": 20,
-        "used": 5
+        "used": 6
       },
       "Yonhap (Coreea de Sud)": {
         "ok": true,
