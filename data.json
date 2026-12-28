@@ -1,181 +1,117 @@
 {
   "news": [
     {
-      "title": "Evaluare occidentală privind armata Rusiei și vizita lui Putin în Herson",
-      "summary": "Oficialii occidentali susțin că Rusia folosește tancuri din perioada de după al Doilea Război Mondial, în timp ce Vladimir Putin a efectuat o vizită la trupele ruse dintr-un sediu militar din Herson.",
-      "category": "război",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-28T01:12:39.458875+00:00",
-      "sources": [
-        {
-          "name": "CNN – Top Stories",
-          "kind": "rss",
-          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Tensiuni în creștere între SUA și Cuba: Poziția lui Donald Trump și mutări militare",
-      "summary": "Donald Trump a declarat că SUA au șansa de a elibera Cuba și a prezentat armamentul cubanez drept o amenințare directă, în timp ce armata americană a repoșitionat avioane în Floride și planifică întărirea bazei din Guantanamo, stârnind opoziția unor parlamentari americani.",
+      "title": "SUA au lansat un atac militar de precizie împotriva Cubei",
+      "summary": "Statele Unite au efectuat un atac militar vizând o instalație militară și un șantier naval din portul Havana, președintele Donald Trump afirmând că operațiunea a distrus un program ofensiv de drone și rachete. Liderul american a avertizat că represaliile vor fi întâmpinate cu o forță copleșitoare, în timp ce comunitatea internațională a început să reacționeze, Iranul condamnând ferm acțiunea Washingtonului.",
       "category": "externe",
-      "importance": 8,
+      "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-28T01:06:48+00:00",
-      "sources": [
-        {
-          "name": "The Hindu – International",
-          "kind": "rss",
-          "link": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/trump-avem-sansa-de-a-elibera-cuba-comunitatea-caraibelor-s-a-oferit-sa-medieze-discutiile-dintre-sua-si-cuba-23866308"
-        },
-        {
-          "name": "Le Monde",
-          "kind": "rss",
-          "link": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Radomir Saičić a câștigat alegerile prezidențiale din Serbia din primul tur",
-      "summary": "Candidatul susținut de mișcarea „Lista Studenților”, Radomir Saičić, a câștigat alegerile prezidențiale anticipate din Serbia cu o majoritate absolută de 86,6% din voturi, marcată de o prezență redusă și urmată de mesajele de felicitare ale liderilor europeni și ale fostului președinte Aleksandar Vučić.",
-      "category": "politică",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-27T22:53:51+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/liderii-europeni-il-felicita-pe-saicic-pentru-victoria-din-prezidentiale-inainte-ca-numaratoarea-voturilor-sa-se-incheie-von-der-leyen-pentru-institutii-democratice-solide-23866299"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/alegerile-din-serbia-radomir-saicic-castigator-al-alegerilor-prezidentiale-sondaj-4096705"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/cine-este-radomir-saicic-urmatorul-presedinte-al-serbiei-candidatul-listei-studentilor-are-65-de-ani-23866297"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/prima-reactie-a-lui-aleksandar-vucic-dupa-ce-a-aflat-carui-candidat-ii-va-preda-mandatul-de-la-carma-serbiei-cetatenii-serbiei-au-raspuns-cu-seriozitate-si-responsabilitate-23866295"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Obiectul aerian doborât în Finlanda a fost o rachetă rusească Kh-101",
-      "summary": "Poliția din Finlanda a confirmat la finalul anchetei tehnice că obiectul neidentificat doborât deasupra teritoriului finlandez a fost o rachetă de croazieră rusească de tip Kh-101.",
-      "category": "securitate",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-27T21:21:43+00:00",
+      "date": "2026-12-28T08:13:09+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/ue/rezultatul-anchetei-tehnice-dupa-prabusirea-rachetei-din-finlanda-cui-apartinea-obiectul-aerian-doborat-4096753"
+          "link": "https://www.digi24.ro/stiri/externe/trump-anunta-ca-sua-au-lansat-un-atac-de-precizie-impotriva-cubei-4096959"
+        },
+        {
+          "name": "The New York Times – World",
+          "kind": "rss",
+          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+        },
+        {
+          "name": "TASS (EN)",
+          "kind": "rss",
+          "link": "https://tass.com/world/2241931"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/sua-au-atacat-cuba-ce-stim-pana-acum-despre-loviturile-americane-si-amenintarile-lui-donald-trump-23866404"
         }
       ],
       "ai": true
     },
     {
-      "title": "Alerte de dronă în serie în Republica Moldova și România",
-      "summary": "Autoritățile din Republica Moldova au emis alerte de dronă și au închis temporar spațiul aerian, în timp ce locuitorii din județul Tulcea au fost avertizați în mod repetat cu privire la posibile incursiuni aeriene.",
-      "category": "securitate",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-27T21:07:32+00:00",
+      "title": "Președintele Nicușor Dan l-a felicitat pe noul președinte al Serbiei",
+      "summary": "Președintele României, Nicușor Dan, i-a transmis un mesaj de felicitare noului președinte ales al Serbiei, Radomir Saičić. Șeful statului l-a invitat la București în 2027 pentru a deschide un nou capitol în relațiile bilaterale și a reafirmat sprijinul pentru parcursul european al Serbiei.",
+      "category": "România",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-28T08:11:13+00:00",
       "sources": [
         {
-          "name": "HotNews.ro",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://hotnews.ro/alerte-de-drona-in-cascada-si-in-republica-moldova-spatiul-aerian-a-fost-inchis-pentru-o-scurta-perioada-de-timp-2443346"
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/mesajul-lui-nicusor-dan-dupa-alegerile-prezidentiale-din-serbia-presedintele-l-a-invitat-pe-radomir-saicic-la-bucuresti-4096999"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/politic/nicusor-dan-il-invita-in-romania-pe-noul-presedinte-al-serbiei-mesajul-transmis-liderului-de-la-belgrad-23866397"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/nicusor-dan-il-felicita-pe-presedinte-ales-al-serbiei-radomir-saicic-as-fi-incantat-sa-va-primesc-in-romania-anul-viitor-in-2027-pentru-a-deschide-un-nou-capitol-in-relatiile-noastre-bila.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Investiție de aproape 400 de milioane de lei pentru lărgirea plajei din Costinești",
-      "summary": "Stațiunea Costinești va beneficia de o plajă de șapte ori mai mare, suprafața urmând să ajungă la 21 de hectare în urma unui proces de înnisipare finanțat din fonduri guvernamentale și europene.",
+      "title": "Presiunile Moscovei asupra Serbiei, Armeniei și Republicii Moldova",
+      "summary": "O analiză publicată de presa internațională arată că Serbia, Armenia și Republica Moldova resimt din plin riscurile și consecințele economice și politice ale încercărilor de a se distanța de sfera de influență a Kremlinului.",
+      "category": "securitate",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-28T07:57:14+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/new-york-times-scaparea-din-stransa-imbratisare-a-moscovei-serbia-armenia-si-republica-moldova-simt-tot-mai-mult-pretul-distantarii-de-kremlin.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Germania a aprobat un nivel record de exporturi de armament în 2026",
+      "summary": "Guvernul federal german a aprobat în 2026 exporturi de armament în valoare de 20,71 miliarde de euro, cel mai ridicat nivel din istorie. Cel mai mare beneficiar al acestor livrări rămâne Ucraina, în timp ce exporturile către Israel continuă să genereze controverse.",
+      "category": "securitate",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-28T07:54:52+00:00",
+      "sources": [
+        {
+          "name": "Tagesschau (DE)",
+          "kind": "rss",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Tragedie în Mureș: O femeie și trei copii au murit într-un incendiu",
+      "summary": "O femeie de aproximativ 50 de ani și trei copii cu vârste între 5 și 7 ani și-au pierdut viața în urma unui incendiu violent izbucnit la o locuință din localitatea Angofa, județul Mureș. Mama copiilor și o altă fetiță au reușit să se salveze și au fost transportate la spital cu arsuri.",
       "category": "România",
       "importance": 6,
-      "status": "single",
-      "date": "2026-12-27T21:59:29+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/plaja-din-costinesti-va-fi-de-sapte-ori-mai-mare-investitie-de-aproape-400-de-milioane-de-lei-in-statiunea-de-pe-litoral-4096777"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Tragedii multiple prin busculade în Camerun și Nigeria",
-      "summary": "Cel puțin 21 de persoane au murit într-o busculadă pe un stadion din Yaoundé (Camerun) înaintea unui concert, iar alte 12 persoane și-au pierdut viața într-un incident similar în Nigeria, marcând mai multe tragedii de acest tip în regiune.",
-      "category": "externe",
-      "importance": 6,
       "status": "confirmed",
-      "date": "2026-12-27T21:49:53+00:00",
+      "date": "2026-12-28T08:13:31+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/cel-putin-21-de-morti-si-31-de-raniti-intr-o-busculada-pe-un-stadion-din-camerun-inaintea-concertului-rapperului-francez-tiakola-4096761"
+          "link": "https://www.digi24.ro/stiri/o-femeie-si-3-copii-sunt-cautati-de-pompieri-dupa-ce-un-incendiu-le-a-cuprins-casa-din-mures-in-locuinta-se-aflau-6-persoane-4096871"
         },
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/a-treia-busculada-in-nigeria-in-numai-doua-zile-inca-12-persoane-si-au-pierdut-viata-2443308"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Ninsori record și avalanșe în vestul munților Himalaya",
-      "summary": "Cel puțin 12 persoane au murit în ultimele zile în urma avalanșelor și alunecărilor de teren provocate de ninsorile și ploile record din vestul munților Himalaya, unde stratul de zăpadă a ajuns la aproape 2,7 metri în unele zone.",
-      "category": "externe",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-27T21:06:22+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/ninsori-record-in-vestul-muntilor-himalaya-cel-putin-12-persoane-au-murit-in-urma-avalanselor-si-alunecarilor-de-teren-4096749"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Sudanul a declarat Etiopia „stat agresor” în urma unor ciocniri la frontieră",
-      "summary": "Guvernul din Sudan a etichetat Etiopia drept stat agresor după confruntări armate în apropierea graniței, alimentând temerile privind extinderea războiului civil sudanez în regiune.",
-      "category": "externe",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-27T20:38:54+00:00",
-      "sources": [
-        {
-          "name": "Euronews",
-          "kind": "rss",
-          "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+          "link": "https://hotnews.ro/trei-copii-cu-varste-intre-5-si-7-ani-si-o-femeie-au-murit-intr-o-casa-care-a-luat-foc-in-sighisoara-2443587"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-28T01:12:39.458875+00:00",
+  "script_run_time": "2026-12-28T08:14:40.028482+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -185,18 +121,18 @@
   },
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 35,
+    "sources_ok": 34,
     "sources_total": 46,
-    "candidates": 42,
+    "candidates": 43,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 20,
+        "found": 19,
         "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 13,
+        "found": 16,
         "used": 6
       },
       "South Front": {
@@ -211,7 +147,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 24,
+        "found": 22,
         "used": 6
       },
       "The Guardian – World": {
@@ -285,9 +221,9 @@
         "used": 0
       },
       "France 24 (EN)": {
-        "ok": true,
-        "found": 24,
-        "used": 6
+        "ok": false,
+        "found": 0,
+        "used": 0
       },
       "Le Monde": {
         "ok": true,
@@ -382,7 +318,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 2
+        "used": 6
       },
       "South China Morning Post – China": {
         "ok": true,
@@ -392,12 +328,12 @@
       "The Diplomat (Asia-Pacific/security)": {
         "ok": true,
         "found": 40,
-        "used": 0
+        "used": 1
       },
       "Asia Times": {
         "ok": true,
         "found": 20,
-        "used": 4
+        "used": 5
       },
       "Yonhap (Coreea de Sud)": {
         "ok": true,

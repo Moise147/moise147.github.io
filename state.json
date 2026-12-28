@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:12:39.458875+00:00",
+  "updated": "2026-12-28T08:14:40.028482+00:00",
   "translations": {
     "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html": {
       "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
@@ -625,37 +625,84 @@
       "title": "🏍 Regiunea Kiev: o dronă cu reacție la Brovary",
       "text": "🏍 Regiunea Kiev: o dronă cu reacție spre Brovary",
       "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military": {
+      "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+      "text": "Președintele a declarat că forțele americane au distrus o instalație militară și un șantier naval din Havana și a avertizat că vor urma noi atacuri dacă Cuba va riposta. Amploarea daunelor nu a fost imediat clară.",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261228008100320": {
+      "title": "SK On pushes back domestic battery plant expansion to end-2027",
+      "text": "SEUL, 28 decembrie (Yonhap) -- Producătorul sud-coreean de baterii SK On a declarat luni că a...",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://t.me/AMK_Mapping/42644": {
+      "title": "Ansarallah a emis o declarație oficială cu privire la presupusa ucidere a generalului-maior Hamdi Shukri, comandantul",
+      "text": "Ansarallah a emis o declarație oficială cu privire la presupusa ucidere a generalului-maior Hamdi Shukri, comandantul celei de-a patra regiuni militare a PLC, susținută de Arabia Saudită. \n\nAceștia susțin că a fost ucis după ce vehiculul său a fost monitorizat și urmărit, în coordonare cu localnicii colaboratori de la fața locului, care le-au furnizat informații despre locul în care se afla. Shukri a fost rănit anterior într-un alt atac al Ansarallah de la începutul acestui an.",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://tass.com/world/2241931": {
+      "title": "IN BRIEF: What is known about US strike against Cuba",
+      "text": "SUA au distrus instalația militară și șantierul naval din Havana",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://t.me/kpszsu/108252": {
+      "title": "🏍Zaporojia: o dronă cu reacție deasupra orașului!",
+      "text": "🏍Zaporojia: dronă cu reacție deasupra orașului!",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://t.me/AMK_Mapping/42643": {
+      "title": "The New York Times relatează că administrația Trump a făcut presiuni asupra conducerii Cubei pentru a fugi în Turcia înainte de atacurile aeriene de diseară.",
+      "text": "The New York Times relatează că administrația Trump a făcut presiuni asupra conducerii Cubei pentru a fugi în Turcia înainte de atacurile aeriene din această seară. \n\nConducerea cubaneză a refuzat și, conform relatărilor, nu a considerat că amenințările americane erau credibile, având în vedere implicarea lor continuă în războiul din Iran.",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261228007900315": {
+      "title": "DAPA completes development of Army training platform incorporating live, virtual drills",
+      "text": "SEUL, 28 decembrie (Yonhap) -- Agenția de stat pentru achiziții de armament a declarat luni că...",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://t.me/AMK_Mapping/42642": {
+      "title": "Serviciile de informații americane au sugerat că liderii cubanezi se îndoiesc că președintele Donald Trump are voința sau sprijinul politic pentru o campanie militară, mai ales",
+      "text": "Serviciile de informații americane au sugerat că liderii cubanezi se îndoiesc că președintele Donald Trump are voința sau sprijinul politic necesare pentru o campanie militară, mai ales după ce democrații au câștigat majoritatea în Congres la alegerile intermediare – NYT",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261228008000315": {
+      "title": "Yonhap News Summary",
+      "text": "În continuare este prezentat al doilea rezumat al principalelor știri transmise de Agenția de știri Yonhap...",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://t.me/kpszsu/108250": {
+      "title": "🏍 Regiunea Herson: o dronă cu reacție a trecut pe lângă Velyka Oleksandrivka în direcția nord-vest",
+      "text": "🏍 Regiunea Herson: o dronă cu reacție a trecut pe lângă Velyka Oleksandrivka în direcția nord-vest",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://t.me/kpszsu/108249": {
+      "title": "🏍 Regiunea Dnipropetrovsk: o dronă cu reacție la Petropavlivka",
+      "text": "🏍 Regiunea Dnipropetrovsk: dronă cu reacție asupra localității Petropavlivka",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://t.me/AMK_Mapping/42641": {
+      "title": "Additional footage showing American airstrikes on Havana, Cuba.",
+      "text": "Additional footage showing American airstrikes on Havana, Cuba.",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html": {
+      "title": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+      "text": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile": {
+      "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+      "text": "",
+      "date": "2026-12-28T08:14:40.028482+00:00"
+    },
+    "https://tass.com/world/2241915": {
+      "title": "Iran condemns US aggression against Cuba",
+      "text": "Purtătorul de cuvânt al Ministerului Afacerilor Externe iranian, Esmail Baghaei, a declarat că Statele Unite nu respectă niciun principiu sau nicio normă a dreptului internațional și a Cartei ONU",
+      "date": "2026-12-28T08:14:40.028482+00:00"
     }
   },
   "archived": {
-    "https://www.digi24.ro/stiri/actualitate/a-murit-fetita-de-6-ani-care-a-fost-lovita-de-o-masina-pe-trecerea-de-pietoni-in-timp-ce-traversa-de-mana-cu-invatatoarea-4088911": "2026-12-21T01:22:46.352454+00:00",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss": "2026-12-21T01:22:46.352454+00:00",
-    "https://www.digi24.ro/stiri/economie/guvernul-a-publicat-bugetul-pentru-2027-cheltuieli-de-peste-507-miliarde-de-lei-si-deficit-de-53-din-pib-cum-sunt-impartiti-banii-4088995": "2026-12-21T07:43:32.751276+00:00",
-    "https://www.digi24.ro/regional/digi24-timisoara/incendiu-intr-un-bloc-de-garsoniere-din-timisoara-40-de-persoane-au-fost-evacuate-trei-adulti-si-un-copil-transportati-la-spital-4089057": "2026-12-21T07:43:32.751276+00:00",
-    "https://hotnews.ro/tbi-bank-acorda-o-noua-finantare-de-98-milioane-de-euro-dezvoltatorului-kristal-real-estate-pentru-finalizarea-a-110-apartamente-in-sudul-capitalei-2438375": "2026-12-21T07:43:32.751276+00:00",
-    "https://hotnews.ro/primele-cazuri-de-infectie-cu-virusul-mers-din-2015-confirmate-in-china-anuntul-oms-2438304": "2026-12-21T07:43:32.751276+00:00",
-    "https://hotnews.ro/luca-aduce-pe-mesele-de-sarbatori-cozonacul-cu-nutella-2438368": "2026-12-21T07:43:32.751276+00:00",
-    "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-la-37-de-ani-de-la-revolutia-din-decembrie-89-sa-ne-gandim-cum-putem-consolida-democratia-mesaj-pentru-tineri-4089045": "2026-12-21T07:43:32.751276+00:00",
-    "https://www.digi24.ro/stiri/externe/sua/cimitirul-lui-trump-cum-isi-elimina-liderul-sua-rivalii-din-partid-lista-neagra-a-celor-care-au-votat-pentru-destituire-4089027": "2026-12-21T07:43:32.751276+00:00",
-    "https://hotnews.ro/bugetul-presedintiei-creste-in-2027-la-1328-milioane-de-lei-bunurile-si-serviciile-principala-sursa-a-cresterii-2438357": "2026-12-21T07:43:32.751276+00:00",
-    "https://hotnews.ro/insinuari-malefice-reactia-rusiei-dupa-ce-serviciile-de-informatii-ale-sua-o-acuza-de-implicare-in-exploziile-din-serbia-2438320": "2026-12-21T07:43:32.751276+00:00",
-    "https://hotnews.ro/bugetul-pe-2027-cheltuielile-totale-scad-cu-36-miliarde-de-lei-investitiile-cu-388-miliarde-2438332": "2026-12-21T07:43:32.751276+00:00",
-    "https://www.digi24.ro/stiri/externe/donald-trump-a-fost-dat-in-judecata-dupa-ce-a-redenumit-lacul-ontario-in-lacul-america-4088979": "2026-12-21T07:43:32.751276+00:00",
-    "https://www.digi24.ro/stiri/externe/rusia/avertismentul-pe-care-putin-i-l-a-adresat-lui-trump-inainte-de-aparitia-sa-la-summitul-g20-totul-a-decurs-destul-de-decent-4088977": "2026-12-21T07:43:32.751276+00:00",
-    "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf": "2026-12-21T07:43:32.751276+00:00",
-    "https://t.me/kpszsu/106774": "2026-12-21T07:43:32.751276+00:00",
-    "https://t.me/kpszsu/106773": "2026-12-21T07:43:32.751276+00:00",
-    "https://t.me/kpszsu/106772": "2026-12-21T07:43:32.751276+00:00",
-    "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss": "2026-12-21T07:43:32.751276+00:00",
-    "https://t.me/kpszsu/106771": "2026-12-21T07:43:32.751276+00:00",
-    "https://t.me/kpszsu/106770": "2026-12-21T07:43:32.751276+00:00",
-    "https://t.me/kpszsu/106769": "2026-12-21T07:43:32.751276+00:00",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss": "2026-12-21T07:43:32.751276+00:00",
-    "https://t.me/AMK_Mapping/42266": "2026-12-21T07:43:32.751276+00:00",
-    "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss": "2026-12-21T07:43:32.751276+00:00",
-    "https://t.me/AMK_Mapping/42265": "2026-12-21T07:43:32.751276+00:00",
-    "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss": "2026-12-21T07:43:32.751276+00:00",
-    "https://kyivindependent.com/could-david-lisnard-derail-le-pens-path-to-power-and-preserve-french-support-for-ukraine/": "2026-12-21T07:43:32.751276+00:00",
     "https://www.digi24.ro/stiri/actualitate/politica/guvernul-s-a-reunit-in-sedinta-pentru-aprobarea-bugetului-pe-2027-executivul-ar-urma-sa-isi-asume-raspunderea-in-parlament-marti-4090109": "2026-12-21T17:17:29.492196+00:00",
     "https://www.digi24.ro/stiri/economie/studentii-cer-revizuirea-bugetului-pe-2027-dupa-reducerea-cu-peste-21-a-fondurilor-destinate-ministerului-educatiei-4090155": "2026-12-21T17:17:29.492196+00:00",
     "https://hotnews.ro/lovitura-pentru-planul-energetic-al-lui-putin-gazul-dintr-un-zacamant-urias-din-arctica-pregatit-pentru-china-ramane-in-rusia-2439098": "2026-12-21T17:17:29.492196+00:00",
@@ -1686,7 +1733,46 @@
     "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss": "2026-12-28T01:12:39.458875+00:00",
     "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece": "2026-12-28T01:12:39.458875+00:00",
     "https://t.me/kpszsu/108174": "2026-12-28T01:12:39.458875+00:00",
-    "https://t.me/kpszsu/108173": "2026-12-28T01:12:39.458875+00:00"
+    "https://t.me/kpszsu/108173": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.digi24.ro/stiri/o-femeie-si-3-copii-sunt-cautati-de-pompieri-dupa-ce-un-incendiu-le-a-cuprins-casa-din-mures-in-locuinta-se-aflau-6-persoane-4096871": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.digi24.ro/stiri/externe/trump-anunta-ca-sua-au-lansat-un-atac-de-precizie-impotriva-cubei-4096959": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.digi24.ro/stiri/actualitate/politica/mesajul-lui-nicusor-dan-dupa-alegerile-prezidentiale-din-serbia-presedintele-l-a-invitat-pe-radomir-saicic-la-bucuresti-4096999": "2026-12-28T08:14:40.028482+00:00",
+    "https://hotnews.ro/trei-copii-cu-varste-intre-5-si-7-ani-si-o-femeie-au-murit-intr-o-casa-care-a-luat-foc-in-sighisoara-2443587": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.mediafax.ro/externe/sua-au-atacat-cuba-ce-stim-pana-acum-despre-loviturile-americane-si-amenintarile-lui-donald-trump-23866404": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.mediafax.ro/social/a-cazut-cu-atv-ul-intr-o-rapa-de-10-metri-si-a-murit-tragedia-s-a-produs-in-valcea-23866406": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.mediafax.ro/social/drumarii-ies-din-nou-in-strada-sindicalistii-cer-guvernului-sa-asigure-fondurile-pentru-indexarea-salariilor-23866405": "2026-12-28T08:14:40.028482+00:00",
+    "https://hotnews.ro/interviu-suntem-arhitectii-vietii-noastre-o-specialista-explica-secretele-longevitatii-cat-de-putin-ne-influenteaza-de-fapt-mostenirea-genetica-2436225": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.g4media.ro/new-york-times-scaparea-din-stransa-imbratisare-a-moscovei-serbia-armenia-si-republica-moldova-simt-tot-mai-mult-pretul-distantarii-de-kremlin.html": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.mediafax.ro/politic/nicusor-dan-il-invita-in-romania-pe-noul-presedinte-al-serbiei-mesajul-transmis-liderului-de-la-belgrad-23866397": "2026-12-28T08:14:40.028482+00:00",
+    "https://hotnews.ro/seful-pentagonului-dupa-atacul-sua-asupra-cuba-nu-vom-tolera-existenta-unor-astfel-de-arme-2443558": "2026-12-28T08:14:40.028482+00:00",
+    "https://hotnews.ro/prima-tara-care-condamna-atacul-sua-asupra-cubei-asistam-la-aplicarea-legii-junglei-2443565": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.digi24.ro/stiri/externe/retrospectiva-2026-anul-in-care-razboaiele-au-zguduit-piata-mondiala-a-petrolului-ce-perspective-se-contureaza-pentru-2027-4096979": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.g4media.ro/nicusor-dan-il-felicita-pe-presedinte-ales-al-serbiei-radomir-saicic-as-fi-incantat-sa-va-primesc-in-romania-anul-viitor-in-2027-pentru-a-deschide-un-nou-capitol-in-relatiile-noastre-bila.html": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.g4media.ro/analiza-sky-news-face-parte-cuba-din-doctrina-monroe-a-lui-trump.html": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.digi24.ro/stiri/externe/sua/bilant-complicat-pentru-al-doilea-an-de-mandat-al-lui-donald-trump-cum-a-marcat-2026-politica-externa-a-administratiei-trump-4096957": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.mediafax.ro/stirile-zilei/donald-trump-anunta-ca-armata-sua-a-lansat-un-atac-de-precizie-impotriva-cubei-avertismentul-liderului-american-in-cazul-unei-ofensive-cubaneze-23866387": "2026-12-28T08:14:40.028482+00:00",
+    "https://hotnews.ro/economia-intra-in-2027-cu-trei-viteze-activitate-in-scadere-angajari-prudente-si-preturi-in-crestere-2443527": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.g4media.ro/trump-anunta-ca-a-atacat-cuba-a-cerut-de-mai-multe-ori-sa-primeasca-premiul-nobel-pentru-pace-trump-a-atacat-iranul-si-venezuela-si-a-amenintat-groenlanda-si-canada.html": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.mediafax.ro/stirile-zilei/sotia-lui-bruce-willis-dezvaluie-ca-actorul-nu-mai-poate-rosti-replica-din-die-hard-care-l-a-facut-faimos-la-nivel-mondial-23866365": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.g4media.ro/vremea-in-ianuarie-2027-in-europa-si-romania-se-contureaza-o-luna-mai-calda-decat-normalul-cu-o-posibila-prabusire-a-temperaturilor-in-ultima-decada.html": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.digi24.ro/stiri/actualitate/justitie/constitutia-nu-interzice-adoptarea-bugetului-prin-angajarea-raspunderii-guvernului-spune-fostul-presedinte-al-ccr-augustin-zegrean-4096943": "2026-12-28T08:14:40.028482+00:00",
+    "https://hotnews.ro/trump-statele-unite-au-desfasurat-un-atac-de-precizie-contra-cubei-am-distrus-baza-militara-si-santierul-naval-din-portul-havana-2443530": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.g4media.ro/cristian-chivu-unul-dintre-cei-mai-buni-antrenori-din-lume-in-acest-moment-spune-presedintele-lui-inter-milano.html": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military": "2026-12-28T08:14:40.028482+00:00",
+    "https://en.yna.co.kr/view/AEN20261228008100320": "2026-12-28T08:14:40.028482+00:00",
+    "https://t.me/AMK_Mapping/42644": "2026-12-28T08:14:40.028482+00:00",
+    "https://tass.com/world/2241931": "2026-12-28T08:14:40.028482+00:00",
+    "https://t.me/kpszsu/108252": "2026-12-28T08:14:40.028482+00:00",
+    "https://t.me/AMK_Mapping/42643": "2026-12-28T08:14:40.028482+00:00",
+    "https://en.yna.co.kr/view/AEN20261228007900315": "2026-12-28T08:14:40.028482+00:00",
+    "https://t.me/AMK_Mapping/42642": "2026-12-28T08:14:40.028482+00:00",
+    "https://en.yna.co.kr/view/AEN20261228008000315": "2026-12-28T08:14:40.028482+00:00",
+    "https://t.me/kpszsu/108250": "2026-12-28T08:14:40.028482+00:00",
+    "https://t.me/kpszsu/108249": "2026-12-28T08:14:40.028482+00:00",
+    "https://t.me/AMK_Mapping/42641": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html": "2026-12-28T08:14:40.028482+00:00",
+    "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile": "2026-12-28T08:14:40.028482+00:00",
+    "https://tass.com/world/2241915": "2026-12-28T08:14:40.028482+00:00"
   },
   "last_digest_date": "2026-12-27",
   "alerted": {},
