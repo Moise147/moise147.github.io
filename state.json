@@ -1,81 +1,6 @@
 {
-  "updated": "2026-12-27T21:04:51.275404+00:00",
+  "updated": "2026-12-28T01:12:39.458875+00:00",
   "translations": {
-    "https://www.cnn.com/audio/podcasts/the-assignment/episodes/42a2f0e2-066a-4675-82ff-afe2016a0bb5": {
-      "title": "Podcast: One country musician is calling for other artists to oppose assault rifles",
-      "text": "",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html": {
-      "title": "Potrivit oficialilor occidentali, Rusia „regresează” în ceea ce privește echipamentele și desfășoară tancuri din perioada de după cel de-al Doilea Război Mondial",
-      "text": "• Jailed Wall Street Journal reporter Evan Gershkovich denied detention appeal in Moscow\n• Putin visits Russian troops at military headquarters in Kherson\n• Watch moment WSJ journalist appears in Russian court",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8": {
-      "title": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
-      "text": "",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve/": {
-      "title": "What Did Thailand’s War on Cambodian Scams Achieve?",
-      "text": "Scurtul război din 2025 din Thailanda și ocuparea continuă a complexurilor de înșelătorii de la granița cu Cambodgia nu au reușit să reducă înșelătoriile cibernetice, deoarece industria se adaptează.",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://tass.com/defense/2241419": {
-      "title": "Christmas truce announced by Russian president ends",
-      "text": "Ministerul Apărării al Rusiei a declarat că forțele rusești au respectat cu strictețe încetarea focului",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece": {
-      "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
-      "text": "Atacul a fost primul revendicat de grup din aprilie, când s-a convenit un armistițiu între Iran și SUA în războiul mai amplu din Asia de Vest, care s-a rupt ulterior.",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://tass.com/world/2241411": {
-      "title": "Student List presidential candidate slams rumors of explosion in Serbia as ‘immoral’",
-      "text": "Radomir Saicic a subliniat că nici măcar nu se cunosc cauzele exploziei.",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://tass.com/sports/2241409": {
-      "title": "UEFA wants to see Russia stay in confederation — Russia’s football chief",
-      "text": "Alexander Dyukov a declarat că președintele UEFA a dat dovadă de înțelegere cu privire la „cât de gravă este pentru noi problema excluderii echipelor noastre de la competițiile internaționale”.",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss": {
-      "title": "Armistițiul de Crăciun dintre Rusia și Ucraina se încheie fără rapoarte privind atacuri majore",
-      "text": "Armistițiul de scurtă durată a fost primul dintre cele trei negociate de SUA la începutul acestei luni, care au acoperit Crăciunul, Anul Nou și Crăciunul pe stil vechi.",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://tass.com/politics/2241407": {
-      "title": "Decree on holidays in Maldives primarily cover inhabited islands — Russian consul general",
-      "text": "Alexey Idamkin a adăugat că, deși Crăciunul și Anul Nou nu sunt sărbători islamice, acestea sunt sărbătorite în mod tradițional pe insulele stațiunii.",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://tass.com/world/2241405": {
-      "title": "High time for US to stop supporting Zelensky — former Trump aide",
-      "text": "Așa a comentat Michael Flynn informațiile potrivit cărora GPT-6.3 Astra AI a transcris o parte dintr-o conversație care a avut loc în martie 2025 între Vladimir Zelenski și premierul de atunci al Regatului Unit, Keir Starmer. Conform acestei transcrieri, Zelenski a declarat că intenționa să submineze negocierile planificate cu Rusia.",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss": {
-      "title": "UK homeless remain on streets despite PM’s festive pledge",
-      "text": "Persoanele care dorm pe străzi rămân în Regatul Unit, în ciuda promisiunii lui Andy Burnham de a le oferi o cale de ieșire de pe străzi până de Crăciun.",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf": {
-      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-      "text": "Armata sudaneză a acuzat forțele paramilitare ale Forțelor de Sprijin Rapid (RSF) că au atacat de pe teritoriul Etiopiei. Focul de artilerie a lovit și orașe etiopiene, rănind zeci de civili.",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss": {
-      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-      "text": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
-    "https://tass.com/sports/2241403": {
-      "title": "Russian Aquatics Federation head may invest in infrastructure for international events",
-      "text": "Anterior, președintele rus Vladimir Putin a însărcinat guvernul să ia în considerare nominalizarea Rusiei ca țară candidată pentru găzduirea Campionatului European de Natație din 2030 și a Campionatului Mondial din 2031 sau 2033.",
-      "date": "2026-12-25T21:38:40.931823+00:00"
-    },
     "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html": {
       "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
       "text": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden.",
@@ -620,33 +545,89 @@
       "title": "🏍 Regiunea Kirovohrad: o dronă cu reacție spre Znamianka, direcția nord-vest",
       "text": "🏍 Regiunea Kirovohrad: o dronă cu reacție spre Znamianka, direcția nord-vest",
       "date": "2026-12-27T21:04:51.275404+00:00"
+    },
+    "https://www.cnn.com/audio/podcasts/the-assignment/episodes/42a2f0e2-066a-4675-82ff-afe2016a0bb5": {
+      "title": "Podcast: One country musician is calling for other artists to oppose assault rifles",
+      "text": "",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html": {
+      "title": "Potrivit oficialilor occidentali, Rusia „regresează” în ceea ce privește echipamentele și desfășoară tancuri din perioada de după al Doilea Război Mondial",
+      "text": "• Jailed Wall Street Journal reporter Evan Gershkovich denied detention appeal in Moscow\n• Putin visits Russian troops at military headquarters in Kherson\n• Watch moment WSJ journalist appears in Russian court",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8": {
+      "title": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
+      "text": "",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece": {
+      "title": "Midnight crackdown in Jashore as Hasina pushes ahead with homecoming plan | LIVE",
+      "text": "În ciuda unei condamnări la moarte cu care se confruntă în țara sa, Hasina a promis că va trece în Bangladesh prin punctul de frontieră Petrapole-Benapole din Bengalul de Vest",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://t.me/kpszsu/108176": {
+      "title": "🏍 Regiunea Harkov: O dronă cu reacție se îndreaptă spre Liubotin.",
+      "text": "🏍 Regiunea Harkov: UAV cu reacție în direcția Liubotin.",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece": {
+      "title": "Ce trebuie să știm despre tensiunile în creștere dintre SUA și Cuba",
+      "text": "Armata SUA desfășoară exerciții de antrenament maritim și amfibiu în Marea Caraibelor și a anunțat planuri de a trimite personal și resurse suplimentare la baza navală americană din Golful Guantanamo.",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261228002300315": {
+      "title": "Royal palaces, tombs to adopt QR-code entry, expand online ticketing",
+      "text": "SEOUL, Dec. 28 (Yonhap) -- Royal palaces and tombs, major tourist attractions in...",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261228002200315": {
+      "title": "State arms agency inks deal with Hyundai Rotem to develop K2 tanks for Marine Corps",
+      "text": "SEUL, 28 decembrie (Yonhap) -- Agenția de stat pentru achiziții de armament a semnat un acord cu ...",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://www.scmp.com/business/article/3379455/hong-kong-offices-certified-digital-connectivity-command-49-rental-premium-colliers": {
+      "title": "Hong Kong offices with certified digital connectivity command 4.9% rental premium: Colliers",
+      "text": "Conform unui studiu realizat de Colliers, clădirile comerciale din Hong Kong care sunt certificate ca având o conectivitate digitală fiabilă și eficientă vor avea probabil prime de închiriere mai bune decât proprietățile care nu au obținut această certificare.\nProprietățile comerciale care au obținut certificarea pentru conectivitate digitală s-au bucurat, de obicei, de o primă de chirie de 4,9%, potrivit unui studiu comun realizat de firma de consultanță imobiliară și WiredScore, organismul global de certificare pentru conectivitate digitală și...",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261228002000320": {
+      "title": "Hotels advised to pay double compensation for unilateral cancellations",
+      "text": "SEJONG, Dec. 28 (Yonhap) -- Hotels will be advised to pay consumers twice the bo...",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://t.me/kpszsu/108175": {
+      "title": "📢 Anularea alertei privind amenințarea cu utilizarea armelor balistice.",
+      "text": "📢 Anularea alertei de pericol de utilizare a armelor balistice.",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi": {
+      "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
+      "text": "Ministrul japonez al Educației, Yoshihiro Seki, a declarat luni că și-a înaintat demisia prim-ministrului Sanae Takaichi.\nSeki a fost supus unor critici și presiuni din ce în ce mai mari de a demisiona din cauza strângerii de fonduri pentru scopuri politice.\nEl este al doilea ministru care părăsește cabinetul lui Takaichi, după ce ministrul Agriculturii, Kazuo Yana, a demisionat în octombrie din cauza declarațiilor privind reducerea finanțării pentru drumuri în cazul municipalităților care nu l-au susținut.\nSeki a făcut anunțul ‌reporterilor ‌la... prim-ministrului...",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss": {
+      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+      "text": "Regele a ordonat miniștrilor din coaliția Barisan Nasional să rămână în funcție pentru a asigura stabilitatea.",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece": {
+      "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+      "text": "Fed a majorat dobânzile de două ori în 2023, cea mai recentă creștere având loc la începutul acestei luni, până la 4,25%, invocând inflația persistentă.",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://t.me/kpszsu/108174": {
+      "title": "🏍 Kiev: dronă cu reacție în direcția cartierului Darnîțea",
+      "text": "🏍 Kiev: dronă cu reacție în direcția cartierului Darnîțea",
+      "date": "2026-12-28T01:12:39.458875+00:00"
+    },
+    "https://t.me/kpszsu/108173": {
+      "title": "🏍 Regiunea Kiev: o dronă cu reacție la Brovary",
+      "text": "🏍 Regiunea Kiev: o dronă cu reacție spre Brovary",
+      "date": "2026-12-28T01:12:39.458875+00:00"
     }
   },
   "archived": {
-    "https://hotnews.ro/cat-cheltuieste-rusia-ca-sa-ti-influenteze-opinia-datele-unui-raport-asupra-masinariei-de-propaganda-si-dezinformare-ce-spunea-pacepa-2438225": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.digi24.ro/stiri/externe/sua/cum-a-ajuns-donald-trump-sa-controleze-o-parte-din-petrolul-venezuelei-parteneriatul-incheiat-cu-un-miliardar-acuzat-de-coruptie-4088895": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.digi24.ro/stiri/externe/oms-trei-cazuri-de-coronavirus-mers-dintre-care-unul-soldat-cu-decesul-pacientului-au-fost-depistate-in-china-4088889": "2026-12-20T22:16:17.416704+00:00",
-    "https://hotnews.ro/sute-de-masini-electrice-chinezesti-au-luat-foc-intr-un-port-din-spania-2438192": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.digi24.ro/stiri/externe/ue/volodimir-zelenski-anunta-noi-fonduri-europene-pentru-ucraina-aproape-10-miliarde-de-euro-pana-la-finalul-anului-4088867": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.digi24.ro/stiri/actualitate/politica/ce-a-raspuns-ilie-bolojan-intrebat-daca-guvernul-actual-este-al-presedintelui-al-psd-ului-sau-al-lui-luca-niculescu-4088871": "2026-12-20T22:16:17.416704+00:00",
-    "https://hotnews.ro/interdictie-in-senatul-sua-dupa-mai-multe-scandaluri-fara-relatii-sexuale-intre-senatori-si-angajati-2438183": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.digi24.ro/stiri/externe/volodimir-zelenski-il-invita-pe-trump-sa-faca-prima-sa-vizita-la-kiev-dupa-ce-putin-a-acceptat-un-armistitiu-de-sarbatori-4088855": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight": "2026-12-20T22:16:17.416704+00:00",
-    "https://t.me/AMK_Mapping/42238": "2026-12-20T22:16:17.416704+00:00",
-    "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal": "2026-12-20T22:16:17.416704+00:00",
-    "https://t.me/kpszsu/106693": "2026-12-20T22:16:17.416704+00:00",
-    "https://t.me/kpszsu/106692": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss": "2026-12-20T22:16:17.416704+00:00",
-    "https://t.me/kpszsu/106691": "2026-12-20T22:16:17.416704+00:00",
-    "https://t.me/kpszsu/106690": "2026-12-20T22:16:17.416704+00:00",
-    "https://t.me/kpszsu/106689": "2026-12-20T22:16:17.416704+00:00",
-    "https://t.me/kpszsu/106688": "2026-12-20T22:16:17.416704+00:00",
-    "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss": "2026-12-20T22:16:17.416704+00:00",
-    "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss": "2026-12-20T22:16:17.416704+00:00",
     "https://www.digi24.ro/stiri/actualitate/a-murit-fetita-de-6-ani-care-a-fost-lovita-de-o-masina-pe-trecerea-de-pietoni-in-timp-ce-traversa-de-mana-cu-invatatoarea-4088911": "2026-12-21T01:22:46.352454+00:00",
     "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss": "2026-12-21T01:22:46.352454+00:00",
     "https://www.digi24.ro/stiri/economie/guvernul-a-publicat-bugetul-pentru-2027-cheltuieli-de-peste-507-miliarde-de-lei-si-deficit-de-53-din-pib-cum-sunt-impartiti-banii-4088995": "2026-12-21T07:43:32.751276+00:00",
@@ -1680,7 +1661,32 @@
     "https://tass.com/world/2241739": "2026-12-27T21:04:51.275404+00:00",
     "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election": "2026-12-27T21:04:51.275404+00:00",
     "https://t.me/kiber_boroshno/13916": "2026-12-27T21:04:51.275404+00:00",
-    "https://t.me/kpszsu/108134": "2026-12-27T21:04:51.275404+00:00"
+    "https://t.me/kpszsu/108134": "2026-12-27T21:04:51.275404+00:00",
+    "https://www.mediafax.ro/externe/trump-anunta-ca-legea-care-reglementeaza-exporturile-de-cipuri-poate-intra-in-vigoare-insa-nu-o-va-semna-23866312": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.mediafax.ro/externe/trump-avem-sansa-de-a-elibera-cuba-comunitatea-caraibelor-s-a-oferit-sa-medieze-discutiile-dintre-sua-si-cuba-23866308": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.mediafax.ro/externe/liderii-europeni-il-felicita-pe-saicic-pentru-victoria-din-prezidentiale-inainte-ca-numaratoarea-voturilor-sa-se-incheie-von-der-leyen-pentru-institutii-democratice-solide-23866299": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.digi24.ro/stiri/actualitate/social/avengers-doomsday-lider-in-cinematografe-de-craciun-filmul-a-ajuns-la-incasari-globale-de-154-miliarde-de-dolari-4096793": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.digi24.ro/stiri/plaja-din-costinesti-va-fi-de-sapte-ori-mai-mare-investitie-de-aproape-400-de-milioane-de-lei-in-statiunea-de-pe-litoral-4096777": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.mediafax.ro/externe/cine-este-radomir-saicic-urmatorul-presedinte-al-serbiei-candidatul-listei-studentilor-are-65-de-ani-23866297": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.digi24.ro/stiri/cel-putin-21-de-morti-si-31-de-raniti-intr-o-busculada-pe-un-stadion-din-camerun-inaintea-concertului-rapperului-francez-tiakola-4096761": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.mediafax.ro/externe/prima-reactie-a-lui-aleksandar-vucic-dupa-ce-a-aflat-carui-candidat-ii-va-preda-mandatul-de-la-carma-serbiei-cetatenii-serbiei-au-raspuns-cu-seriozitate-si-responsabilitate-23866295": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.digi24.ro/stiri/externe/ue/rezultatul-anchetei-tehnice-dupa-prabusirea-rachetei-din-finlanda-cui-apartinea-obiectul-aerian-doborat-4096753": "2026-12-28T01:12:39.458875+00:00",
+    "https://hotnews.ro/alerte-de-drona-in-cascada-si-in-republica-moldova-spatiul-aerian-a-fost-inchis-pentru-o-scurta-perioada-de-timp-2443346": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.digi24.ro/stiri/externe/ninsori-record-in-vestul-muntilor-himalaya-cel-putin-12-persoane-au-murit-in-urma-avalanselor-si-alunecarilor-de-teren-4096749": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece": "2026-12-28T01:12:39.458875+00:00",
+    "https://t.me/kpszsu/108176": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece": "2026-12-28T01:12:39.458875+00:00",
+    "https://en.yna.co.kr/view/AEN20261228002300315": "2026-12-28T01:12:39.458875+00:00",
+    "https://en.yna.co.kr/view/AEN20261228002200315": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.scmp.com/business/article/3379455/hong-kong-offices-certified-digital-connectivity-command-49-rental-premium-colliers": "2026-12-28T01:12:39.458875+00:00",
+    "https://en.yna.co.kr/view/AEN20261228002000320": "2026-12-28T01:12:39.458875+00:00",
+    "https://t.me/kpszsu/108175": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss": "2026-12-28T01:12:39.458875+00:00",
+    "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece": "2026-12-28T01:12:39.458875+00:00",
+    "https://t.me/kpszsu/108174": "2026-12-28T01:12:39.458875+00:00",
+    "https://t.me/kpszsu/108173": "2026-12-28T01:12:39.458875+00:00"
   },
   "last_digest_date": "2026-12-27",
   "alerted": {},

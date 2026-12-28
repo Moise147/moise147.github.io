@@ -1,86 +1,181 @@
 {
   "news": [
     {
-      "title": "Radomir Saicic este câștigătorul alegerilor prezidențiale din Serbia",
-      "summary": "Candidatul susținut de mișcarea studențească, Radomir Saicic, a câștigat alegerile prezidențiale din Serbia cu un scor covârșitor, conform primelor estimări și rezultate preliminare. Scrutinul marchează sfârșitul erei de 14 ani a lui Aleksandar Vučić în politica sârbă.",
+      "title": "Evaluare occidentală privind armata Rusiei și vizita lui Putin în Herson",
+      "summary": "Oficialii occidentali susțin că Rusia folosește tancuri din perioada de după al Doilea Război Mondial, în timp ce Vladimir Putin a efectuat o vizită la trupele ruse dintr-un sediu militar din Herson.",
+      "category": "război",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-28T01:12:39.458875+00:00",
+      "sources": [
+        {
+          "name": "CNN – Top Stories",
+          "kind": "rss",
+          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Tensiuni în creștere între SUA și Cuba: Poziția lui Donald Trump și mutări militare",
+      "summary": "Donald Trump a declarat că SUA au șansa de a elibera Cuba și a prezentat armamentul cubanez drept o amenințare directă, în timp ce armata americană a repoșitionat avioane în Floride și planifică întărirea bazei din Guantanamo, stârnind opoziția unor parlamentari americani.",
+      "category": "externe",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-28T01:06:48+00:00",
+      "sources": [
+        {
+          "name": "The Hindu – International",
+          "kind": "rss",
+          "link": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/trump-avem-sansa-de-a-elibera-cuba-comunitatea-caraibelor-s-a-oferit-sa-medieze-discutiile-dintre-sua-si-cuba-23866308"
+        },
+        {
+          "name": "Le Monde",
+          "kind": "rss",
+          "link": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Radomir Saičić a câștigat alegerile prezidențiale din Serbia din primul tur",
+      "summary": "Candidatul susținut de mișcarea „Lista Studenților”, Radomir Saičić, a câștigat alegerile prezidențiale anticipate din Serbia cu o majoritate absolută de 86,6% din voturi, marcată de o prezență redusă și urmată de mesajele de felicitare ale liderilor europeni și ale fostului președinte Aleksandar Vučić.",
       "category": "politică",
       "importance": 8,
       "status": "confirmed",
-      "date": "2026-12-27T20:59:59+00:00",
+      "date": "2026-12-27T22:53:51+00:00",
       "sources": [
         {
-          "name": "HotNews.ro",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://hotnews.ro/finalul-epocii-vucic-ce-a-spus-fostul-presedinte-din-serbia-dupa-alegerile-prezidentiale-pe-care-le-a-boicotat-2443348"
-        },
-        {
-          "name": "BBC News – World",
-          "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "kind": "rss",
-          "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
+          "link": "https://www.mediafax.ro/externe/liderii-europeni-il-felicita-pe-saicic-pentru-victoria-din-prezidentiale-inainte-ca-numaratoarea-voturilor-sa-se-incheie-von-der-leyen-pentru-institutii-democratice-solide-23866299"
         },
         {
           "name": "Digi24",
           "kind": "rss",
           "link": "https://www.digi24.ro/stiri/externe/alegerile-din-serbia-radomir-saicic-castigator-al-alegerilor-prezidentiale-sondaj-4096705"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/cine-este-radomir-saicic-urmatorul-presedinte-al-serbiei-candidatul-listei-studentilor-are-65-de-ani-23866297"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/prima-reactie-a-lui-aleksandar-vucic-dupa-ce-a-aflat-carui-candidat-ii-va-preda-mandatul-de-la-carma-serbiei-cetatenii-serbiei-au-raspuns-cu-seriozitate-si-responsabilitate-23866295"
         }
       ],
       "ai": true
     },
     {
-      "title": "Drona căzută în Polonia este, cel mai probabil, de tip Geran-5",
-      "summary": "Parchetul Districtual din Lublin a anunțat că drona rusească care a încălcat spațiul aerian al Poloniei și s-a prăbușit este, cel mai probabil, un aparat de tip Geran-5, anchetatorii excluzând ipoteza unei rachete de croazieră.",
+      "title": "Obiectul aerian doborât în Finlanda a fost o rachetă rusească Kh-101",
+      "summary": "Poliția din Finlanda a confirmat la finalul anchetei tehnice că obiectul neidentificat doborât deasupra teritoriului finlandez a fost o rachetă de croazieră rusească de tip Kh-101.",
       "category": "securitate",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-27T20:17:07+00:00",
+      "date": "2026-12-27T21:21:43+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/ue/drona-ruseasca-prabusita-in-polonia-este-cel-mai-probabil-de-tip-geran-5-anunta-procurorii-polonezi-4096687"
+          "link": "https://www.digi24.ro/stiri/externe/ue/rezultatul-anchetei-tehnice-dupa-prabusirea-rachetei-din-finlanda-cui-apartinea-obiectul-aerian-doborat-4096753"
         }
       ],
       "ai": true
     },
     {
-      "title": "Ministrul Apărării a evaluat măsurile de securitate în Delta Dunării",
-      "summary": "Ministrul Apărării Naționale, Ștefan-Radu Oprea, a vizitat portul militar Tulcea și Sulina pentru a evalua măsurile de securitate și eficiența sistemului anti-dronă MEROPS în zona Deltei Dunării.",
+      "title": "Alerte de dronă în serie în Republica Moldova și România",
+      "summary": "Autoritățile din Republica Moldova au emis alerte de dronă și au închis temporar spațiul aerian, în timp ce locuitorii din județul Tulcea au fost avertizați în mod repetat cu privire la posibile incursiuni aeriene.",
+      "category": "securitate",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-27T21:07:32+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/alerte-de-drona-in-cascada-si-in-republica-moldova-spatiul-aerian-a-fost-inchis-pentru-o-scurta-perioada-de-timp-2443346"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Investiție de aproape 400 de milioane de lei pentru lărgirea plajei din Costinești",
+      "summary": "Stațiunea Costinești va beneficia de o plajă de șapte ori mai mare, suprafața urmând să ajungă la 21 de hectare în urma unui proces de înnisipare finanțat din fonduri guvernamentale și europene.",
       "category": "România",
-      "importance": 7,
+      "importance": 6,
       "status": "single",
-      "date": "2026-12-27T20:56:55+00:00",
+      "date": "2026-12-27T21:59:29+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/ministrul-apararii-a-vizitat-portul-militar-tulcea-si-farul-de-aterizare-de-la-sulina-ce-masuri-de-securitate-au-fost-analizate-4096485"
+          "link": "https://www.digi24.ro/stiri/plaja-din-costinesti-va-fi-de-sapte-ori-mai-mare-investitie-de-aproape-400-de-milioane-de-lei-in-statiunea-de-pe-litoral-4096777"
         }
       ],
       "ai": true
     },
     {
-      "title": "România ar putea recupera o parte din banii blocați din PNRR",
-      "summary": "Ministrul Investițiilor și Proiectelor Europene, Mihai Ghigiu, a declarat că România ar putea recupera o sumă importantă din cele 2,17 miliarde de euro suspendate de Comisia Europeană din PNRR. Guvernul are termen până la 11 februarie 2027 pentru a transmite documentația necesară.",
-      "category": "economie",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-27T19:45:02+00:00",
+      "title": "Tragedii multiple prin busculade în Camerun și Nigeria",
+      "summary": "Cel puțin 21 de persoane au murit într-o busculadă pe un stadion din Yaoundé (Camerun) înaintea unui concert, iar alte 12 persoane și-au pierdut viața într-un incident similar în Nigeria, marcând mai multe tragedii de acest tip în regiune.",
+      "category": "externe",
+      "importance": 6,
+      "status": "confirmed",
+      "date": "2026-12-27T21:49:53+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.g4media.ro/ministrul-investitiilor-si-proiectelor-europene-romania-ar-putea-recupera-o-parte-importanta-din-cele-217-miliarde-de-euro-blocate-din-pnrr.html"
+          "link": "https://www.digi24.ro/stiri/cel-putin-21-de-morti-si-31-de-raniti-intr-o-busculada-pe-un-stadion-din-camerun-inaintea-concertului-rapperului-francez-tiakola-4096761"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/a-treia-busculada-in-nigeria-in-numai-doua-zile-inca-12-persoane-si-au-pierdut-viata-2443308"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Ninsori record și avalanșe în vestul munților Himalaya",
+      "summary": "Cel puțin 12 persoane au murit în ultimele zile în urma avalanșelor și alunecărilor de teren provocate de ninsorile și ploile record din vestul munților Himalaya, unde stratul de zăpadă a ajuns la aproape 2,7 metri în unele zone.",
+      "category": "externe",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-27T21:06:22+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/ninsori-record-in-vestul-muntilor-himalaya-cel-putin-12-persoane-au-murit-in-urma-avalanselor-si-alunecarilor-de-teren-4096749"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Sudanul a declarat Etiopia „stat agresor” în urma unor ciocniri la frontieră",
+      "summary": "Guvernul din Sudan a etichetat Etiopia drept stat agresor după confruntări armate în apropierea graniței, alimentând temerile privind extinderea războiului civil sudanez în regiune.",
+      "category": "externe",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-27T20:38:54+00:00",
+      "sources": [
+        {
+          "name": "Euronews",
+          "kind": "rss",
+          "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-27T21:04:51.275404+00:00",
+  "script_run_time": "2026-12-28T01:12:39.458875+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -92,11 +187,11 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 43,
+    "candidates": 42,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 19,
+        "found": 20,
         "used": 6
       },
       "AMK Mapping": {
@@ -107,11 +202,11 @@
       "South Front": {
         "ok": true,
         "found": 6,
-        "used": 5
+        "used": 3
       },
       "Kiber Boroshno": {
         "ok": true,
-        "found": 16,
+        "found": 18,
         "used": 6
       },
       "BBC News – World": {
@@ -287,7 +382,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 3
+        "used": 2
       },
       "South China Morning Post – China": {
         "ok": true,
