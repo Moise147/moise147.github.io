@@ -1,180 +1,54 @@
 {
   "news": [
     {
-      "title": "Statele Unite au lansat atacuri aeriene în Cuba; Havana și liderii internaționali reacționează",
-      "summary": "Președintele SUA, Donald Trump, a anunțat un atac militar de precizie asupra unor ținte din Cuba, vizând facilități militare și industriale din Havana. Liderul cubanez Miguel Diaz-Canel a acuzat Washingtonul de dorința de „exterminare”, în timp ce autoritățile cubaneze au cerut reuniuni de urgență la ONU. Liderii europeni au cerut respectarea dreptului internațional, iar MAE român a transmis că România susține aspirațiile de pace și este pregătită să ofere asistență consulară.",
+      "title": "Statele Unite au lansat atacuri aeriene în Cuba, stârnind reacții internaționale dure",
+      "summary": "Președintele american Donald Trump a anunțat un atac de precizie împotriva unor ținte militare din Cuba, inclusiv un șantier naval din Havana. Mai multe state și lideri internaționali, alături de Consiliul de Securitate al ONU, au cerut de urgență dezescaladare și respectarea dreptului internațional, în timp ce președintele cubanez a respins acuzațiile.",
       "category": "externe",
-      "importance": 10,
-      "status": "confirmed",
-      "date": "2026-12-28T19:10:47+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/mapamond/presedintele-cubanez-miguel-diaz-canel-acuza-sua-ca-vor-exterminarea-tarii-sale-fie-ca-viitorul-poporului-nostru-sa-nu-fie-moartea-4098061"
-        },
-        {
-          "name": "TASS (EN)",
-          "kind": "rss",
-          "link": "https://tass.com/world/2242477"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/trump-anunta-ca-sua-au-lansat-un-atac-de-precizie-impotriva-cubei-4096959"
-        },
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/european-leaders-condemn-us-attack-on-cuba-ukraine-highlights-havanas-support-for-russia/"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Vladimir Putin a recunoscut că o rachetă rusă a pătruns în spațiul aerian al Finlandei",
-      "summary": "Președintele rus Vladimir Putin a recunoscut într-o convorbire cu omologul său finlandez, Alexander Stubb, că o rachetă de croazieră rusă a intrat în spațiul aerian al Finlandei, prezentând scuze și calificând incidentul drept o eroare tehnică. Evenimentul a amplificat discuțiile în Europa privind starea de pregătire a populației în fața unor posibile incidente de securitate.",
-      "category": "securitate",
       "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-28T19:01:00+00:00",
+      "date": "2026-12-29T02:28:18+00:00",
       "sources": [
-        {
-          "name": "EUobserver",
-          "kind": "rss",
-          "link": "https://euobserver.com/261892/seven-litres-of-water-a-few-batteries-and-plenty-of-questions/"
-        },
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/in-cazul-finlandei-putin-recunoaste-incidentul-cu-racheta-de-croaziera-care-a-invadat-spatiul-aerian-al-acestei-tari-facem-tot-posibilul-pentru-ca-astfel-de-incidente-sa-nu-se-mai-repete-in.html"
-        },
-        {
-          "name": "Le Monde",
-          "kind": "rss",
-          "link": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Guvernul României a aprobat o contribuție de 300 de milioane de lei pentru înarmarea Ucrainei",
-      "summary": "Executivul de la București a aprobat, într-o ședință extraordinară, o contribuție de 300 de milioane de lei la mecanismul NATO de achiziție de armament pentru Ucraina. De asemenea, au fost suplimentate bugetele mai multor ministere din Fondul de rezervă bugetară.",
-      "category": "România",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-28T18:39:52+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/guvernul-psd-luca-niculescu-a-suplimentat-in-sedinta-de-luni-bugetele-a-cinci-ministere-cea-mai-mare-suma-merge-catre-programele-nationale-de-investitii-in-comunitatile-locale-banii-sunt-alocati-d.html"
-        },
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/politic/guvernul-aloca-300-de-milioane-de-lei-pentru-arme-destinate-ucrainei-si-imparte-peste-17-miliarde-de-lei-din-fondul-de-rezerva-23866841"
+          "link": "https://www.mediafax.ro/economic/atacul-american-asupra-cubei-a-provocat-un-salt-al-preturilor-petrolului-cotatiile-cresc-din-nou-23866900"
         },
         {
-          "name": "Digi24",
+          "name": "France 24 (EN)",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/guvernul-intra-in-sedinta-extraordinara-incepand-cu-ora-1830-4097901"
+          "link": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba"
+        },
+        {
+          "name": "AMK Mapping",
+          "kind": "telegram",
+          "link": "https://t.me/AMK_Mapping/42746"
+        },
+        {
+          "name": "The Hindu – International",
+          "kind": "rss",
+          "link": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece"
         }
       ],
       "ai": true
     },
     {
-      "title": "Un nou schimb de prizonieri între Ucraina și Rusia, programat pentru 30 decembrie",
-      "summary": "Aproximativ 700 de prizonieri de război ucraineni urmează să se întoarcă în Ucraina pe 30 decembrie, în cadrul unui nou schimb negociat cu partea rusă.",
-      "category": "război",
+      "title": "Vladimir Putin și-a cerut scuze președintelui Finlandei după pătrunderea unei rachete",
+      "summary": "Președintele rus Vladimir Putin i-ase cerut scuze omologului său finlandez Alexander Stubb, după ce o rachetă de croazieră rusească a intrat temporar în spațiul aerian al Finlandei înainte de a fi doborâtă.",
+      "category": "securitate",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-28T18:18:17+00:00",
+      "date": "2026-12-28T22:41:52+00:00",
       "sources": [
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/700-de-prizonieri-ucraineni-de-razboi-ar-urma-sa-fie-eliberati-pe-30-decembrie-in-cadrul-unui-nou-schimb-cu-rusia-23866836"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Ambasadorul Rusiei la București susține că NATO reprezintă o amenințare pentru România",
-      "summary": "Ambasada Federației Ruse la București a publicat declarații ale ambsadorului Vladimir Lipaev în care acesta afirmă că NATO este un bloc agresiv și că apartenența României la Alianța Nord-Atlantică ar reprezenta o amenințare pentru țară.",
-      "category": "securitate",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-28T18:41:04+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/tupeu-rusesc-ambasadorul-rusiei-la-bucuresti-declara-ca-tocmai-nato-reprezinta-o-amenintare-pentru-romania-4098007"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Belarus își pune forțele de securitate în stare de alertă la frontiera cu Ucraina",
-      "summary": "Autoritățile din Belarus au anunțat luarea unor măsuri suplimentare de securitate și desfășurarea de trupe de-a lungul întregului perimetru al frontierei, inclusiv în zonele adiacente Ucrainei.",
-      "category": "securitate",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-28T17:42:05+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/belarus-isi-pune-fortele-de-securitate-in-stare-de-alerta-ridicata-si-desfasoara-trupe-in-apropierea-ucrainei-2444187"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Atac cibernetic asupra editurii Springer Nature",
-      "summary": "Un incident cibernetic a perturbat accesul la sute de reviste științifice publicate de Springer Nature, deși compania a precizat că nu există dovezi că documentele de cercetare ar fi fost compromise.",
-      "category": "cyber",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-28T18:59:00+00:00",
-      "sources": [
-        {
-          "name": "The Record (cyber)",
-          "kind": "rss",
-          "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Crimă urmată de sinucidere în Sectorul 4 din București",
-      "summary": "O femeie de 49 de ani și fostul său concubin au fost găsiți morți într-un apartament din Sectorul 4 al Capitalei, ancheta fiind preluată de Serviciul Omoruri în urma unei sesizări făcute de fiica victimei.",
-      "category": "România",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-28T18:44:35+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/social/un-barbat-si-o-femeie-gasiti-morti-intr-un-apartament-din-bucuresti-fiica-femeii-alertase-politia-dupa-ce-mama-sa-fusese-amenintata-23866833"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/social/un-barbat-din-sectorul-4-si-ar-fi-ucis-concubina-dupa-care-s-ar-fi-sinucis-23866822"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/social/filmul-tragediei-din-bucuresti-de-la-accidentul-din-piata-unirii-si-fuga-soferului-la-crima-dintr-un-bloc-din-sectorul-4-23866669"
+          "link": "https://www.mediafax.ro/externe/putin-isi-cere-scuze-unei-tari-europene-dupa-ce-o-racheta-ruseasca-a-patruns-in-spatiul-sau-aerian-23866886"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-28T19:13:15.828016+00:00",
+  "script_run_time": "2026-12-29T02:29:16.952640+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -186,21 +60,21 @@
   "stats": {
     "sources_ok": 34,
     "sources_total": 46,
-    "candidates": 45,
+    "candidates": 39,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 20,
+        "found": 17,
         "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 19,
+        "found": 17,
         "used": 6
       },
       "South Front": {
         "ok": true,
-        "found": 7,
+        "found": 9,
         "used": 6
       },
       "Kiber Boroshno": {
@@ -256,7 +130,7 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 5
+        "used": 6
       },
       "The Record (cyber)": {
         "ok": true,
@@ -381,7 +255,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 5
+        "used": 2
       },
       "South China Morning Post – China": {
         "ok": true,
