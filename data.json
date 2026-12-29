@@ -1,215 +1,207 @@
 {
   "news": [
     {
-      "title": "Potrivit oficialilor occidentali, Rusia „regresează” în ceea ce privește echipamentele și desfășoară tancuri din perioada de după al Doilea ",
-      "summary": "• Jailed Wall Street Journal reporter Evan Gershkovich denied detention appeal in Moscow\n• Putin visits Russian troops at military headquarters in Kherson\n• Watch moment WSJ journalist appears in Russian court",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-29T10:04:28.350984+00:00",
+      "title": "Rusia cere din nou retragerea NATO la configurația din 1997",
+      "summary": "Ministrul rus de Externe, Serghei Lavror, a reiterat solicitarea ca NATO să revină la granițele și configurația militară din 1997 și să renunțe la extinderea spre est, o cerere care ar presupune inclusiv retragerea României din Alianță.",
+      "category": "securitate",
+      "importance": 9,
+      "status": "confirmed",
+      "date": "2026-12-29T17:53:55+00:00",
       "sources": [
         {
-          "name": "CNN – Top Stories",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Podcast: One country musician is calling for other artists to oppose assault rifles",
-      "summary": "Podcast: One country musician is calling for other artists to oppose assault rifles",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-29T10:04:28.350984+00:00",
-      "sources": [
+          "link": "https://www.mediafax.ro/externe/serghei-lavrov-reia-cererea-ca-nato-sa-revina-la-configuratia-din-1997-solicitarea-moscovei-ar-presupune-si-retragerea-romaniei-din-alianta-23867331"
+        },
         {
-          "name": "CNN – Top Stories",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.cnn.com/audio/podcasts/the-assignment/episodes/42a2f0e2-066a-4675-82ff-afe2016a0bb5"
+          "link": "https://www.digi24.ro/stiri/externe/rusia-cere-nato-sa-se-retraga-la-granitele-din-1997-si-invoca-o-noua-arhitectura-de-securitate-4099241"
         }
       ],
-      "ai": false
+      "ai": true
     },
     {
-      "title": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
-      "summary": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
-      "category": "altele",
-      "importance": null,
+      "title": "Discuție între Volodimir Zelenski și Nicușor Dan privind sprijinul militar pentru Ucraina",
+      "summary": "Președintele ucrainean Volodimir Zelenski a anunțat o discuție cu Nicușor Dan, în urma aprobării de către Guvernul de la București a unei contribuții de 56 de milioane de euro pentru Ucraina. Zelenski a precizat că fondurile vor fi folosite pentru achiziționarea de rachete interceptoare din SUA și a menționat că Ucraina așteaptă și livrări de rachete antibalistice din România.",
+      "category": "război",
+      "importance": 9,
       "status": "single",
-      "date": "2026-12-29T10:04:28.350984+00:00",
-      "sources": [
-        {
-          "name": "CNN – Top Stories",
-          "kind": "rss",
-          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Actriţa Eve Brenner, care a jucat în Star Trek și Seinfeld, a murit la 101 ani",
-      "summary": "Actriţa americană Eve Brenner, cu o carieră de peste opt decenii în teatru, cinema şi televiziune, a încetat din viaţă la vârsta de 101 de ani, din cauze naturale. Anunțul a fost făcut de fiul, potrivit The Hollywood Reporter, preluat de EFE și Agerpres.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-29T10:03:01+00:00",
+      "date": "2026-12-29T16:56:20+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/magazin/timp-liber/showbiz/actrita-eve-brenner-care-a-jucat-in-star-trek-si-seinfeld-a-murit-la-101-ani-4098623"
+          "link": "https://www.digi24.ro/stiri/actualitate/zelenski-l-a-sunat-pe-nicusor-dan-dupa-ajutorul-de-56-de-milioane-de-euro-asteptam-livrari-de-rachete-antibalistice-din-romania-4099153"
         }
       ],
-      "ai": false
+      "ai": true
     },
     {
-      "title": "Greek capital glows as thousands release lanterns into the sky",
-      "summary": "Mulțimile au umplut Piața Kotzia din Atena pentru Noaptea Dorințelor, trimițând felinare spre cer cu mesaje de sănătate, pace și unitate înaintea sărbătorilor de Anul Nou.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-29T10:02:53+00:00",
+      "title": "Reacții internaționale și tensiuni la ONU după atacurile militare ale SUA în Cuba",
+      "summary": "Consiliul de Securitate al ONU s-a reunit în sesiune de urgență în urma atacurilor aeriene ordonate de SUA împotriva Cubei. În timp ce Washingtonul a apărat operațiunea ca fiind o ripostă necesară împotriva capabilităților militare ofensive, oficialii cubanezi și lideri internaționali, inclusiv Vladimir Putin, au condamnat intervenția calificând-o drept o agresiune ilegală.",
+      "category": "externe",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-29T17:58:56+00:00",
       "sources": [
         {
-          "name": "Euronews",
+          "name": "The Hindu – International",
           "kind": "rss",
-          "link": "https://www.euronews.com/video/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Cuba sfidează în timp ce Trump amenință că va „merge până la capăt” cu mai multe atacuri aeriene americane",
-      "summary": "Statele Unite au declarat că au reușit să distrugă luni o instalație militară și presupuse stocuri de drone pe care le-au considerat o amenințare la adresa securității naționale a SUA.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-29T10:00:40+00:00",
-      "sources": [
-        {
-          "name": "Euronews",
-          "kind": "rss",
-          "link": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-      "summary": "Conturi noi Polymarket pariază pe un atac al SUA asupra Cubei cu câteva ore înainte ca rachetele să lovească, apoi retrag profiturile „în vânt”, afirmă analistul",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-29T10:00:00+00:00",
-      "sources": [
-        {
-          "name": "NPR – World",
-          "kind": "rss",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "🛵 Drone pe direcția Sumî dinspre nord",
-      "summary": "🛵 Drone pe direcția Sumî dinspre nord",
-      "category": "altele",
-      "importance": null,
-      "status": "unverified",
-      "date": "2026-12-29T09:53:14+00:00",
-      "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/108585"
-        }
-      ],
-      "ai": false
-    },
-    {
-      "title": "Europeans ‘bending over backwards’ to derail Ukraine talks — Russian senior diplomat",
-      "summary": "La rândul său, Serghei Riabkov a menționat implicarea foarte serioasă și profundă a înalților oficiali ai administrației de la Washington",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-29T09:50:37+00:00",
-      "sources": [
+          "link": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece"
+        },
         {
           "name": "TASS (EN)",
           "kind": "rss",
-          "link": "https://tass.com/politics/2242727"
+          "link": "https://tass.com/world/2243099"
+        },
+        {
+          "name": "The New York Times – World",
+          "kind": "rss",
+          "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
+        },
+        {
+          "name": "The New York Times – World",
+          "kind": "rss",
+          "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn"
         }
       ],
-      "ai": false
+      "ai": true
     },
     {
-      "title": "FSB Arrests Cybersecurity CEO Accused of Aiding Ukraine",
-      "summary": "FSB a susținut că directorul a contribuit la facilitarea accesului la datele cu caracter personal ale personalului Ministerului Apărării al Rusiei și ale serviciilor de securitate.",
-      "category": "altele",
-      "importance": null,
+      "title": "România va depune contestații pentru a recupera o parte din fondurile PNRR suspendate",
+      "summary": "Ministrul Investițiilor și Fondurilor Europene, Mihai Ghigiu, a declarat că România va contesta parțial decizia Comisiei Europene privind cele 2,17 miliarde de euro suspendate din cererile de plată 5 și 6, autoritățile estimând că pot recupera aproape jumătate din sumă.",
+      "category": "politică",
+      "importance": 7,
       "status": "single",
-      "date": "2026-12-29T09:49:10+00:00",
+      "date": "2026-12-29T18:02:59+00:00",
       "sources": [
         {
-          "name": "The Moscow Times",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.themoscowtimes.com/2026/12/29/fsb-arrests-cybersecurity-ceo-accused-of-aiding-ukraine-a812631"
+          "link": "https://www.digi24.ro/stiri/actualitate/romania-ar-putea-recupera-aproape-jumatate-din-banii-suspendati-din-pnrr-ministrul-ghigiu-explica-ce-contestatii-ar-putea-fi-depuse-4099337"
         }
       ],
-      "ai": false
+      "ai": true
     },
     {
-      "title": "Când codul poștal al unui tânăr îi poate decide salariul. România își irosește propriul capital uman",
-      "summary": "Unul din șase tineri români cu vârste între 15 și 24 de ani nu muncește, nu studiază și nu urmează nicio formă de pregătire profesională. Este cea mai mare proporție din Uniunea Europeană. La sate, aproape una din trei tinere se află în această situație. Când tinerii lipsesc de pe piața muncii, situația echivalează cu …",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-29T09:42:08+00:00",
+      "title": "Plângeri penale depuse de AUR împotriva unor politicieni și jurnaliști",
+      "summary": "Partidul AUR a depus mai multe plângeri penale la Parchetul General, vizându-i pe fostul premier Marcel Ciolacu și pe fostul președinte Klaus Iohannis pentru înaltă trădare legată de anularea alegerilor, precum și mai multe personalități publice și jurnaliști acuzați de incitare la ură.",
+      "category": "politică",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-29T18:01:13+00:00",
       "sources": [
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/cand-codul-postal-al-unui-tanar-ii-poate-decide-salariul-romania-isi-iroseste-propriul-capital-uman-2444575"
+          "link": "https://hotnews.ro/liviu-popescu-reactie-dupa-ce-aur-l-a-reclamat-la-parchet-pentru-incitare-la-ura-suntem-in-anii-1950-canal-sighet-aiud-scrie-pe-noi-2445118"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/reactia-lui-ciolacu-dupa-ce-aur-l-a-acuzat-de-inalta-tradare-in-cazul-anularii-alegerilor-e-cea-mai-buna-veste-a-finalului-de-an-nu-mi-trebuie-locul-doi-la-masa-verde.html"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/reactia-lui-marcel-ciolacu-dupa-ce-aur-a-depus-pe-numele-lui-plangere-penala-pentru-inalta-tradare-4099295"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/acuzat-de-aur-la-parchetul-general-ctp-reactioneaza-in-ajun-de-revelion-i-a-apucat-asta-de-ce-din-pricina-celor-doua-infrangeri-succesive-2445058"
         }
       ],
-      "ai": false
+      "ai": true
     },
     {
-      "title": "Luca Niculescu, după ce Guvernul a alocat 25 de milioane de lei pentru sport: Statul român își îndeplinește o datorie",
-      "summary": "Luca Niculescu susține că statul român și-a îndeplinit o datorie față de sportivi, după ce Guvernul a alocat 25 de milioane de lei pentru sportul românesc, din care peste 19 milioane de lei pentru premierea sportivilor și antrenorilor. Premierul a anunțat și mai multe priorități ale Guvernului în ceea ce privește sportul din România.",
-      "category": "altele",
-      "importance": null,
-      "status": "single",
-      "date": "2026-12-29T09:19:50+00:00",
+      "title": "Ilie Bolojan nu exclude posibilitatea ca PNL să susțină o moțiune de cenzură",
+      "summary": "Președintele PNL, Ilie Bolojan, a declarat că formațiunea sa nu exclude susținerea unei moțiuni de cenzură împotriva actualului Guvern, în cazul în care vor exista derapaje majore din partea Executivului.",
+      "category": "politică",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-29T17:34:26+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-dupa-ce-guvernul-a-alocat-25-de-milioane-de-lei-pentru-sport-statul-roman-isi-indeplineste-o-datorie-4098561"
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/bolojan-spune-in-ce-situatie-ar-vota-alaturi-de-aur-o-motiune-de-cenzura-impotriva-guvernului-4099301"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/ilie-bolojan-anunta-ca-pnl-ar-putea-participa-la-o-motiune-de-cenzura-in-conditiile-in-care-guvernul-va-derapa-exista-doar-doua-fete-ale-aceleiasi-monede-care-sunt-din-p.html"
         }
       ],
-      "ai": false
+      "ai": true
+    },
+    {
+      "title": "O femeie columbiană, ucisă într-un hotel din Madrid; suspectul este un cetățean român",
+      "summary": "O femeie în vârstă de 30 de ani a fost găsită moartă într-un hotel din Madrid, poliția spaniolă deschizând o anchetă pentru omor în care principalul suspect este partenerul acesteia, un român de 33 de ani.",
+      "category": "externe",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-29T17:48:45+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/un-roman-si-ar-fi-ucis-partenera-intr-un-hotel-din-madrid-femeia-de-30-de-ani-e-de-origine-columbiana.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "România a inaugurat aproape 180 de kilometri de drumuri rapide în 2026",
+      "summary": "Asociația Pro Infrastructura arată într-o analiză că România a încheiat anul cu aproximativ 180 de kilometri noi de autostradă și drum expres deschiși circulației, totalul rețelei naționale ajungând la 1.596 de kilometri.",
+      "category": "economie",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-29T17:45:31+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/pro-infrastructura-romania-a-deschis-in-acest-an-180-km-de-drumuri-rapide-dar-a-ratat-recordul-debuturi-blocate-sau-amanate-pe-marile-proiecte.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Cel puțin doi morți în urma unei explozii și prăbușiri a unui bloc în Germania",
+      "summary": "Un imobil de locuințe din orașul german Leverkusen s-a prăbușit în urma unei explozii puternice. Bilanțul preliminar indică cel puțin doi morți și patru răniți, mai multe persoane fiind căutate în continuare de echipele de salvare.",
+      "category": "externe",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-29T17:31:00+00:00",
+      "sources": [
+        {
+          "name": "Tagesschau (DE)",
+          "kind": "rss",
+          "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+        }
+      ],
+      "ai": true
     }
   ],
-  "script_run_time": "2026-12-29T10:04:28.350984+00:00",
-  "ai": false,
-  "model": null,
-  "ai_error": "RuntimeError: Anthropic: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVq2HRj4fQHye2TZiztV, path",
+  "script_run_time": "2026-12-29T18:04:43.752853+00:00",
+  "ai": true,
+  "model": "gemini-3.5-flash-lite",
+  "ai_error": null,
   "keys": {
     "anthropic": true,
     "gemini": true
   },
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 35,
+    "sources_ok": 34,
     "sources_total": 46,
     "candidates": 46,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 20,
+        "found": 19,
         "used": 6
       },
       "AMK Mapping": {
@@ -219,7 +211,7 @@
       },
       "South Front": {
         "ok": true,
-        "found": 10,
+        "found": 9,
         "used": 6
       },
       "Kiber Boroshno": {
@@ -229,7 +221,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 24,
+        "found": 27,
         "used": 6
       },
       "The Guardian – World": {
@@ -285,7 +277,7 @@
       "The Moscow Times": {
         "ok": true,
         "found": 40,
-        "used": 4
+        "used": 6
       },
       "Meduza (EN)": {
         "ok": true,
@@ -303,9 +295,9 @@
         "used": 0
       },
       "France 24 (EN)": {
-        "ok": true,
-        "found": 24,
-        "used": 6
+        "ok": false,
+        "found": 0,
+        "used": 0
       },
       "Le Monde": {
         "ok": true,
@@ -320,7 +312,7 @@
       "EUobserver": {
         "ok": true,
         "found": 20,
-        "used": 6
+        "used": 5
       },
       "Tagesschau (DE)": {
         "ok": true,
@@ -400,7 +392,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 4
       },
       "South China Morning Post – China": {
         "ok": true,
