@@ -1,106 +1,6 @@
 {
-  "updated": "2026-12-29T02:29:16.952640+00:00",
+  "updated": "2026-12-29T10:04:28.350984+00:00",
   "translations": {
-    "https://en.yna.co.kr/view/AEN20261227000800320": {
-      "title": "Atlas Air joint venture opens heavy maintenance hangar at Incheon airport",
-      "text": "SEOUL, Dec. 27 (Yonhap) -- A joint venture between U.S. cargo carrier Atlas Air ...",
-      "date": "2026-12-27T02:37:53.465175+00:00"
-    },
-    "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html": {
-      "title": "Erneut Proteste gegen Regierung in Israel",
-      "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
-      "date": "2026-12-27T02:37:53.465175+00:00"
-    },
-    "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss": {
-      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-      "text": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
-      "date": "2026-12-27T02:37:53.465175+00:00"
-    },
-    "https://tass.com/world/2241577": {
-      "title": "Police detained 29 protesters in Tel Aviv — press service",
-      "text": "Rioters used \"severe violence\" against police personnel, leaving 31 law enforcement officers injured during the clashes",
-      "date": "2026-12-27T02:37:53.465175+00:00"
-    },
-    "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html": {
-      "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
-      "text": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
-      "date": "2026-12-27T02:37:53.465175+00:00"
-    },
-    "https://en.yna.co.kr/view/AEN20261227000700315": {
-      "title": "Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march",
-      "text": "SEOUL, Dec. 27 (Yonhap) -- Students at two more South Korean universities have a...",
-      "date": "2026-12-27T02:37:53.465175+00:00"
-    },
-    "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss": {
-      "title": "Clashes erupt at anti-government protests in Israel",
-      "text": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
-      "date": "2026-12-27T02:37:53.465175+00:00"
-    },
-    "https://t.me/kpszsu/107939": {
-      "title": "🏍 Regiunea Odesa: UAV cu reacție pe direcția Mayaki/Biliaivka.",
-      "text": "🏍 Regiunea Odesa: UAV cu reacție pe direcția Mayaky/Biliaivka.",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
-    "https://t.me/kpszsu/107938": {
-      "title": "🏍 Regiunea Nikolaev: Drone cu reacție se îndreaptă spre Tokarivka.",
-      "text": "🏍 Regiunea Nikolaev: Drone cu reacție se îndreaptă spre Tokarivka.",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
-    "https://t.me/kpszsu/107937": {
-      "title": "🏍 Regiunea Vinnița: UAV cu reacție pe direcția către Iliînți/Lipoveț",
-      "text": "🏍 Regiunea Vinnița: O dronă cu reacție se îndreaptă spre Iliînți/Lipoveț",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
-    "https://t.me/kpszsu/107936": {
-      "title": "💣 Puncte de colectare umanitară în regiunea Zaporijia",
-      "text": "💣 Puncte de colectare umanitară în regiunea Zaporijia",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
-    "https://t.me/kpszsu/107935": {
-      "title": "🏍 Regiunea Vinnița: O dronă cu propulsie cu reacție se îndreaptă spre Teplik.",
-      "text": "🏍 Regiunea Vinnița: O dronă cu reacție se îndreaptă spre Teplik.",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
-    "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss": {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "text": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
-    "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html": {
-      "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
-      "text": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
-    "https://t.me/kpszsu/107934": {
-      "title": "🏍 Drone cu propulsie cu reacție în regiunea Kirovohrad, îndreptate spre Haivoron, Holovanivsk",
-      "text": "🏍 Drone cu propulsie cu reacție în regiunea Kirovohrad, îndreptate spre Haivoron, Holovanivsk",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
-    "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf": {
-      "title": "Four killed in helicopter crash in Nepal",
-      "text": "A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
-    "https://t.me/AMK_Mapping/42571": {
-      "title": "Aseară, dronele ucrainene au atacat bazele aeriene Krymsk și Khanskaya din ținutul Krasnodar și Republica Adygea.",
-      "text": "Noaptea trecută, dronele ucrainene au atacat bazele aeriene Krymsk și Khanskaya din ținutul Krasnodar și Republica Adîgea. \n\nÎn prezent, nu există detalii privind daunele provocate.",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
-    "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss": {
-      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-      "text": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
-    "https://t.me/AMK_Mapping/42568": {
-      "title": "În plus, Rusia a atacat substații electrice de 330 kV și 110 kV din orașele Ternopil, Krivoi Rog, Dubo, Lipoveț și Dun.",
-      "text": "În plus, Rusia a atacat substații electrice de 330 kV și 110 kV din orașele Ternopil, Krivoi Rog, Dubo, Lipoveț și Dunăivți cu drone cu reacție Geran-4/5. \n\nDe asemenea, au fost efectuate atacuri asupra unor locații din regiunile Liov, Volânia, Cernăuți, Cernigov, Jitomir, Harkov, Hmelnițki și Vinița. \n\nÎn plus, în această dimineață, orașul Kremenciuk (regiunea Poltava) a fost atacat de drone-rachetă Geran-4.",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
-    "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models": {
-      "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
-      "text": "Unii dezvoltatori chinezi de tehnologie, inclusiv o echipă de cercetare în domeniul inteligenței artificiale din cadrul Ant Group, au luat măsuri pentru a restricționa accesul Anthropic la software-ul, modelele de IA și conținutul online ale acestora, precum și utilizarea acestora, pe fondul unei reacții globale împotriva deciziei companiei americane de a restricționa cercetarea în domeniul IA utilizând Claude.\nMarți, echipa de cercetare în domeniul IA a Ant Group, InclusionAI, a aplicat o nouă licență software modelului său de bază RefineICL-2 pentru date tabulare, excluzând Anthropic și afiliații săi de la utilizarea...",
-      "date": "2026-12-27T09:29:27.645495+00:00"
-    },
     "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece": {
       "title": "Israeli shelling damages water pumping station in southern Syria",
       "text": "Nu a fost imediat clar dacă a existat vreo legătură între acest incident și bombardamentul care a avariat stația de pompare, situată în apropierea zonei de operațiuni a Israelului.",
@@ -570,49 +470,89 @@
       "title": "China teacher slammed for offering make-up exams in exchange for organ donor sign-ups",
       "text": "Un profesor universitar din estul Chinei a stârnit indignare online după ce a făcut presiuni asupra studenților prinși încălcând regulile de prezență să se înregistreze ca donatori de organe în schimbul dreptului de a susține un examen.\nPotrivit relatărilor din presa chineză, profesorul, a cărui identitate nu a fost dezvăluită, de la Facultatea de Administrarea Afacerilor a Universității Zhejiang Gongshang a cerut capturi de ecran care să arate că studenții s-au înregistrat ca donatori voluntari de organe.\nLectorul predă Etica aplicată, un curs care acoperă, de obicei, utilitarismul și...",
       "date": "2026-12-29T02:29:16.952640+00:00"
+    },
+    "https://www.euronews.com/video/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky": {
+      "title": "Greek capital glows as thousands release lanterns into the sky",
+      "text": "Mulțimile au umplut Piața Kotzia din Atena pentru Noaptea Dorințelor, trimițând felinare spre cer cu mesaje de sănătate, pace și unitate înaintea sărbătorilor de Anul Nou.",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take": {
+      "title": "Air China’s Cuba flight remains on track despite US strikes. Will it take off?",
+      "text": "În timp ce companiile aeriene internaționale au început să anuleze sau să suspende zborurile către Cuba în urma atacurilor aeriene ale SUA asupra națiunii din Caraibe, atenția s-a îndreptat către un transportator chinez care nu și-a modificat încă programul.\nAir China, singura companie aeriană chineză care operează zboruri regulate către Cuba, nu anunțase nicio modificare până marți după-amiază, următorul său zbor fiind programat pentru miercuri.\nSite-ul web al companiei aeriene afișa în continuare zborul CA865 programat să decoleze de pe Aeroportul Internațional Beijing Capital cu destinația Aeroportul Internațional José Martí din Havana...",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes": {
+      "title": "Cuba sfidează în timp ce Trump amenință că va „merge până la capăt” cu mai multe atacuri aeriene americane",
+      "text": "Statele Unite au declarat că au reușit să distrugă luni o instalație militară și presupuse stocuri de drone pe care le-au considerat o amenințare la adresa securității naționale a SUA.",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://www.scmp.com/news/people-culture/trending-china/article/3379688/ancient-china-brick-depicts-mouthless-messenger-horseback-symbolising-postal-secrecy": {
+      "title": "Ancient China brick depicts mouthless messenger on horseback, symbolising postal secrecy",
+      "text": "În timp ce festivalurile masive de cumpărături online împing sistemul poștal al Chinei în cea mai aglomerată perioadă a anului, SCMP aruncă o privire înapoi asupra originilor rețelei de livrare a țării, surprinse pe o cărămidă veche care poartă cea mai veche imagine cunoscută a lucrătorilor poștali chinezi.\nFestivalurile de cumpărături de Ziua Celor Doi Unsprezece și Ziua Celor Doi Doisprezece se numără printre cele mai aglomerate perioade ale anului pentru angajații poștei chineze. Deși cifrele din acest an nu au fost încă publicate, festivalul Double 11 de anul trecut a înregistrat un volum zilnic record de 777...",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://tass.com/pressreview/2242639": {
+      "title": "Press review: US actions on Cuba raise questions as West faces a deep socioeconomic crisis",
+      "text": "Cele mai importante știri din presa rusă de marți, 29 decembrie",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response": {
+      "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+      "text": "Un fost emisar chinez în SUA, care a ocupat această funcție o perioadă îndelungată, declară pentru NPR că Beijingul ar putea riposta împotriva controalelor SUA asupra exporturilor de tehnologie, menținând în același timp stabilitatea relației.",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading": {
+      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+      "text": "Conturi noi Polymarket pariază pe un atac al SUA asupra Cubei cu câteva ore înainte ca rachetele să lovească, apoi retrag profiturile „în vânt”, afirmă analistul",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://t.me/kpszsu/108587": {
+      "title": "💣 Bombe aeriene ghidate se îndreaptă spre regiunea Dnipropetrovsk.",
+      "text": "💣 Bombe ghidate cu destinația regiunea Dnipropetrovsk.",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://t.me/kpszsu/108586": {
+      "title": "🛵 UAV-uri în direcția Harkov dinspre nord",
+      "text": "🛵 UAV-uri îndreptate spre Harkov dinspre nord",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://t.me/kpszsu/108585": {
+      "title": "🛵 Drone pe direcția Sumî dinspre nord",
+      "text": "🛵 Drone pe direcția Sumî dinspre nord",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261229002253315": {
+      "title": "(3rd LD) Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
+      "text": "SEUL, 29 decembrie (Yonhap) -- Marți, Curtea Constituțională a organizat prima...",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://tass.com/politics/2242727": {
+      "title": "Europeans ‘bending over backwards’ to derail Ukraine talks — Russian senior diplomat",
+      "text": "La rândul său, Serghei Riabkov a menționat implicarea foarte serioasă și profundă a înalților oficiali ai administrației de la Washington",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://www.themoscowtimes.com/2026/12/29/fsb-arrests-cybersecurity-ceo-accused-of-aiding-ukraine-a812631": {
+      "title": "FSB Arrests Cybersecurity CEO Accused of Aiding Ukraine",
+      "text": "FSB a susținut că directorul a contribuit la facilitarea accesului la datele cu caracter personal ale personalului Ministerului Apărării al Rusiei și ale serviciilor de securitate.",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://tass.com/economy/2242737": {
+      "title": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
+      "text": "Corporația de stat a menționat că un avion de linie complet nou a fost construit și a ajuns în etapa de testare în zbor în șase ani.",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://tass.com/defense/2242733": {
+      "title": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage",
+      "text": "În timpul misiunii, navele au parcurs peste 19.000 de mile marine",
+      "date": "2026-12-29T10:04:28.350984+00:00"
+    },
+    "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism": {
+      "title": "U.S. strike on Cuba draws global criticism",
+      "text": "Atacul SUA asupra Cubei atrage critici internaționale pe scară largă și apeluri la reținere.",
+      "date": "2026-12-29T10:04:28.350984+00:00"
     }
   },
   "archived": {
-    "https://www.g4media.ro/ce-planuiau-sa-faca-agentii-ai-de-la-openai-nunta-sa-si-creasca-o-fiica-si-sa-opereze-pe-timp-nelimitat.html": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.mediafax.ro/life-entertaiment/surpriza-pentru-turisti-in-ajunul-craciunului-petrecerile-cu-dj-au-fost-interzise-in-unul-dintre-cele-mai-vizitate-orase-ale-europei-23864205": "2026-12-22T07:05:23.114051+00:00",
-    "https://hotnews.ro/cea-mai-puternica-racheta-construita-vreodata-a-decolat-din-nou-ce-incearca-in-premiera-compania-spacex-2439442": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.digi24.ro/stiri/externe/ue/ultimatumul-lui-kushner-adresat-europei-fara-un-acord-cu-rusia-privind-o-noua-arhitectura-de-securitate-sua-nu-vor-proteja-ucraina-4090593": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.mediafax.ro/life-entertaiment/liam-neeson-taken-4-franciza-23864199": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.digi24.ro/stiri/externe/mapamond/onu-obligata-sa-numeasca-secretar-general-interimar-pe-masura-ce-disputa-dintre-marea-britanie-si-emiratele-arabe-unite-se-adanceste-4090595": "2026-12-22T07:05:23.114051+00:00",
-    "https://hotnews.ro/ingrijorare-pentru-regimul-comunist-din-cuba-armata-sua-face-exercitii-militare-in-caraibe-2439426": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.g4media.ro/asa-transforma-razboiul-rusiei-peisajele-ucrainei-mii-de-kilometri-de-cabluri-de-fibra-optica-lasate-in-urma-de-drone-si-acoperite-cu-zapada-par-la-prima-vedere-decoratiuni-de-craciun.html": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.digi24.ro/stiri/actualitate/dupa-mai-bine-de-un-an-de-la-explozia-din-rahova-locuitorii-revin-in-apartamente-in-ce-conditii-isi-pot-recupera-bunurile-4090577": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.digi24.ro/digistoria/digistoria-cele-mai-importante-evenimente-petrecute-pe-22-decembrie-2-4090549": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.mediafax.ro/social/meta-lanseaza-o-retea-in-care-asistentii-personali-ai-comunica-intre-ei-cum-ne-ar-putea-simplifica-viata-de-zi-cu-zi-23864185": "2026-12-22T07:05:23.114051+00:00",
-    "https://hotnews.ro/motivele-pentru-care-romanii-au-amanat-cumpararea-unei-locuinte-in-2026-2439430": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.digi24.ro/stiri/actualitate/social/protest-al-drumarilor-in-fata-ministerelor-angajatii-cnair-cer-salarii-mai-mari-si-ameninta-cu-oprirea-deszapezirii-4090567": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.mediafax.ro/life-inedit/trucurile-pentru-a-avea-un-cuptor-curat-cand-cum-si-de-ce-trebuie-curatat-aparatul-din-bucatarie-23864194": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.mediafax.ro/social/un-politician-din-bacau-traia-ascuns-in-peretii-casei-pentru-a-se-sustrage-condamnarii-la-6-ani-de-inchisoare-23864188": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.g4media.ro/ceata-densa-pe-a7-si-in-12-judete-marti-dimineata-vizibilitate-sub-50-de-metri-pe-unele-drumuri.html": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.mediafax.ro/life-entertaiment/britney-spears-il-apara-pe-justin-timberlake-si-regreta-dezvaluirile-din-autobiografia-sa-23864183": "2026-12-22T07:05:23.114051+00:00",
-    "https://hotnews.ro/de-la-cortina-de-fier-la-cortina-de-siliciu-raspunsul-chinei-la-blocajele-impuse-de-sua-2439410": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.g4media.ro/schimb-de-etichete-in-aeroport-si-valize-pline-de-droguri-schimbarea-etichetelor-de-bagaj-ii-baga-in-bucluc-pe-pasagerii-nevinovati.html": "2026-12-22T07:05:23.114051+00:00",
-    "https://hotnews.ro/cum-va-fi-vremea-de-craciun-de-anul-nou-si-pana-la-jumatatea-lui-ianuarie-noua-prognoza-pe-patru-saptamani-a-anm-2439409": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.digi24.ro/stiri/actualitate/social/ce-petarde-si-artificii-ai-voie-sa-folosesti-de-revelion-2027-pentru-ce-produse-risti-pana-la-cinci-ani-de-inchisoare-4089375": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.g4media.ro/meteo-vreme-mai-calda-decat-normalul-pana-la-jumatatea-lunii-ianuarie.html": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.g4media.ro/europa-i-a-facut-pe-plac-lui-trump-in-privinta-ucrainei-acum-tot-el-e-suparat-editorial-the-washington-post.html": "2026-12-22T07:05:23.114051+00:00",
-    "https://hotnews.ro/sua-impun-reguli-stricte-pentru-exportul-de-cipuri-ai-dupa-scandalul-nvidia-reactii-dure-din-ue-si-china-2439393": "2026-12-22T07:05:23.114051+00:00",
-    "https://asia.nikkei.com/business/companies/japanese-ramen-chain-puts-chicken-bone-broth-on-menu-in-hopes-of-halal-debut": "2026-12-22T07:05:23.114051+00:00",
-    "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision": "2026-12-22T07:05:23.114051+00:00",
-    "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion": "2026-12-22T07:05:23.114051+00:00",
-    "https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll": "2026-12-22T07:05:23.114051+00:00",
-    "https://asia.nikkei.com/business/travel-leisure/2-hotel-keihan-properties-in-japan-join-hyatt-s-network": "2026-12-22T07:05:23.114051+00:00",
-    "https://asia.nikkei.com/opinion/the-kingmaker-the-upstart-and-japan-s-first-female-leader": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378967/hong-kong-employers-stay-positive-2027-hiring-despite-dip-survey-shows": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.scmp.com/economy/china-economy/article/3378950/shanghai-cracks-down-unlicensed-rideshares-sector-swells-buffer-underemployed": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html": "2026-12-22T07:05:23.114051+00:00",
-    "https://en.yna.co.kr/view/AEN20261222006051320": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss": "2026-12-22T07:05:23.114051+00:00",
-    "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks": "2026-12-22T07:05:23.114051+00:00",
-    "https://tass.com/economy/2239145": "2026-12-22T07:05:23.114051+00:00",
-    "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece": "2026-12-22T07:05:23.114051+00:00",
     "https://hotnews.ro/p-cazinouri-online-cu-apple-pay-card-paysafecard-sau-skrill-ce-metode-gasesti-in-2027-2440057": "2026-12-22T15:02:04.578426+00:00",
     "https://www.g4media.ro/cum-sa-te-imbraci-elegant-de-craciun-fara-sa-porti-tocuri.html": "2026-12-22T15:02:04.578426+00:00",
     "https://www.g4media.ro/isabela-leca-director-comercial-al-tarom-numit-director-general-al-companiei-de-catre-consiliul-de-administratie.html": "2026-12-22T15:02:04.578426+00:00",
@@ -1574,7 +1514,47 @@
     "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece": "2026-12-29T02:29:16.952640+00:00",
     "https://www.thehindu.com/news/national/sheikh-hasina-cleared-indian-immigration-on-her-own-passport/article71865656.ece": "2026-12-29T02:29:16.952640+00:00",
     "https://tass.com/politics/2242557": "2026-12-29T02:29:16.952640+00:00",
-    "https://www.scmp.com/news/people-culture/trending-china/article/3379608/china-teacher-slammed-offering-make-exams-exchange-organ-donor-sign-ups": "2026-12-29T02:29:16.952640+00:00"
+    "https://www.scmp.com/news/people-culture/trending-china/article/3379608/china-teacher-slammed-offering-make-exams-exchange-organ-donor-sign-ups": "2026-12-29T02:29:16.952640+00:00",
+    "https://www.digi24.ro/magazin/timp-liber/showbiz/actrita-eve-brenner-care-a-jucat-in-star-trek-si-seinfeld-a-murit-la-101-ani-4098623": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.digi24.ro/stiri/actualitate/politica/mai-multi-parlamentari-aur-au-depus-plangeri-penale-pentru-anularea-alegerilor-iohannis-si-ciolacu-sunt-acuzati-de-inalta-tradare-4098625": "2026-12-29T10:04:28.350984+00:00",
+    "https://hotnews.ro/anthropic-a-dezvaluit-cat-de-multe-date-a-colectat-de-pe-dispozitive-in-testul-sau-controversat-2444627": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.g4media.ro/vedeta-interului-despre-antrenorul-cristian-chivu-vom-fi-mereu-de-partea-lui.html": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.mediafax.ro/stiinta-sanatate/alimentele-ultraprocesate-nu-sunt-toate-la-fel-de-nocive-ce-conteaza-mai-mult-pentru-sanatate-decat-gradul-de-procesare-23867046": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.mediafax.ro/social/operatiune-de-amploare-in-dosarul-exploziei-din-arad-un-minor-este-cercetat-pentru-incalcarea-regimului-armelor-si-munitiilor-23867041": "2026-12-29T10:04:28.350984+00:00",
+    "https://hotnews.ro/cand-codul-postal-al-unui-tanar-ii-poate-decide-salariul-romania-isi-iroseste-propriul-capital-uman-2444575": "2026-12-29T10:04:28.350984+00:00",
+    "https://hotnews.ro/un-baietel-de-11-ani-a-fost-ales-lider-religios-in-mongolia-china-reactionat-imediat-si-a-cerut-sa-fie-luata-in-serios-2444613": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.digi24.ro/stiri/actualitate/social/cand-intra-alocatiile-si-indemnizatiile-in-ianuarie-2027-de-ce-s-ar-putea-modifica-data-la-care-parintii-primesc-banii-4096331": "2026-12-29T10:04:28.350984+00:00",
+    "https://hotnews.ro/un-functionar-public-ce-a-reusit-sa-se-angajeze-pe-ascuns-la-5-institutii-diferite-din-marea-britanie-urma-sa-fie-promovat-afirma-un-fost-coleg-nu-este-o-gluma-2444597": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.g4media.ro/mastile-devin-obligatorii-in-unele-spitale-din-grecia-din-cauza-cresterii-bruste-a-cazurilor-de-gripa-si-covid.html": "2026-12-29T10:04:28.350984+00:00",
+    "https://hotnews.ro/revine-cererea-globala-de-vehicule-electrice-si-unul-din-cinci-consumatori-ia-in-considerare-achizitionarea-unui-astfel-de-vehicul-din-motive-surprinzatoare-arata-un-studiu-ey-2444612": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.g4media.ro/manelistul-jean-de-la-craiova-chemat-astazi-la-anaf-in-cadrul-operatiunii-de-verificare-a-veniturilor-artistilor.html": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.mediafax.ro/externe/raul-castro-pregatit-sa-moara-in-cuba-mesajul-transmis-de-ministrul-cubanez-de-externe-dupa-atacurile-americane-23867030": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.mediafax.ro/externe/sapte-persoane-au-fost-ucise-in-india-intr-o-ambuscada-pe-fondul-tensiunilor-intercomunitare-23867021": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.mediafax.ro/externe/china-cere-mongoliei-sa-respecte-pozitia-beijingului-privind-dalai-lama-dupa-instalarea-unui-baiat-de-11-ani-ca-lider-budist-23867028": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.g4media.ro/incendiul-in-care-a-ars-terasa-argo-din-mamaia-a-izbucnit-de-la-o-petarda-aruncata-de-un-copil-ucrainean-de-12-ani.html": "2026-12-29T10:04:28.350984+00:00",
+    "https://hotnews.ro/o-casa-ca-un-mic-palat-fermecator-incantator-loc-in-care-se-se-aduna-crema-vietii-muzicale-a-bucurestiului-2444601": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.mediafax.ro/stirile-zilei/actorul-paapa-essiedu-apara-alegerea-sa-in-rolul-profesorului-snape-din-noua-serie-harry-potter-ceea-ce-fac-va-fi-ceva-diferit-23867025": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.digi24.ro/magazin/stil-de-viata/secretul-longevitatii-lui-willie-nelson-la-93-de-ani-artistul-nu-credea-ca-va-trai-mai-mult-de-21-de-ani-4098565": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-dupa-ce-guvernul-a-alocat-25-de-milioane-de-lei-pentru-sport-statul-roman-isi-indeplineste-o-datorie-4098561": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.digi24.ro/stiri/externe/europa-nu-a-mai-produs-atatea-arme-de-la-razboiul-rece-incoace-depasind-chiar-sua-la-cresterea-productiei-totusi-nu-este-suficient-4098475": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.g4media.ro/lia-olguta-vasilescu-atac-dur-la-usr-si-pnl-pentru-ca-au-blocat-legea-devalizarii-eximbank-aceasta-recunoaste-practic-ca-se-afla-la-originea-controversatului-proiect-de-lege.html": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.g4media.ro/capitanul-lui-liverpool-la-un-pas-de-turcia-virgil-van-dijk-ar-fi-acceptat-oferta-lui-trabzonspor.html": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.euronews.com/video/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.scmp.com/news/people-culture/trending-china/article/3379688/ancient-china-brick-depicts-mouthless-messenger-horseback-symbolising-postal-secrecy": "2026-12-29T10:04:28.350984+00:00",
+    "https://tass.com/pressreview/2242639": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading": "2026-12-29T10:04:28.350984+00:00",
+    "https://t.me/kpszsu/108587": "2026-12-29T10:04:28.350984+00:00",
+    "https://t.me/kpszsu/108586": "2026-12-29T10:04:28.350984+00:00",
+    "https://t.me/kpszsu/108585": "2026-12-29T10:04:28.350984+00:00",
+    "https://en.yna.co.kr/view/AEN20261229002253315": "2026-12-29T10:04:28.350984+00:00",
+    "https://tass.com/politics/2242727": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.themoscowtimes.com/2026/12/29/fsb-arrests-cybersecurity-ceo-accused-of-aiding-ukraine-a812631": "2026-12-29T10:04:28.350984+00:00",
+    "https://tass.com/economy/2242737": "2026-12-29T10:04:28.350984+00:00",
+    "https://tass.com/defense/2242733": "2026-12-29T10:04:28.350984+00:00",
+    "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism": "2026-12-29T10:04:28.350984+00:00"
   },
   "last_digest_date": "2026-12-28",
   "alerted": {},

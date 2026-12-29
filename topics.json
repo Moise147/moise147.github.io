@@ -1,8 +1,42 @@
 {
-  "generated": "2026-12-29T02:29:16.952640+00:00",
+  "generated": "2026-12-29T10:04:28.350984+00:00",
   "day": "2026-12-29",
-  "count": 23,
+  "count": 60,
   "topics": [
+    {
+      "title": "Cuba sfidează în timp ce Trump amenință că va „merge până la capăt” cu mai multe atacuri aeriene americane",
+      "summary": "Statele Unite au declarat că au reușit să distrugă luni o instalație militară și presupuse stocuri de drone pe care le-au considerat o amenințare la adresa securității naționale a SUA.",
+      "date": "2026-12-29T10:00:40+00:00",
+      "sources": [
+        "Euronews"
+      ],
+      "items": [
+        {
+          "title": "Cuba sfidează în timp ce Trump amenință că va „merge până la capăt” cu mai multe atacuri aeriene americane",
+          "link": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
+          "source": "Euronews",
+          "date": "2026-12-29T10:00:40+00:00"
+        }
+      ],
+      "id": "t1"
+    },
+    {
+      "title": "Când codul poștal al unui tânăr îi poate decide salariul. România își irosește propriul capital uman",
+      "summary": "Unul din șase tineri români cu vârste între 15 și 24 de ani nu muncește, nu studiază și nu urmează nicio formă de pregătire profesională. Este cea mai mare proporție din Uniunea Europeană. La sate, aproape una din trei tinere se află în această situație.",
+      "date": "2026-12-29T09:42:08+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Când codul poștal al unui tânăr îi poate decide salariul. România își irosește propriul capital uman",
+          "link": "https://hotnews.ro/cand-codul-postal-al-unui-tanar-ii-poate-decide-salariul-romania-isi-iroseste-propriul-capital-uman-2444575",
+          "source": "HotNews.ro",
+          "date": "2026-12-29T09:42:08+00:00"
+        }
+      ],
+      "id": "t2"
+    },
     {
       "title": "Battlegroup West shoots down 89 Ukrainian drones in one day",
       "summary": "The battlegroup also destroyed 41 drone control points",
@@ -18,7 +52,7 @@
           "date": "2026-12-29T02:25:28+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t3"
     },
     {
       "title": "About 75% of Ukrainian F-16s faulty — expert",
@@ -35,7 +69,7 @@
           "date": "2026-12-29T02:19:40+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t4"
     },
     {
       "title": "Cât de mare era amenințarea dronelor cubaneze? Ce arată analiza imaginilor publicate de Trump",
@@ -52,7 +86,7 @@
           "date": "2026-12-28T23:40:25+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t5"
     },
     {
       "title": "Putin își cere scuze unei țări europene după ce o rachetă rusească a pătruns în spațiul său aerian",
@@ -69,7 +103,58 @@
           "date": "2026-12-28T22:41:52+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t6"
+    },
+    {
+      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+      "summary": "Conturi noi Polymarket pariază pe un atac al SUA asupra Cubei cu câteva ore înainte ca rachetele să lovească, apoi retrag profiturile „în vânt”, afirmă analistul",
+      "date": "2026-12-29T10:00:00+00:00",
+      "sources": [
+        "NPR – World"
+      ],
+      "items": [
+        {
+          "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+          "source": "NPR – World",
+          "date": "2026-12-29T10:00:00+00:00"
+        }
+      ],
+      "id": "t7"
+    },
+    {
+      "title": "Europeans ‘bending over backwards’ to derail Ukraine talks — Russian senior diplomat",
+      "summary": "La rândul său, Serghei Riabkov a menționat implicarea foarte serioasă și profundă a înalților oficiali ai administrației de la Washington",
+      "date": "2026-12-29T09:50:37+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Europeans ‘bending over backwards’ to derail Ukraine talks — Russian senior diplomat",
+          "link": "https://tass.com/politics/2242727",
+          "source": "TASS (EN)",
+          "date": "2026-12-29T09:50:37+00:00"
+        }
+      ],
+      "id": "t8"
+    },
+    {
+      "title": "FSB Arrests Cybersecurity CEO Accused of Aiding Ukraine",
+      "summary": "FSB a susținut că directorul a contribuit la facilitarea accesului la datele cu caracter personal ale personalului Ministerului Apărării al Rusiei și ale serviciilor de securitate.",
+      "date": "2026-12-29T09:49:10+00:00",
+      "sources": [
+        "The Moscow Times"
+      ],
+      "items": [
+        {
+          "title": "FSB Arrests Cybersecurity CEO Accused of Aiding Ukraine",
+          "link": "https://www.themoscowtimes.com/2026/12/29/fsb-arrests-cybersecurity-ceo-accused-of-aiding-ukraine-a812631",
+          "source": "The Moscow Times",
+          "date": "2026-12-29T09:49:10+00:00"
+        }
+      ],
+      "id": "t9"
     },
     {
       "title": "— 🇸🇦/🇸🇾/🇾🇪 NOU: Un oficial militar sirian de rang înalt din cadrul Ministerului Apărării a fost ucis de un atac cu rachete yemenite, la scurt timp după",
@@ -86,7 +171,7 @@
           "date": "2026-12-29T02:26:36+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t10"
     },
     {
       "title": "Avertisment pentru utilizatorii de agenți IA: Nu partajați parolele și datele de acces la conturile bancare",
@@ -103,7 +188,591 @@
           "date": "2026-12-29T00:37:11+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t11"
+    },
+    {
+      "title": "Actriţa Eve Brenner, care a jucat în Star Trek și Seinfeld, a murit la 101 ani",
+      "summary": "Actriţa americană Eve Brenner, cu o carieră de peste opt decenii în teatru, cinema şi televiziune, a încetat din viaţă la vârsta de 101 de ani, din cauze naturale. Anunțul a fost făcut de fiul, potrivit The Hollywood Reporter, preluat de EFE și Agerpres.",
+      "date": "2026-12-29T10:03:01+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Actriţa Eve Brenner, care a jucat în Star Trek și Seinfeld, a murit la 101 ani",
+          "link": "https://www.digi24.ro/magazin/timp-liber/showbiz/actrita-eve-brenner-care-a-jucat-in-star-trek-si-seinfeld-a-murit-la-101-ani-4098623",
+          "source": "Digi24",
+          "date": "2026-12-29T10:03:01+00:00"
+        }
+      ],
+      "id": "t12"
+    },
+    {
+      "title": "Greek capital glows as thousands release lanterns into the sky",
+      "summary": "Mulțimile au umplut Piața Kotzia din Atena pentru Noaptea Dorințelor, trimițând felinare spre cer cu mesaje de sănătate, pace și unitate înaintea sărbătorilor de Anul Nou.",
+      "date": "2026-12-29T10:02:53+00:00",
+      "sources": [
+        "Euronews"
+      ],
+      "items": [
+        {
+          "title": "Greek capital glows as thousands release lanterns into the sky",
+          "link": "https://www.euronews.com/video/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky",
+          "source": "Euronews",
+          "date": "2026-12-29T10:02:53+00:00"
+        }
+      ],
+      "id": "t13"
+    },
+    {
+      "title": "Mai mulți parlamentari AUR au depus plângeri penale pentru anularea alegerilor. Iohannis și Ciolacu sunt acuzați de înaltă trădare",
+      "summary": "Mai mulți parlamentari AUR, în frunte cu Laura Gherasim, cea care a coordonat raportul partidului privind anularea alegerilor din 2024, s-au filmat pe treptele Parchetului General și au anunțat că au depus trei plângeri penale.",
+      "date": "2026-12-29T10:02:00+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Mai mulți parlamentari AUR au depus plângeri penale pentru anularea alegerilor. Iohannis și Ciolacu sunt acuzați de înaltă trădare",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/mai-multi-parlamentari-aur-au-depus-plangeri-penale-pentru-anularea-alegerilor-iohannis-si-ciolacu-sunt-acuzati-de-inalta-tradare-4098625",
+          "source": "Digi24",
+          "date": "2026-12-29T10:02:00+00:00"
+        }
+      ],
+      "id": "t14"
+    },
+    {
+      "title": "Air China’s Cuba flight remains on track despite US strikes. Will it take off?",
+      "summary": "În timp ce companiile aeriene internaționale au început să anuleze sau să suspende zborurile către Cuba în urma atacurilor aeriene ale SUA asupra națiunii din Caraibe, atenția s-a îndreptat către un transportator chinez care nu și-a modificat încă programul.",
+      "date": "2026-12-29T10:00:47+00:00",
+      "sources": [
+        "South China Morning Post – China"
+      ],
+      "items": [
+        {
+          "title": "Air China’s Cuba flight remains on track despite US strikes. Will it take off?",
+          "link": "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take",
+          "source": "South China Morning Post – China",
+          "date": "2026-12-29T10:00:47+00:00"
+        }
+      ],
+      "id": "t15"
+    },
+    {
+      "title": "Ancient China brick depicts mouthless messenger on horseback, symbolising postal secrecy",
+      "summary": "În timp ce festivalurile masive de cumpărături online împing sistemul poștal al Chinei în cea mai aglomerată perioadă a anului, SCMP aruncă o privire înapoi asupra originilor rețelei de livrare a țării, surprinse pe o cărămidă veche care poartă cea mai veche imagine cunoscută a lucrătorilor poștali chinezi.",
+      "date": "2026-12-29T10:00:14+00:00",
+      "sources": [
+        "South China Morning Post – China"
+      ],
+      "items": [
+        {
+          "title": "Ancient China brick depicts mouthless messenger on horseback, symbolising postal secrecy",
+          "link": "https://www.scmp.com/news/people-culture/trending-china/article/3379688/ancient-china-brick-depicts-mouthless-messenger-horseback-symbolising-postal-secrecy",
+          "source": "South China Morning Post – China",
+          "date": "2026-12-29T10:00:14+00:00"
+        }
+      ],
+      "id": "t16"
+    },
+    {
+      "title": "Press review: US actions on Cuba raise questions as West faces a deep socioeconomic crisis",
+      "summary": "Cele mai importante știri din presa rusă de marți, 29 decembrie",
+      "date": "2026-12-29T10:00:00+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Press review: US actions on Cuba raise questions as West faces a deep socioeconomic crisis",
+          "link": "https://tass.com/pressreview/2242639",
+          "source": "TASS (EN)",
+          "date": "2026-12-29T10:00:00+00:00"
+        }
+      ],
+      "id": "t17"
+    },
+    {
+      "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+      "summary": "Un fost emisar chinez în SUA, care a ocupat această funcție o perioadă îndelungată, declară pentru NPR că Beijingul ar putea riposta împotriva controalelor SUA asupra exporturilor de tehnologie, menținând în același timp stabilitatea relației.",
+      "date": "2026-12-29T10:00:00+00:00",
+      "sources": [
+        "NPR – World"
+      ],
+      "items": [
+        {
+          "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+          "source": "NPR – World",
+          "date": "2026-12-29T10:00:00+00:00"
+        }
+      ],
+      "id": "t18"
+    },
+    {
+      "title": "💣 Bombe aeriene ghidate se îndreaptă spre regiunea Dnipropetrovsk.",
+      "summary": "💣 Bombe ghidate cu destinația regiunea Dnipropetrovsk.",
+      "date": "2026-12-29T09:59:50+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "💣 Bombe aeriene ghidate se îndreaptă spre regiunea Dnipropetrovsk.",
+          "link": "https://t.me/kpszsu/108587",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-29T09:59:50+00:00"
+        }
+      ],
+      "id": "t19"
+    },
+    {
+      "title": "Anthropic a dezvăluit cât de multe date a colectat de pe dispozitive în testul său controversat",
+      "summary": "Compania de AI Anthropic a explicat luni ce date a colectat în cadrul testului său controversat de detectare a fraudelor, care a rulat între 15 și 27 decembrie. Explicațiile au venit după ce, duminică, Addy Osmani, care lucrează în echipa Claude Code de la Anthropic, a scris într-o postare pe X că firma a introdus …",
+      "date": "2026-12-29T09:58:58+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Anthropic a dezvăluit cât de multe date a colectat de pe dispozitive în testul său controversat",
+          "link": "https://hotnews.ro/anthropic-a-dezvaluit-cat-de-multe-date-a-colectat-de-pe-dispozitive-in-testul-sau-controversat-2444627",
+          "source": "HotNews.ro",
+          "date": "2026-12-29T09:58:58+00:00"
+        }
+      ],
+      "id": "t20"
+    },
+    {
+      "title": "Lautaro, vedeta Interului, despre antrenorul Cristian Chivu: „Vom fi mereu de partea lui”",
+      "summary": "Lautaro Martinez are cuvinte de laudă la adresa lui Cristian Chivu. Vedeta Interului transmite că antrenorul român se dăruiește cu totul sufletul pentru jucătorii săi. „De aceea vom fi mereu în barca lui”, spune argentinianul.",
+      "date": "2026-12-29T09:55:16+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Lautaro, vedeta Interului, despre antrenorul Cristian Chivu: „Vom fi mereu de partea lui”",
+          "link": "https://www.g4media.ro/vedeta-interului-despre-antrenorul-cristian-chivu-vom-fi-mereu-de-partea-lui.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-29T09:55:16+00:00"
+        }
+      ],
+      "id": "t21"
+    },
+    {
+      "title": "🛵 UAV-uri în direcția Harkov dinspre nord",
+      "summary": "🛵 UAV-uri îndreptate spre Harkov dinspre nord",
+      "date": "2026-12-29T09:55:03+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🛵 UAV-uri în direcția Harkov dinspre nord",
+          "link": "https://t.me/kpszsu/108586",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-29T09:55:03+00:00"
+        },
+        {
+          "title": "🛵 Drone pe direcția Sumî dinspre nord",
+          "link": "https://t.me/kpszsu/108585",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-29T09:53:14+00:00"
+        }
+      ],
+      "id": "t22"
+    },
+    {
+      "title": "Alimentele ultraprocesate nu sunt toate la fel de nocive. Ce contează mai mult pentru sănătate decât gradul de procesare",
+      "summary": "Alimentele ultraprocesate sunt asociate frecvent cu un risc crescut de boli cardiovasculare, diabet de tip 2 și moarte prematură.",
+      "date": "2026-12-29T09:54:15+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Alimentele ultraprocesate nu sunt toate la fel de nocive. Ce contează mai mult pentru sănătate decât gradul de procesare",
+          "link": "https://www.mediafax.ro/stiinta-sanatate/alimentele-ultraprocesate-nu-sunt-toate-la-fel-de-nocive-ce-conteaza-mai-mult-pentru-sanatate-decat-gradul-de-procesare-23867046",
+          "source": "Mediafax",
+          "date": "2026-12-29T09:54:15+00:00"
+        }
+      ],
+      "id": "t23"
+    },
+    {
+      "title": "(3rd LD) Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
+      "summary": "SEUL, 29 decembrie (Yonhap) -- Marți, Curtea Constituțională a organizat prima...",
+      "date": "2026-12-29T09:51:32+00:00",
+      "sources": [
+        "Yonhap (Coreea de Sud)"
+      ],
+      "items": [
+        {
+          "title": "(3rd LD) Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
+          "link": "https://en.yna.co.kr/view/AEN20261229002253315",
+          "source": "Yonhap (Coreea de Sud)",
+          "date": "2026-12-29T09:51:32+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
+      "summary": "Corporația de stat a menționat că un avion de linie complet nou a fost construit și a ajuns în etapa de testare în zbor în șase ani.",
+      "date": "2026-12-29T09:48:26+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
+          "link": "https://tass.com/economy/2242737",
+          "source": "TASS (EN)",
+          "date": "2026-12-29T09:48:26+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage",
+      "summary": "În timpul misiunii, navele au parcurs peste 19.000 de mile marine",
+      "date": "2026-12-29T09:46:12+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage",
+          "link": "https://tass.com/defense/2242733",
+          "source": "TASS (EN)",
+          "date": "2026-12-29T09:46:12+00:00"
+        }
+      ],
+      "id": "t26"
+    },
+    {
+      "title": "U.S. strike on Cuba draws global criticism",
+      "summary": "Atacul SUA asupra Cubei atrage critici internaționale pe scară largă și apeluri la reținere.",
+      "date": "2026-12-29T09:44:45+00:00",
+      "sources": [
+        "NPR – World"
+      ],
+      "items": [
+        {
+          "title": "U.S. strike on Cuba draws global criticism",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+          "source": "NPR – World",
+          "date": "2026-12-29T09:44:45+00:00"
+        }
+      ],
+      "id": "t27"
+    },
+    {
+      "title": "Operațiune de amploare în dosarul exploziei din Arad. Un minor este cercetat pentru încălcarea regimului armelor și munițiilor",
+      "summary": "Anchetatorii au pus în executare, marți, 199 de mandate de percheziție în 40 de județe și în municipiul București, în dosarul exploziei produse la începutul lunii decembrie în localitatea Șimand, județul Arad.",
+      "date": "2026-12-29T09:43:24+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Operațiune de amploare în dosarul exploziei din Arad. Un minor este cercetat pentru încălcarea regimului armelor și munițiilor",
+          "link": "https://www.mediafax.ro/social/operatiune-de-amploare-in-dosarul-exploziei-din-arad-un-minor-este-cercetat-pentru-incalcarea-regimului-armelor-si-munitiilor-23867041",
+          "source": "Mediafax",
+          "date": "2026-12-29T09:43:24+00:00"
+        }
+      ],
+      "id": "t28"
+    },
+    {
+      "title": "Un băiețel de 11 ani a fost ales lider religios în Mongolia. China a reacționat imediat și a cerut să fie luată în serios",
+      "summary": "China a îndemnat Mongolia să ia în serios poziția Beijingului cu privire la Dalai Lama și la legăturile cu liderul spiritual tibetan aflat în exil, precum și să reziste interferențelor externe, transmite Reuters.",
+      "date": "2026-12-29T09:41:00+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Un băiețel de 11 ani a fost ales lider religios în Mongolia. China a reacționat imediat și a cerut să fie luată în serios",
+          "link": "https://hotnews.ro/un-baietel-de-11-ani-a-fost-ales-lider-religios-in-mongolia-china-reactionat-imediat-si-a-cerut-sa-fie-luata-in-serios-2444613",
+          "source": "HotNews.ro",
+          "date": "2026-12-29T09:41:00+00:00"
+        }
+      ],
+      "id": "t29"
+    },
+    {
+      "title": "Când intră alocațiile și indemnizațiile în ianuarie 2027. ANPIS a anunțat calendarul oficial al plăților",
+      "summary": "Alocațiile de stat pentru copii, indemnizațiile pentru creșterea copilului și stimulentele de inserție vor fi virate în conturile bancare ale beneficiarilor vineri, 8 ianuarie 2027, potrivit calendarului anunțat de Agenția Națională pentru Plăți și Inspecție Socială (ANPIS).",
+      "date": "2026-12-29T09:36:38+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Când intră alocațiile și indemnizațiile în ianuarie 2027. ANPIS a anunțat calendarul oficial al plăților",
+          "link": "https://www.digi24.ro/stiri/actualitate/social/cand-intra-alocatiile-si-indemnizatiile-in-ianuarie-2027-de-ce-s-ar-putea-modifica-data-la-care-parintii-primesc-banii-4096331",
+          "source": "Digi24",
+          "date": "2026-12-29T09:36:38+00:00"
+        }
+      ],
+      "id": "t30"
+    },
+    {
+      "title": "Un funcționar public ce a reușit să se angajeze pe ascuns la 5 instituții diferite din Marea Britanie urma să fie promovat, afirmă un fost coleg: „Nu este o glumă”",
+      "summary": "Un funcționar public care a câștigat 350.000 de lire sterline din cinci locuri de muncă pe care le-a ocupat în secret, lucrând de acasă, ar fi urmat să fie promovat în cadrul unuia dintre acestea. Kashim Chowdhury, în vârstă de 56 de ani, a fost găsit vinovat luna trecută de ocuparea ilegală, simultană, a mai …",
+      "date": "2026-12-29T09:33:40+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Un funcționar public ce a reușit să se angajeze pe ascuns la 5 instituții diferite din Marea Britanie urma să fie promovat, afirmă un fost coleg: „Nu este o glumă”",
+          "link": "https://hotnews.ro/un-functionar-public-ce-a-reusit-sa-se-angajeze-pe-ascuns-la-5-institutii-diferite-din-marea-britanie-urma-sa-fie-promovat-afirma-un-fost-coleg-nu-este-o-gluma-2444597",
+          "source": "HotNews.ro",
+          "date": "2026-12-29T09:33:40+00:00"
+        }
+      ],
+      "id": "t31"
+    },
+    {
+      "title": "Măștile devin obligatorii în unele spitale din Grecia din cauza creșterii bruște a cazurilor de gripă și COVID",
+      "summary": "Purtarea măștilor de protecție în spațiile interioare ale spitalelor din Sistemul Național de Sănătate (ESY) este acum obligatorie, potrivit unui document transmis Regiunilor Sanitare (YPE) de secretarul general pentru Servicii de Sănătate din Grecia, Lilias Vildiridi, din cauza circulației crescute a virusurilor gripa…",
+      "date": "2026-12-29T09:33:22+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Măștile devin obligatorii în unele spitale din Grecia din cauza creșterii bruște a cazurilor de gripă și COVID",
+          "link": "https://www.g4media.ro/mastile-devin-obligatorii-in-unele-spitale-din-grecia-din-cauza-cresterii-bruste-a-cazurilor-de-gripa-si-covid.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-29T09:33:22+00:00"
+        }
+      ],
+      "id": "t32"
+    },
+    {
+      "title": "Revine cererea globală de vehicule electrice și unul din cinci consumatori ia în considerare achiziționarea unui astfel de vehicul, arată un studiu EY",
+      "summary": "Tranziția către electrificare revine în prim-plan și cumpărătorii adoptă mai multe căi în această direcție.",
+      "date": "2026-12-29T09:32:08+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Revine cererea globală de vehicule electrice și unul din cinci consumatori ia în considerare achiziționarea unui astfel de vehicul, arată un studiu EY",
+          "link": "https://hotnews.ro/revine-cererea-globala-de-vehicule-electrice-si-unul-din-cinci-consumatori-ia-in-considerare-achizitionarea-unui-astfel-de-vehicul-din-motive-surprinzatoare-arata-un-studiu-ey-2444612",
+          "source": "HotNews.ro",
+          "date": "2026-12-29T09:32:08+00:00"
+        }
+      ],
+      "id": "t33"
+    },
+    {
+      "title": "Manelistul Jean de la Craiova, chemat astăzi la ANAF, în cadrul operațiunii de verificare a veniturilor artiștilor",
+      "summary": "Jean de la Craiova a fost convocat marți, la ora 10:00, de inspectorii Antifraudă, în cadrul amplei operațiuni de verificare a veniturilor artiștilor. Cu o zi înainte, Adrian Minune solicitase o amânare până după anul nou, potrivit surselor Mediafax.",
+      "date": "2026-12-29T09:31:20+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Manelistul Jean de la Craiova, chemat astăzi la ANAF, în cadrul operațiunii de verificare a veniturilor artiștilor",
+          "link": "https://www.g4media.ro/manelistul-jean-de-la-craiova-chemat-astazi-la-anaf-in-cadrul-operatiunii-de-verificare-a-veniturilor-artistilor.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-29T09:31:20+00:00"
+        }
+      ],
+      "id": "t34"
+    },
+    {
+      "title": "Raúl Castro, pregătit să moară în Cuba. Mesajul transmis de ministrul cubanez de Externe după atacurile americane",
+      "summary": "Fostul președinte cubanez Raúl Castro le-ar fi cerut membrilor familiei să îl ucidă în eventualitatea unei intervenții militare americane care ar avea drept obiectiv capturarea sa.",
+      "date": "2026-12-29T09:28:29+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Raúl Castro, pregătit să moară în Cuba. Mesajul transmis de ministrul cubanez de Externe după atacurile americane",
+          "link": "https://www.mediafax.ro/externe/raul-castro-pregatit-sa-moara-in-cuba-mesajul-transmis-de-ministrul-cubanez-de-externe-dupa-atacurile-americane-23867030",
+          "source": "Mediafax",
+          "date": "2026-12-29T09:28:29+00:00"
+        }
+      ],
+      "id": "t35"
+    },
+    {
+      "title": "Șapte persoane au fost ucise în India într-o ambuscadă pe fondul tensiunilor intercomunitare",
+      "summary": "Șapte persoane au fost ucise și alte două rănite într-o ambuscadă care a vizat un grup Naga în nord-estul Indiei. Atacul are loc pe fondul escaladării conflictelor intercomunitare din statul Manipur, unde peste 250 de persoane au murit din 2023.",
+      "date": "2026-12-29T09:27:29+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Șapte persoane au fost ucise în India într-o ambuscadă pe fondul tensiunilor intercomunitare",
+          "link": "https://www.mediafax.ro/externe/sapte-persoane-au-fost-ucise-in-india-intr-o-ambuscada-pe-fondul-tensiunilor-intercomunitare-23867021",
+          "source": "Mediafax",
+          "date": "2026-12-29T09:27:29+00:00"
+        }
+      ],
+      "id": "t36"
+    },
+    {
+      "title": "China cere Mongoliei să respecte poziția Beijingului privind Dalai Lama, după instalarea unui băiat de 11 ani ca lider budist",
+      "summary": "China a cerut Mongoliei să țină cont de poziția Beijingului în privința liderului spiritual tibetan Dalai Lama și să se opună oricărei ingerințe externe, după ce un băiat în vârstă de 11 ani a fost instalat într-o funcție religioasă de rang înalt în budismul mongol, a anunțat marți Ministerul chinez de Externe.",
+      "date": "2026-12-29T09:23:23+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "China cere Mongoliei să respecte poziția Beijingului privind Dalai Lama, după instalarea unui băiat de 11 ani ca lider budist",
+          "link": "https://www.mediafax.ro/externe/china-cere-mongoliei-sa-respecte-pozitia-beijingului-privind-dalai-lama-dupa-instalarea-unui-baiat-de-11-ani-ca-lider-budist-23867028",
+          "source": "Mediafax",
+          "date": "2026-12-29T09:23:23+00:00"
+        }
+      ],
+      "id": "t37"
+    },
+    {
+      "title": "Incendiul în care a ars terasa Argo din Mamaia a izbucnit de la o petardă aruncată de un copil ucrainean de 12 ani",
+      "summary": "Incendiul în care a ars, luni, terasa Argo din Mamaia a izbucnit de la o petardă aruncată de un copil ucrainean de 12 ani, a anunțat Poliția Constanța. Copilul era însoțit de alți patru minori ucraineni care se jucau în zonă când ar fi aprins și aruncat o petardă în zona umbrelelor din stuf de […] © G4Media.ro .",
+      "date": "2026-12-29T09:22:50+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Incendiul în care a ars terasa Argo din Mamaia a izbucnit de la o petardă aruncată de un copil ucrainean de 12 ani",
+          "link": "https://www.g4media.ro/incendiul-in-care-a-ars-terasa-argo-din-mamaia-a-izbucnit-de-la-o-petarda-aruncata-de-un-copil-ucrainean-de-12-ani.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-29T09:22:50+00:00"
+        }
+      ],
+      "id": "t38"
+    },
+    {
+      "title": "O casă ca un mic palat fermecător, încântător loc în care se aduna crema vieții muzicale a Bucureștiului",
+      "summary": "Nimic nu amintește că în casa aceasta a trăit Mihail Jora, profesorul de compoziție al lui Dinu Lipatti, prietenul și vărul lui George Enescu, dirijor și remarcabil profesor la Academia Regală de Muzică, acum Conservatorul din București.",
+      "date": "2026-12-29T09:22:47+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "O casă ca un mic palat fermecător, încântător loc în care se aduna crema vieții muzicale a Bucureștiului",
+          "link": "https://hotnews.ro/o-casa-ca-un-mic-palat-fermecator-incantator-loc-in-care-se-se-aduna-crema-vietii-muzicale-a-bucurestiului-2444601",
+          "source": "HotNews.ro",
+          "date": "2026-12-29T09:22:47+00:00"
+        }
+      ],
+      "id": "t39"
+    },
+    {
+      "title": "Actorul Paapa Essiedu apără alegerea sa în rolul profesorului Snape din noua serie Harry Potter. „Ceea ce fac va fi ceva diferit”",
+      "summary": "Paapa Essiedu, ales în rolul profesorului Severus Snape în serialul „Harry Potter” produs de HBO, spune că va aduce o perspectivă „nouă și diferită” asupra personajului iubit de fanii seriei. Actorul răspunde criticilor la adresa sa, spunând că nu simte nevoia să-i ia locul predecesorului său, Alan Rickman.",
+      "date": "2026-12-29T09:22:05+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Actorul Paapa Essiedu apără alegerea sa în rolul profesorului Snape din noua serie Harry Potter. „Ceea ce fac va fi ceva diferit”",
+          "link": "https://www.mediafax.ro/stirile-zilei/actorul-paapa-essiedu-apara-alegerea-sa-in-rolul-profesorului-snape-din-noua-serie-harry-potter-ceea-ce-fac-va-fi-ceva-diferit-23867025",
+          "source": "Mediafax",
+          "date": "2026-12-29T09:22:05+00:00"
+        }
+      ],
+      "id": "t40"
+    },
+    {
+      "title": "Secretul longevității lui Willie Nelson, la 93 de ani. Artistul nu credea că va trăi mai mult de 21 de ani",
+      "summary": "Legenda muzicii country Willie Nelson, câștigător a 12 premii Grammy, continuă să susțină concerte și să înregistreze muzică la 93 de ani, deși în tinerețe, din cauza unei vieți marcate de excese, nu credea că va depăși vârsta de 21 de ani.",
+      "date": "2026-12-29T09:20:15+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Secretul longevității lui Willie Nelson, la 93 de ani. Artistul nu credea că va trăi mai mult de 21 de ani",
+          "link": "https://www.digi24.ro/magazin/stil-de-viata/secretul-longevitatii-lui-willie-nelson-la-93-de-ani-artistul-nu-credea-ca-va-trai-mai-mult-de-21-de-ani-4098565",
+          "source": "Digi24",
+          "date": "2026-12-29T09:20:15+00:00"
+        }
+      ],
+      "id": "t41"
+    },
+    {
+      "title": "Luca Niculescu, după ce Guvernul a alocat 25 de milioane de lei pentru sport: Statul român își îndeplinește o datorie",
+      "summary": "Luca Niculescu susține că statul român și-a îndeplinit o datorie față de sportivi, după ce Guvernul a alocat 25 de milioane de lei pentru sportul românesc, din care peste 19 milioane de lei pentru premierea sportivilor și antrenorilor.",
+      "date": "2026-12-29T09:19:50+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Luca Niculescu, după ce Guvernul a alocat 25 de milioane de lei pentru sport: Statul român își îndeplinește o datorie",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-dupa-ce-guvernul-a-alocat-25-de-milioane-de-lei-pentru-sport-statul-roman-isi-indeplineste-o-datorie-4098561",
+          "source": "Digi24",
+          "date": "2026-12-29T09:19:50+00:00"
+        }
+      ],
+      "id": "t42"
+    },
+    {
+      "title": "Europa nu a mai produs atâtea arme de la Războiul Rece încoace, depășind chiar SUA la creșterea producției. Totuși, nu este suficient",
+      "summary": "Europa se află într-un adevărat val de producție de armament, depășind SUA în ceea ce privește creșterea producției din domeniul apărării pentru prima dată într-o generație. Pentru prima dată în ultimele decenii, industria europeană de apărare înregistrează un ritm de creștere superior celei americane.",
+      "date": "2026-12-29T09:18:25+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Europa nu a mai produs atâtea arme de la Războiul Rece încoace, depășind chiar SUA la creșterea producției. Totuși, nu este suficient",
+          "link": "https://www.digi24.ro/stiri/externe/europa-nu-a-mai-produs-atatea-arme-de-la-razboiul-rece-incoace-depasind-chiar-sua-la-cresterea-productiei-totusi-nu-este-suficient-4098475",
+          "source": "Digi24",
+          "date": "2026-12-29T09:18:25+00:00"
+        }
+      ],
+      "id": "t43"
+    },
+    {
+      "title": "Lia Olguța Vasilescu, atac dur la USR și PNL pentru că au blocat legea devalizării Eximbank. Aceasta recunoaște, practic, că se află la originea controversatului proiect de lege",
+      "summary": "Primarul Craiovei, Lia Olguța Vasilescu, a lansat un atac la adresa parlamentarilor USR și PNL, pe fondul controverselor privind presupusa preluare a activelor CET Craiova de către municipalitate.",
+      "date": "2026-12-29T08:44:32+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Lia Olguța Vasilescu, atac dur la USR și PNL pentru că au blocat legea devalizării Eximbank. Aceasta recunoaște, practic, că se află la originea controversatului proiect de lege",
+          "link": "https://www.g4media.ro/lia-olguta-vasilescu-atac-dur-la-usr-si-pnl-pentru-ca-au-blocat-legea-devalizarii-eximbank-aceasta-recunoaste-practic-ca-se-afla-la-originea-controversatului-proiect-de-lege.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-29T08:44:32+00:00"
+        }
+      ],
+      "id": "t44"
+    },
+    {
+      "title": "Căpitanul lui Liverpool, la un pas de Turcia: Virgil van Dijk ar fi acceptat oferta lui Trabzonspor",
+      "summary": "În vârstă de 35 de ani, Virgil van Dijk este tot mai aproape de o despărțire de Liverpool la finalul sezonului în curs. Goal.com vorbește despre o înțelegere pe care căpitanul „cormoranilor” ar avea-o deja cu Trabzonspor. În iunie 2027, contractul lui Van Dijk cu Liverpool va ajunge la final.",
+      "date": "2026-12-29T08:41:40+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Căpitanul lui Liverpool, la un pas de Turcia: Virgil van Dijk ar fi acceptat oferta lui Trabzonspor",
+          "link": "https://www.g4media.ro/capitanul-lui-liverpool-la-un-pas-de-turcia-virgil-van-dijk-ar-fi-acceptat-oferta-lui-trabzonspor.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-29T08:41:40+00:00"
+        }
+      ],
+      "id": "t45"
     },
     {
       "title": "Atacul american asupra Cubei a provocat un salt al prețurilor petrolului. Cotațiile cresc din nou",
@@ -120,7 +789,7 @@
           "date": "2026-12-29T02:28:18+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t46"
     },
     {
       "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
@@ -137,7 +806,7 @@
           "date": "2026-12-29T02:25:03+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t47"
     },
     {
       "title": "CENTCOM a efectuat un atac aerian asupra unei nave fără echipaj (USV) despre care s-a afirmat că este iraniană și care încerca să amplaseze mine navale în Strâmtoarea Ormuz.",
@@ -154,7 +823,7 @@
           "date": "2026-12-29T02:24:36+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t48"
     },
     {
       "title": "Autoritățile cubaneze le-au acordat diplomaților americani între 72 și 96 de ore pentru a părăsi țara.",
@@ -171,7 +840,7 @@
           "date": "2026-12-29T02:22:12+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t49"
     },
     {
       "title": "(LEAD) N. Korea touts regional development campaign as year-end parliamentary session nears",
@@ -188,7 +857,7 @@
           "date": "2026-12-29T02:21:02+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t50"
     },
     {
       "title": "PIJ armed wing Saraya al-Quds Brigades claimed that their local armed group \"Tubas Battalion\" carried out a shooting attack against IDF forc",
@@ -205,7 +874,7 @@
           "date": "2026-12-29T02:20:28+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t51"
     },
     {
       "title": "Lee cites 'too many obstacles' to fulfilling promises to public, calls for help from supporters",
@@ -222,7 +891,7 @@
           "date": "2026-12-29T02:19:23+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t52"
     },
     {
       "title": "U.S. attack on Cuba LIVE updates: Cuban leaders vow no surrender after U.S. airstrikes, thousands protest in Havana",
@@ -239,7 +908,7 @@
           "date": "2026-12-29T02:16:20+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t53"
     },
     {
       "title": "Imaginile prin satelit de înaltă rezoluție arată că două depozite au fost distruse, iar un al treilea a fost avariat la șantierul naval din Havana, Cuba, ca urmare a unui",
@@ -256,7 +925,7 @@
           "date": "2026-12-29T02:14:58+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t54"
     },
     {
       "title": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
@@ -273,7 +942,7 @@
           "date": "2026-12-29T02:13:04+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t55"
     },
     {
       "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
@@ -290,7 +959,7 @@
           "date": "2026-12-29T02:10:59+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t56"
     },
     {
       "title": "Sheikh Hasina cleared Indian immigration on her own passport",
@@ -307,7 +976,7 @@
           "date": "2026-12-29T02:04:52+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t57"
     },
     {
       "title": "Canada’s statements about Russia irresponsible or amateurish — ambassador",
@@ -324,7 +993,7 @@
           "date": "2026-12-29T02:03:49+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t58"
     },
     {
       "title": "China teacher slammed for offering make-up exams in exchange for organ donor sign-ups",
@@ -341,7 +1010,7 @@
           "date": "2026-12-29T02:00:20+00:00"
         }
       ],
-      "id": "t20"
+      "id": "t59"
     },
     {
       "title": "Obiceiul de seară care ar putea agrava depresia de iarnă. Recomandarea unui expert pentru ameliorarea simptomelor",
@@ -358,41 +1027,7 @@
           "date": "2026-12-29T01:50:56+00:00"
         }
       ],
-      "id": "t21"
-    },
-    {
-      "title": "Deșeurile care ar putea deveni o sursă importantă de pământuri rare. Ce au descoperit cercetătorii",
-      "summary": "Cercetătorii au testat o metodă prin care au recuperat peste 70% din pământurile rare din nămolul roșu rezultat în urma rafinării aluminiului.",
-      "date": "2026-12-29T01:06:15+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Deșeurile care ar putea deveni o sursă importantă de pământuri rare. Ce au descoperit cercetătorii",
-          "link": "https://www.mediafax.ro/life-inedit/deseurile-care-ar-putea-deveni-o-sursa-importanta-de-pamanturi-rare-ce-au-descoperit-cercetatorii-23866893",
-          "source": "Mediafax",
-          "date": "2026-12-29T01:06:15+00:00"
-        }
-      ],
-      "id": "t22"
-    },
-    {
-      "title": "Australia se distanțează de Donald Trump după atacurile asupra Cubei: „Nu vrem un alt război”",
-      "summary": "Australia se opune escaladării militare provocate de atacurile americane asupra Cubei și cere Washingtonului și Havanei să rezolve conflictul prin dialog și diplomație, a declarat premierul australian Anthony Albanese.",
-      "date": "2026-12-28T23:42:32+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Australia se distanțează de Donald Trump după atacurile asupra Cubei: „Nu vrem un alt război”",
-          "link": "https://www.mediafax.ro/externe/australia-se-distanteaza-de-donald-trump-dupa-atacurile-asupra-cubei-nu-vrem-un-alt-razboi-23866888",
-          "source": "Mediafax",
-          "date": "2026-12-28T23:42:32+00:00"
-        }
-      ],
-      "id": "t23"
+      "id": "t60"
     }
   ]
 }
