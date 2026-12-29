@@ -1,59 +1,22 @@
 {
   "news": [
     {
-      "title": "Rusia cere din nou retragerea NATO la configurația din 1997",
-      "summary": "Ministrul rus de Externe, Serghei Lavror, a reiterat solicitarea ca NATO să revină la granițele și configurația militară din 1997 și să renunțe la extinderea spre est, o cerere care ar presupune inclusiv retragerea României din Alianță.",
-      "category": "securitate",
-      "importance": 9,
-      "status": "confirmed",
-      "date": "2026-12-29T17:53:55+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/serghei-lavrov-reia-cererea-ca-nato-sa-revina-la-configuratia-din-1997-solicitarea-moscovei-ar-presupune-si-retragerea-romaniei-din-alianta-23867331"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/rusia-cere-nato-sa-se-retraga-la-granitele-din-1997-si-invoca-o-noua-arhitectura-de-securitate-4099241"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Discuție între Volodimir Zelenski și Nicușor Dan privind sprijinul militar pentru Ucraina",
-      "summary": "Președintele ucrainean Volodimir Zelenski a anunțat o discuție cu Nicușor Dan, în urma aprobării de către Guvernul de la București a unei contribuții de 56 de milioane de euro pentru Ucraina. Zelenski a precizat că fondurile vor fi folosite pentru achiziționarea de rachete interceptoare din SUA și a menționat că Ucraina așteaptă și livrări de rachete antibalistice din România.",
-      "category": "război",
-      "importance": 9,
-      "status": "single",
-      "date": "2026-12-29T16:56:20+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/zelenski-l-a-sunat-pe-nicusor-dan-dupa-ajutorul-de-56-de-milioane-de-euro-asteptam-livrari-de-rachete-antibalistice-din-romania-4099153"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Reacții internaționale și tensiuni la ONU după atacurile militare ale SUA în Cuba",
-      "summary": "Consiliul de Securitate al ONU s-a reunit în sesiune de urgență în urma atacurilor aeriene ordonate de SUA împotriva Cubei. În timp ce Washingtonul a apărat operațiunea ca fiind o ripostă necesară împotriva capabilităților militare ofensive, oficialii cubanezi și lideri internaționali, inclusiv Vladimir Putin, au condamnat intervenția calificând-o drept o agresiune ilegală.",
+      "title": "Reacții internaționale și criză la ONU după atacurile aeriene ale SUA în Cuba",
+      "summary": "Consiliul de Securitate al ONU s-a reunit în sesiune de urgență după ce avioane americane au lovit obiective în Cuba, stârnind condamnări internaționale și apeluri la dezescaladare din partea statelor UE. Liderii cubanezi au promis că nu vor capitula, în timp ce Mexicul analizează posibilitatea acordării de azil unor oficiali cubanezi.",
       "category": "externe",
-      "importance": 8,
+      "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-29T17:58:56+00:00",
+      "date": "2026-12-29T23:26:59+00:00",
       "sources": [
+        {
+          "name": "Yonhap (Coreea de Sud)",
+          "kind": "rss",
+          "link": "https://en.yna.co.kr/view/AEN20261230001151315"
+        },
         {
           "name": "The Hindu – International",
           "kind": "rss",
           "link": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece"
-        },
-        {
-          "name": "TASS (EN)",
-          "kind": "rss",
-          "link": "https://tass.com/world/2243099"
         },
         {
           "name": "The New York Times – World",
@@ -61,120 +24,110 @@
           "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
         },
         {
-          "name": "The New York Times – World",
+          "name": "Tagesschau (DE)",
           "kind": "rss",
-          "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn"
+          "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "România va depune contestații pentru a recupera o parte din fondurile PNRR suspendate",
-      "summary": "Ministrul Investițiilor și Fondurilor Europene, Mihai Ghigiu, a declarat că România va contesta parțial decizia Comisiei Europene privind cele 2,17 miliarde de euro suspendate din cererile de plată 5 și 6, autoritățile estimând că pot recupera aproape jumătate din sumă.",
-      "category": "politică",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-29T18:02:59+00:00",
+      "title": "Avertisment privind un atac masiv cu rachete rusești de Anul Nou în Ucraina",
+      "summary": "Președintele Volodimir Zelenski a avertizat că Rusia pregătuiește un atac major cu rachete înainte de o eventuală armistițiu de Anul Nou, Moscova având pregătite zeci de rachete. Între timp, capitala Kiev a fost vizată de o serie de atacuri cu rachete balistice și drone care au lovit infrastructura civilă.",
+      "category": "război",
+      "importance": 9,
+      "status": "confirmed",
+      "date": "2026-12-29T23:24:49+00:00",
       "sources": [
         {
-          "name": "Digi24",
+          "name": "Al Jazeera",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/romania-ar-putea-recupera-aproape-jumatate-din-banii-suspendati-din-pnrr-ministrul-ghigiu-explica-ce-contestatii-ar-putea-fi-depuse-4099337"
+          "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+        },
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+        },
+        {
+          "name": "AMK Mapping",
+          "kind": "telegram",
+          "link": "https://t.me/AMK_Mapping/42768"
         }
       ],
       "ai": true
     },
     {
-      "title": "Plângeri penale depuse de AUR împotriva unor politicieni și jurnaliști",
-      "summary": "Partidul AUR a depus mai multe plângeri penale la Parchetul General, vizându-i pe fostul premier Marcel Ciolacu și pe fostul președinte Klaus Iohannis pentru înaltă trădare legată de anularea alegerilor, precum și mai multe personalități publice și jurnaliști acuzați de incitare la ură.",
-      "category": "politică",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-29T18:01:13+00:00",
+      "title": "Operațiunea ucraineană „Ghearele Grifonului” vizează paralilizarea Crimeei",
+      "summary": "Forțele ucrainene și-au intensificat loviturile asupra peninsulei Crimeea, oficialii militară raportând reduceri semnificative ale utilizării militare a regiunii de către forțele ruse în cadrul unei operațiuni complexe programate pentru 2027.",
+      "category": "război",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-29T21:04:22+00:00",
       "sources": [
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/liviu-popescu-reactie-dupa-ce-aur-l-a-reclamat-la-parchet-pentru-incitare-la-ura-suntem-in-anii-1950-canal-sighet-aiud-scrie-pe-noi-2445118"
-        },
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/reactia-lui-ciolacu-dupa-ce-aur-l-a-acuzat-de-inalta-tradare-in-cazul-anularii-alegerilor-e-cea-mai-buna-veste-a-finalului-de-an-nu-mi-trebuie-locul-doi-la-masa-verde.html"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/reactia-lui-marcel-ciolacu-dupa-ce-aur-a-depus-pe-numele-lui-plangere-penala-pentru-inalta-tradare-4099295"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/acuzat-de-aur-la-parchetul-general-ctp-reactioneaza-in-ajun-de-revelion-i-a-apucat-asta-de-ce-din-pricina-celor-doua-infrangeri-succesive-2445058"
+          "link": "https://hotnews.ro/ucraina-vrea-sa-paralizeze-crimeea-din-punct-de-vedere-militar-in-2027-succesul-revendicat-de-comandantul-fortelor-de-drone-in-operatiunea-ghearele-grifonului-2445210"
         }
       ],
       "ai": true
     },
     {
-      "title": "Ilie Bolojan nu exclude posibilitatea ca PNL să susțină o moțiune de cenzură",
-      "summary": "Președintele PNL, Ilie Bolojan, a declarat că formațiunea sa nu exclude susținerea unei moțiuni de cenzură împotriva actualului Guvern, în cazul în care vor exista derapaje majore din partea Executivului.",
+      "title": "Ministerul Apărării de la București: Piloții români sunt pregătiți să intercepteze intruziuni aeriene",
+      "summary": "Ministrul Apărării a declarat că piloții militari români și cei aliați se află în stare de alertă permanentă, fiind pregătiți să detecteze și să doboare orice obiect sau dronă care intră neautorizat în spațiul aerian național.",
+      "category": "securitate",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-29T20:56:27+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/ministrul-apararii-pilotii-romani-sunt-pregatiti-sa-doboare-obiectele-care-intra-neautorizat-in-spatiul-aerian-4099519"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Comandant ucrainean: Dependența de Starlink este un risc major",
+      "summary": "Comandantul Forțelor pentru Sisteme Fără Pilot din Ucraina a avertizat că dependența armatei de serviciul Starlink evidențiază vulnerabilitățile utilizării unor tehnologii controlate de companii private.",
+      "category": "război",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-29T22:57:49+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/comandant-ucrainean-dependenta-de-starlink-este-un-semnal-de-alarma-important-pentru-ucraina-23867391"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Contestația AUR asupra Legii Bugetului la CCR, calificată drept un exercițiu politic",
+      "summary": "Ministrul Economiei a declarat că acțiunea partidului AUR de contestare a Legii Bugetului la Curtea Constituțională reprezintă o manevră politică destinată să întârzie planurile legislative ale Guvernului.",
       "category": "politică",
       "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-29T17:34:26+00:00",
+      "status": "single",
+      "date": "2026-12-29T22:30:49+00:00",
       "sources": [
         {
-          "name": "Digi24",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/bolojan-spune-in-ce-situatie-ar-vota-alaturi-de-aur-o-motiune-de-cenzura-impotriva-guvernului-4099301"
-        },
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/ilie-bolojan-anunta-ca-pnl-ar-putea-participa-la-o-motiune-de-cenzura-in-conditiile-in-care-guvernul-va-derapa-exista-doar-doua-fete-ale-aceleiasi-monede-care-sunt-din-p.html"
+          "link": "https://www.mediafax.ro/politic/daniel-zamfir-despre-contestatia-aur-asupra-legii-bugetului-la-ccr-un-exercitiu-au-dorit-sa-incurce-planul-guvernului-23867377"
         }
       ],
       "ai": true
     },
     {
-      "title": "O femeie columbiană, ucisă într-un hotel din Madrid; suspectul este un cetățean român",
-      "summary": "O femeie în vârstă de 30 de ani a fost găsită moartă într-un hotel din Madrid, poliția spaniolă deschizând o anchetă pentru omor în care principalul suspect este partenerul acesteia, un român de 33 de ani.",
+      "title": "Cel puțin doi morți în urma prăbușirii unui bloc în Germania după o explozie",
+      "summary": "Un imobil rezidențial din orașul german Leverkusen s-a prăbușit parțial în urma unei explozii puternice, autoritățile raportând cel puțin doi morți, mai mulți răniți și persoane dispărute.",
       "category": "externe",
-      "importance": 6,
+      "importance": 7,
       "status": "single",
-      "date": "2026-12-29T17:48:45+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/un-roman-si-ar-fi-ucis-partenera-intr-un-hotel-din-madrid-femeia-de-30-de-ani-e-de-origine-columbiana.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "România a inaugurat aproape 180 de kilometri de drumuri rapide în 2026",
-      "summary": "Asociația Pro Infrastructura arată într-o analiză că România a încheiat anul cu aproximativ 180 de kilometri noi de autostradă și drum expres deschiși circulației, totalul rețelei naționale ajungând la 1.596 de kilometri.",
-      "category": "economie",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-29T17:45:31+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/pro-infrastructura-romania-a-deschis-in-acest-an-180-km-de-drumuri-rapide-dar-a-ratat-recordul-debuturi-blocate-sau-amanate-pe-marile-proiecte.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Cel puțin doi morți în urma unei explozii și prăbușiri a unui bloc în Germania",
-      "summary": "Un imobil de locuințe din orașul german Leverkusen s-a prăbușit în urma unei explozii puternice. Bilanțul preliminar indică cel puțin doi morți și patru răniți, mai multe persoane fiind căutate în continuare de echipele de salvare.",
-      "category": "externe",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-29T17:31:00+00:00",
+      "date": "2026-12-29T22:05:00+00:00",
       "sources": [
         {
           "name": "Tagesschau (DE)",
@@ -183,9 +136,57 @@
         }
       ],
       "ai": true
+    },
+    {
+      "title": "SpaceX cere aprobarea FCC pentru rețeaua de sateliți „Lunarlink”",
+      "summary": "Compania SpaceX a solicitat autorităților din SUA autorizația pentru implementarea unei constelații de 605 sateliți destinată comunicațiilor pe Lună și în spațiul cislunar.",
+      "category": "externe",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-29T22:27:59+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/starlink-pe-luna-spacex-cere-aprobarea-retelei-lunarlink-formata-din-605-sateliti-2445244"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Misiune de salvare în Marea Neagră: Marinar evacuat de urgență în zona Sulina",
+      "summary": "Un marinar aflat la bordul unei nave sub pavilion turcesc ancorate în zona Sulina a fost preluat și evacuat medical de urgență de o navă specializată a agenției române ARSVOM.",
+      "category": "România",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-29T22:07:16+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/social/misiune-de-salvare-in-zona-sulina-un-marinar-de-pe-o-nava-turceasca-evacuat-de-urgenta-23867384"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Eroare a justiției franceze: un traficant de droguri periculos a fost eliberat din greșeală",
+      "summary": "Un important traficant de droguri condamnat la 12 ani de închisoare în Franța este dat în urmărire după ce a fost pus în libertate în mod eronat de autorități și a rupt contactul cu poliția.",
+      "category": "externe",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-29T20:57:06+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/ue/eroare-a-justitiei-franceze-un-traficant-de-droguri-a-fost-eliberat-ilegal-si-acum-este-de-negasit-4099513"
+        }
+      ],
+      "ai": true
     }
   ],
-  "script_run_time": "2026-12-29T18:04:43.752853+00:00",
+  "script_run_time": "2026-12-29T23:42:25.028604+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -197,31 +198,31 @@
   "stats": {
     "sources_ok": 34,
     "sources_total": 46,
-    "candidates": 46,
+    "candidates": 37,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 19,
+        "found": 20,
         "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 15,
+        "found": 17,
         "used": 6
       },
       "South Front": {
         "ok": true,
-        "found": 9,
+        "found": 10,
         "used": 6
       },
       "Kiber Boroshno": {
         "ok": true,
         "found": 19,
-        "used": 6
+        "used": 2
       },
       "BBC News – World": {
         "ok": true,
-        "found": 27,
+        "found": 28,
         "used": 6
       },
       "The Guardian – World": {
@@ -240,9 +241,9 @@
         "used": 6
       },
       "Euronews": {
-        "ok": true,
-        "found": 40,
-        "used": 6
+        "ok": false,
+        "found": 0,
+        "used": 0
       },
       "Kyiv Independent": {
         "ok": true,
@@ -295,9 +296,9 @@
         "used": 0
       },
       "France 24 (EN)": {
-        "ok": false,
-        "found": 0,
-        "used": 0
+        "ok": true,
+        "found": 24,
+        "used": 6
       },
       "Le Monde": {
         "ok": true,
@@ -312,7 +313,7 @@
       "EUobserver": {
         "ok": true,
         "found": 20,
-        "used": 5
+        "used": 6
       },
       "Tagesschau (DE)": {
         "ok": true,
@@ -392,7 +393,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 4
+        "used": 2
       },
       "South China Morning Post – China": {
         "ok": true,
