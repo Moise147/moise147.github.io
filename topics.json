@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-29T23:42:25.028604+00:00",
+  "generated": "2026-12-30T03:46:13.426229+00:00",
   "day": "2026-12-30",
-  "count": 18,
+  "count": 35,
   "topics": [
     {
       "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
@@ -41,6 +41,18 @@
           "date": "2026-12-29T23:33:36+00:00"
         },
         {
+          "title": "🏍 Kiev: Drone cu reacție se îndreaptă spre Troieșcina.",
+          "link": "https://t.me/kpszsu/108769",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-29T23:25:31+00:00"
+        },
+        {
+          "title": "🏍 Regiunea Kiev: Drone cu reacție în direcția Velyka Dymerka/Brovary/Kiev.",
+          "link": "https://t.me/kpszsu/108767",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-29T23:21:00+00:00"
+        },
+        {
           "title": "🏍 Regiunea Cernihiv: Drone cu reacție se îndreaptă spre Kozelets/Bobrovytsia.",
           "link": "https://t.me/kpszsu/108766",
           "source": "Forțele Aeriene ale Ucrainei",
@@ -48,40 +60,6 @@
         }
       ],
       "id": "t2"
-    },
-    {
-      "title": "🏍 Kiev: Drone cu reacție se îndreaptă spre Troieșcina.",
-      "summary": "🏍 Kiev: Drone cu reacție se îndreaptă spre Troieșcina.",
-      "date": "2026-12-29T23:25:31+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🏍 Kiev: Drone cu reacție se îndreaptă spre Troieșcina.",
-          "link": "https://t.me/kpszsu/108769",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-29T23:25:31+00:00"
-        }
-      ],
-      "id": "t3"
-    },
-    {
-      "title": "🏍 Regiunea Kiev: Drone cu reacție în direcția Velyka Dymerka/Brovary/Kiev.",
-      "summary": "🏍 Regiunea Kiev: Drone cu reacție în direcția Velyka Dymerka/Brovary/Kiev.",
-      "date": "2026-12-29T23:21:00+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🏍 Regiunea Kiev: Drone cu reacție în direcția Velyka Dymerka/Brovary/Kiev.",
-          "link": "https://t.me/kpszsu/108767",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-29T23:21:00+00:00"
-        }
-      ],
-      "id": "t4"
     },
     {
       "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
@@ -98,7 +76,58 @@
           "date": "2026-12-29T23:19:03+00:00"
         }
       ],
+      "id": "t3"
+    },
+    {
+      "title": "🏍 Regiunea Dnipropetrovsk: O dronă cu reacție a trecut pe lângă Cerkaske, îndreptându-se spre Magdalinivka",
+      "summary": "🏍 Regiunea Dnipropetrovsk: O dronă cu reacție a trecut pe lângă Cerkaske, îndreptându-se spre Magdalinivka",
+      "date": "2026-12-30T03:33:29+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 Regiunea Dnipropetrovsk: O dronă cu reacție a trecut pe lângă Cerkaske, îndreptându-se spre Magdalinivka",
+          "link": "https://t.me/kpszsu/108847",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-30T03:33:29+00:00"
+        }
+      ],
+      "id": "t4"
+    },
+    {
+      "title": "🏍 Regiunea Nikolaev: O dronă cu propulsie cu reacție se îndreaptă spre Voznesensk dinspre est",
+      "summary": "🏍 Regiunea Mîkolaiv: O dronă cu propulsie cu reacție se îndreaptă spre Voznesensk dinspre est",
+      "date": "2026-12-30T03:27:10+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 Regiunea Nikolaev: O dronă cu propulsie cu reacție se îndreaptă spre Voznesensk dinspre est",
+          "link": "https://t.me/kpszsu/108846",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-30T03:27:10+00:00"
+        }
+      ],
       "id": "t5"
+    },
+    {
+      "title": "Atac rusesc cu rachete balistice asupra Kievului, înaintea armistițiului de Anul Nou. Mai multe explozii au zguduit capitala Ucrainei",
+      "summary": "Rusia a lansat un atac cu rachete balistice asupra Kievului în noaptea de marți spre miercuri, lovind o clădire de servicii sociale și rănind trei persoane, cu câteva ore înainte de intrarea în vigoare a armistițiului de Anul Nou.",
+      "date": "2026-12-30T00:54:31+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Atac rusesc cu rachete balistice asupra Kievului, înaintea armistițiului de Anul Nou. Mai multe explozii au zguduit capitala Ucrainei",
+          "link": "https://www.mediafax.ro/externe/atac-rusesc-cu-rachete-balistice-asupra-kievului-inaintea-armistitiului-de-anul-nou-mai-multe-explozii-au-zguduit-capitala-ucrainei-23867403",
+          "source": "Mediafax",
+          "date": "2026-12-30T00:54:31+00:00"
+        }
+      ],
+      "id": "t6"
     },
     {
       "title": "✈În aer se află 5 aeronave Tu-22M3 de pe aerodromul „Olenia”.",
@@ -115,7 +144,7 @@
           "date": "2026-12-29T23:24:57+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t7"
     },
     {
       "title": "Russia attacks Kyiv with ballistic missiles, strikes building",
@@ -132,7 +161,7 @@
           "date": "2026-12-29T23:18:46+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t8"
     },
     {
       "title": "* Acestea sunt doar rachetele pregătite pentru acest atac de acum câteva zile. Cele pe care le-am menționat în această postare.",
@@ -149,7 +178,7 @@
           "date": "2026-12-29T23:15:20+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t9"
     },
     {
       "title": "Comandant ucrainean: Dependența de Starlink este „un semnal de alarmă important” pentru Ucraina",
@@ -166,7 +195,279 @@
           "date": "2026-12-29T22:57:49+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t10"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "Breșa se adaugă unui val de atacuri cibernetice care au fost asociate cu apariția noilor sisteme avansate de IA.",
+      "date": "2026-12-30T03:43:45+00:00",
+      "sources": [
+        "BBC News – World"
+      ],
+      "items": [
+        {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2026-12-30T03:43:45+00:00"
+        }
+      ],
+      "id": "t11"
+    },
+    {
+      "title": "Directorul Meta AI, Wang, își cere scuze pentru limbaj după scurgerea de informații „oamenii sunt atât de proști”",
+      "summary": "Marți, directorul departamentului de inteligență artificială al Meta, Alexandr Wang, și-a cerut scuze pentru că a folosit o expresie discriminatorie la adresa persoanelor cu dizabilități și alte formulări „provocatoare”, după ce The New York Times a publicat fragmente dintr-o întâlnire privată la care a participat vara…",
+      "date": "2026-12-30T03:36:22+00:00",
+      "sources": [
+        "South China Morning Post – China"
+      ],
+      "items": [
+        {
+          "title": "Directorul Meta AI, Wang, își cere scuze pentru limbaj după scurgerea de informații „oamenii sunt atât de proști”",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
+          "source": "South China Morning Post – China",
+          "date": "2026-12-30T03:36:22+00:00"
+        }
+      ],
+      "id": "t12"
+    },
+    {
+      "title": "Russia attacks Kyiv ahead of New Year ceasefire",
+      "summary": "Rusia a atacat capitala ucraineană Kiev la scurt timp după miezul nopții. Trei persoane au fost rănite, cu câteva ore înainte de începerea unui armistițiu de două zile negociat de SUA. O persoană a fost ucisă în orașul vecin Boryspil.",
+      "date": "2026-12-30T03:36:00+00:00",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "items": [
+        {
+          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
+          "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "date": "2026-12-30T03:36:00+00:00"
+        }
+      ],
+      "id": "t13"
+    },
+    {
+      "title": "💣 Bombe aeriene ghidate în regiunea Dnipropetrovsk",
+      "summary": "💣 Bombe aeriene ghidate în regiunea Dnipropetrovsk",
+      "date": "2026-12-30T03:35:15+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "💣 Bombe aeriene ghidate în regiunea Dnipropetrovsk",
+          "link": "https://t.me/kpszsu/108848",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-30T03:35:15+00:00"
+        }
+      ],
+      "id": "t14"
+    },
+    {
+      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+      "date": "2026-12-30T03:31:51+00:00",
+      "sources": [
+        "BBC News – World"
+      ],
+      "items": [
+        {
+          "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+          "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2026-12-30T03:31:51+00:00"
+        }
+      ],
+      "id": "t15"
+    },
+    {
+      "title": "Lucrătorii sindicalizați de la Samsung Biologics aprobă acordul salarial după aproape un an de negocieri",
+      "summary": "SEOUL, Dec. 30 (Yonhap) -- Unionized workers at South Korean bio company Samsung...",
+      "date": "2026-12-30T03:28:16+00:00",
+      "sources": [
+        "Yonhap (Coreea de Sud)"
+      ],
+      "items": [
+        {
+          "title": "Lucrătorii sindicalizați de la Samsung Biologics aprobă acordul salarial după aproape un an de negocieri",
+          "link": "https://en.yna.co.kr/view/AEN20261230004300320",
+          "source": "Yonhap (Coreea de Sud)",
+          "date": "2026-12-30T03:28:16+00:00"
+        }
+      ],
+      "id": "t16"
+    },
+    {
+      "title": "Trump spune că Marco Rubio poartă „discuții foarte bune” cu oficialii cubanezi: Discută cu ei zilnic, chiar din oră în oră",
+      "summary": "Donald Trump a declarat că secretarul de Stat Marco Rubio poartă „discuții foarte bune” cu oficialii cubanezi, în urma atacului american asupra Cubei.",
+      "date": "2026-12-30T03:27:54+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Trump spune că Marco Rubio poartă „discuții foarte bune” cu oficialii cubanezi: Discută cu ei zilnic, chiar din oră în oră",
+          "link": "https://www.mediafax.ro/externe/trump-spune-ca-marco-rubio-poarta-discutii-foarte-bune-cu-oficialii-cubanezi-discuta-cu-ei-zilnic-chiar-din-ora-in-ora-23867417",
+          "source": "Mediafax",
+          "date": "2026-12-30T03:27:54+00:00"
+        }
+      ],
+      "id": "t17"
+    },
+    {
+      "title": "🏍 UAV cu reacție în direcția Pavlohrad dinspre sud-est",
+      "summary": "🏍 UAV cu reacție în direcția Pavlohrad dinspre sud-est",
+      "date": "2026-12-30T03:26:15+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 UAV cu reacție în direcția Pavlohrad dinspre sud-est",
+          "link": "https://t.me/kpszsu/108845",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-30T03:26:15+00:00"
+        }
+      ],
+      "id": "t18"
+    },
+    {
+      "title": "⚠ Atenție!",
+      "summary": "⚠ Atenție! 🛫 Activitate a aviației tactice inamice pe direcția sud-est! 🚀🚀Pericol de utilizare a munițiilor aeriene în regiunile din apropierea frontului!",
+      "date": "2026-12-30T03:24:39+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "⚠ Atenție!",
+          "link": "https://t.me/kpszsu/108844",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-30T03:24:39+00:00"
+        }
+      ],
+      "id": "t19"
+    },
+    {
+      "title": "🏍 Regiunea Poltava: UAV cu propulsie reactivă în direcția orașului Globîne.",
+      "summary": "🏍 Regiunea Poltava: UAV cu reacție în direcția Hlobîne.",
+      "date": "2026-12-30T03:23:40+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 Regiunea Poltava: UAV cu propulsie reactivă în direcția orașului Globîne.",
+          "link": "https://t.me/kpszsu/108843",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2026-12-30T03:23:40+00:00"
+        }
+      ],
+      "id": "t20"
+    },
+    {
+      "title": "De la Tung Chee-hwa la Zhu Rongji: un an al pierderilor pentru Hong Kong, China continentală",
+      "summary": "Citiți articolele SCMP despre personalitățile care au decedat anul acesta. Dacă doriți să vedeți mai multe dintre articolele noastre, vă rugăm să vă abonați. 1.",
+      "date": "2026-12-30T03:20:08+00:00",
+      "sources": [
+        "South China Morning Post – China"
+      ],
+      "items": [
+        {
+          "title": "De la Tung Chee-hwa la Zhu Rongji: un an al pierderilor pentru Hong Kong, China continentală",
+          "link": "https://www.scmp.com/news/china/article/3378467/tung-chee-hwa-zhu-rongji-year-losses-hong-kong-mainland-china",
+          "source": "South China Morning Post – China",
+          "date": "2026-12-30T03:20:08+00:00"
+        }
+      ],
+      "id": "t21"
+    },
+    {
+      "title": "A fost rănit în atacul din Cuba. Acum se simte mai bine",
+      "summary": "Bărbatul, Armando Iznaga Pérez, este agent de pază la instalația navală care a fost lovită în Havana. Acesta s-a rănit la piciorul drept și a fost spitalizat timp de o zi.",
+      "date": "2026-12-30T03:15:13+00:00",
+      "sources": [
+        "The New York Times – World"
+      ],
+      "items": [
+        {
+          "title": "A fost rănit în atacul din Cuba. Acum se simte mai bine",
+          "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-30T03:15:13+00:00"
+        }
+      ],
+      "id": "t22"
+    },
+    {
+      "title": "O ciupercă „zombi”, care a stat la originea unui serial urmărit de milioane de oameni, scoate la iveală un fenomen straniu în păduri",
+      "summary": "O ciupercă parazită care transformă furnicile în „zombi” poate păstra insectele moarte agățate de plante timp de cel puțin 10 luni, potrivit unui studiu realizat în pădurile tropicale din Borneo. Cercetătorii au descoperit că aceste cadavre se adună uneori în grupuri care seamănă cu niște cimitire.",
+      "date": "2026-12-30T02:47:40+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "O ciupercă „zombi”, care a stat la originea unui serial urmărit de milioane de oameni, scoate la iveală un fenomen straniu în păduri",
+          "link": "https://www.mediafax.ro/life-inedit/o-ciuperca-zombi-care-a-stat-la-originea-unui-serial-urmarit-de-milioane-de-oameni-scoate-la-iveala-un-fenomen-straniu-in-paduri-23867413",
+          "source": "Mediafax",
+          "date": "2026-12-30T02:47:40+00:00"
+        }
+      ],
+      "id": "t23"
+    },
+    {
+      "title": "Avertismentul Pentagonului: China își extinde prezența militară globală și își dezvoltă capacitățile de atac",
+      "summary": "China și-a extins capacitățile militare și a intensificat activitățile din jurul Taiwanului în 2025, în paralel cu eforturile de consolidare a prezenței sale regionale și globale, potrivit unui raport al Pentagonului prezentat marți Congresului.",
+      "date": "2026-12-30T02:22:15+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Avertismentul Pentagonului: China își extinde prezența militară globală și își dezvoltă capacitățile de atac",
+          "link": "https://www.mediafax.ro/externe/avertismentul-pentagonului-china-isi-extinde-prezenta-militara-globala-si-isi-dezvolta-capacitatile-de-atac-23867410",
+          "source": "Mediafax",
+          "date": "2026-12-30T02:22:15+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "Kim Jong Un acuză SUA că au folosit în mod „tiranic și scandalos” forța împotriva Cubei și promite extinderea arsenalului nuclear al Coreei de Nord",
+      "summary": "Liderul nord-coreean Kim Jong Un a promis că va extinde în continuare arsenalul nuclear al țării și că va consolida „permanent” statutul Coreei de Nord ca stat dotat cu arme nucleare. El a invocat o ordine internațională destabilizată de Statele Unite, pe care le-a descris drept un „stat nelegiuit”.",
+      "date": "2026-12-30T01:41:40+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Kim Jong Un acuză SUA că au folosit în mod „tiranic și scandalos” forța împotriva Cubei și promite extinderea arsenalului nuclear al Coreei de Nord",
+          "link": "https://www.mediafax.ro/externe/kim-jong-un-acuza-sua-ca-au-folosit-in-mod-tiranic-si-scandalos-forta-impotriva-cubei-si-promite-extinderea-arsenalului-nuclear-al-coreei-de-nord-23867406",
+          "source": "Mediafax",
+          "date": "2026-12-30T01:41:40+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "Franța își schimbă strategia împotriva migrației ilegale. O nouă unitate de poliție va intercepta bărcile cu migranți",
+      "summary": "Franța înființează o unitate specială de poliție în Normandia pentru a intercepta ambarcațiunile folosite de traficanți pentru transportul migranților de pe plaje izolate, după ce autoritățile au avertizat că rețelele de trafic de persoane și-ar putea muta operațiunile spre vestul coastei franceze.",
+      "date": "2026-12-30T00:32:27+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Franța își schimbă strategia împotriva migrației ilegale. O nouă unitate de poliție va intercepta bărcile cu migranți",
+          "link": "https://www.mediafax.ro/externe/franta-isi-schimba-strategia-impotriva-migratiei-ilegale-o-noua-unitate-de-politie-va-intercepta-barcile-cu-migranti-23867400",
+          "source": "Mediafax",
+          "date": "2026-12-30T00:32:27+00:00"
+        }
+      ],
+      "id": "t26"
     },
     {
       "title": "Irakul încă luptă împotriva milițiilor care au umplut golul lăsat după Saddam",
@@ -183,7 +484,7 @@
           "date": "2026-12-29T23:39:35+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t27"
     },
     {
       "title": "Proprietatea în care regele Henric al VIII-lea mergea la vânătoare cu Anne Boleyn, scoasă la vânzare. Are 46 de hectare și o istorie de aproape 500 de ani",
@@ -200,7 +501,7 @@
           "date": "2026-12-29T23:27:51+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t28"
     },
     {
       "title": "(LEAD) N. Korea's Kim says has 'good feelings' toward Trump, denounces U.S. strike on Cuba",
@@ -217,7 +518,7 @@
           "date": "2026-12-29T23:26:59+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t29"
     },
     {
       "title": "Talarico among 4 newcomers on Arms Services panel",
@@ -234,7 +535,7 @@
           "date": "2026-12-29T23:19:37+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t30"
     },
     {
       "title": "Rosario Dawson urges ban of pesticide paraquat as Trump tells EPA to expedite review",
@@ -251,7 +552,7 @@
           "date": "2026-12-29T23:12:25+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t31"
     },
     {
       "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
@@ -268,7 +569,7 @@
           "date": "2026-12-29T23:12:08+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t32"
     },
     {
       "title": "Daniel Zamfir, despre contestația AUR asupra Legii Bugetului la CCR: Un exercițiu. Au dorit să încurce planul guvernului",
@@ -285,7 +586,7 @@
           "date": "2026-12-29T22:30:49+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t33"
     },
     {
       "title": "Starlink pe Lună: SpaceX cere aprobarea rețelei „Lunarlink”, formată din 605 sateliți",
@@ -302,7 +603,7 @@
           "date": "2026-12-29T22:27:59+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t34"
     },
     {
       "title": "Misiune de salvare în zona Sulina. Un marinar de pe o navă turcească, evacuat de urgență",
@@ -319,7 +620,7 @@
           "date": "2026-12-29T22:07:16+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t35"
     }
   ]
 }

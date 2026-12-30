@@ -1,192 +1,96 @@
 {
   "news": [
     {
-      "title": "Reacții internaționale și criză la ONU după atacurile aeriene ale SUA în Cuba",
-      "summary": "Consiliul de Securitate al ONU s-a reunit în sesiune de urgență după ce avioane americane au lovit obiective în Cuba, stârnind condamnări internaționale și apeluri la dezescaladare din partea statelor UE. Liderii cubanezi au promis că nu vor capitula, în timp ce Mexicul analizează posibilitatea acordării de azil unor oficiali cubanezi.",
+      "title": "Tensiuni internaționale după atacul SUA asupra Cubei",
+      "summary": "Statele Unite și Cuba s-au confruntat în cadrul unei reuniuni ONU privind atacul american recent asupra unei instalații navale din Havana. În timp ce majoritatea țărilor UE și liderii latino-americani cer dezescaladare și critici dure vin din partea Coreei de Nord, administrația Trump susține că secretarul de stat Marco Rubio poartă discuții zilnice cu oficialii cubanezi.",
       "category": "externe",
       "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-29T23:26:59+00:00",
+      "date": "2026-12-30T03:42:04+00:00",
       "sources": [
-        {
-          "name": "Yonhap (Coreea de Sud)",
-          "kind": "rss",
-          "link": "https://en.yna.co.kr/view/AEN20261230001151315"
-        },
-        {
-          "name": "The Hindu – International",
-          "kind": "rss",
-          "link": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece"
-        },
         {
           "name": "The New York Times – World",
           "kind": "rss",
           "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
         },
         {
-          "name": "Tagesschau (DE)",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html"
+          "link": "https://www.mediafax.ro/externe/trump-spune-ca-marco-rubio-poarta-discutii-foarte-bune-cu-oficialii-cubanezi-discuta-cu-ei-zilnic-chiar-din-ora-in-ora-23867417"
+        },
+        {
+          "name": "The New York Times – World",
+          "kind": "rss",
+          "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html"
+        },
+        {
+          "name": "The New York Times – World",
+          "kind": "rss",
+          "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest"
         }
       ],
       "ai": true
     },
     {
-      "title": "Avertisment privind un atac masiv cu rachete rusești de Anul Nou în Ucraina",
-      "summary": "Președintele Volodimir Zelenski a avertizat că Rusia pregătuiește un atac major cu rachete înainte de o eventuală armistițiu de Anul Nou, Moscova având pregătite zeci de rachete. Între timp, capitala Kiev a fost vizată de o serie de atacuri cu rachete balistice și drone care au lovit infrastructura civilă.",
+      "title": "Atac rusesc cu rachete balistice asupra Kievului înainte de armistițiu",
+      "summary": "Rusia a lansat un atac cu rachete balistice asupra Kievului în noaptea de marți spre miercuri, lovind o clădire de servicii sociale și rănind trei persoane. Atacul a avut loc cu câteva ore înainte de intrarea în vigoare a unui armistițiu de două zile negociat de SUA.",
       "category": "război",
       "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-29T23:24:49+00:00",
+      "date": "2026-12-30T03:36:00+00:00",
       "sources": [
         {
-          "name": "Al Jazeera",
+          "name": "Deutsche Welle",
           "kind": "rss",
-          "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+          "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/atac-rusesc-cu-rachete-balistice-asupra-kievului-inaintea-armistitiului-de-anul-nou-mai-multe-explozii-au-zguduit-capitala-ucrainei-23867403"
         },
         {
           "name": "Kyiv Independent",
           "kind": "rss",
           "link": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
-        },
-        {
-          "name": "AMK Mapping",
-          "kind": "telegram",
-          "link": "https://t.me/AMK_Mapping/42768"
         }
       ],
       "ai": true
     },
     {
-      "title": "Operațiunea ucraineană „Ghearele Grifonului” vizează paralilizarea Crimeei",
-      "summary": "Forțele ucrainene și-au intensificat loviturile asupra peninsulei Crimeea, oficialii militară raportând reduceri semnificative ale utilizării militare a regiunii de către forțele ruse în cadrul unei operațiuni complexe programate pentru 2027.",
-      "category": "război",
+      "title": "Google: Cod sursă de inteligență artificială furat într-un atac cibernetic",
+      "summary": "Google a anunțat că un cod sursă avansat de inteligență artificială a fost furat în timpul unui atac cibernetic comis în perioada Crăciunului. Incidentul se adaugă unui val tot mai mare de atacuri cibernetice asociate cu dezvoltarea noilor sisteme avansate de IA.",
+      "category": "cyber",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-29T21:04:22+00:00",
+      "date": "2026-12-30T03:43:45+00:00",
       "sources": [
         {
-          "name": "HotNews.ro",
+          "name": "BBC News – World",
           "kind": "rss",
-          "link": "https://hotnews.ro/ucraina-vrea-sa-paralizeze-crimeea-din-punct-de-vedere-militar-in-2027-succesul-revendicat-de-comandantul-fortelor-de-drone-in-operatiunea-ghearele-grifonului-2445210"
+          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ai": true
     },
     {
-      "title": "Ministerul Apărării de la București: Piloții români sunt pregătiți să intercepteze intruziuni aeriene",
-      "summary": "Ministrul Apărării a declarat că piloții militari români și cei aliați se află în stare de alertă permanentă, fiind pregătiți să detecteze și să doboare orice obiect sau dronă care intră neautorizat în spațiul aerian național.",
+      "title": "Raportul Pentagonului: China își extinde prezența militară globală",
+      "summary": "China și-a extins capacitățile militare și a intensificat activitățile din jurul Taiwanului în 2025, urmărind consolidarea prezenței sale regionale și globale, potrivit unui raport prezentat Congresului SUA.",
       "category": "securitate",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-29T20:56:27+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/ministrul-apararii-pilotii-romani-sunt-pregatiti-sa-doboare-obiectele-care-intra-neautorizat-in-spatiul-aerian-4099519"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Comandant ucrainean: Dependența de Starlink este un risc major",
-      "summary": "Comandantul Forțelor pentru Sisteme Fără Pilot din Ucraina a avertizat că dependența armatei de serviciul Starlink evidențiază vulnerabilitățile utilizării unor tehnologii controlate de companii private.",
-      "category": "război",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-29T22:57:49+00:00",
+      "date": "2026-12-30T02:22:15+00:00",
       "sources": [
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/comandant-ucrainean-dependenta-de-starlink-este-un-semnal-de-alarma-important-pentru-ucraina-23867391"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Contestația AUR asupra Legii Bugetului la CCR, calificată drept un exercițiu politic",
-      "summary": "Ministrul Economiei a declarat că acțiunea partidului AUR de contestare a Legii Bugetului la Curtea Constituțională reprezintă o manevră politică destinată să întârzie planurile legislative ale Guvernului.",
-      "category": "politică",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-29T22:30:49+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/politic/daniel-zamfir-despre-contestatia-aur-asupra-legii-bugetului-la-ccr-un-exercitiu-au-dorit-sa-incurce-planul-guvernului-23867377"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Cel puțin doi morți în urma prăbușirii unui bloc în Germania după o explozie",
-      "summary": "Un imobil rezidențial din orașul german Leverkusen s-a prăbușit parțial în urma unei explozii puternice, autoritățile raportând cel puțin doi morți, mai mulți răniți și persoane dispărute.",
-      "category": "externe",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-29T22:05:00+00:00",
-      "sources": [
-        {
-          "name": "Tagesschau (DE)",
-          "kind": "rss",
-          "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "SpaceX cere aprobarea FCC pentru rețeaua de sateliți „Lunarlink”",
-      "summary": "Compania SpaceX a solicitat autorităților din SUA autorizația pentru implementarea unei constelații de 605 sateliți destinată comunicațiilor pe Lună și în spațiul cislunar.",
-      "category": "externe",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-29T22:27:59+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/starlink-pe-luna-spacex-cere-aprobarea-retelei-lunarlink-formata-din-605-sateliti-2445244"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Misiune de salvare în Marea Neagră: Marinar evacuat de urgență în zona Sulina",
-      "summary": "Un marinar aflat la bordul unei nave sub pavilion turcesc ancorate în zona Sulina a fost preluat și evacuat medical de urgență de o navă specializată a agenției române ARSVOM.",
-      "category": "România",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-29T22:07:16+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/social/misiune-de-salvare-in-zona-sulina-un-marinar-de-pe-o-nava-turceasca-evacuat-de-urgenta-23867384"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Eroare a justiției franceze: un traficant de droguri periculos a fost eliberat din greșeală",
-      "summary": "Un important traficant de droguri condamnat la 12 ani de închisoare în Franța este dat în urmărire după ce a fost pus în libertate în mod eronat de autorități și a rupt contactul cu poliția.",
-      "category": "externe",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-29T20:57:06+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/ue/eroare-a-justitiei-franceze-un-traficant-de-droguri-a-fost-eliberat-ilegal-si-acum-este-de-negasit-4099513"
+          "link": "https://www.mediafax.ro/externe/avertismentul-pentagonului-china-isi-extinde-prezenta-militara-globala-si-isi-dezvolta-capacitatile-de-atac-23867410"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-29T23:42:25.028604+00:00",
+  "script_run_time": "2026-12-30T03:46:13.426229+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -196,9 +100,9 @@
   },
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 34,
+    "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 37,
+    "candidates": 31,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -212,13 +116,13 @@
       },
       "South Front": {
         "ok": true,
-        "found": 10,
+        "found": 9,
         "used": 6
       },
       "Kiber Boroshno": {
         "ok": true,
         "found": 19,
-        "used": 2
+        "used": 3
       },
       "BBC News – World": {
         "ok": true,
@@ -241,9 +145,9 @@
         "used": 6
       },
       "Euronews": {
-        "ok": false,
-        "found": 0,
-        "used": 0
+        "ok": true,
+        "found": 40,
+        "used": 6
       },
       "Kyiv Independent": {
         "ok": true,
@@ -393,7 +297,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 2
+        "used": 6
       },
       "South China Morning Post – China": {
         "ok": true,
