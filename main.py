@@ -63,7 +63,11 @@ def fetch_telegram(src):
     response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
     items = []
-    for message in soup.select("div.tgme_widget_message"):
+    messages = soup.select("div.tgme_widget_message")
+    if not messages:
+        # canalul nu este public, nu există sau pagina t.me/s nu a fost livrată
+        print(f"::notice::Canalul @{src['channel']}: nicio postare găsită la t.me/s/ (verifică numele).")
+    for message in messages:
         body = message.select_one(
             "div.tgme_widget_message_text:not(.js-message_reply_text)")
         link = message.select_one("a.tgme_widget_message_date")
@@ -73,7 +77,7 @@ def fetch_telegram(src):
         for br in body.find_all("br"):
             br.replace_with("\n")
         text = clean(body.get_text())
-        if len(text) < 20:
+        if len(text) < 12:  # și legendele scurte ale pozelor
             continue
         items.append(make_item(src, "telegram", text.split("\n")[0][:140], text,
                                link.get("href"),
@@ -714,7 +718,16 @@ def translate_candidates(items, state, now):
             ready.append(it)
         else:
             todo.append(it)
-    todo = todo[:TRANSLATE_PER_RUN]
+    # ordine „pe rând” între surse, ca o sursă cu multe postări să nu blocheze celelalte
+    buckets = {}
+    for it in todo:
+        buckets.setdefault(it["name"], []).append(it)
+    rr = []
+    while any(buckets.values()):
+        for name in list(buckets):
+            if buckets[name]:
+                rr.append(buckets[name].pop(0))
+    todo = rr[:TRANSLATE_PER_RUN]
     print(f"Candidați: {len(items)}; deja în română sau în cache: {len(ready)}; de tradus: {len(todo)}")
 
     for k in range(0, len(todo), TRANSLATE_BATCH):

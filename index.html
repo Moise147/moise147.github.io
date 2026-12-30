@@ -56,6 +56,14 @@
     .topic-title { display: block; font-weight: 600; }
     .topic-line { display: block; margin-top: 6px; }
     .topic-meta { display: block; color: var(--muted); font-size: .8rem; margin-top: 2px; }
+    .today { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin: 0 0 20px; }
+    .today-head { font-weight: 600; margin-bottom: 8px; }
+    .today-list { max-height: 60vh; overflow-y: auto; border-top: 1px solid var(--border); padding-top: 8px; }
+    .today-item { border-bottom: 1px solid var(--border); padding: 6px 2px; }
+    .today-item summary { cursor: pointer; font-weight: 600; line-height: 1.35; }
+    .today-item .tmeta { color: var(--muted); font-size: .8rem; margin: 2px 0 6px; }
+    .today-item p { margin: 4px 0 6px; }
+    .today-item a { color: var(--accent); font-size: .85rem; }
   </style>
 </head>
 <body>
@@ -64,7 +72,7 @@
   <a class="favlink" href="preferate.html">♥ Știri preferate</a>
   <div class="status" id="status">Se încarcă...</div>
   <div id="notice"></div>
-  <div id="digest"></div>
+  <div id="digest"><div id="digest-main"></div><div id="digest-today"></div></div>
   <div id="topics"></div>
   <input type="search" id="search" class="search" placeholder="Caută în știrile din ultimele 3 zile..." aria-label="Caută știri">
   <div id="messages"></div>
@@ -145,7 +153,37 @@
       d.points.forEach(p => ul.append(el("li", String(p))));
       box.append(ul);
     }
-    $("digest").replaceChildren(box);
+    $("digest-main").replaceChildren(box);
+  }
+
+  function renderToday(list) {
+    const todayKey = dayKey(new Date().toISOString());
+    const items = (list || []).filter(f => dayKey(f.date) === todayKey);
+    const box = el("section", null, "today");
+    const shown = items.slice(0, 60);  // cele mai noi primele, maximum 60
+    box.append(el("div", "Toate știrile de azi: " + items.length +
+      (items.length > shown.length ? " (afișate primele " + shown.length + ")" : ""), "today-head"));
+    if (!shown.length) {
+      box.append(el("div", "Nu există știri de azi.", "empty"));
+    } else {
+      const wrap = el("div", null, "today-list");
+      shown.forEach(f => {
+        const d = el("details", null, "today-item");
+        d.append(el("summary", f.title));
+        const meta = el("div", hm(f.date) + " · " + f.source + (f.kind === "telegram" ? " (Telegram)" : ""), "tmeta");
+        d.append(meta);
+        if (f.text) d.append(el("p", f.text));
+        const href = safeUrl(f.link);
+        if (href) {
+          const a = el("a", "Deschide știrea ↗");
+          a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer";
+          d.append(a);
+        }
+        wrap.append(d);
+      });
+      box.append(wrap);
+    }
+    $("digest-today").replaceChildren(box);
   }
 
   function renderTopics(d) {
@@ -182,6 +220,7 @@
       if (data && data.script_run_time) parts.push("Actualizat: " + stamp(data.script_run_time));
       parts.push(feed.length + " știri din ultimele 3 zile");
       $("status").textContent = parts.join(" · ");
+      renderToday(feed);
       if (data && data.script_run_time && !data.ai)
         $("notice").append(el("div", "Filtrarea AI nu este activă: se afișează toate știrile, dar fără selecție. " +
           "Motiv: " + (data.ai_error || "necunoscut") + ". Chei: Anthropic " +
