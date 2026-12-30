@@ -1,96 +1,159 @@
 {
   "news": [
     {
-      "title": "Tensiuni internaționale după atacul SUA asupra Cubei",
-      "summary": "Statele Unite și Cuba s-au confruntat în cadrul unei reuniuni ONU privind atacul american recent asupra unei instalații navale din Havana. În timp ce majoritatea țărilor UE și liderii latino-americani cer dezescaladare și critici dure vin din partea Coreei de Nord, administrația Trump susține că secretarul de stat Marco Rubio poartă discuții zilnice cu oficialii cubanezi.",
+      "title": "Tensiuni între SUA și Cuba după atacuri aeriene; apeluri internaționale la dialog",
+      "summary": "Statele Unite au lansat atacuri aeriene asupra Cubei, după ce administrația Trump a fost informată de serviciile israeliene despre presupuse livrări de drone iraniene către Havana. Papa și oficialii cubanezi au cerut negocieri urgente pentru evitarea agravării crizei umanitare.",
       "category": "externe",
-      "importance": 9,
-      "status": "confirmed",
-      "date": "2026-12-30T03:42:04+00:00",
-      "sources": [
-        {
-          "name": "The New York Times – World",
-          "kind": "rss",
-          "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/trump-spune-ca-marco-rubio-poarta-discutii-foarte-bune-cu-oficialii-cubanezi-discuta-cu-ei-zilnic-chiar-din-ora-in-ora-23867417"
-        },
-        {
-          "name": "The New York Times – World",
-          "kind": "rss",
-          "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html"
-        },
-        {
-          "name": "The New York Times – World",
-          "kind": "rss",
-          "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Atac rusesc cu rachete balistice asupra Kievului înainte de armistițiu",
-      "summary": "Rusia a lansat un atac cu rachete balistice asupra Kievului în noaptea de marți spre miercuri, lovind o clădire de servicii sociale și rănind trei persoane. Atacul a avut loc cu câteva ore înainte de intrarea în vigoare a unui armistițiu de două zile negociat de SUA.",
-      "category": "război",
-      "importance": 9,
-      "status": "confirmed",
-      "date": "2026-12-30T03:36:00+00:00",
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "kind": "rss",
-          "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/atac-rusesc-cu-rachete-balistice-asupra-kievului-inaintea-armistitiului-de-anul-nou-mai-multe-explozii-au-zguduit-capitala-ucrainei-23867403"
-        },
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Google: Cod sursă de inteligență artificială furat într-un atac cibernetic",
-      "summary": "Google a anunțat că un cod sursă avansat de inteligență artificială a fost furat în timpul unui atac cibernetic comis în perioada Crăciunului. Incidentul se adaugă unui val tot mai mare de atacuri cibernetice asociate cu dezvoltarea noilor sisteme avansate de IA.",
-      "category": "cyber",
       "importance": 8,
-      "status": "single",
-      "date": "2026-12-30T03:43:45+00:00",
+      "status": "confirmed",
+      "date": "2026-12-30T11:14:13+00:00",
       "sources": [
         {
-          "name": "BBC News – World",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.digi24.ro/stiri/externe/secretele-care-au-precedat-atacul-sua-asupra-cubei-dezvaluiri-despre-rolul-israelului-si-temerile-privind-mar-a-lago-4099941"
+        },
+        {
+          "name": "Euronews",
+          "kind": "rss",
+          "link": "https://www.euronews.com/2026/12/30/us-case-for-cuba-strike-echoes-the-war-on-iraq-cubas-ambassador-tells-euronews"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/papa-leon-face-apel-la-dialog-intre-sua-si-cuba-dupa-atacurile-americane-asupra-insulei-este-mai-urgent-ca-niciodata-23867629"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/serviciile-secrete-israeliene-i-au-spus-lui-trump-ca-mar-a-lago-ar-putea-fi-tinta-dronelor-cubaneze-2445535"
         }
       ],
       "ai": true
     },
     {
-      "title": "Raportul Pentagonului: China își extinde prezența militară globală",
-      "summary": "China și-a extins capacitățile militare și a intensificat activitățile din jurul Taiwanului în 2025, urmărind consolidarea prezenței sale regionale și globale, potrivit unui raport prezentat Congresului SUA.",
+      "title": "Atacuri rusești asupra infrastructurii energetice din Ucraina; mineri blocați la Krivoi Rog",
+      "summary": "Noi atacuri aeriene rusești au vizat infrastructura energetică din Ucraina, provocând pene majore de curent. La Krivoi Rog, 223 de mineri au rămăși blocați în subteran din cauza întreruperii alimentării cu energie, în timp ce o substație din Harkov a fost lovită de o dronă.",
+      "category": "război",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-30T11:13:30+00:00",
+      "sources": [
+        {
+          "name": "AMK Mapping",
+          "kind": "telegram",
+          "link": "https://t.me/AMK_Mapping/42815"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/223-de-mineri-ucraineni-sunt-blocati-in-subteran-dupa-un-atac-rusesc-asupra-retelei-electrice-pene-majore-de-curent-in-marile-orase-4099637"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Contacte radar suspecte și alerte aeriene în România",
+      "summary": "Sistemul de supraveghere al Armatei României a detectat contacte radar la est de Insula Șerpilor și în nordul localității Darabani. Au fost emise mesaje RO-Alert pentru populația din județele Botoșani, Tulcea și Galați.",
       "category": "securitate",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-30T02:22:15+00:00",
+      "date": "2026-12-30T10:55:44+00:00",
       "sources": [
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/avertismentul-pentagonului-china-isi-extinde-prezenta-militara-globala-si-isi-dezvolta-capacitatile-de-atac-23867410"
+          "link": "https://www.mediafax.ro/stirile-zilei/drone-detectate-la-est-de-insula-serpilor-si-in-spatiul-aerian-ucrainean-mesaje-ro-alert-in-botosani-tulcea-si-galati-detalii-despre-una-dintre-drone-de-la-oficialii-din-republica-moldova-23867571"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Turcia a retras sistemul rus de apărare antirachetă S-400",
+      "summary": "Sistemul rus de apărare antiaeriană S-400, care a tensionat ani la rând relațiile dintre Ankara și Washington și a blocat achiziția de avioane americane F-35, a fost scos din Turcia.",
+      "category": "securitate",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-30T11:08:00+00:00",
+      "sources": [
+        {
+          "name": "Tagesschau (DE)",
+          "kind": "rss",
+          "link": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "20 de ani de la aderarea României la UE: Mesajul președintei Comisiei Europene",
+      "summary": "Cu ocazia împlinirii a 20 de ani de la aderarea României și Bulgariei la Uniunea Europeană, președinta Comisiei Europene, Ursula von der Leyen, a transmis un mesaj de felicitare, evidențiind transformările economice susținute de fonduri de peste 100 de miliarde de euro.",
+      "category": "România",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-30T10:54:21+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/ue/ursula-von-der-leyen-mesaj-la-20-de-ani-de-la-aderarea-romaniei-la-ue-europa-s-a-indragostit-de-frumoasa-voastra-tara-4100019"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/20-de-ani-de-la-aderarea-romaniei-si-bulgariei-la-uniunea-europeana-mesajul-ursulei-von-der-leyen-pentru-romani.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "ASF a aprobat cadrul de reglementare pentru conturile de economii și investiții",
+      "summary": "Autoritatea de Supraveghere Financiară a aprobat regulile pentru conturile de economii și investiții, un nou instrument financiar cu facilități fiscale care va deveni disponibil românilor începând din 2027.",
+      "category": "economie",
+      "importance": 6,
+      "status": "confirmed",
+      "date": "2026-12-30T11:16:52+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/economic/noi-oportunitati-pentru-romanii-care-vor-sa-investeasca-pe-piata-de-capital-asf-a-aprobat-cadrul-de-reglementare-23867636"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/economie/cati-bani-au-acumulat-romanii-in-medie-in-pilonul-ii-de-pensii-diferenta-uriasa-fata-de-cel-mai-mare-cont-4100061"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/un-nou-mod-de-a-strange-bani-pentru-pensie-cu-avantaje-fiscale-asf-a-aprobat-regulile-cum-functioneaza-si-ce-riscuri-implica-2445579"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Șeful Agenției pentru Pescuit și Acvacultură, reținut pentru diplome false",
+      "summary": "Costel Marius Petre, președintele ANPA, a fost reținut de procurori după ce s-ar fi descoperit că deținea doar 9 clase absolvite și își falsificase diplomele de studii, ocupând anterior mai multe funcții publice importante.",
+      "category": "România",
+      "importance": 6,
+      "status": "confirmed",
+      "date": "2026-12-30T11:10:05+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/sef-de-institutie-publica-cu-doar-9-clase-presedintele-agentiei-pentru-pescuit-a-fost-retinut-fiind-acuzat-ca-si-a-falsificat-diplome-4100025"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/seful-agentiei-pentru-pescuit-si-acvacultura-costel-marius-petre-a-fost-retinut-si-va-fi-propus-spre-arestare-30-de-zile-surse-si-ar-fi-falsificat-diplomele-de-studii-ar-avea-doar-9-clase-a.html"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-30T03:46:13.426229+00:00",
+  "script_run_time": "2026-12-30T11:21:53.477108+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -102,16 +165,16 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 31,
+    "candidates": 43,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 20,
+        "found": 19,
         "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 17,
+        "found": 12,
         "used": 6
       },
       "South Front": {
@@ -122,11 +185,11 @@
       "Kiber Boroshno": {
         "ok": true,
         "found": 19,
-        "used": 3
+        "used": 4
       },
       "BBC News – World": {
         "ok": true,
-        "found": 28,
+        "found": 30,
         "used": 6
       },
       "The Guardian – World": {
