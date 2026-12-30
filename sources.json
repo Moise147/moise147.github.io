@@ -37,6 +37,10 @@
     {
       "name": "CASELS",
       "channel": "CASELS_channel"
+    },
+      {
+      "name": "Sputnic necenzurat TG",
+      "channel": "sputnecenzurat"
     }
   ],
   "rss": [
