@@ -1,13 +1,23 @@
 {
   "news": [
     {
-      "title": "Schimb masiv de prizonieri și atacuri înainte de armistițiu în Ucraina",
-      "summary": "Rusia și Ucraina au efectuat un nou schimb important de prizonieri, predând fiecare câte 350 de deținuți la frontiera cu Belarus. Totodată, cele două țări au schimbat atacuri mortale înainte de intrarea în vigoare a unui armistițiu temporar de două zile pentru perioada Anului Nou.",
+      "title": "Războiul din Ucraina: Schimb masiv de prizonieri și pregătiri pentru armistițiu",
+      "summary": "Rusia și Ucraina au efectuat un schimb de 350 de prizonieri fiecare la frontiera cu Belarus, continuând cel mai amplu proces de acest fel din conflict. În același timp, cele două părți se pregătesc pentru intrarea în vigoare a unui armistițiu temporar de două zile cu ocazia Anului Nou.",
       "category": "război",
       "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-30T18:33:54+00:00",
+      "date": "2026-12-30T19:08:17.688750+00:00",
       "sources": [
+        {
+          "name": "CNN – Top Stories",
+          "kind": "rss",
+          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
+        },
+        {
+          "name": "Warriors Ukrainian",
+          "kind": "telegram",
+          "link": "https://t.me/warriorsukrainian/138570"
+        },
         {
           "name": "Meduza (EN)",
           "kind": "rss",
@@ -23,8 +33,8 @@
     },
     {
       "title": "Franța analizează posibilitatea interceptării rachetelor rusești deasupra Ucrainei",
-      "summary": "Franța este pregătită să studieze fezabilitatea militară a interceptării rachetelor rusești deasupra Ucrainei, declarație făcută de șeful Statului Major al Forțelor Aeriene, generalul Jérôme Bellanger, care a atras o replică de critică din partea Kremlinului.",
-      "category": "război",
+      "summary": "Statul Major al Forțelor Aeriene și Spațiale Franceze a anunțat că Franța este pregătită să studieze fezabilitatea militară a interceptării rachetelor rusești deasupra teritoriului ucrainean, decizie care a atras deja o reacție critică din partea Kremlinului.",
+      "category": "securitate",
       "importance": 8,
       "status": "single",
       "date": "2026-12-30T18:26:46+00:00",
@@ -38,9 +48,25 @@
       "ai": true
     },
     {
-      "title": "Guvernul a aprobat un contingent de 80.000 de lucrători străini pentru 2027",
-      "summary": "Executivul a stabilit pentru anul 2027 un contingent de 80.000 de lucrători străini nou-admişi pe piaţa muncii din România. Măsura are scopul de a acoperi deficitul de personal din diverse domenii de activitate, protejând în același timp oportunitățile de ocupare pentru cetățenii români.",
-      "category": "România",
+      "title": "Poziția SUA față de Taiwan: Declarațiile recente ale lui Trump pun sub semnul întrebării politica tradițională",
+      "summary": "Președintele american Donald Trump a făcut o serie de comentarii pe rețelele sociale și prin intermediul unor mesaje adresate legislatorilor care par să reformuleze politica de lungă durată a SUA privind Taiwanul și producția de cipuri.",
+      "category": "externe",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-30T18:16:42+00:00",
+      "sources": [
+        {
+          "name": "Asia Times",
+          "kind": "rss",
+          "link": "https://asiatimes.com/2026/12/has-trump-changed-us-policy-on-taiwan/"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Guvernul a aprobat un contingent de 80.000 de lucrători străini pentru România în 2027",
+      "summary": "Executivul a stabilit pentru anul viitor un contingent de 80.000 de lucrători nou-admiși pe piața muncii din România, măsura fiind menită să acopere deficitul de personal din diverse domenii de activitate.",
+      "category": "economie",
       "importance": 7,
       "status": "single",
       "date": "2026-12-30T18:42:29+00:00",
@@ -54,26 +80,26 @@
       "ai": true
     },
     {
-      "title": "Camera Deputaților a adoptat legea transparenței salariale la angajare",
-      "summary": "Deputații au adoptat legea care obligă angajatorii să comunice candidaților salariul sau intervalul salarial încă din anunțul sau interviul de angajare și interzice întrebările privind veniturile anterioare. Noile reguli urmează să intre în vigoare din vară, dacă vor fi promulgate de președinte.",
+      "title": "Ultima ședință de Guvern din 2026: Premierul Luca Niculescu a prezentat bilanțul",
+      "summary": "Guvernul României s-a reunit în ultima ședință din acest an, în care premierul Luca Niculescu a trecut în revistă măsurile adoptate în primele două luni de mandat, a discutat despre bugetul pentru 2027 și a marcat împlinirea a 20 de ani de la aderarea României la UE.",
       "category": "politică",
       "importance": 7,
       "status": "single",
-      "date": "2026-12-30T18:24:53+00:00",
+      "date": "2026-12-30T18:35:48+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/noi-reguli-la-interviurile-de-angajare-ce-s-ar-putea-schimba-pentru-romanii-care-isi-cauta-un-loc-de-munca-4100769"
+          "link": "https://www.digi24.ro/stiri/guvernul-s-a-reunit-miercuri-pentru-a-treia-sedinta-din-aceasta-saptamana-sunt-asteptate-declaratii-la-final-4100411"
         }
       ],
       "ai": true
     },
     {
-      "title": "Val de incidente cibernetice în Singapore și cerere de răscumpărare pentru date HIV",
-      "summary": "O organizație din Singapore care oferă servicii de tratament HIV a primit o cerere de răscumpărare după un atac cibernetic, acesta fiind cel mai recent incident dintr-o serie recentă care vizează infrastructura digitală a țării.",
+      "title": "Val de atacuri cibernetice în Singapore: Furnizor de servicii HIV, supus unei cereri de răscumpărare",
+      "summary": "O organizație nonprofit din Singapore care oferă tratamente și servicii de prevenire HIV a primit o cerere de răscumpărare de la hackeri, în contextul unui val mai larg de incidente cibernetice care afectează țara.",
       "category": "cyber",
-      "importance": 6,
+      "importance": 7,
       "status": "single",
       "date": "2026-12-30T18:30:00+00:00",
       "sources": [
@@ -87,9 +113,9 @@
     },
     {
       "title": "Țările Baltice și Ucraina boicotează Concertul de Anul Nou al Filarmonicii din Viena",
-      "summary": "Radioteleviziunile publice din Letonia, Lituania și Estonia au decis să nu transmită tradiționalul Concert de Anul Nou al Filarmonicii din Viena, în semn de solidaritate cu Ucraina, deoarece orchestra este dirijată de rusul Tugan Sohiev, decorat anterior de Vladimir Putin.",
+      "summary": "Televiziunile publice din Letonia, Lituania și Estonia au decis să nu transmită tradiționalul Concert de Anul Nou, în semn de solidaritate cu Ucraina, din cauză că orchestra va fi dirijată de un muzician rus decorat de Vladimir Putin.",
       "category": "externe",
-      "importance": 6,
+      "importance": 7,
       "status": "single",
       "date": "2026-12-30T18:21:07+00:00",
       "sources": [
@@ -100,9 +126,57 @@
         }
       ],
       "ai": true
+    },
+    {
+      "title": "Avertisment meteorologic: 2027 ar putea fi cel mai călduros an din istorie",
+      "summary": "Pe fondul unui fenomen El Niño de intensitate record care provoacă fenomene extreme la nivel global, meteorologii avertizează că anul 2027 ar putea stabili noi recorduri negative de temperatură medie globală.",
+      "category": "externe",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-30T18:20:22+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/sci-tech/natura-si-mediu/un-fenomen-el-nino-de-intensitate-record-face-ravagii-meteorologii-avertizeaza-ca-2027-ar-putea-fi-cel-mai-calduros-an-din-istorie-4100755"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Investigație în SUA: O avocată, folosită de serviciile chineze pentru a viza diplomați americani",
+      "summary": "Autoritățile americane investighează cazul unei avocate angajate la o firmă de top din SUA care ar fi fost utilizată de serviciile secrete chineze pentru a compromite diplomați americani prin relații personale.",
+      "category": "externe",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-30T17:55:25+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/o-avocata-a-fost-folosita-de-serviciile-chineze-pentru-a-viza-diplomati-americani-prin-relatii-sexuale-2445963"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "STB anunță măsuri pentru 2027: Turnicheți în tramvaie și posibile scumpiri",
+      "summary": "Administratorul judiciar al STB a anunțat că accesul în tramvaie s-ar putea face prin turnicheți începând de anul viitor, fiind în discuție și majorarea tarifului de călătorie, alături de eliminarea unor gratuități.",
+      "category": "România",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-30T18:52:20+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/accesul-in-tramvai-se-va-face-ca-la-metrou-unde-vor-fi-montati-turnichetii-am-discutat-majorarea-tarifului-de-calatorie-anunta-administratorul-stb-2445987"
+        }
+      ],
+      "ai": true
     }
   ],
-  "script_run_time": "2026-12-30T18:44:20.584245+00:00",
+  "script_run_time": "2026-12-30T19:08:17.688750+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -112,18 +186,18 @@
   },
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 35,
-    "sources_total": 46,
-    "candidates": 41,
+    "sources_ok": 40,
+    "sources_total": 51,
+    "candidates": 55,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 18,
+        "found": 20,
         "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 17,
+        "found": 18,
         "used": 6
       },
       "South Front": {
@@ -133,12 +207,37 @@
       },
       "Kiber Boroshno": {
         "ok": true,
+        "found": 19,
+        "used": 6
+      },
+      "War History Alcon After": {
+        "ok": true,
+        "found": 9,
+        "used": 6
+      },
+      "Warriors Ukrainian": {
+        "ok": true,
+        "found": 20,
+        "used": 6
+      },
+      "DD Geopolitics": {
+        "ok": true,
+        "found": 16,
+        "used": 6
+      },
+      "CASELS": {
+        "ok": true,
+        "found": 17,
+        "used": 6
+      },
+      "Sputnic necenzurat TG": {
+        "ok": true,
         "found": 20,
         "used": 6
       },
       "BBC News – World": {
         "ok": true,
-        "found": 33,
+        "found": 28,
         "used": 6
       },
       "The Guardian – World": {
@@ -319,7 +418,7 @@
       "The Diplomat (Asia-Pacific/security)": {
         "ok": true,
         "found": 40,
-        "used": 1
+        "used": 6
       },
       "Asia Times": {
         "ok": true,
