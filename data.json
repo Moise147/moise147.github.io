@@ -1,159 +1,108 @@
 {
   "news": [
     {
-      "title": "Tensiuni între SUA și Cuba după atacuri aeriene; apeluri internaționale la dialog",
-      "summary": "Statele Unite au lansat atacuri aeriene asupra Cubei, după ce administrația Trump a fost informată de serviciile israeliene despre presupuse livrări de drone iraniene către Havana. Papa și oficialii cubanezi au cerut negocieri urgente pentru evitarea agravării crizei umanitare.",
-      "category": "externe",
-      "importance": 8,
+      "title": "Schimb masiv de prizonieri și atacuri înainte de armistițiu în Ucraina",
+      "summary": "Rusia și Ucraina au efectuat un nou schimb important de prizonieri, predând fiecare câte 350 de deținuți la frontiera cu Belarus. Totodată, cele două țări au schimbat atacuri mortale înainte de intrarea în vigoare a unui armistițiu temporar de două zile pentru perioada Anului Nou.",
+      "category": "război",
+      "importance": 9,
       "status": "confirmed",
-      "date": "2026-12-30T11:14:13+00:00",
+      "date": "2026-12-30T18:33:54+00:00",
       "sources": [
         {
-          "name": "Digi24",
+          "name": "Meduza (EN)",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/secretele-care-au-precedat-atacul-sua-asupra-cubei-dezvaluiri-despre-rolul-israelului-si-temerile-privind-mar-a-lago-4099941"
+          "link": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange"
         },
         {
-          "name": "Euronews",
+          "name": "BBC News – World",
           "kind": "rss",
-          "link": "https://www.euronews.com/2026/12/30/us-case-for-cuba-strike-echoes-the-war-on-iraq-cubas-ambassador-tells-euronews"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/papa-leon-face-apel-la-dialog-intre-sua-si-cuba-dupa-atacurile-americane-asupra-insulei-este-mai-urgent-ca-niciodata-23867629"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/serviciile-secrete-israeliene-i-au-spus-lui-trump-ca-mar-a-lago-ar-putea-fi-tinta-dronelor-cubaneze-2445535"
+          "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ai": true
     },
     {
-      "title": "Atacuri rusești asupra infrastructurii energetice din Ucraina; mineri blocați la Krivoi Rog",
-      "summary": "Noi atacuri aeriene rusești au vizat infrastructura energetică din Ucraina, provocând pene majore de curent. La Krivoi Rog, 223 de mineri au rămăși blocați în subteran din cauza întreruperii alimentării cu energie, în timp ce o substație din Harkov a fost lovită de o dronă.",
+      "title": "Franța analizează posibilitatea interceptării rachetelor rusești deasupra Ucrainei",
+      "summary": "Franța este pregătită să studieze fezabilitatea militară a interceptării rachetelor rusești deasupra Ucrainei, declarație făcută de șeful Statului Major al Forțelor Aeriene, generalul Jérôme Bellanger, care a atras o replică de critică din partea Kremlinului.",
       "category": "război",
       "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-30T11:13:30+00:00",
-      "sources": [
-        {
-          "name": "AMK Mapping",
-          "kind": "telegram",
-          "link": "https://t.me/AMK_Mapping/42815"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/223-de-mineri-ucraineni-sunt-blocati-in-subteran-dupa-un-atac-rusesc-asupra-retelei-electrice-pene-majore-de-curent-in-marile-orase-4099637"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Contacte radar suspecte și alerte aeriene în România",
-      "summary": "Sistemul de supraveghere al Armatei României a detectat contacte radar la est de Insula Șerpilor și în nordul localității Darabani. Au fost emise mesaje RO-Alert pentru populația din județele Botoșani, Tulcea și Galați.",
-      "category": "securitate",
-      "importance": 8,
       "status": "single",
-      "date": "2026-12-30T10:55:44+00:00",
+      "date": "2026-12-30T18:26:46+00:00",
       "sources": [
         {
-          "name": "Mediafax",
+          "name": "Meduza (EN)",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/stirile-zilei/drone-detectate-la-est-de-insula-serpilor-si-in-spatiul-aerian-ucrainean-mesaje-ro-alert-in-botosani-tulcea-si-galati-detalii-despre-una-dintre-drone-de-la-oficialii-din-republica-moldova-23867571"
+          "link": "https://meduza.io/en/news/2026/12/30/france-ready-to-study-intercepting-russian-missiles-over-ukraine-air-force-chief-says-drawing-kremlin-rebuke"
         }
       ],
       "ai": true
     },
     {
-      "title": "Turcia a retras sistemul rus de apărare antirachetă S-400",
-      "summary": "Sistemul rus de apărare antiaeriană S-400, care a tensionat ani la rând relațiile dintre Ankara și Washington și a blocat achiziția de avioane americane F-35, a fost scos din Turcia.",
-      "category": "securitate",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-30T11:08:00+00:00",
-      "sources": [
-        {
-          "name": "Tagesschau (DE)",
-          "kind": "rss",
-          "link": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "20 de ani de la aderarea României la UE: Mesajul președintei Comisiei Europene",
-      "summary": "Cu ocazia împlinirii a 20 de ani de la aderarea României și Bulgariei la Uniunea Europeană, președinta Comisiei Europene, Ursula von der Leyen, a transmis un mesaj de felicitare, evidențiind transformările economice susținute de fonduri de peste 100 de miliarde de euro.",
+      "title": "Guvernul a aprobat un contingent de 80.000 de lucrători străini pentru 2027",
+      "summary": "Executivul a stabilit pentru anul 2027 un contingent de 80.000 de lucrători străini nou-admişi pe piaţa muncii din România. Măsura are scopul de a acoperi deficitul de personal din diverse domenii de activitate, protejând în același timp oportunitățile de ocupare pentru cetățenii români.",
       "category": "România",
       "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-30T10:54:21+00:00",
+      "status": "single",
+      "date": "2026-12-30T18:42:29+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/ue/ursula-von-der-leyen-mesaj-la-20-de-ani-de-la-aderarea-romaniei-la-ue-europa-s-a-indragostit-de-frumoasa-voastra-tara-4100019"
-        },
+          "link": "https://www.digi24.ro/stiri/actualitate/executivul-a-aprobat-pentru-2027-un-nou-contingent-de-lucratori-straini-pe-piata-muncii-din-romania-numarul-stabilit-de-guvern-4100833"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Camera Deputaților a adoptat legea transparenței salariale la angajare",
+      "summary": "Deputații au adoptat legea care obligă angajatorii să comunice candidaților salariul sau intervalul salarial încă din anunțul sau interviul de angajare și interzice întrebările privind veniturile anterioare. Noile reguli urmează să intre în vigoare din vară, dacă vor fi promulgate de președinte.",
+      "category": "politică",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-30T18:24:53+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/noi-reguli-la-interviurile-de-angajare-ce-s-ar-putea-schimba-pentru-romanii-care-isi-cauta-un-loc-de-munca-4100769"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Val de incidente cibernetice în Singapore și cerere de răscumpărare pentru date HIV",
+      "summary": "O organizație din Singapore care oferă servicii de tratament HIV a primit o cerere de răscumpărare după un atac cibernetic, acesta fiind cel mai recent incident dintr-o serie recentă care vizează infrastructura digitală a țării.",
+      "category": "cyber",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-30T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "The Record (cyber)",
+          "kind": "rss",
+          "link": "https://therecord.media/singapore-cyberattacks-hiv-ai"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Țările Baltice și Ucraina boicotează Concertul de Anul Nou al Filarmonicii din Viena",
+      "summary": "Radioteleviziunile publice din Letonia, Lituania și Estonia au decis să nu transmită tradiționalul Concert de Anul Nou al Filarmonicii din Viena, în semn de solidaritate cu Ucraina, deoarece orchestra este dirijată de rusul Tugan Sohiev, decorat anterior de Vladimir Putin.",
+      "category": "externe",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-30T18:21:07+00:00",
+      "sources": [
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/20-de-ani-de-la-aderarea-romaniei-si-bulgariei-la-uniunea-europeana-mesajul-ursulei-von-der-leyen-pentru-romani.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "ASF a aprobat cadrul de reglementare pentru conturile de economii și investiții",
-      "summary": "Autoritatea de Supraveghere Financiară a aprobat regulile pentru conturile de economii și investiții, un nou instrument financiar cu facilități fiscale care va deveni disponibil românilor începând din 2027.",
-      "category": "economie",
-      "importance": 6,
-      "status": "confirmed",
-      "date": "2026-12-30T11:16:52+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/economic/noi-oportunitati-pentru-romanii-care-vor-sa-investeasca-pe-piata-de-capital-asf-a-aprobat-cadrul-de-reglementare-23867636"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/economie/cati-bani-au-acumulat-romanii-in-medie-in-pilonul-ii-de-pensii-diferenta-uriasa-fata-de-cel-mai-mare-cont-4100061"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/un-nou-mod-de-a-strange-bani-pentru-pensie-cu-avantaje-fiscale-asf-a-aprobat-regulile-cum-functioneaza-si-ce-riscuri-implica-2445579"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Șeful Agenției pentru Pescuit și Acvacultură, reținut pentru diplome false",
-      "summary": "Costel Marius Petre, președintele ANPA, a fost reținut de procurori după ce s-ar fi descoperit că deținea doar 9 clase absolvite și își falsificase diplomele de studii, ocupând anterior mai multe funcții publice importante.",
-      "category": "România",
-      "importance": 6,
-      "status": "confirmed",
-      "date": "2026-12-30T11:10:05+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/sef-de-institutie-publica-cu-doar-9-clase-presedintele-agentiei-pentru-pescuit-a-fost-retinut-fiind-acuzat-ca-si-a-falsificat-diplome-4100025"
-        },
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/seful-agentiei-pentru-pescuit-si-acvacultura-costel-marius-petre-a-fost-retinut-si-va-fi-propus-spre-arestare-30-de-zile-surse-si-ar-fi-falsificat-diplomele-de-studii-ar-avea-doar-9-clase-a.html"
+          "link": "https://www.g4media.ro/filarmonica-din-viena-boicotata-de-tarile-baltice-si-ucraina-concertul-de-anul-nou-nu-va-fi-difuzat-din-cauza-dirijorului-rus-tugan-sohiev-a-fost-decorat-de-putin.html"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-30T11:21:53.477108+00:00",
+  "script_run_time": "2026-12-30T18:44:20.584245+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -165,16 +114,16 @@
   "stats": {
     "sources_ok": 35,
     "sources_total": 46,
-    "candidates": 43,
+    "candidates": 41,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 19,
+        "found": 18,
         "used": 6
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 12,
+        "found": 17,
         "used": 6
       },
       "South Front": {
@@ -184,12 +133,12 @@
       },
       "Kiber Boroshno": {
         "ok": true,
-        "found": 19,
-        "used": 4
+        "found": 20,
+        "used": 6
       },
       "BBC News – World": {
         "ok": true,
-        "found": 30,
+        "found": 33,
         "used": 6
       },
       "The Guardian – World": {
@@ -370,7 +319,7 @@
       "The Diplomat (Asia-Pacific/security)": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 1
       },
       "Asia Times": {
         "ok": true,
