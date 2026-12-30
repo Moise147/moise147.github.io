@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Știri preferate</title>
+  <title>Știri salvate</title>
   <style>
     :root { --bg: #f5f6f8; --card: #ffffff; --text: #1b1f24; --muted: #6a737d; --accent: #007acc; --border: #e1e4e8; }
     @media (prefers-color-scheme: dark) {
@@ -30,7 +30,7 @@
 <body>
 <main>
   <a class="back" href="index.html">← Înapoi la știri</a>
-  <h1>♥ Știri preferate</h1>
+  <h1>Știri salvate</h1>
   <div class="status" id="status">Se încarcă...</div>
   <div id="list"></div>
   <div class="tok">
@@ -52,8 +52,8 @@
   function render() {
     const box = $("list");
     box.replaceChildren();
-    $("status").textContent = (items.length === 1 ? "1 știre preferată" : items.length + " știri preferate") + ", cele mai noi primele";
-    if (!items.length) { box.append(el("div", "Nu ai încă nicio știre preferată. Apasă „♡ Like” la o știre.", "empty")); return; }
+    $("status").textContent = (items.length === 1 ? "1 știre salvată" : items.length + " știri salvate") + ", cele mai noi primele";
+    if (!items.length) { box.append(el("div", "Nu ai încă nicio știre salvată. Apasă „♡ Like” la o știre.", "empty")); return; }
     let last = null;
     items.forEach(f => {
       const d = dayKey(f.date);
