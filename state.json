@@ -1,86 +1,6 @@
 {
-  "updated": "2026-12-31T06:30:43.313558+00:00",
+  "updated": "2026-12-31T14:56:03.390060+00:00",
   "translations": {
-    "https://www.euronews.com/video/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky": {
-      "title": "Greek capital glows as thousands release lanterns into the sky",
-      "text": "Mulțimile au umplut Piața Kotzia din Atena pentru Noaptea Dorințelor, trimițând felinare spre cer cu mesaje de sănătate, pace și unitate înaintea sărbătorilor de Anul Nou.",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take": {
-      "title": "Air China’s Cuba flight remains on track despite US strikes. Will it take off?",
-      "text": "În timp ce companiile aeriene internaționale au început să anuleze sau să suspende zborurile către Cuba în urma atacurilor aeriene ale SUA asupra națiunii din Caraibe, atenția s-a îndreptat către un transportator chinez care nu și-a modificat încă programul.\nAir China, singura companie aeriană chineză care operează zboruri regulate către Cuba, nu anunțase nicio modificare până marți după-amiază, următorul său zbor fiind programat pentru miercuri.\nSite-ul web al companiei aeriene afișa în continuare zborul CA865 programat să decoleze de pe Aeroportul Internațional Beijing Capital cu destinația Aeroportul Internațional José Martí din Havana...",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes": {
-      "title": "Cuba sfidează în timp ce Trump amenință că va „merge până la capăt” cu mai multe atacuri aeriene americane",
-      "text": "Statele Unite au declarat că au reușit să distrugă luni o instalație militară și presupuse stocuri de drone pe care le-au considerat o amenințare la adresa securității naționale a SUA.",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://www.scmp.com/news/people-culture/trending-china/article/3379688/ancient-china-brick-depicts-mouthless-messenger-horseback-symbolising-postal-secrecy": {
-      "title": "Ancient China brick depicts mouthless messenger on horseback, symbolising postal secrecy",
-      "text": "În timp ce festivalurile masive de cumpărături online împing sistemul poștal al Chinei în cea mai aglomerată perioadă a anului, SCMP aruncă o privire înapoi asupra originilor rețelei de livrare a țării, surprinse pe o cărămidă veche care poartă cea mai veche imagine cunoscută a lucrătorilor poștali chinezi.\nFestivalurile de cumpărături de Ziua Celor Doi Unsprezece și Ziua Celor Doi Doisprezece se numără printre cele mai aglomerate perioade ale anului pentru angajații poștei chineze. Deși cifrele din acest an nu au fost încă publicate, festivalul Double 11 de anul trecut a înregistrat un volum zilnic record de 777...",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://tass.com/pressreview/2242639": {
-      "title": "Press review: US actions on Cuba raise questions as West faces a deep socioeconomic crisis",
-      "text": "Cele mai importante știri din presa rusă de marți, 29 decembrie",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response": {
-      "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-      "text": "Un fost emisar chinez în SUA, care a ocupat această funcție o perioadă îndelungată, declară pentru NPR că Beijingul ar putea riposta împotriva controalelor SUA asupra exporturilor de tehnologie, menținând în același timp stabilitatea relației.",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading": {
-      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-      "text": "Conturi noi Polymarket pariază pe un atac al SUA asupra Cubei cu câteva ore înainte ca rachetele să lovească, apoi retrag profiturile „în vânt”, afirmă analistul",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://t.me/kpszsu/108587": {
-      "title": "💣 Bombe aeriene ghidate se îndreaptă spre regiunea Dnipropetrovsk.",
-      "text": "💣 Bombe ghidate cu destinația regiunea Dnipropetrovsk.",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://t.me/kpszsu/108586": {
-      "title": "🛵 UAV-uri în direcția Harkov dinspre nord",
-      "text": "🛵 UAV-uri îndreptate spre Harkov dinspre nord",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://t.me/kpszsu/108585": {
-      "title": "🛵 Drone pe direcția Sumî dinspre nord",
-      "text": "🛵 Drone pe direcția Sumî dinspre nord",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://en.yna.co.kr/view/AEN20261229002253315": {
-      "title": "(3rd LD) Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
-      "text": "SEUL, 29 decembrie (Yonhap) -- Marți, Curtea Constituțională a organizat prima...",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://tass.com/politics/2242727": {
-      "title": "Europeans ‘bending over backwards’ to derail Ukraine talks — Russian senior diplomat",
-      "text": "La rândul său, Serghei Riabkov a menționat implicarea foarte serioasă și profundă a înalților oficiali ai administrației de la Washington",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://www.themoscowtimes.com/2026/12/29/fsb-arrests-cybersecurity-ceo-accused-of-aiding-ukraine-a812631": {
-      "title": "FSB Arrests Cybersecurity CEO Accused of Aiding Ukraine",
-      "text": "FSB a susținut că directorul a contribuit la facilitarea accesului la datele cu caracter personal ale personalului Ministerului Apărării al Rusiei și ale serviciilor de securitate.",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://tass.com/economy/2242737": {
-      "title": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
-      "text": "Corporația de stat a menționat că un avion de linie complet nou a fost construit și a ajuns în etapa de testare în zbor în șase ani.",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://tass.com/defense/2242733": {
-      "title": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage",
-      "text": "În timpul misiunii, navele au parcurs peste 19.000 de mile marine",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
-    "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism": {
-      "title": "U.S. strike on Cuba draws global criticism",
-      "text": "Atacul SUA asupra Cubei atrage critici internaționale pe scară largă și apeluri la reținere.",
-      "date": "2026-12-29T10:04:28.350984+00:00"
-    },
     "https://t.me/kpszsu/108692": {
       "title": "💣 Bombe aeriene ghidate în regiunea Dnipropetrovsk",
       "text": "💣 Bombe aeriene ghidate în regiunea Dnipropetrovsk",
@@ -675,47 +595,64 @@
       "title": "Two Il-76 aircraft carrying Ukrainian prisoners of war land in Belarus – photos",
       "text": "Două aeronave de transport militar au aterizat pe aeroportul din Homiel (Gomel) cu prizonieri de război ucraineni la bord. La 31 decembrie este așteptat un nou schimb de 350 de prizonieri de fiecare parte.",
       "date": "2026-12-31T06:30:43.313558+00:00"
+    },
+    "https://thehill.com/homenews/house/6309702-meeks-slams-mast-cuba/": {
+      "title": "House Democrat: Republican’s claim that Cuba poses threat ‘absolutely ridiculous’",
+      "text": "Reprezentantul Gregory Meeks (D-N.Y.), viitorul președinte al Comisiei pentru afaceri externe a Camerei Reprezentanților, și-a criticat predecesorul republican pentru că a afirmat că Cuba reprezintă o amenințare pentru SUA și a promis că va exercita controlul odată ce va prelua conducerea. Într-un interviu la MS NOW, Meeks i-a răspuns congresmanului Brian Mast (R-Fla.), actualul președinte al comisiei, după ce acesta a criticat...",
+      "date": "2026-12-31T14:56:03.390060+00:00"
+    },
+    "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss": {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "text": "Peste 25.000 de clienți din întregul stat au rămas fără electricitate, iar sute de zboruri au fost întârziate joi dimineață.",
+      "date": "2026-12-31T14:56:03.390060+00:00"
+    },
+    "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms": {
+      "title": "‘No war, no peace’? Iran braces for status quo even as renewed fighting looms",
+      "text": "Iranul se pregătește pentru încă doi ani de „nici război, nici pace” în perioada rămasă din mandatul președintelui Donald Trump, pe măsură ce încearcă să slăbească capacitatea SUA de a relua ostilitățile la scară largă, potrivit unui analist de securitate regional.\nCu toate acestea, impasul fragil dintre cei doi combatanți ar putea să se destrame în curând, întrucât Trump ar lua în considerare reluarea unor operațiuni militare majore împotriva Iranului, iar Teheranul a avertizat joi că reluarea luptelor ar putea cuprinde întregul Orient Mijlociu.\nAli Alfoneh, un...",
+      "date": "2026-12-31T14:56:03.390060+00:00"
+    },
+    "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "text": "Zoho a dezvăluit o încălcare a securității datelor după ce hackerii au compromis conturile de serviciu ale doi angajați printr-un atac de inginerie socială. [...]",
+      "date": "2026-12-31T14:56:03.390060+00:00"
+    },
+    "https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf": {
+      "title": "The world celebrates Beethoven's bicentennial",
+      "text": "Bicentenarul morții lui Beethoven va fi marcat de concerte extraordinare, perspective noi și o explorare a motivului pentru care muzica compozitorului rămâne atât de captivantă.",
+      "date": "2026-12-31T14:56:03.390060+00:00"
+    },
+    "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html": {
+      "title": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
+      "text": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden.",
+      "date": "2026-12-31T14:56:03.390060+00:00"
+    },
+    "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom": {
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "text": "Compania a declarat că a primit cererea pe 30 decembrie și că investighează dacă atacul a fost legat de o încălcare a securității dezvăluită la începutul acestei luni, când un grup de atacatori cu ransomware a susținut că a furat date de la patru mari mărci italiene de lux.",
+      "date": "2026-12-31T14:56:03.390060+00:00"
+    },
+    "https://kyivindependent.com/ukraines-2026-in-10-charts/": {
+      "title": "Ukraine's 2026 in 10 charts",
+      "text": "10 grafice despre războiul Rusiei în 2026: atacuri aeriene record și pierderi rusești, cel mai sângeros an pentru civili din 2022, pene de curent, cine înarmează Ucraina",
+      "date": "2026-12-31T14:56:03.390060+00:00"
+    },
+    "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html": {
+      "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
+      "text": "Das Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen. Viele wollen mit einem vollen Tank ins neue Jahr starten, bevor die Preise steigen. Womit müssen Autofahrer rechnen? Was bringt der Spritpreisdeckel? Und wie kann man Sprit sparen?",
+      "date": "2026-12-31T14:56:03.390060+00:00"
+    },
+    "https://www.pravda.com.ua/eng/news/2026/12/31/8070258/": {
+      "title": "Zelenskyy speaks to Polish PM about priorities for next year",
+      "text": "Președintele ucrainean Volodimir Zelenski a mulțumit Poloniei pentru sprijinul acordat și a discutat despre cooperarea în domeniul securității și despre prioritățile politice pentru anul următor cu premierul polonez Donald Tusk.",
+      "date": "2026-12-31T14:56:03.390060+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261231008151315": {
+      "title": "(LEAD) Parliament passes livelihood bills as opposition party halts filibuster",
+      "text": "SEOUL, Dec. 31 (Yonhap) -- The National Assembly on Thursday passed two bills wi...",
+      "date": "2026-12-31T14:56:03.390060+00:00"
     }
   },
   "archived": {
-    "https://www.g4media.ro/un-an-langa-verstappen-cat-o-cariera-intreaga-isack-hadjar-am-invatat-mai-mult-decat-in-orice-alt-sezon.html": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.mediafax.ro/social/cadouri-de-craciun-pe-care-oamenii-nu-le-au-uitat-nici-dupa-zeci-de-ani-cum-reactionam-atunci-cand-primim-un-dar-neinspirat-23865235": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.mediafax.ro/externe/strategie-indrazneata-japonia-isi-reduce-flota-militara-din-lipsa-de-personal-si-mizeaza-pe-drone-23865224": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.g4media.ro/sua-si-china-prelungesc-armistitiul-comercial-pana-in-iulie-2027-disputa-privind-cipurile-continua.html": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.mediafax.ro/cultura-media/cum-va-arata-palatul-cantacuzino-dupa-restaurare-expozitie-de-24-milioane-de-euro-23865230": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.digi24.ro/meteo/meteorologii-au-emis-o-informare-de-ploi-viscol-si-ninsori-unde-se-va-depune-strat-nou-de-zapada-4093377": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.g4media.ro/csm-bucuresti-penalizare-importanta-primita-din-partea-comisiei-de-disciplina-a-frh.html": "2026-12-24T08:55:10.846420+00:00",
-    "https://hotnews.ro/cati-romani-s-au-uitat-la-finala-chefi-la-cutite-castigata-de-emanuele-calabri-2441281": "2026-12-24T08:55:10.846420+00:00",
-    "https://hotnews.ro/rapperul-50-cent-gratiat-pentru-doua-condamnari-legate-de-droguri-de-acum-30-de-ani-craciun-fericit-curtis-2441262": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.g4media.ro/datele-de-pe-site-ul-guvernanta-gov-ro-preluate-de-o-platforma-alternativa-un-backup-al-informatiilor-despre-sefii-companiilor-de-stat-a-fost-publicat-online.html": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.digi24.ro/stiri/actualitate/social/noile-taloane-cu-pensiile-majorate-de-la-1-ianuarie-2027-se-tiparesc-si-vor-ajunge-la-fiecare-dintre-pensionari-promite-florin-manole-4093373": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-sotia-imi-spune-ca-daca-nu-ar-avea-informatiile-pe-care-i-le-dau-ar-fi-tentata-sa-protesteze-si-ea-4093225": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.mediafax.ro/social/vreme-ploioasa-de-craciun-in-sudul-si-estul-tarii-meteorologii-anunta-ninsori-la-munte-23865209": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.mediafax.ro/stirile-zilei/se-tiparesc-noile-taloane-de-pensii-florin-manole-da-asigurari-ca-nu-vor-fi-intarzieri-23865215": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.digi24.ro/stiri/externe/cel-mai-ravnit-oras-din-ucraina-o-insula-de-normalitate-ferita-de-atacurile-rusiei-cum-au-ajuns-sa-se-refugieze-aici-mii-de-ucraineni-4092509": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.mediafax.ro/sport/un-fotbalist-de-la-psg-a-fost-jefuit-in-timp-ce-isi-petrecea-vacanta-in-laponia-un-adolescent-de-16-ani-prins-cu-prada-23865203": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.g4media.ro/romania-locul-129-intr-un-clasament-privind-capacitatea-de-supravietuire-in-cazul-unei-apocalipse-ai.html": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.lemonde.fr/pixels/article/2026/12/24/les-derapages-des-modeles-d-ia-de-pointe-d-anthropic-de-plus-en-plus-difficiles-a-detecter_6825032_4408997.html": "2026-12-24T08:55:10.846420+00:00",
-    "https://hotnews.ro/filmul-fjord-al-lui-cristian-mungiu-in-cursa-pentru-oscar-2027-banca-transilvania-se-alatura-campaniei-un-oscar-pentru-romania-2441258": "2026-12-24T08:55:10.846420+00:00",
-    "https://hotnews.ro/cod-galben-de-ceata-in-21-de-judete-care-este-prognoza-pentru-ajunul-craciunului-2441252": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.g4media.ro/armistitiul-de-craciun-dintre-rusia-si-ucraina-a-intrat-in-vigoare-trump-il-considera-un-pas-catre-pace.html": "2026-12-24T08:55:10.846420+00:00",
-    "https://hotnews.ro/cum-alegi-cel-mai-bun-furnizor-de-ethical-hacking-pentru-compania-ta-ghidul-orange-business-2441250": "2026-12-24T08:55:10.846420+00:00",
-    "https://hotnews.ro/scandal-intre-doi-oficiali-ai-lui-trump-la-mar-a-lago-seful-cia-te-voi-distruge-2441245": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power": "2026-12-24T08:55:10.846420+00:00",
-    "https://tass.com/world/2240411": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html": "2026-12-24T08:55:10.846420+00:00",
-    "https://tass.com/world/2240409": "2026-12-24T08:55:10.846420+00:00",
-    "https://tass.com/politics/2240403": "2026-12-24T08:55:10.846420+00:00",
-    "https://tass.com/economy/2240407": "2026-12-24T08:55:10.846420+00:00",
-    "https://en.yna.co.kr/view/AEN20261224008300320": "2026-12-24T08:55:10.846420+00:00",
-    "https://en.yna.co.kr/view/AEN20261224008200315": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss": "2026-12-24T08:55:10.846420+00:00",
-    "https://tass.com/defense/2240405": "2026-12-24T08:55:10.846420+00:00",
-    "https://kyivindependent.com/the-opposite-of-what-christmas-should-be-a-day-of-death-and-darkness-in-kyiv/": "2026-12-24T08:55:10.846420+00:00",
-    "https://en.yna.co.kr/view/AEN20261224008100315": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.euronews.com/video/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609": "2026-12-24T08:55:10.846420+00:00",
-    "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf": "2026-12-24T08:55:10.846420+00:00",
     "https://hotnews.ro/mesaj-ro-alert-in-tulcea-in-ajunul-craciunului-doua-tinte-detectate-de-radarele-mapn-langa-insula-serpilor-2441625": "2026-12-24T16:33:17.739309+00:00",
     "https://www.digi24.ro/stiri/actualitate/social/mesaj-ro-alert-emis-in-nordul-judetului-tulcea-dupa-o-posibila-incursiune-a-unor-drone-recomandarile-autoritatilor-4093913": "2026-12-24T16:33:17.739309+00:00",
     "https://hotnews.ro/o-noua-lege-pentru-consumatorii-vulnerabili-de-energie-anuntata-de-ministrul-muncii-cand-va-intra-in-vigoare-2441626": "2026-12-24T16:33:17.739309+00:00",
@@ -1646,7 +1583,43 @@
     "https://asiatimes.com/2026/12/asias-space-security-gap-is-an-earthly-concern/": "2026-12-31T06:30:43.313558+00:00",
     "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/": "2026-12-31T06:30:43.313558+00:00",
     "https://t.me/AMK_Mapping/42847": "2026-12-31T06:30:43.313558+00:00",
-    "https://www.pravda.com.ua/eng/news/2026/12/31/8070177/": "2026-12-31T06:30:43.313558+00:00"
+    "https://www.pravda.com.ua/eng/news/2026/12/31/8070177/": "2026-12-31T06:30:43.313558+00:00",
+    "https://www.g4media.ro/ministerul-muncii-ordonanta-de-urgenta-privind-masurile-fiscal-bugetare-adoptata-de-guvern-in-30-decembrie-nu-introduce-noi-majorari-salariale-si-nu-genereaza-cheltuieli-suplimentare-de-personal.html": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.digi24.ro/stiri/actualitate/politica/condamn-cu-fermitate-incitarea-impotriva-comunitatii-rome-reactia-lui-kelemen-hunor-dupa-crima-care-a-zguduit-ungaria-4101583": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.digi24.ro/stiri/actualitate/social/alocatiile-pentru-copii-pensiile-si-indemnizatiile-pentru-pensionari-se-majoreaza-cu-73-de-maine-salariile-raman-inghetate-4101577": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.mediafax.ro/social/ce-sa-schimbi-in-viata-ta-in-2027-pentru-a-fi-mai-fericit-cinci-recomandari-ale-cercetatorilor-de-la-harvard-23866093": "2026-12-31T14:56:03.390060+00:00",
+    "https://t.me/sputnecenzurat/81792": "2026-12-31T14:56:03.390060+00:00",
+    "https://hotnews.ro/in-mesajul-de-anul-nou-xi-jinping-lauda-progresele-chinei-in-domeniul-inteligentei-artificiale-2446576": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.g4media.ro/a-inceput-armistitiului-de-anul-nou-dintre-rusia-si-ucraina.html": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.mediafax.ro/social/tanar-de-15-ani-retinut-dupa-ce-a-amenintat-online-ca-va-detona-o-bomba-artizanala-intr-o-benzinarie-23868078": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.mediafax.ro/publicitate/cat-de-greu-i-ar-fi-fost-lui-mihai-viteazul-sa-conduca-trei-tari-in-epoca-internetului-problemele-administrative-ale-unei-uniri-realizate-acum-peste-400-de-ani-23868082": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.g4media.ro/presedintele-chinei-saluta-progresele-in-domeniul-inteligentei-artificiale-in-discursul-sau-de-anul-nou.html": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.digi24.ro/stiri/externe/ue/o-crima-zguduie-ungaria-o-fetita-roma-de-9-ani-a-fost-impuscata-in-casa-ei-de-un-vecin-politia-vorbeste-de-motivatie-rasista-4101557": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.g4media.ro/o-tanara-de-16-ani-din-ploiesti-cercetata-pentru-ca-ar-fi-incendiat-masini-in-parcari-a-fost-retinuta.html": "2026-12-31T14:56:03.390060+00:00",
+    "https://hotnews.ro/intrebat-daca-ii-este-greu-sa-lucreze-cu-pancu-la-rapid-victor-angelescu-a-dezvaluit-nu-poti-sa-mai-ai-momente-de-criza-2446562": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.mediafax.ro/publicitate/cum-arata-un-revelion-in-bucurestiul-fanariot-ce-beau-boierii-cine-ii-distra-si-ce-se-intampla-cand-domnitorul-ridica-paharul-p-23868079": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.g4media.ro/luca-niculescu-la-final-de-an-intram-in-2027-cu-obiective-clare-sa-readucem-economia-pe-drumul-cresterii-sa-continuam-investitiile-sa-folosim-mai-bine-resursele-de-care-dispunem-si-sa-ii-sprijini.html": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.g4media.ro/thibaut-courtois-indisponibil-timp-de-trei-saptamani-pentru-real-madrid.html": "2026-12-31T14:56:03.390060+00:00",
+    "https://hotnews.ro/fetita-roma-de-9-ani-impuscata-mortal-in-ungaria-a-fost-o-executie-premierul-si-presedintele-s-au-deplasat-in-satul-crimei-2446552": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.mediafax.ro/life-inedit/ce-se-intampla-in-creier-de-sarbatori-secretul-starii-de-euforie-pe-care-o-simtim-la-inceput-de-an-23865017": "2026-12-31T14:56:03.390060+00:00",
+    "https://hotnews.ro/generatia-furioasa-ce-i-a-scos-pe-tinerii-din-europa-in-strada-si-de-ce-in-romania-protestele-nu-au-avut-aceeasi-amploare-2436358": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.digi24.ro/stiri/economie/energie/ministrul-energiei-prioritati-pentru-2027-investitii-accelerate-in-energie-fonduri-europene-si-proiecte-noi-4101551": "2026-12-31T14:56:03.390060+00:00",
+    "https://hotnews.ro/sydney-a-intrat-in-2027-cu-faimosul-sau-spectacol-de-artificii-acum-mai-mare-ca-niciodata-2446535": "2026-12-31T14:56:03.390060+00:00",
+    "https://hotnews.ro/tudor-chirila-despre-cea-mai-mare-dezamagire-a-lui-2026-gafa-dupa-gafa-tradare-dupa-tradare-2446521": "2026-12-31T14:56:03.390060+00:00",
+    "https://t.me/sputnecenzurat/81791": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.mediafax.ro/externe/macron-va-sustine-ultimul-sau-discurs-de-anul-nou-in-calitate-de-presedinte-al-frantei-23868070": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.digi24.ro/stiri/externe/mapamond/maratonul-revelionului-2027-a-inceput-cine-sunt-primii-si-ultimii-locuitori-ai-planetei-care-intampina-noul-an-4101319": "2026-12-31T14:56:03.390060+00:00",
+    "https://thehill.com/homenews/house/6309702-meeks-slams-mast-cuba/": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html": "2026-12-31T14:56:03.390060+00:00",
+    "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom": "2026-12-31T14:56:03.390060+00:00",
+    "https://kyivindependent.com/ukraines-2026-in-10-charts/": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html": "2026-12-31T14:56:03.390060+00:00",
+    "https://www.pravda.com.ua/eng/news/2026/12/31/8070258/": "2026-12-31T14:56:03.390060+00:00",
+    "https://en.yna.co.kr/view/AEN20261231008151315": "2026-12-31T14:56:03.390060+00:00"
   },
   "last_digest_date": "2026-12-30",
   "alerted": {},

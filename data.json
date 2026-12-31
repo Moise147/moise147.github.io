@@ -1,165 +1,139 @@
 {
   "news": [
     {
-      "title": "Armistițiu de Anul Nou între Ucraina și Rusia, mediat de SUA",
-      "summary": "Un armistițiu de 48 de ore negociat sub egida Statelor Unite a intrat în vigoare miercuri seară în Ucraina. Încetarea focului se aplică pe întreg teritoriul țării, inclusiv în apele Mării Negre.",
+      "title": "A intrat în vigoare armistițiul de Anul Nou între Rusia și Ucraina",
+      "summary": "Un armistițiu de 48 de ore a intrat în vigoare pentru Anul Nou între Rusia și Ucraina, fiind al doilea din cele trei armistiții negociate sub egida Washingtonului. Încetarea focului este programată să dureze până la 1 ianuarie.",
       "category": "război",
-      "importance": 9,
-      "status": "confirmed",
-      "date": "2026-12-31T05:59:36+00:00",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "kind": "rss",
-          "link": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/ucraina-anunta-un-armistitiu-de-anul-nou-incetarea-focului-se-aplica-inclusiv-in-marea-neagra-23867961"
-        },
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Avertismentul NSA privind vulnerabilitatea algoritmilor criptografici în fața AI",
-      "summary": "Agenția Națională de Securitate a SUA a identificat public mai mulți algoritmi criptografici considerați vulnerabili în fața noilor evoluții ale inteligenței artificiale. Instituția îndeamnă organizațiile să renunțe rapid la aceștia în favoarea unor forme de criptare mai sigure.",
-      "category": "cyber",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-31T06:28:28+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/nsa-a-oferit-primele-explicatii-dupa-avertismentul-despre-securitatea-internetului-care-a-starnit-ingrijorari-ample-2446129"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Schimb de prizonieri de război între Ucraina și Rusia în Belarus",
-      "summary": "Un amplu schimb de prizonieri între Ucraina și Rusia, mediat de Emiratele Arabe Unite și SUA, are loc în perioada 30-31 decembrie pe teritoriul Belarusului. Operațiunea vizează un total de 700 de deținuți de fiecare parte, formula fiind de 350 pe zi.",
-      "category": "război",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-31T06:20:53+00:00",
-      "sources": [
-        {
-          "name": "War History Alcon After",
-          "kind": "telegram",
-          "link": "https://t.me/warhistoryalconafter/295751"
-        },
-        {
-          "name": "Ukrainska Pravda (EN)",
-          "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070177/"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "SUA interzic prin lege importul de mașini din China și Rusia până în 2042",
-      "summary": "Președintele american Donald Trump a promulgat o lege care interzice vânzarea de mașini din China și Rusia în Statele Unite până cel puțin în 2042. Măsura a fost motivată prin riscuri la adresa securității naționale legate de colectarea de date și prin protejarea industriei auto interne.",
-      "category": "externe",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2026-12-31T05:43:53+00:00",
+      "date": "2026-12-31T14:34:06+00:00",
       "sources": [
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/donald-trump-a-semnat-legea-care-interzice-vanzarea-masinilor-chinezesti-in-sua-pana-in-2042.html"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/donald-trump-a-semnat-o-lege-care-interzice-masinile-chinezesti-pe-piata-din-sua-2446109"
-        },
-        {
-          "name": "Sputnic necenzurat TG",
-          "kind": "telegram",
-          "link": "https://t.me/sputnecenzurat/81777"
+          "link": "https://www.g4media.ro/a-inceput-armistitiului-de-anul-nou-dintre-rusia-si-ucraina.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Vladimir Putin a recunoscut că o rachetă rusă a încălcat spațiul aerian NATO",
-      "summary": "Președintele rus Vladimir Putin a recunoscut și și-a exprimat regretul pentru o încălcare a spațiului aerian al Finlandei de către o rachetă rusească. Liderul de la Kremlin a calificat incidentul drept o „eroare tehnică”.",
-      "category": "securitate",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-31T05:40:39+00:00",
+      "title": "Măsuri fiscal-bugetare în România: Pensiile și alocațiile cresc, salariile înghețate",
+      "summary": "Guvernul României a adoptat o serie de ordonanțe de urgență prin care alocațiile pentru copii, pensiile și indemnizațiile se majorează cu 7,3% de la 1 ianuarie, în timp ce salariile și sporurile rămân înghețate, fără a fi generate noi cheltuieli suplimentare de personal.",
+      "category": "România",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-31T14:51:59+00:00",
       "sources": [
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/gest-atipic-pentru-liderul-de-la-kremlin-de-ce-a-recunoscut-vladimir-putin-ca-una-dintre-rachetele-sale-a-trecut-granita-nato.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Brazilia respinge afirmațiile SUA privind programul de drone al Cubei",
-      "summary": "Președintele Braziliei a respins acuzițiile formulate de Statele Unite referitoare la presupuse capabilități ofensive ale programului de drone din Cuba. Poziția reflectă rezervele mai multor state din America Latină față de acțiunile Washingtonului.",
-      "category": "externe",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-31T06:24:18+00:00",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "kind": "rss",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Tragedie rutieră în Turcia: cel puțin 23 de morți după ce un autocar s-a prăbușit în prăpastie",
-      "summary": "Cel puțin 23 de persoane au murit și alte 25 au fost rănite după ce un autocar turistic a ieșit de pe carosabil pe un drum acoperit cu polei și s-a răsturnat într-o zonă muntoasă din estul Turciei.",
-      "category": "externe",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-31T06:09:38+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/tragedie-in-turcia-cel-putin-23-de-morti-dupa-ce-un-autocar-turistic-s-a-prabusit-intr-o-prapastie-2446124"
+          "link": "https://www.g4media.ro/ministerul-muncii-ordonanta-de-urgenta-privind-masurile-fiscal-bugetare-adoptata-de-guvern-in-30-decembrie-nu-introduce-noi-majorari-salariale-si-nu-genereaza-cheltuieli-suplimentare-de-personal.html"
         },
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/cel-putin-23-de-morti-si-25-de-raniti-intr-un-accident-de-autocar-produs-in-turcia-oamenii-plecau-in-vacanta-de-revelion-4101051"
+          "link": "https://www.digi24.ro/stiri/actualitate/social/alocatiile-pentru-copii-pensiile-si-indemnizatiile-pentru-pensionari-se-majoreaza-cu-73-de-maine-salariile-raman-inghetate-4101577"
         }
       ],
       "ai": true
     },
     {
-      "title": "Noi scumpiri și taxe mai mari pentru români de la 1 ianuarie",
-      "summary": "Românii întâmpină noul an cu facturi majorate la utilități, tarife noi pentru servicii publice și taxe locale majorate în anumite localități. Alte scumpiri, precum cele la accizele pentru țigări și alcool, sunt programate pentru primăvară.",
-      "category": "România",
+      "title": "Crimă cu motiv rasist în Ungaria: O fetiță de 9 ani a fost împușcată mortal",
+      "summary": "O fetiță de etnie romă în vârstă de 9 ani a fost împușcată mortal în locuința sa din Ungaria de un vecin în vârstă de 56 de ani, care deținea arme ilegal. Cazul a stârnit o undă de șoc în țară, determinând întreruperea vacanței premierului și reacții ferme de condamnare a incitării împotriva comunității rome.",
+      "category": "externe",
       "importance": 7,
-      "status": "single",
-      "date": "2026-12-31T05:27:17+00:00",
+      "status": "confirmed",
+      "date": "2026-12-31T14:49:50+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.g4media.ro/ce-se-scumpeste-de-la-1-ianuarie-2027-facturi-si-taxe-mai-mari-pentru-romani-alte-majorari-sunt-programate-din-primavara.html"
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/condamn-cu-fermitate-incitarea-impotriva-comunitatii-rome-reactia-lui-kelemen-hunor-dupa-crima-care-a-zguduit-ungaria-4101583"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/ue/o-crima-zguduie-ungaria-o-fetita-roma-de-9-ani-a-fost-impuscata-in-casa-ei-de-un-vecin-politia-vorbeste-de-motivatie-rasista-4101557"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/fetita-roma-de-9-ani-impuscata-mortal-in-ungaria-a-fost-o-executie-premierul-si-presedintele-s-au-deplasat-in-satul-crimei-2446552"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Tensiuni în Orientul Mijlociu: Iranul avertizează SUA privind un răspuns decisiv",
+      "summary": "Ministrul de externe al Iranului a declarat că forțele armate ale țării sunt pregătite de acțiune, avertizând că orice agresiune sau amenințare din partea SUA va primi un răspuns prompt și va viza întreaga regiune. Între timp, Teheranul se pregătește pentru posibile escaladări militare în mandatul președintelui Donald Trump.",
+      "category": "externe",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-31T14:45:56+00:00",
+      "sources": [
+        {
+          "name": "South China Morning Post – China",
+          "kind": "rss",
+          "link": "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms"
+        },
+        {
+          "name": "Sputnic necenzurat TG",
+          "kind": "telegram",
+          "link": "https://t.me/sputnecenzurat/81792"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Incendiu de securitate cibernetică la Zoho după compromiterea conturilor unor angajați",
+      "summary": "Compania Zoho a confirmat o breșă de securitate după ce atacatorii au reușit să compromită conturile de serviciu a doi angajați prin intermediul unui atac de inginerie socială.",
+      "category": "cyber",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-31T14:45:30+00:00",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "kind": "rss",
+          "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "SUA interzic importul și vânzarea de mașini din China pentru cel puțin 15 ani",
+      "summary": "Președintele SUA a semnat o lege care interzice importul și vânzarea de automobile provenite din mai multe țări, în special din China, pe o perioadă de cel puțin 15 ani, în urma unor reglementări anterioare și a unor scandaluri legate de componente electronice.",
+      "category": "externe",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-31T14:37:45+00:00",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "kind": "rss",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Brandul de lux Brunello Cucinelli confirmă furtul de date și o cerere de răscumpărare",
+      "summary": "Compania italiană de lux Brunello Cucinelli a confirmat că a primit o cerere de răscumpărare și investighează o breșă de securitate cibernetică, în contextul în care un grup de ransomware a susținut că a furat date de la mai multe mărci de lux italiene.",
+      "category": "cyber",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-31T14:37:00+00:00",
+      "sources": [
+        {
+          "name": "The Record (cyber)",
+          "kind": "rss",
+          "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-31T06:30:43.313558+00:00",
+  "script_run_time": "2026-12-31T14:56:03.390060+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -171,7 +145,7 @@
   "stats": {
     "sources_ok": 40,
     "sources_total": 51,
-    "candidates": 46,
+    "candidates": 39,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -180,22 +154,22 @@
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 17,
+        "found": 18,
         "used": 6
       },
       "South Front": {
         "ok": true,
-        "found": 6,
+        "found": 9,
         "used": 6
       },
       "Kiber Boroshno": {
         "ok": true,
         "found": 19,
-        "used": 4
+        "used": 5
       },
       "War History Alcon After": {
         "ok": true,
-        "found": 11,
+        "found": 14,
         "used": 6
       },
       "Warriors Ukrainian": {
@@ -205,12 +179,12 @@
       },
       "DD Geopolitics": {
         "ok": true,
-        "found": 12,
+        "found": 17,
         "used": 6
       },
       "CASELS": {
         "ok": true,
-        "found": 14,
+        "found": 15,
         "used": 6
       },
       "Sputnic necenzurat TG": {
@@ -220,7 +194,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 28,
+        "found": 33,
         "used": 6
       },
       "The Guardian – World": {
@@ -266,7 +240,7 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 6
+        "used": 5
       },
       "The Record (cyber)": {
         "ok": true,
@@ -276,7 +250,7 @@
       "The Moscow Times": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 3
       },
       "Meduza (EN)": {
         "ok": true,
@@ -311,7 +285,7 @@
       "EUobserver": {
         "ok": true,
         "found": 20,
-        "used": 6
+        "used": 3
       },
       "Tagesschau (DE)": {
         "ok": true,
@@ -351,7 +325,7 @@
       "NPR – World": {
         "ok": true,
         "found": 10,
-        "used": 6
+        "used": 4
       },
       "The New York Times – World": {
         "ok": true,
