@@ -1,139 +1,249 @@
 {
   "news": [
     {
-      "title": "A intrat în vigoare armistițiul de Anul Nou între Rusia și Ucraina",
-      "summary": "Un armistițiu de 48 de ore a intrat în vigoare pentru Anul Nou între Rusia și Ucraina, fiind al doilea din cele trei armistiții negociate sub egida Washingtonului. Încetarea focului este programată să dureze până la 1 ianuarie.",
+      "title": "Oficiali occidentali: Rusia folosește echipamente din perioada postbelică",
+      "summary": "Potrivit oficialilor occidentali, Rusia întâmpină dificultăți majore în ceea ce privește echipamentele militare și a început să desfășoare tancuri din perioada de după cel de-al Doilea Război Mondial. Între timp, liderul rus Vladimir Putin a transmis un mesaj de Anul Nou lăudând trupele implicate în conflictul din Ucraina.",
       "category": "război",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-31T14:34:06+00:00",
+      "date": "2026-12-31T21:25:22.204764+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
+          "name": "CNN – Top Stories",
           "kind": "rss",
-          "link": "https://www.g4media.ro/a-inceput-armistitiului-de-anul-nou-dintre-rusia-si-ucraina.html"
+          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Măsuri fiscal-bugetare în România: Pensiile și alocațiile cresc, salariile înghețate",
-      "summary": "Guvernul României a adoptat o serie de ordonanțe de urgență prin care alocațiile pentru copii, pensiile și indemnizațiile se majorează cu 7,3% de la 1 ianuarie, în timp ce salariile și sporurile rămân înghețate, fără a fi generate noi cheltuieli suplimentare de personal.",
-      "category": "România",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-31T14:51:59+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/ministerul-muncii-ordonanta-de-urgenta-privind-masurile-fiscal-bugetare-adoptata-de-guvern-in-30-decembrie-nu-introduce-noi-majorari-salariale-si-nu-genereaza-cheltuieli-suplimentare-de-personal.html"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/social/alocatiile-pentru-copii-pensiile-si-indemnizatiile-pentru-pensionari-se-majoreaza-cu-73-de-maine-salariile-raman-inghetate-4101577"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Crimă cu motiv rasist în Ungaria: O fetiță de 9 ani a fost împușcată mortal",
-      "summary": "O fetiță de etnie romă în vârstă de 9 ani a fost împușcată mortal în locuința sa din Ungaria de un vecin în vârstă de 56 de ani, care deținea arme ilegal. Cazul a stârnit o undă de șoc în țară, determinând întreruperea vacanței premierului și reacții ferme de condamnare a incitării împotriva comunității rome.",
+      "title": "Tensiuni internaționale după atacurile americane din Cuba și amenințări din partea Iranului",
+      "summary": "Serviciile de informații americane nu au găsit dovezi că Havana dezvoltă rachete capabile să lovească SUA, în timp ce Cuba și-a întărit prezența militară după atacurile recente. Pe fondul speculațiilor privind posibile noi acțiuni americane, Iranul a promis un răspuns prompt și decisiv la orice agresiune.",
       "category": "externe",
-      "importance": 7,
+      "importance": 8,
       "status": "confirmed",
-      "date": "2026-12-31T14:49:50+00:00",
+      "date": "2026-12-31T21:12:28+00:00",
       "sources": [
         {
-          "name": "Digi24",
+          "name": "BBC News – World",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/condamn-cu-fermitate-incitarea-impotriva-comunitatii-rome-reactia-lui-kelemen-hunor-dupa-crima-care-a-zguduit-ungaria-4101583"
+          "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/ue/o-crima-zguduie-ungaria-o-fetita-roma-de-9-ani-a-fost-impuscata-in-casa-ei-de-un-vecin-politia-vorbeste-de-motivatie-rasista-4101557"
+          "link": "https://www.digi24.ro/stiri/externe/serviciile-de-informatii-americane-nu-au-gasit-dovezi-ca-havana-dezvolta-rachete-care-pot-lovi-teritoriul-sua-reuters-4101795"
         },
         {
-          "name": "HotNews.ro",
+          "name": "Asia Times",
           "kind": "rss",
-          "link": "https://hotnews.ro/fetita-roma-de-9-ani-impuscata-mortal-in-ungaria-a-fost-o-executie-premierul-si-presedintele-s-au-deplasat-in-satul-crimei-2446552"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Tensiuni în Orientul Mijlociu: Iranul avertizează SUA privind un răspuns decisiv",
-      "summary": "Ministrul de externe al Iranului a declarat că forțele armate ale țării sunt pregătite de acțiune, avertizând că orice agresiune sau amenințare din partea SUA va primi un răspuns prompt și va viza întreaga regiune. Între timp, Teheranul se pregătește pentru posibile escaladări militare în mandatul președintelui Donald Trump.",
-      "category": "externe",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-31T14:45:56+00:00",
-      "sources": [
-        {
-          "name": "South China Morning Post – China",
-          "kind": "rss",
-          "link": "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms"
+          "link": "https://asiatimes.com/2027/01/iran-vows-prompt-decisive-response-as-trump-weighs-new-attacks/"
         },
         {
           "name": "Sputnic necenzurat TG",
           "kind": "telegram",
-          "link": "https://t.me/sputnecenzurat/81792"
+          "link": "https://t.me/sputnecenzurat/81800"
         }
       ],
       "ai": true
     },
     {
-      "title": "Incendiu de securitate cibernetică la Zoho după compromiterea conturilor unor angajați",
-      "summary": "Compania Zoho a confirmat o breșă de securitate după ce atacatorii au reușit să compromită conturile de serviciu a doi angajați prin intermediul unui atac de inginerie socială.",
-      "category": "cyber",
-      "importance": 6,
+      "title": "Noi incidente la centralele nucleare de la Cernobîl și Zaporojie",
+      "summary": "Agenția Internațională pentru Energie Atomică și-a exprimat îngrijorarea după ce centrala dezafectată de la Cernobîl a fost deconectată temporar de la rețeaua externă, iar centrala de la Zaporojie a înregistrat două întreruperi ale alimentării externe.",
+      "category": "securitate",
+      "importance": 8,
       "status": "single",
-      "date": "2026-12-31T14:45:30+00:00",
+      "date": "2026-12-31T20:05:17+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/noi-incidente-la-centralele-nucleare-de-la-cernobil-si-zaporojie-agentia-internationala-pentru-energie-atomica-isi-exprima-ingrijorarea-23868195"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Ultimul discurs de Anul Nou al lui Emmanuel Macron la Palatul Elysee",
+      "summary": "Președintele francez Emmanuel Macron a susținut ultimul său discurs de Anul Nou din mandatul său de zece ani, recunoscând că nu a reușit să ducă la îndeplinire toate obiectivele propuse și declarând că „istoria va judeca” bilanțul mandatului său.",
+      "category": "politică",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-31T21:15:29+00:00",
+      "sources": [
+        {
+          "name": "South China Morning Post – China",
+          "kind": "rss",
+          "link": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/istoria-va-judeca-ultimul-discurs-de-anul-nou-al-lui-emmanuel-macron-la-palatul-elysee-4101781"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/macron-admite-ca-nu-a-reusit-totul-in-cei-zece-ani-de-mandat-la-palatul-elysee-istoria-va-judeca-bilantul.html"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/stirile-zilei/unele-functii-se-termina-dar-unele-loialitati-raman-emmanuel-macron-ultimul-discurs-de-anul-nou-in-calitate-de-presedinte-al-frantei-mesaj-despre-cei-10-ani-de-mandat-si-alegeril-23868192"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Militanții Statului Islamic au decapitat 34 de catolici în Mozambic",
+      "summary": "Potrivit liderilor bisericești din Mozambic, un grup insurgent afiliat Statului Islamic a comis o serie de atacuri violente în nordul țării, decapitând zeci de catolici în ultimele săptămâni.",
+      "category": "externe",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-31T21:10:22+00:00",
+      "sources": [
+        {
+          "name": "The New York Times – World",
+          "kind": "rss",
+          "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Statul american Virginia a declarat stare de urgență din cauza atacurilor cibernetice",
+      "summary": "Virginia a devenit al cincilea stat american care declară stare de urgență ca răspuns la intensificarea atacurilor cibernetice și a amenințărilor alimentate de inteligența artificială, care vizează agențiile guvernamentale.",
+      "category": "cyber",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-31T20:56:54+00:00",
       "sources": [
         {
           "name": "BleepingComputer",
           "kind": "rss",
-          "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+          "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+        },
+        {
+          "name": "The Hill",
+          "kind": "rss",
+          "link": "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/"
         }
       ],
       "ai": true
     },
     {
-      "title": "SUA interzic importul și vânzarea de mașini din China pentru cel puțin 15 ani",
-      "summary": "Președintele SUA a semnat o lege care interzice importul și vânzarea de automobile provenite din mai multe țări, în special din China, pe o perioadă de cel puțin 15 ani, în urma unor reglementări anterioare și a unor scandaluri legate de componente electronice.",
+      "title": "Antonio Guterres și-a încheiat mandatul de zece ani la conducerea ONU",
+      "summary": "Diplomatul portughez Antonio Guterres și-a încheiat mandatul de zece ani în fruntea Organizației Națiunilor Unite, declarând la plecare că părăsește funcția „fără iluzii în privința stării lumii în care trăim”.",
+      "category": "externe",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-31T20:09:51+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/antonio-guterres-isi-incheie-mandatul-de-10-ani-la-conducerea-onu-cu-un-mesaj-sumbru-plec-fara-iluzii-in-privinta-starii-lumii-4101775"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/diplomatul-portughez-antonio-guterres-si-a-incheiat-joi-mandatul-de-zece-ani-in-functia-de-secretar-general-al-organizatiei-natiunilor-unite-declarand-ca-pleaca-fara-iluzii-in-privinta-starii-lumii.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Valeri Zalujnîi, revocat oficial din funcția de ambasador al Ucrainei în Marea Britanie",
+      "summary": "Președintele ucrainean Volodimir Zelenski l-a revocat oficial pe Valeri Zalujnîi din funcția de ambasador în Marea Britanie. Fostul comandant-șef al armatei ucrainene demisionase din postul diplomatic la mijlocul lunii decembrie.",
+      "category": "război",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-31T19:54:04+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/zelenski-l-a-revocat-pe-valeri-zalujnii-din-functia-de-ambasador-in-marea-britanie-fostul-sef-al-armatei-ucrainei-isi-daduse-demisia-4101765"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/valerii-zalujnii-revocat-oficial-din-functia-de-ambasador-al-ucrainei-in-marea-britanie-2446796"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Zeci de morți în urma unor confruntări armate în Pakistan",
+      "summary": "Armata pakistaneză a anunțat că zeci de militanți și militari și-au pierdut viața în două confruntări separate în provincia Baluchistan și în apropierea frontierei cu Afganistanul.",
       "category": "externe",
       "importance": 6,
       "status": "single",
-      "date": "2026-12-31T14:37:45+00:00",
+      "date": "2026-12-31T21:01:00+00:00",
       "sources": [
         {
-          "name": "Le Monde",
+          "name": "Deutsche Welle",
           "kind": "rss",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html"
+          "link": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf"
         }
       ],
       "ai": true
     },
     {
-      "title": "Brandul de lux Brunello Cucinelli confirmă furtul de date și o cerere de răscumpărare",
-      "summary": "Compania italiană de lux Brunello Cucinelli a confirmat că a primit o cerere de răscumpărare și investighează o breșă de securitate cibernetică, în contextul în care un grup de ransomware a susținut că a furat date de la mai multe mărci de lux italiene.",
-      "category": "cyber",
+      "title": "Studiu Ipsos: România ocupă locul doi în topul celor mai pesimiste țări",
+      "summary": "Un raport global arată că România se situează pe locul al doilea într-un clasament al celor mai pesimiste țări din 30 evaluate, 88% dintre români având opinii negative despre anul care tocmai s-a încheiat.",
+      "category": "România",
       "importance": 6,
       "status": "single",
-      "date": "2026-12-31T14:37:00+00:00",
+      "date": "2026-12-31T20:52:12+00:00",
       "sources": [
         {
-          "name": "The Record (cyber)",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
+          "link": "https://www.mediafax.ro/stirile-zilei/studiu-ipsos-romania-pe-locul-doi-in-topul-celor-mai-pesimiste-tari-88-dintre-romani-au-opinii-negative-despre-anul-2026-23868203"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Furtună devastatoare în California: inundații record și evacuări",
+      "summary": "O furtună puternică asociată fenomenului El Niño a provocat inundații majore, vânt extrem și cel puțin un deces în statul american California, ducând totodată la întreruperi masive de curent și la amânarea unor evenimente tradiționale.",
+      "category": "externe",
+      "importance": 6,
+      "status": "confirmed",
+      "date": "2026-12-31T20:48:00+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/furtuna-devastatoare-in-california-in-pragul-anului-nou-inundatii-record-vant-de-aproape-300-km-h-si-evacuari-ale-populatiei-23868205"
+        },
+        {
+          "name": "BBC News – World",
+          "kind": "rss",
+          "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "A murit celebrul pianist român Dan Grigore la vârsta de 83 de ani",
+      "summary": "Pianistul Dan Grigore, o personalitate culturală de renume internațional și cu o carieră de aproape șapte decenii pe marile scene ale lumii, s-a stins din viață la vârsta de 83 de ani.",
+      "category": "România",
+      "importance": 6,
+      "status": "single",
+      "date": "2026-12-31T20:38:18+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/a-murit-celebrul-pianist-dan-grigore-la-varsta-de-83-de-ani.html"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-31T14:56:03.390060+00:00",
+  "script_run_time": "2026-12-31T21:25:22.204764+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -145,12 +255,12 @@
   "stats": {
     "sources_ok": 40,
     "sources_total": 51,
-    "candidates": 39,
+    "candidates": 44,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
         "found": 20,
-        "used": 6
+        "used": 3
       },
       "AMK Mapping": {
         "ok": true,
@@ -159,7 +269,7 @@
       },
       "South Front": {
         "ok": true,
-        "found": 9,
+        "found": 12,
         "used": 6
       },
       "Kiber Boroshno": {
@@ -169,17 +279,17 @@
       },
       "War History Alcon After": {
         "ok": true,
-        "found": 14,
+        "found": 16,
         "used": 6
       },
       "Warriors Ukrainian": {
         "ok": true,
-        "found": 19,
+        "found": 20,
         "used": 6
       },
       "DD Geopolitics": {
         "ok": true,
-        "found": 17,
+        "found": 20,
         "used": 6
       },
       "CASELS": {
@@ -194,7 +304,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 33,
+        "found": 35,
         "used": 6
       },
       "The Guardian – World": {
@@ -240,7 +350,7 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 5
+        "used": 6
       },
       "The Record (cyber)": {
         "ok": true,
@@ -250,7 +360,7 @@
       "The Moscow Times": {
         "ok": true,
         "found": 40,
-        "used": 3
+        "used": 2
       },
       "Meduza (EN)": {
         "ok": true,
@@ -285,7 +395,7 @@
       "EUobserver": {
         "ok": true,
         "found": 20,
-        "used": 3
+        "used": 2
       },
       "Tagesschau (DE)": {
         "ok": true,
