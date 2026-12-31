@@ -1,86 +1,6 @@
 {
-  "updated": "2026-12-30T19:08:17.688750+00:00",
+  "updated": "2026-12-31T00:08:58.393075+00:00",
   "translations": {
-    "https://t.me/kpszsu/108414": {
-      "title": "🏍 Regiunea Jitomir: o dronă cu reacție a trecut pe lângă Horodnytsia, îndreptându-se spre regiunea Rivne",
-      "text": "🏍 Regiunea Jitomir: o dronă cu reacție a trecut pe lângă Horodnytsia, îndreptându-se spre regiunea Rivne",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://tass.com/world/2242477": {
-      "title": "US President Trump says ready for talks with Havana",
-      "text": "Pe 28 decembrie, Trump a anunțat că a ordonat armatei SUA să atace Cuba",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://kyivindependent.com/european-leaders-condemn-us-attack-on-cuba-ukraine-highlights-havanas-support-for-russia/": {
-      "title": "European leaders condemn US attack on Cuba, Ukraine highlights Havana's support for Russia",
-      "text": "Liderii europeni au condamnat atacul militar al SUA asupra Cubei din 28 decembrie, mai mulți punând sub semnul întrebării legalitatea acestuia în temeiul dreptului internațional. Ucraina s-a abținut însă să critice în mod direct Washingtonul, subliniind în schimb sprijinul Havanei pentru războiul Rusiei împotriva Ucrainei. Președintele SUA, Donald Trump, a descris operațiunea ca fiind",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://t.me/kpszsu/108413": {
-      "title": "🏍 O dronă cu propulsie cu reacție a trecut pe lângă Vilniansk, îndreptându-se spre Zaporijia.",
-      "text": "🏍 UAV cu reacție trece pe lângă Vilniansk, îndreptându-se spre Zaporijia.",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html": {
-      "title": "Analiza vizuală contrazice afirmația lui Trump conform căreia dronele cubaneze reprezentau o amenințare",
-      "text": "Experții în armament afirmă că imaginile publicate de președintele Trump par să fie ale unor sisteme cu rază scurtă și medie de acțiune, care nu este probabil să prezinte un risc imediat pentru securitatea teritoriului continental al Statelor Unite.",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html": {
-      "title": "Unclear What Comes Next For Cuba’s Leaders",
-      "text": "După ce Nicolás Maduro a fost înlăturat din funcția de președinte al Venezuelei în ianuarie, oficialii americani au prezis că liderii comuniști ai Cubei vor urma în curând. Ei se agață de putere.",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://t.me/kpszsu/108412": {
-      "title": "🏍 Regiunea Kiev: O dronă cu reacție traversează zona de excludere a centralei nucleare de la Cernobîl, îndreptându-se spre vest",
-      "text": "🏍 Regiunea Kiev: O dronă cu reacție traversează zona de excludere a centralei nucleare de la Cernobîl, îndreptându-se spre vest",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://t.me/kpszsu/108411": {
-      "title": "🏍Mikolaiv: dronă cu reacție deasupra orașului",
-      "text": "🏍Mikolaiv: dronă cu reacție deasupra orașului",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html": {
-      "title": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
-      "text": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://meduza.io/en/news/2026/12/28/pirated-copies-of-hbo-s-harry-potter-series-in-russia-contain-ai-inserted-ads-for-online-retailer-wildberries-from-the-scenery-to-the-characters-lines": {
-      "title": "Copiile piratate ale serialului Harry Potter de la HBO din Rusia conțin reclame inserate de IA pentru comerciantul online Wildberries, de la peisaje până la replicile personajelor.",
-      "text": "Copiile piratate ale primelor două episoade din serialul „Harry Potter” de la HBO conțin reclame pentru piața online rusă Wildberries, care au fost inserate folosind IA.",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://t.me/kpszsu/108410": {
-      "title": "🏍 Regiunea Cerkasi: UAV cu propulsie reactivă în direcția orașului Uman.",
-      "text": "🏍 Regiunea Cerkasi: UAV cu propulsie reactivă în direcția Uman.",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://euobserver.com/261892/seven-litres-of-water-a-few-batteries-and-plenty-of-questions/": {
-      "title": "Șapte litri de apă, câteva baterii și o mulțime de întrebări.",
-      "text": "O presupusă rachetă rusească în spațiul aerian finlandez accentuează o întrebare care depășește starea de pregătire militară: cât de pregătite sunt gospodăriile europene în cazul în care pierd serviciile de care depind?",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html": {
-      "title": "Liveblog zu US-Angriff: ++ Díaz-Canel greift \"Minderheit in Florida\" an ++",
-      "text": "Der kubanischen Präsident Díaz-Canel hat einer \"Minderheit in Florida\" vorgeworfen, über den Umgang der USA mit seinem Land bestimmen zu wollen. EU-Kommissionschefin von der Leyen hat nach dem US-Angriff die Einhaltung des Völkerrechts gefordert.",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://therecord.media/cyberattack-disrupts-access-to-science-journals": {
-      "title": "Cyberattack disrupts access to hundreds of scientific journals",
-      "text": "Springer Nature, care, conform relatărilor, găzduiește peste 13% din articolele științifice din lume, a declarat într-un comunicat de presă de duminică că nu există dovezi că documentele de cercetare ar fi fost afectate de breșă.",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html": {
-      "title": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
-      "text": "Cel puțin o persoană a fost rănită, au declarat locuitorii și angajații complexului industrial.",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
-    "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html": {
-      "title": "Liveblog: Mindestens zwei Tote nach Hauseinsturz in Leverkusen",
-      "text": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Bisher gibt es mindestens zwei Tote und vier Verletzte, mehrere Menschen werden noch vermisst. Die Unglücksursache ist unklar. Alle Infos im Liveblog,",
-      "date": "2026-12-28T19:13:15.828016+00:00"
-    },
     "https://t.me/AMK_Mapping/42748": {
       "title": "— 🇸🇦/🇸🇾/🇾🇪 NOU: Un oficial militar sirian de rang înalt din cadrul Ministerului Apărării a fost ucis de un atac cu rachete yemenite, la scurt timp după",
       "text": "— 🇸🇦/🇸🇾/🇾🇪 NOU: Un oficial militar sirian de rang înalt din cadrul Ministerului Apărării a fost ucis într-un atac cu rachetă yemenit, la scurt timp după ce a sosit în Arabia Saudită\n\nAtacurile yemenite au ucis anterior comandantul Marinei siriene.\n\n@Middle_East_Spectator",
@@ -685,45 +605,84 @@
       "title": "Poliția germană acuză un bărbat de crimă după ce un incendiu a provocat prăbușirea unui apartament",
       "text": "Autoritățile germane investighează un locuitor în vârstă de 56 de ani, suspectat că a provocat în mod deliberat o explozie care a dărâmat un bloc de locuințe cu patru etaje din orașul Leverkusen, situat în vestul țării, provocând moartea a opt persoane. Poliția a declarat că suspectul a fost găsit rănit în apropierea locului exploziei și nu este în stare să fie interogat.",
       "date": "2026-12-30T19:08:17.688750+00:00"
+    },
+    "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html": {
+      "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+      "text": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer.",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://www.scmp.com/week-asia/politics/article/3379835/why-japans-drone-build-faces-shelf-life-risk-and-warship-dilemma": {
+      "title": "Why Japan’s drone build-up faces a shelf-life risk – and a warship dilemma",
+      "text": "Deși Japonia are expertiza de producție necesară pentru a-și atinge obiectivul de a fabrica 80.000 de drone pe an până în 2030, analiștii spun că găsirea unui număr suficient de cumpărători pe timp de pace pentru a menține fabricile în funcțiune s-ar putea dovedi o problemă mult mai mare.\nDe asemenea, aceștia avertizează că stocarea dronelor este riscantă, deoarece războiul din Ucraina a arătat cât de rapid evoluează tehnologia și cât de repede devin modelele mai vechi caduce. Localizarea componentelor și stabilirea tipurilor de drone necesare pentru consolidarea apărării țării reprezintă provocări suplimentare.\nLa...",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece": {
+      "title": "Trump a informat oficial Congresul cu privire la atacurile din Cuba și a calificat atacul drept „limitat, măsurat, planificat”",
+      "text": "Președintele Donald Trump a notificat oficial Congresul cu privire la acțiunea sa militară în Cuba, calificând atacurile aeriene asupra unui șantier naval din Havana drept „conforme cu responsabilitatea mea de a proteja americanii și interesele Statelor Unite atât pe plan intern, cât și în străinătate și în sprijinul securității naționale a Statelor Unite”.",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://en.yna.co.kr/view/AEN20261231001200315": {
+      "title": "N. Korea to hold New Year's Eve celebration in Pyongyang",
+      "text": "SEOUL, Dec. 31 (Yonhap) -- North Korea will hold a New Year's Eve celebration fe...",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/": {
+      "title": "DeSantis says ‘the worst Democrat’ would win over ‘your favorite Republican’ if presidential election held now",
+      "text": "Guvernatorul Floridei, Ron DeSantis (R), care își încheie mandatul, a declarat că marca republicană se confruntă în prezent cu provocări, dar a prezis că democrații ar putea deveni nepopulari în următorii doi ani, înainte de alegerile prezidențiale din 2028. „Alegeți-vă republicanul preferat, alegeți cel mai slab democrat... Dacă alegerile prezidențiale ar avea loc astăzi, având în vedere sentimentul general, democrații...",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://tass.com/politics/2243763": {
+      "title": "Ukrainian army carries out 12 attacks on DPR territory in past day",
+      "text": "Majoritatea atacurilor au fost raportate în zona Gorlovka",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss": {
+      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "text": "Herzog le spune cetățenilor palestinieni din Israel că există „toleranță zero” față de rasism sub orice formă.",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html": {
+      "title": "Trump Blocks Somalis From Sending Money Home?",
+      "text": "Președintele Trump a anunțat planurile de a interzice transferurile de numerar din SUA către Somalia, susținând, fără dovezi, că banii ajungeau la teroriști.",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf": {
+      "title": "India sets up commission to redraw country's electoral map",
+      "text": "Noua comisie are sarcina de a realiza o reformă electorală majoră, care ar extinde, de asemenea, parlamentul Indiei și ar deschide calea pentru mai multe femei parlamentare. Însă partidele de opoziție se tem că această măsură va aduce beneficii partidului aflat la guvernare, BJP.",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss": {
+      "title": "Filmele indiene „liniștite” care și-au lăsat amprenta în 2026",
+      "text": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed": {
+      "title": "Leverkusen building collapse: crews clear debris after eight killed",
+      "text": "Lucrătorii de urgență îndepărtează dărâmăturile dintr-un bloc de locuințe prăbușit, unde opt persoane au fost ucise, în Leverkusen, Germania, pe 30 decembrie 2026.",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down": {
+      "title": "Disidenții cubanezi și grupurile pentru drepturile omului spun că guvernul ia măsuri represive",
+      "text": "Președintele Cubei afirmă că țara sa nu va „îngenunchea în fața imperiului”, în timp ce președintele Trump afirmă că SUA nu au terminat cu Cuba și că națiunea comunistă „va fi liberă în curând”.",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://t.me/warriorsukrainian/138589": {
+      "title": "👀 Lgov (regiunea Kursk): printre răniții grav se numără comandantul batalionului „Vaha” al forțelor speciale „Akhmat”, cunoscut sub numele de cod",
+      "text": "👀 Lgov (regiunea Kursk): printre răniții grav se numără comandantul batalionului „Vaha” al forțelor speciale „Akhmat”, cunoscut sub numele de cod „Cherkes”",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/": {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "text": "Guvernul SUA avertizează că descoperirile matematice făcute de laboratoarele de IA pun în pericol unii algoritmi de criptare utilizați pe scară largă, inclusiv criptografia pe curbă eliptică, care ajută la securizarea traficului web, a software-ului și a conectărilor la distanță. [...]",
+      "date": "2026-12-31T00:08:58.393075+00:00"
+    },
+    "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/": {
+      "title": "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40",
+      "text": "Khinshtein a raportat, de asemenea, avarierea a cinci blocuri de locuințe și a unei case particulare. Echipele de intervenție în situații de urgență au continuat să îndepărteze dărâmăturile, iar autoritățile regionale au avertizat că ar putea fi prinse sub acestea și mai multe persoane.",
+      "date": "2026-12-31T00:08:58.393075+00:00"
     }
   },
   "archived": {
-    "https://www.mediafax.ro/life-entertaiment/clint-eastwood-a-murit-la-96-de-ani-cauza-decesului-legendarului-actor-si-regizor-a-fost-confirmata-23865092": "2026-12-23T21:22:11.537190+00:00",
-    "https://hotnews.ro/mesajul-lui-nicusor-dan-despre-posibilitatea-unirii-romaniei-cu-republica-moldova-2441097": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.mediafax.ro/sport/razvan-marin-integralist-in-derby-ul-cu-olympiacos-aek-atena-smulge-un-punct-in-minutul-907-23865085": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.mediafax.ro/politic/ce-spune-nicusor-dan-despre-prezenta-trupelor-americane-in-romania-este-vorba-de-o-schimbare-de-viziune-23865083": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.g4media.ro/iranul-permite-in-premiera-femeilor-sa-obtina-permise-de-conducere-pentru-motociclete.html": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.digi24.ro/stiri/externe/atac-la-fabrica-de-explozibili-din-serbia-se-pare-ca-rusia-si-a-luat-acest-risc-comandorul-mateiu-serviciile-au-date-precise-4093163": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-avertizeaza-asupra-riscului-influentarii-alegerilor-din-2028-ce-prioritati-are-presedintele-pentru-urmatoarele-sase-luni-4093155": "2026-12-23T21:22:11.537190+00:00",
-    "https://hotnews.ro/rusia-a-atacat-puternic-kievul-cu-cateva-ore-inainte-de-armistitiu-sediul-crucii-rosii-a-luat-foc-2441098": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.mediafax.ro/politic/va-aparea-un-partid-prezidential-in-2027-raspunsul-lui-nicusor-dan-23865084": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.digi24.ro/stiri/un-copil-de-10-ani-a-murit-in-constanta-in-urma-unei-posibile-intoxicatii-cu-monoxid-de-carbon-mama-sa-a-ajuns-la-spital-4093149": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.g4media.ro/nicusor-dan-romania-este-pregatita-pentru-unirea-cu-republica-moldova-daca-cetatenii-o-vor.html": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.g4media.ro/fostul-primar-al-metropolei-chineze-chongqing-exclus-din-partid-dupa-ce-ar-fi-citit-carti-interzise.html": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.digi24.ro/magazin/timp-liber/cultura/regizorul-cristian-mungiu-despre-societatea-romaneasca-traim-in-aceasta-minunata-tara-corupta-dar-in-care-nimeni-nu-e-corupt-4093083": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.g4media.ro/video-larry-motanul-de-la-downing-street-10-si-premierul-andy-burnham-anunta-schimbari-in-asistenta-veterinara.html": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.digi24.ro/magazin/timp-liber/cultura/cristian-mungiu-despre-polarizarea-societatii-traim-intr-o-lume-in-care-nu-stim-sigur-daca-parerile-noastre-mai-sunt-ale-noastre-4092865": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.digi24.ro/magazin/timp-liber/cultura/cristian-mungiu-despre-sansele-filmului-fjord-la-oscar-cum-pot-contribui-romanii-la-campania-de-promovare-e-un-razboi-de-marketing-4092841": "2026-12-23T21:22:11.537190+00:00",
-    "https://hotnews.ro/suntem-oameni-seriosi-anuntul-lui-nicusor-dan-dupa-ce-rusia-a-trimis-la-onu-un-document-referitor-la-cobeligeranta-romaniei-2441091": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.g4media.ro/nicusor-dan-avertizeaza-ca-rusia-ar-putea-incerca-sa-influenteze-alegerile-din-2028-sigur-se-va-intampla.html": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.mediafax.ro/politic/nicusor-dan-romania-este-pregatita-pentru-unirea-cu-republica-moldova-de-cine-depinde-decizia-23865081": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.g4media.ro/video-un-influencer-brazilian-sustine-ca-a-primit-implanturi-mamare-feminine-fara-acordul-sau-la-o-clinica-din-turcia.html": "2026-12-23T21:22:11.537190+00:00",
-    "https://hotnews.ro/spacex-acuza-ucraina-ca-foloseste-starlink-neautorizat-ce-spune-ca-au-facut-fortele-ucrainene-2441088": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.mediafax.ro/politic/nicusor-dan-avertizeaza-asupra-riscului-influentarii-alegerilor-din-2028-sigur-se-va-intampla-ce-spune-despre-o-posibila-suspendare-a-sa-23865078": "2026-12-23T21:22:11.537190+00:00",
-    "https://hotnews.ro/cea-mai-importanta-realizare-pe-care-nicusor-dan-spune-ca-a-reusit-o-in-politica-externa-a-romaniei-de-cand-e-presedinte-2441082": "2026-12-23T21:22:11.537190+00:00",
-    "https://hotnews.ro/remus-borza-administratorul-judiciar-stb-spune-ca-unele-autobuze-sunt-murdare-infecte-pline-de-plosnite-si-gandaci-pe-cine-da-vina-2441076": "2026-12-23T21:22:11.537190+00:00",
-    "https://t.me/AMK_Mapping/42394": "2026-12-23T21:22:11.537190+00:00",
-    "https://t.me/AMK_Mapping/42393": "2026-12-23T21:22:11.537190+00:00",
-    "https://t.me/AMK_Mapping/42392": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.thehindu.com/news/international/afghanistan-says-it-carried-out-airstrikes-in-northern-pakistan/article71850366.ece": "2026-12-23T21:22:11.537190+00:00",
-    "https://thehill.com/homenews/state-watch/6300065-missouri-official-state-house-term-error/": "2026-12-23T21:22:11.537190+00:00",
-    "https://t.me/AMK_Mapping/42391": "2026-12-23T21:22:11.537190+00:00",
-    "https://en.yna.co.kr/view/AEN20261223006800320": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/": "2026-12-23T21:22:11.537190+00:00",
-    "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html": "2026-12-23T21:22:11.537190+00:00",
-    "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/": "2026-12-23T21:22:11.537190+00:00",
-    "https://thehill.com/policy/healthcare/6300239-cdc-warns-mpox-clade-ib-rise/": "2026-12-23T21:22:11.537190+00:00",
     "https://www.mediafax.ro/sport/rodri-dezvaluie-obiectivul-pentru-care-a-venit-la-fc-barcelona-23865128": "2026-12-24T01:58:02.304459+00:00",
     "https://www.mediafax.ro/externe/explozie-fabrica-chimica-china-doi-morti-23865125": "2026-12-24T01:58:02.304459+00:00",
     "https://www.mediafax.ro/externe/spacex-recunoaste-ca-a-restrictionat-starlink-in-ucraina-ce-explicatii-a-oferit-compania-lui-elon-musk-23865120": "2026-12-24T01:58:02.304459+00:00",
@@ -1649,7 +1608,38 @@
     "https://asiatimes.com/2026/12/has-trump-changed-us-policy-on-taiwan/": "2026-12-30T19:08:17.688750+00:00",
     "https://kyivindependent.com/weaponizing-winter-is-a-crime-against-humanity-that-russia-must-answer-for/": "2026-12-30T19:08:17.688750+00:00",
     "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial": "2026-12-30T19:08:17.688750+00:00",
-    "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse": "2026-12-30T19:08:17.688750+00:00"
+    "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse": "2026-12-30T19:08:17.688750+00:00",
+    "https://www.mediafax.ro/externe/o-tara-mica-din-asia-ar-putea-deveni-prima-din-lume-care-introduce-taxiurile-zburatoare-pentru-turisti-23867921": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.mediafax.ro/externe/anthropic-a-blocat-accesul-companiilor-lui-elon-musk-la-claude-ce-ar-fi-facut-inginerii-spacex-si-tesla-pe-ascuns-23867915": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.mediafax.ro/externe/administratia-trump-analizeaza-noi-actiuni-militare-impotriva-iranului-si-ar-putea-discuta-si-situatia-cubei-23867908": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.digi24.ro/stiri/externe/zelenski-mesaj-pentru-trump-in-timp-ce-kievul-e-in-bezna-cat-isi-doreste-putin-sa-incheie-razboiul-se-intelege-privind-intunericul-4101005": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.mediafax.ro/externe/cum-blocheaza-un-aliat-nato-atacurile-hackerilor-rusi-avertismentul-transmis-sua-23867903": "2026-12-31T00:08:58.393075+00:00",
+    "https://hotnews.ro/o-noua-infrangere-in-instanta-pentru-jair-bolsonaro-pedeapsa-fostului-lider-brazilian-mentinuta-integral-in-ciuda-unei-legi-promovate-de-conservatori-2446069": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.mediafax.ro/politic/luca-niculescu-lauda-colaborarea-cu-psd-si-respinge-ideea-unor-tabere-in-guvern-formam-o-echipa-23867904": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.digi24.ro/stiri/externe/armistitiul-de-anul-nou-intre-rusia-si-ucraina-a-intrat-in-vigoare-incetarea-focului-se-aplica-si-in-marea-neagra-4100983": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.mediafax.ro/externe/incendiu-violent-intr-un-bloc-turn-din-londra-pompierii-au-salvat-40-de-persoane-iar-alte-100-au-fugit-din-cladire-23867900": "2026-12-31T00:08:58.393075+00:00",
+    "https://hotnews.ro/zeci-de-firme-financiare-din-italia-lovite-de-un-atac-cibernetic-clientii-au-fost-anuntati-dupa-cateva-saptamani-ca-le-au-fost-furate-datele-2446058": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.digi24.ro/stiri/actualitate/posibila-incursiune-de-drone-in-apropierea-granitei-romaniei-mesaj-ro-alert-transmis-in-tulcea-4100895": "2026-12-31T00:08:58.393075+00:00",
+    "https://hotnews.ro/luca-niculescu-apel-catre-parlamentarii-din-opozitie-sa-se-gandeasca-de-doua-ori-cei-care-vor-sa-depuna-motiune-de-cenzura-o-alta-criza-politica-nu-va-face-situatia-mai-buna-2446042": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.g4media.ro/video-luca-niculescu-lauda-psd-formam-o-echipa-avem-o-relatie-foarte-buna-in-care-comunicam-foarte-mult-am-o-relatie-buna-cu-domnul-presedinte.html": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-despre-aderarea-romaniei-la-ocde-vor-scadea-dobanzile-ne-vom-imprumuta-mai-ieftin-ce-obstacol-mai-exista-4100945": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.lemonde.fr/football/article/2026/12/30/le-gardien-diogenes-coequipier-de-neymar-a-santos-tue-dans-un-accident-de-bateau_6826643_1616938.html": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.scmp.com/week-asia/politics/article/3379835/why-japans-drone-build-faces-shelf-life-risk-and-warship-dilemma": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece": "2026-12-31T00:08:58.393075+00:00",
+    "https://en.yna.co.kr/view/AEN20261231001200315": "2026-12-31T00:08:58.393075+00:00",
+    "https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/": "2026-12-31T00:08:58.393075+00:00",
+    "https://tass.com/politics/2243763": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down": "2026-12-31T00:08:58.393075+00:00",
+    "https://t.me/warriorsukrainian/138589": "2026-12-31T00:08:58.393075+00:00",
+    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/": "2026-12-31T00:08:58.393075+00:00",
+    "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/": "2026-12-31T00:08:58.393075+00:00"
   },
   "last_digest_date": "2026-12-30",
   "alerted": {},

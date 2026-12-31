@@ -1,182 +1,144 @@
 {
   "news": [
     {
-      "title": "Războiul din Ucraina: Schimb masiv de prizonieri și pregătiri pentru armistițiu",
-      "summary": "Rusia și Ucraina au efectuat un schimb de 350 de prizonieri fiecare la frontiera cu Belarus, continuând cel mai amplu proces de acest fel din conflict. În același timp, cele două părți se pregătesc pentru intrarea în vigoare a unui armistițiu temporar de două zile cu ocazia Anului Nou.",
+      "title": "Armistițiul de Anul Nou între Rusia și Ucraina a intrat în vigoare",
+      "summary": "Un armistițiu de 48 de ore între Rusia și Ucraina a intrat în vigoare în ajunul Anului Nou, incluzând și Marea Neagră, în cadrul negocierilor mediate de Washington. În timp ce Donald Trump și-a exprimat convingerea că liderul de la Kremlin dorește încheierea războiului, președintele Volodimir Zelenski a respins această idee, subliniind că atacurile masive asupra Ucrainei continuă.",
       "category": "război",
       "importance": 9,
-      "status": "confirmed",
-      "date": "2026-12-30T19:08:17.688750+00:00",
+      "status": "single",
+      "date": "2026-12-30T22:13:07+00:00",
       "sources": [
         {
-          "name": "CNN – Top Stories",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
+          "link": "https://www.digi24.ro/stiri/externe/zelenski-mesaj-pentru-trump-in-timp-ce-kievul-e-in-bezna-cat-isi-doreste-putin-sa-incheie-razboiul-se-intelege-privind-intunericul-4101005"
         },
         {
-          "name": "Warriors Ukrainian",
-          "kind": "telegram",
-          "link": "https://t.me/warriorsukrainian/138570"
-        },
-        {
-          "name": "Meduza (EN)",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange"
-        },
-        {
-          "name": "BBC News – World",
-          "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.digi24.ro/stiri/externe/armistitiul-de-anul-nou-intre-rusia-si-ucraina-a-intrat-in-vigoare-incetarea-focului-se-aplica-si-in-marea-neagra-4100983"
         }
       ],
       "ai": true
     },
     {
-      "title": "Franța analizează posibilitatea interceptării rachetelor rusești deasupra Ucrainei",
-      "summary": "Statul Major al Forțelor Aeriene și Spațiale Franceze a anunțat că Franța este pregătită să studieze fezabilitatea militară a interceptării rachetelor rusești deasupra teritoriului ucrainean, decizie care a atras deja o reacție critică din partea Kremlinului.",
+      "title": "Administrația Trump ia măsuri militare și economice împotriva Cubei",
+      "summary": "Președintele Donald Trump a informat oficial Congresul despre atacurile aeriene limitate lansate asupra unui șantier naval din Havana, calificându-le drept o măsură necesară pentru securitatea națională. În timp ce liderul cubanez a declarat că țara nu va îngenunchea, disidenții și grupurile pentru drepturile omului semnalează o intensificare a represiunii interne.",
+      "category": "externe",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-30T23:47:25+00:00",
+      "sources": [
+        {
+          "name": "The Hindu – International",
+          "kind": "rss",
+          "link": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece"
+        },
+        {
+          "name": "NPR – World",
+          "kind": "rss",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/administratia-trump-analizeaza-noi-actiuni-militare-impotriva-iranului-si-ar-putea-discuta-si-situatia-cubei-23867908"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Mesaj RO-ALERT în județul Tulcea privind o posibilă incursiune de drone",
+      "summary": "Un mesaj RO-ALERT a fost emis miercuri seara în județul Tulcea pentru a avertiza populația asupra unei posibile incursiuni de drone în apropierea graniței cu Ucraina. Cetățenii au fost sfătuiți să se adăpostească în beciuri sau să rămână în interiorul locuințelor, departe de ferestre.",
       "category": "securitate",
       "importance": 8,
       "status": "single",
-      "date": "2026-12-30T18:26:46+00:00",
-      "sources": [
-        {
-          "name": "Meduza (EN)",
-          "kind": "rss",
-          "link": "https://meduza.io/en/news/2026/12/30/france-ready-to-study-intercepting-russian-missiles-over-ukraine-air-force-chief-says-drawing-kremlin-rebuke"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Poziția SUA față de Taiwan: Declarațiile recente ale lui Trump pun sub semnul întrebării politica tradițională",
-      "summary": "Președintele american Donald Trump a făcut o serie de comentarii pe rețelele sociale și prin intermediul unor mesaje adresate legislatorilor care par să reformuleze politica de lungă durată a SUA privind Taiwanul și producția de cipuri.",
-      "category": "externe",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-30T18:16:42+00:00",
-      "sources": [
-        {
-          "name": "Asia Times",
-          "kind": "rss",
-          "link": "https://asiatimes.com/2026/12/has-trump-changed-us-policy-on-taiwan/"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Guvernul a aprobat un contingent de 80.000 de lucrători străini pentru România în 2027",
-      "summary": "Executivul a stabilit pentru anul viitor un contingent de 80.000 de lucrători nou-admiși pe piața muncii din România, măsura fiind menită să acopere deficitul de personal din diverse domenii de activitate.",
-      "category": "economie",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-30T18:42:29+00:00",
+      "date": "2026-12-30T21:07:15+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/executivul-a-aprobat-pentru-2027-un-nou-contingent-de-lucratori-straini-pe-piata-muncii-din-romania-numarul-stabilit-de-guvern-4100833"
+          "link": "https://www.digi24.ro/stiri/actualitate/posibila-incursiune-de-drone-in-apropierea-granitei-romaniei-mesaj-ro-alert-transmis-in-tulcea-4100895"
         }
       ],
       "ai": true
     },
     {
-      "title": "Ultima ședință de Guvern din 2026: Premierul Luca Niculescu a prezentat bilanțul",
-      "summary": "Guvernul României s-a reunit în ultima ședință din acest an, în care premierul Luca Niculescu a trecut în revistă măsurile adoptate în primele două luni de mandat, a discutat despre bugetul pentru 2027 și a marcat împlinirea a 20 de ani de la aderarea României la UE.",
-      "category": "politică",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-30T18:35:48+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/guvernul-s-a-reunit-miercuri-pentru-a-treia-sedinta-din-aceasta-saptamana-sunt-asteptate-declaratii-la-final-4100411"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Val de atacuri cibernetice în Singapore: Furnizor de servicii HIV, supus unei cereri de răscumpărare",
-      "summary": "O organizație nonprofit din Singapore care oferă tratamente și servicii de prevenire HIV a primit o cerere de răscumpărare de la hackeri, în contextul unui val mai larg de incidente cibernetice care afectează țara.",
+      "title": "Letonia respinge atacurile cibernetice rusești și colaborează cu NATO",
+      "summary": "Autoritățile din Letonia au anunțat respingerea a sute de atacuri cibernetice atribuite unor grupuri rusești în ultimele luni, fără a fi înregistrate breșe majore de securitate. Țara își consolidează continuu infrastructura digitală și cooperarea cu aliații din NATO.",
       "category": "cyber",
       "importance": 7,
       "status": "single",
-      "date": "2026-12-30T18:30:00+00:00",
+      "date": "2026-12-30T22:06:54+00:00",
       "sources": [
         {
-          "name": "The Record (cyber)",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://therecord.media/singapore-cyberattacks-hiv-ai"
+          "link": "https://www.mediafax.ro/externe/cum-blocheaza-un-aliat-nato-atacurile-hackerilor-rusi-avertismentul-transmis-sua-23867903"
         }
       ],
       "ai": true
     },
     {
-      "title": "Țările Baltice și Ucraina boicotează Concertul de Anul Nou al Filarmonicii din Viena",
-      "summary": "Televiziunile publice din Letonia, Lituania și Estonia au decis să nu transmită tradiționalul Concert de Anul Nou, în semn de solidaritate cu Ucraina, din cauză că orchestra va fi dirijată de un muzician rus decorat de Vladimir Putin.",
-      "category": "externe",
+      "title": "Premierul Luca Niculescu pledează pentru stabilitate guvernamentală",
+      "summary": "Premierul român Luca Niculescu a declarat că are o relație foarte bună și colaborează strâns cu liderii PSD, formând o echipă unită la conducerea Guvernului. Totodată, el a avertizat parlamentarii din opoziție să se gândească bine înainte de a depune o moțiune de cenzură, pentru a evita declanșarea unei noi crize politice.",
+      "category": "politică",
       "importance": 7,
-      "status": "single",
-      "date": "2026-12-30T18:21:07+00:00",
+      "status": "confirmed",
+      "date": "2026-12-30T21:50:52+00:00",
       "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/politic/luca-niculescu-lauda-colaborarea-cu-psd-si-respinge-ideea-unor-tabere-in-guvern-formam-o-echipa-23867904"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/luca-niculescu-apel-catre-parlamentarii-din-opozitie-sa-se-gandeasca-de-doua-ori-cei-care-vor-sa-depuna-motiune-de-cenzura-o-alta-criza-politica-nu-va-face-situatia-mai-buna-2446042"
+        },
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/filarmonica-din-viena-boicotata-de-tarile-baltice-si-ucraina-concertul-de-anul-nou-nu-va-fi-difuzat-din-cauza-dirijorului-rus-tugan-sohiev-a-fost-decorat-de-putin.html"
+          "link": "https://www.g4media.ro/video-luca-niculescu-lauda-psd-formam-o-echipa-avem-o-relatie-foarte-buna-in-care-comunicam-foarte-mult-am-o-relatie-buna-cu-domnul-presedinte.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Avertisment meteorologic: 2027 ar putea fi cel mai călduros an din istorie",
-      "summary": "Pe fondul unui fenomen El Niño de intensitate record care provoacă fenomene extreme la nivel global, meteorologii avertizează că anul 2027 ar putea stabili noi recorduri negative de temperatură medie globală.",
-      "category": "externe",
+      "title": "Zeci de firme financiare din Italia, lovite de un atac cibernetic",
+      "summary": "O breșă de securitate la furnizorului de servicii IT Xchanging Italy a afectat zeci de instituții financiare din țară. O parte dintre clienți au fost notificați abia la câteva luni după ce datele lor personale și financiare fuseseră furate.",
+      "category": "cyber",
       "importance": 7,
       "status": "single",
-      "date": "2026-12-30T18:20:22+00:00",
+      "date": "2026-12-30T21:30:45+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/zeci-de-firme-financiare-din-italia-lovite-de-un-atac-cibernetic-clientii-au-fost-anuntati-dupa-cateva-saptamani-ca-le-au-fost-furate-datele-2446058"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Guvernul speră la aderarea României la OCDE pentru reducerea dobânzilor",
+      "summary": "Premierul Luca Niculescu și-a exprimat speranța că România va adera în următoarele luni la Organizația pentru Cooperare și Dezvoltare Economică, ceea ce ar reduce costurile de împrumut și dobânzile. Singurul obstacol rămas este obținerea consensului unanim din partea celor 38 de state membre asupra ultimului capitol de negociere.",
+      "category": "economie",
+      "importance": 7,
+      "status": "single",
+      "date": "2026-12-30T20:51:53+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/sci-tech/natura-si-mediu/un-fenomen-el-nino-de-intensitate-record-face-ravagii-meteorologii-avertizeaza-ca-2027-ar-putea-fi-cel-mai-calduros-an-din-istorie-4100755"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Investigație în SUA: O avocată, folosită de serviciile chineze pentru a viza diplomați americani",
-      "summary": "Autoritățile americane investighează cazul unei avocate angajate la o firmă de top din SUA care ar fi fost utilizată de serviciile secrete chineze pentru a compromite diplomați americani prin relații personale.",
-      "category": "externe",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-30T17:55:25+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/o-avocata-a-fost-folosita-de-serviciile-chineze-pentru-a-viza-diplomati-americani-prin-relatii-sexuale-2445963"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "STB anunță măsuri pentru 2027: Turnicheți în tramvaie și posibile scumpiri",
-      "summary": "Administratorul judiciar al STB a anunțat că accesul în tramvaie s-ar putea face prin turnicheți începând de anul viitor, fiind în discuție și majorarea tarifului de călătorie, alături de eliminarea unor gratuități.",
-      "category": "România",
-      "importance": 6,
-      "status": "single",
-      "date": "2026-12-30T18:52:20+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/accesul-in-tramvai-se-va-face-ca-la-metrou-unde-vor-fi-montati-turnichetii-am-discutat-majorarea-tarifului-de-calatorie-anunta-administratorul-stb-2445987"
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-despre-aderarea-romaniei-la-ocde-vor-scadea-dobanzile-ne-vom-imprumuta-mai-ieftin-ce-obstacol-mai-exista-4100945"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-30T19:08:17.688750+00:00",
+  "script_run_time": "2026-12-31T00:08:58.393075+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -188,7 +150,7 @@
   "stats": {
     "sources_ok": 40,
     "sources_total": 51,
-    "candidates": 55,
+    "candidates": 34,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -202,27 +164,27 @@
       },
       "South Front": {
         "ok": true,
-        "found": 9,
+        "found": 6,
         "used": 6
       },
       "Kiber Boroshno": {
         "ok": true,
         "found": 19,
-        "used": 6
+        "used": 5
       },
       "War History Alcon After": {
         "ok": true,
-        "found": 9,
+        "found": 12,
         "used": 6
       },
       "Warriors Ukrainian": {
         "ok": true,
-        "found": 20,
+        "found": 19,
         "used": 6
       },
       "DD Geopolitics": {
         "ok": true,
-        "found": 16,
+        "found": 12,
         "used": 6
       },
       "CASELS": {
@@ -237,7 +199,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 28,
+        "found": 27,
         "used": 6
       },
       "The Guardian – World": {
@@ -408,7 +370,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 4
       },
       "South China Morning Post – China": {
         "ok": true,

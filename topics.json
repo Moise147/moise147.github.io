@@ -1,1070 +1,364 @@
 {
-  "generated": "2026-12-30T19:08:17.688750+00:00",
-  "day": "2026-12-30",
-  "count": 60,
+  "generated": "2026-12-31T00:08:58.393075+00:00",
+  "day": "2026-12-31",
+  "count": 21,
   "topics": [
     {
-      "title": "Ukrainians hope for respite ahead of new year ceasefire",
-      "summary": "Rusia și Ucraina au schimbat atacuri mortale înainte de intrarea în vigoare a unui armistițiu de două zile, pentru a marca Anul Nou.",
-      "date": "2026-12-30T18:33:47+00:00",
+      "title": "Zelenski, mesaj pentru Trump, în timp ce Kievul e în beznă: Cât își dorește Putin să încheie războiul se înțelege privind întunericul",
+      "summary": "Volodimir Zelenski a respins iritat, miercuri, sugestia făcută mai devreme de Donald Trump care, după o nouă convorbire cu Vladimir Putin, a opta de anul acesta, a spus că are convingerea fermă că liderul de la Kremlin „doreşte să pună capăt războiului” din Ucraina, în condiţiile în care Moscova a bombardat intens Ucra…",
+      "date": "2026-12-30T22:13:07+00:00",
       "sources": [
-        "BBC News – World",
-        "Deutsche Welle"
+        "Digi24"
       ],
       "items": [
         {
-          "title": "Ukrainians hope for respite ahead of new year ceasefire",
-          "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "date": "2026-12-30T18:33:47+00:00"
-        },
-        {
-          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
-          "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "date": "2026-12-30T03:36:00+00:00"
+          "title": "Zelenski, mesaj pentru Trump, în timp ce Kievul e în beznă: Cât își dorește Putin să încheie războiul se înțelege privind întunericul",
+          "link": "https://www.digi24.ro/stiri/externe/zelenski-mesaj-pentru-trump-in-timp-ce-kievul-e-in-bezna-cat-isi-doreste-putin-sa-incheie-razboiul-se-intelege-privind-intunericul-4101005",
+          "source": "Digi24",
+          "date": "2026-12-30T22:13:07+00:00"
         }
       ],
       "id": "t1"
     },
     {
-      "title": "France ready to study intercepting Russian missiles over Ukraine, air force chief says, drawing Kremlin rebuke",
-      "summary": "Franța este pregătită să evalueze dacă ar fi fezabil din punct de vedere militar să intercepteze rachetele rusești deasupra Ucrainei, a declarat generalul Jérôme Bellanger, șeful Statului Major al Forțelor Aeriene și Spațiale Franceze, într-un interviu acordat cotidianului francez Le Figaro.",
-      "date": "2026-12-30T18:26:46+00:00",
-      "sources": [
-        "Meduza (EN)"
-      ],
-      "items": [
-        {
-          "title": "France ready to study intercepting Russian missiles over Ukraine, air force chief says, drawing Kremlin rebuke",
-          "link": "https://meduza.io/en/news/2026/12/30/france-ready-to-study-intercepting-russian-missiles-over-ukraine-air-force-chief-says-drawing-kremlin-rebuke",
-          "source": "Meduza (EN)",
-          "date": "2026-12-30T18:26:46+00:00"
-        }
-      ],
-      "id": "t2"
-    },
-    {
-      "title": "Drone detectate la est de Insula Șerpilor și în spațiul aerian ucrainean. Mesaje RO-Alert în Botoșani, Tulcea și Galați / Detalii despre una dintre drone de la oficialii din Republica Moldova",
-      "summary": "Sistemul de supraveghere radar al Ministerului Apărării Naționale a detectat miercuri un contact radar la est de Insula Șerpilor și unul în spațiul aerian ucrainean, în nordul localității Darabani.",
-      "date": "2026-12-30T10:55:44+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Drone detectate la est de Insula Șerpilor și în spațiul aerian ucrainean. Mesaje RO-Alert în Botoșani, Tulcea și Galați / Detalii despre una dintre drone de la oficialii din Republica Moldova",
-          "link": "https://www.mediafax.ro/stirile-zilei/drone-detectate-la-est-de-insula-serpilor-si-in-spatiul-aerian-ucrainean-mesaje-ro-alert-in-botosani-tulcea-si-galati-detalii-despre-una-dintre-drone-de-la-oficialii-din-republica-moldova-23867571",
-          "source": "Mediafax",
-          "date": "2026-12-30T10:55:44+00:00"
-        }
-      ],
-      "id": "t3"
-    },
-    {
-      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-      "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
-      "date": "2026-12-29T23:24:49+00:00",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "items": [
-        {
-          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-          "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-          "source": "Al Jazeera",
-          "date": "2026-12-29T23:24:49+00:00"
-        }
-      ],
-      "id": "t4"
-    },
-    {
-      "title": "Ignoring Trump’s Cuba adventure is cowardly, but makes sense",
-      "summary": "UE (și alții) ignoră atacurile cu rachete ale lui Donald Trump asupra Cubei și speră că acesta nu va insista pentru o schimbare de regim.",
-      "date": "2026-12-30T19:00:00+00:00",
-      "sources": [
-        "EUobserver"
-      ],
-      "items": [
-        {
-          "title": "Ignoring Trump’s Cuba adventure is cowardly, but makes sense",
-          "link": "https://euobserver.com/262071/ignoring-trumps-cuba-adventure-is-cowardly-but-makes-sense/",
-          "source": "EUobserver",
-          "date": "2026-12-30T19:00:00+00:00"
-        }
-      ],
-      "id": "t5"
-    },
-    {
-      "title": "🏍 Drone cu reacție în nordul regiunii Jitomir, îndreptate spre regiunea Rivne.",
-      "summary": "🏍 Drone cu reacție în partea de sud-nord a regiunii Jitomir, îndreptându-se spre regiunea Rivne. 🏍 UAV cu reacție spre Slavhorod, regiunea Dnipropetrovsk, dinspre nord. 🏍 Drone cu reacție în sudul regiunii Harkov, direcția de zbor spre vest.",
-      "date": "2026-12-30T18:59:01+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🏍 Drone cu reacție în nordul regiunii Jitomir, îndreptate spre regiunea Rivne.",
-          "link": "https://t.me/kpszsu/109092",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-30T18:59:01+00:00"
-        },
-        {
-          "title": "🏍 Regiunea Kirovohrad: Drone cu reacție îndreptate spre Kompaniivka.",
-          "link": "https://t.me/kpszsu/108771",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-29T23:40:20+00:00"
-        },
-        {
-          "title": "🏍 Regiunea Kirovohrad: Drone cu reacție se îndreaptă spre Dolynske, Kamianets.",
-          "link": "https://t.me/kpszsu/108770",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-29T23:33:36+00:00"
-        },
-        {
-          "title": "🏍 Kiev: Drone cu reacție se îndreaptă spre Troieșcina.",
-          "link": "https://t.me/kpszsu/108769",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-29T23:25:31+00:00"
-        },
-        {
-          "title": "🏍 Regiunea Kiev: Drone cu reacție în direcția Velyka Dymerka/Brovary/Kiev.",
-          "link": "https://t.me/kpszsu/108767",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-29T23:21:00+00:00"
-        },
-        {
-          "title": "🏍 Regiunea Cernihiv: Drone cu reacție se îndreaptă spre Kozelets/Bobrovytsia.",
-          "link": "https://t.me/kpszsu/108766",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-29T23:16:25+00:00"
-        }
-      ],
-      "id": "t6"
-    },
-    {
-      "title": "🛵 Drone în Zaporijia dinspre sud.",
-      "summary": "🛵 Drone în Zaporijia dinspre sud.",
-      "date": "2026-12-30T18:31:09+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🛵 Drone în Zaporijia dinspre sud.",
-          "link": "https://t.me/kpszsu/109089",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-30T18:31:09+00:00"
-        }
-      ],
-      "id": "t7"
-    },
-    {
-      "title": "Filarmonica din Viena, boicotată de Țările Baltice și Ucraina / Concertul de Anul Nou nu va fi difuzat din cauza dirijorului rus / Tugan Sohiev a fost decorat de Putin",
-      "summary": "Radioteleviziunile publice din Letonia (LSM), Lituania (LRT) şi Estonia (ERR) au anunţat miercuri că nu vor mai transmite în acest an tradiţionalul Concert de Anul Nou al Filarmonicii de la Viena, în semn de solidaritate cu Ucraina, întrucât orchestra va fi dirijată de un muzician rus, informează agenţiile de presă int…",
-      "date": "2026-12-30T18:21:07+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Filarmonica din Viena, boicotată de Țările Baltice și Ucraina / Concertul de Anul Nou nu va fi difuzat din cauza dirijorului rus / Tugan Sohiev a fost decorat de Putin",
-          "link": "https://www.g4media.ro/filarmonica-din-viena-boicotata-de-tarile-baltice-si-ucraina-concertul-de-anul-nou-nu-va-fi-difuzat-din-cauza-dirijorului-rus-tugan-sohiev-a-fost-decorat-de-putin.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-30T18:21:07+00:00"
-        }
-      ],
-      "id": "t8"
-    },
-    {
-      "title": "Urările de Anul Nou ale lui Vladimir Putin: Donald Trump, liderii Cubei și doar trei europeni pe lista de la Kremlin / ”Sunt sigur că Putin își amintește de relațiile bune dintre Europa și Rusia”",
-      "summary": "Președintele rus Vladimir Putin a transmis tradiționalele mesaje de Anul Nou liderilor internaționali, printre destinatari numărându-se președintele SUA, Donald Trump, conducerea Cubei și aliații tradiționali din spațiul BRICS și Asia, relatează presa italiană.",
-      "date": "2026-12-30T17:56:18+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Urările de Anul Nou ale lui Vladimir Putin: Donald Trump, liderii Cubei și doar trei europeni pe lista de la Kremlin / ”Sunt sigur că Putin își amintește de relațiile bune dintre Europa și Rusia”",
-          "link": "https://www.g4media.ro/urarile-de-anul-nou-ale-lui-vladimir-putin-donald-trump-liderii-cubei-si-doar-trei-europeni-pe-lista-de-la-kremlin-sunt-sigur-ca-putin-isi-aminteste-de-relatiile-bune-dintre-europa-si-rus.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-30T17:56:18+00:00"
-        }
-      ],
-      "id": "t9"
-    },
-    {
-      "title": "Noi oportunități pentru românii care vor să investească pe piața de capital. ASF a aprobat cadrul de reglementare",
-      "summary": "România face un nou pas către introducerea conturilor de economii și de investiții (CEI), un instrument financiar destinat facilitării accesului populației la piața de capital.",
-      "date": "2026-12-30T11:16:52+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Noi oportunități pentru românii care vor să investească pe piața de capital. ASF a aprobat cadrul de reglementare",
-          "link": "https://www.mediafax.ro/economic/noi-oportunitati-pentru-romanii-care-vor-sa-investeasca-pe-piata-de-capital-asf-a-aprobat-cadrul-de-reglementare-23867636",
-          "source": "Mediafax",
-          "date": "2026-12-30T11:16:52+00:00"
-        }
-      ],
-      "id": "t10"
-    },
-    {
-      "title": "Secretele care au precedat atacul SUA asupra Cubei: dezvăluiri despre rolul Israelului și temerile privind Mar-a-Lago",
-      "summary": "Reuters dezvăluie că Trump a fost informat în vara anului 2025 cu privire la informații ale serviciilor secrete israeliene care sugerau că Iranul ar fi furnizat drone Cubei; aceste informații au determinat discuții preliminare la Casa Albă privind o acțiune militară, însă agențiile de informații americane nu au putut c…",
-      "date": "2026-12-30T11:14:13+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Secretele care au precedat atacul SUA asupra Cubei: dezvăluiri despre rolul Israelului și temerile privind Mar-a-Lago",
-          "link": "https://www.digi24.ro/stiri/externe/secretele-care-au-precedat-atacul-sua-asupra-cubei-dezvaluiri-despre-rolul-israelului-si-temerile-privind-mar-a-lago-4099941",
-          "source": "Digi24",
-          "date": "2026-12-30T11:14:13+00:00"
-        }
-      ],
-      "id": "t11"
-    },
-    {
-      "title": "🛵 Harkov: Dronele se îndreaptă spre oraș",
-      "summary": "🛵 Harkov: Dronele se îndreaptă spre oraș",
-      "date": "2026-12-30T11:08:05+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🛵 Harkov: Dronele se îndreaptă spre oraș",
-          "link": "https://t.me/kpszsu/109020",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-30T11:08:05+00:00"
-        }
-      ],
-      "id": "t12"
-    },
-    {
-      "title": "Ursula von der Leyen, mesaj la 20 de ani de la aderarea României la UE: „Europa s-a îndrăgostit de frumoasa voastră țară”",
-      "summary": "Președinta Comisiei Europene, Ursula von der Leyen, a transmis un mesaj video cu ocazia împlinirii a 20 de ani de la aderarea României la Uniunea Europeană, în care a evidențiat transformările economice și sociale ale țării, susținute prin finanțări europene de peste 100 de miliarde de euro, dar și contribuția României…",
-      "date": "2026-12-30T10:54:21+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Ursula von der Leyen, mesaj la 20 de ani de la aderarea României la UE: „Europa s-a îndrăgostit de frumoasa voastră țară”",
-          "link": "https://www.digi24.ro/stiri/externe/ue/ursula-von-der-leyen-mesaj-la-20-de-ani-de-la-aderarea-romaniei-la-ue-europa-s-a-indragostit-de-frumoasa-voastra-tara-4100019",
-          "source": "Digi24",
-          "date": "2026-12-30T10:54:21+00:00"
-        }
-      ],
-      "id": "t13"
-    },
-    {
-      "title": "Serviciile secrete israeliene i-au spus lui Trump că Mar-a-Lago ar putea fi ținta dronelor cubaneze",
-      "summary": "Președintele SUA, Donald Trump, a primit anul trecut informații de la serviciile secrete israeliene care indicau faptul că Iranul livrase drone către Cuba, care le-ar fi putut folosi pentru a ataca Statele Unite.",
-      "date": "2026-12-30T10:18:18+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Serviciile secrete israeliene i-au spus lui Trump că Mar-a-Lago ar putea fi ținta dronelor cubaneze",
-          "link": "https://hotnews.ro/serviciile-secrete-israeliene-i-au-spus-lui-trump-ca-mar-a-lago-ar-putea-fi-tinta-dronelor-cubaneze-2445535",
-          "source": "HotNews.ro",
-          "date": "2026-12-30T10:18:18+00:00"
-        }
-      ],
-      "id": "t14"
-    },
-    {
-      "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
-      "summary": "Rapoartele serviciilor de informații americane din ultimul an nu au confirmat raportul inițial al Israelului",
-      "date": "2026-12-29T23:19:03+00:00",
-      "sources": [
-        "The Hindu – International"
-      ],
-      "items": [
-        {
-          "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
-          "link": "https://www.thehindu.com/news/international/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say/article71870412.ece",
-          "source": "The Hindu – International",
-          "date": "2026-12-29T23:19:03+00:00"
-        }
-      ],
-      "id": "t15"
-    },
-    {
-      "title": "Economia mondială stă pe o „bombă cu ceas”. Circuitul care „avantajează ambele părți, până în momentul în care, brusc, nu le mai avantajează”",
-      "summary": "Dezechilibrele globale au revenit în atenția factorilor de decizie, generând riscuri economice, financiare și chiar geopolitice semnificative, argumentează reputatul jurnalist financiar Jamie McGeever.",
-      "date": "2026-12-30T18:46:38+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Economia mondială stă pe o „bombă cu ceas”. Circuitul care „avantajează ambele părți, până în momentul în care, brusc, nu le mai avantajează”",
-          "link": "https://hotnews.ro/economia-mondiala-sta-pe-o-bomba-cu-ceas-circuitul-care-avantajeaza-ambele-parti-pana-in-momentul-in-care-brusc-nu-le-mai-avantajeaza-2445644",
-          "source": "HotNews.ro",
-          "date": "2026-12-30T18:46:38+00:00"
-        }
-      ],
-      "id": "t16"
-    },
-    {
-      "title": "Executivul a aprobat, pentru 2027, un nou contingent de lucrători străini pe piaţa muncii din România. Numărul stabilit de Guvern",
-      "summary": "Executivul a aprobat, pentru anul 2027, un contingent de 80.000 de lucrători străini nou-admişi pe piaţa muncii din România, pentru a răspunde deficitului de personal din mai multe domenii de activitate.",
-      "date": "2026-12-30T18:42:29+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Executivul a aprobat, pentru 2027, un nou contingent de lucrători străini pe piaţa muncii din România. Numărul stabilit de Guvern",
-          "link": "https://www.digi24.ro/stiri/actualitate/executivul-a-aprobat-pentru-2027-un-nou-contingent-de-lucratori-straini-pe-piata-muncii-din-romania-numarul-stabilit-de-guvern-4100833",
-          "source": "Digi24",
-          "date": "2026-12-30T18:42:29+00:00"
-        }
-      ],
-      "id": "t17"
-    },
-    {
-      "title": "Rusia și Ucraina fac schimb de 350 de prizonieri fiecare la frontiera cu Belarus, continuând cel mai mare schimb de prizonieri din război",
-      "summary": "Rusia și Ucraina au predat fiecare câte 350 de prizonieri în ultima rundă de schimb pe care cele două țări au convenit-o în cadrul discuțiilor trilaterale.",
-      "date": "2026-12-30T18:33:54+00:00",
-      "sources": [
-        "Meduza (EN)"
-      ],
-      "items": [
-        {
-          "title": "Rusia și Ucraina fac schimb de 350 de prizonieri fiecare la frontiera cu Belarus, continuând cel mai mare schimb de prizonieri din război",
-          "link": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange",
-          "source": "Meduza (EN)",
-          "date": "2026-12-30T18:33:54+00:00"
-        }
-      ],
-      "id": "t18"
-    },
-    {
-      "title": "🏍 O dronă cu reacție din apele Mării Negre se îndreaptă spre regiunea Mikolaiv",
-      "summary": "🏍 O dronă cu propulsie cu reacție din apele Mării Negre se îndreaptă spre regiunea Mikolayiv",
-      "date": "2026-12-30T11:16:29+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🏍 O dronă cu reacție din apele Mării Negre se îndreaptă spre regiunea Mikolaiv",
-          "link": "https://t.me/kpszsu/109021",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-30T11:16:29+00:00"
-        },
-        {
-          "title": "🏍 Regiunea Nikolaev: O dronă cu propulsie cu reacție se îndreaptă spre Voznesensk dinspre est",
-          "link": "https://t.me/kpszsu/108846",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-30T03:27:10+00:00"
-        }
-      ],
-      "id": "t19"
-    },
-    {
-      "title": "O dronă rusească Geran-2/4 a lovit o substație electrică din districtul Șevcenkivski al orașului Harkov în această dimineață.",
-      "summary": "O dronă rusească Geran-2/4 a lovit o substație electrică din districtul Șevcenkivski al orașului Harkov în această dimineață. În urma atacului a izbucnit un incendiu.",
-      "date": "2026-12-30T11:13:30+00:00",
-      "sources": [
-        "AMK Mapping"
-      ],
-      "items": [
-        {
-          "title": "O dronă rusească Geran-2/4 a lovit o substație electrică din districtul Șevcenkivski al orașului Harkov în această dimineață.",
-          "link": "https://t.me/AMK_Mapping/42815",
-          "source": "AMK Mapping",
-          "date": "2026-12-30T11:13:30+00:00"
-        }
-      ],
-      "id": "t20"
-    },
-    {
-      "title": "Viața după Vučić – un profesor de chimie care promite să curețe statul",
-      "summary": "După ani de discuții blocate privind aderarea la UE, Radomir Saičić afirmă că va considera un eșec personal dacă Serbia nu va înregistra progrese semnificative în direcția aderării în timpul mandatului său de cinci ani.",
-      "date": "2026-12-30T11:02:12+00:00",
-      "sources": [
-        "EUobserver"
-      ],
-      "items": [
-        {
-          "title": "Viața după Vučić – un profesor de chimie care promite să curețe statul",
-          "link": "https://euobserver.com/261979/life-after-vucic-a-chemistry-professor-who-promises-to-clean-up-the-state/",
-          "source": "EUobserver",
-          "date": "2026-12-30T11:02:12+00:00"
-        }
-      ],
-      "id": "t21"
-    },
-    {
-      "title": "Un nou mod de a strânge bani pentru pensie, cu avantaje fiscale. ASF a aprobat regulile: cum funcționează și ce riscuri implică",
-      "summary": "Românii vor avea la dispoziție, din 2027, un nou instrument financiar prin care să acumuleze bani pentru bătrânețe, beneficiind de facilități fiscale.",
-      "date": "2026-12-30T10:39:36+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Un nou mod de a strânge bani pentru pensie, cu avantaje fiscale. ASF a aprobat regulile: cum funcționează și ce riscuri implică",
-          "link": "https://hotnews.ro/un-nou-mod-de-a-strange-bani-pentru-pensie-cu-avantaje-fiscale-asf-a-aprobat-regulile-cum-functioneaza-si-ce-riscuri-implica-2445579",
-          "source": "HotNews.ro",
-          "date": "2026-12-30T10:39:36+00:00"
-        }
-      ],
-      "id": "t22"
-    },
-    {
-      "title": "STUDIU: Patru din zece organizaţii permit agenţilor AI să ia decizii importante de afaceri",
-      "summary": "Peste 40% dintre organizaţiile participante la un studiu privind utilizarea agenţilor de inteligenţă artificială (AI) permit acestora să ia sau să aprobe decizii importante de afaceri, inclusiv iniţierea tranzacţiilor financiare şi semnarea contractelor, în condiţiile în care doar 6% dintre organizaţiile chestionate di…",
-      "date": "2026-12-30T10:33:22+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "STUDIU: Patru din zece organizaţii permit agenţilor AI să ia decizii importante de afaceri",
-          "link": "https://www.g4media.ro/studiu-patru-din-zece-organizatii-permit-agentilor-ai-sa-ia-decizii-importante-de-afaceri.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-30T10:33:22+00:00"
-        }
-      ],
-      "id": "t23"
-    },
-    {
-      "title": "20 de ani de la aderarea României și Bulgariei la Uniunea Europeană. Mesajul Ursulei von der Leyen pentru români",
-      "summary": "La 1 ianuarie 2027 se împlinesc 20 de ani de la aderarea României și Bulgariei la Uniunea Europeană. Președinta Comisiei Europene, Ursula von der Leyen, a transmis, miercuri, un mesaj video pentru români.",
-      "date": "2026-12-30T10:27:09+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "20 de ani de la aderarea României și Bulgariei la Uniunea Europeană. Mesajul Ursulei von der Leyen pentru români",
-          "link": "https://www.g4media.ro/20-de-ani-de-la-aderarea-romaniei-si-bulgariei-la-uniunea-europeana-mesajul-ursulei-von-der-leyen-pentru-romani.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-30T10:27:09+00:00"
-        }
-      ],
-      "id": "t24"
-    },
-    {
-      "title": "Atac rusesc cu rachete balistice asupra Kievului, înaintea armistițiului de Anul Nou. Mai multe explozii au zguduit capitala Ucrainei",
-      "summary": "Rusia a lansat un atac cu rachete balistice asupra Kievului în noaptea de marți spre miercuri, lovind o clădire de servicii sociale și rănind trei persoane, cu câteva ore înainte de intrarea în vigoare a armistițiului de Anul Nou.",
-      "date": "2026-12-30T00:54:31+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Atac rusesc cu rachete balistice asupra Kievului, înaintea armistițiului de Anul Nou. Mai multe explozii au zguduit capitala Ucrainei",
-          "link": "https://www.mediafax.ro/externe/atac-rusesc-cu-rachete-balistice-asupra-kievului-inaintea-armistitiului-de-anul-nou-mai-multe-explozii-au-zguduit-capitala-ucrainei-23867403",
-          "source": "Mediafax",
-          "date": "2026-12-30T00:54:31+00:00"
-        }
-      ],
-      "id": "t25"
-    },
-    {
-      "title": "✈În aer se află 5 aeronave Tu-22M3 de pe aerodromul „Olenia”.",
-      "summary": "✈În aer se află 5 aeronave Tu-22M3 de pe aerodromul „Olenya”. În cazul unei amenințări cu rachete și al lansărilor de rachete, vom oferi informații suplimentare. Nu ignorați alarmele de raid aerian!",
-      "date": "2026-12-29T23:24:57+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "✈În aer se află 5 aeronave Tu-22M3 de pe aerodromul „Olenia”.",
-          "link": "https://t.me/kpszsu/108768",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-29T23:24:57+00:00"
-        }
-      ],
-      "id": "t26"
-    },
-    {
-      "title": "Russia attacks Kyiv with ballistic missiles, strikes building",
-      "summary": "Russia targeted Kyiv in a ballistic missile attack, striking a social services building overnight on Dec. 30, authorities reported.",
-      "date": "2026-12-29T23:18:46+00:00",
-      "sources": [
-        "Kyiv Independent"
-      ],
-      "items": [
-        {
-          "title": "Russia attacks Kyiv with ballistic missiles, strikes building",
-          "link": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
-          "source": "Kyiv Independent",
-          "date": "2026-12-29T23:18:46+00:00"
-        }
-      ],
-      "id": "t27"
-    },
-    {
-      "title": "* Acestea sunt doar rachetele pregătite pentru acest atac de acum câteva zile. Cele pe care le-am menționat în această postare.",
-      "summary": "* Acestea sunt doar rachetele pregătite pentru acest atac de acum câteva zile. Cele pe care le-am menționat în această postare. Ar putea fi lansate peste 8 rachete suplimentare, care au fost alocate recent atacului.",
-      "date": "2026-12-29T23:15:20+00:00",
-      "sources": [
-        "AMK Mapping"
-      ],
-      "items": [
-        {
-          "title": "* Acestea sunt doar rachetele pregătite pentru acest atac de acum câteva zile. Cele pe care le-am menționat în această postare.",
-          "link": "https://t.me/AMK_Mapping/42768",
-          "source": "AMK Mapping",
-          "date": "2026-12-29T23:15:20+00:00"
-        }
-      ],
-      "id": "t28"
-    },
-    {
-      "title": "Comandant ucrainean: Dependența de Starlink este „un semnal de alarmă important” pentru Ucraina",
-      "summary": "Comandantul Forțelor pentru Sisteme Fără Pilot ale armatei ucrainene a avertizat că dependența țării de serviciul de internet prin satelit Starlink, operat de compania SpaceX a lui Elon Musk, evidențiază riscurile utilizării unei tehnologii controlate de companii private, persoane fizice sau alte state.",
-      "date": "2026-12-29T22:57:49+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Comandant ucrainean: Dependența de Starlink este „un semnal de alarmă important” pentru Ucraina",
-          "link": "https://www.mediafax.ro/externe/comandant-ucrainean-dependenta-de-starlink-este-un-semnal-de-alarma-important-pentru-ucraina-23867391",
-          "source": "Mediafax",
-          "date": "2026-12-29T22:57:49+00:00"
-        }
-      ],
-      "id": "t29"
-    },
-    {
-      "title": "🕊️🇺🇦 Today, December 30, at 23:01 Kyiv time, the second ceasefire period begins.",
-      "summary": "🕊️🇺🇦 Astăzi, 30 decembrie, la ora 23:01, ora Kievului, începe a doua perioadă de încetare a focului. Acesta va fi în vigoare: ▪️ De Anul Nou: de la ora 23:01 pe 30 decembrie 2026 până la ora 23:01 pe 1 ianuarie 2027. ▪️ De Crăciun (pe stil vechi): de la ora 23:01 pe 5 ianuarie până la ora 23:01 pe 7 ianuarie 2027.",
-      "date": "2026-12-30T19:02:43+00:00",
-      "sources": [
-        "Warriors Ukrainian"
-      ],
-      "items": [
-        {
-          "title": "🕊️🇺🇦 Today, December 30, at 23:01 Kyiv time, the second ceasefire period begins.",
-          "link": "https://t.me/warriorsukrainian/138570",
-          "source": "Warriors Ukrainian",
-          "date": "2026-12-30T19:02:43+00:00"
-        }
-      ],
-      "id": "t30"
-    },
-    {
-      "title": "Trump signs bill banning prediction market wagers on death, military actions",
-      "summary": "Luni, președintele Trump a semnat un proiect de lege care interzice piețelor de pariuri să permită pariuri pe decese, războaie și acțiuni militare ale SUA.",
-      "date": "2026-12-30T19:02:42+00:00",
-      "sources": [
-        "The Hill"
-      ],
-      "items": [
-        {
-          "title": "Trump signs bill banning prediction market wagers on death, military actions",
-          "link": "https://thehill.com/policy/technology/6308462-death-bets-act-prediction-market-wagers/",
-          "source": "The Hill",
-          "date": "2026-12-30T19:02:42+00:00"
-        }
-      ],
-      "id": "t31"
-    },
-    {
-      "title": "Cazurile de violență domestică în 2026 au crescut cu 30%. O femeie însărcinată, atacată cu pumnii și picioarele de fostul partener, în București",
-      "summary": "Un bărbat de 38 de ani din București a fost arestat preventiv miercuri, fiind acuzat că și-a bătut și tâlhărit fosta parteneră, o femeie însărcinată în opt săptămâni, au precizat oficialii Parchetului de pe lângă Judecătoria Sectorului 5. Victima a ajuns la spital. HotNews a discutat cu un procuror.",
-      "date": "2026-12-30T19:00:37+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Cazurile de violență domestică în 2026 au crescut cu 30%. O femeie însărcinată, atacată cu pumnii și picioarele de fostul partener, în București",
-          "link": "https://hotnews.ro/cazurile-de-violenta-domestica-in-2026-au-crescut-cu-30-o-femeie-insarcinata-atacata-cu-pumnii-si-picioarele-de-fostul-partener-in-bucuresti-2445898",
-          "source": "HotNews.ro",
-          "date": "2026-12-30T19:00:37+00:00"
-        }
-      ],
-      "id": "t32"
-    },
-    {
-      "title": "Death toll in Ukrainian attack on Lgov rises to 18",
-      "summary": "Printre ei se află o fetiță de patru ani și mama ei",
-      "date": "2026-12-30T18:57:54+00:00",
-      "sources": [
-        "TASS (EN)"
-      ],
-      "items": [
-        {
-          "title": "Death toll in Ukrainian attack on Lgov rises to 18",
-          "link": "https://tass.com/politics/2243709",
-          "source": "TASS (EN)",
-          "date": "2026-12-30T18:57:54+00:00"
-        }
-      ],
-      "id": "t33"
-    },
-    {
-      "title": "🇺🇦 New Year shopping in Kiev",
-      "summary": "🇺🇦 New Year shopping in Kiev 🔴@DDGeopolitics",
-      "date": "2026-12-30T18:53:58+00:00",
-      "sources": [
-        "DD Geopolitics"
-      ],
-      "items": [
-        {
-          "title": "🇺🇦 New Year shopping in Kiev",
-          "link": "https://t.me/DDGeopolitics/203705",
-          "source": "DD Geopolitics",
-          "date": "2026-12-30T18:53:58+00:00"
-        }
-      ],
-      "id": "t34"
-    },
-    {
-      "title": "Accesul în tramvai se va face ca la metrou: unde vor fi montați turnicheții. „Am discutat majorarea tarifului de călătorie”, anunță administratorul STB",
-      "summary": "Validarea biletelor s-ar putea face de anul viitor înainte de urcarea în tramvai, a declarat miercuri Remus Borza, administratorul judiciar al STB.",
-      "date": "2026-12-30T18:52:20+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Accesul în tramvai se va face ca la metrou: unde vor fi montați turnicheții. „Am discutat majorarea tarifului de călătorie”, anunță administratorul STB",
-          "link": "https://hotnews.ro/accesul-in-tramvai-se-va-face-ca-la-metrou-unde-vor-fi-montati-turnichetii-am-discutat-majorarea-tarifului-de-calatorie-anunta-administratorul-stb-2445987",
-          "source": "HotNews.ro",
-          "date": "2026-12-30T18:52:20+00:00"
-        }
-      ],
-      "id": "t35"
-    },
-    {
-      "title": "Creșterea cazurilor de gripă și viroze: Ministrul Sănătății susține că sistemul medical poate gestiona afluxul de pacienți / „Nu suntem într-o situație de criză medicală”",
-      "summary": "Sănătăţii, Alexandru Rogobete, a făcut un apel la calm, miercuri, în contextul creşterii numărului de viroze respiratorii şi gripe, menţionând că nu este o situaţie „excepţională”, acest lucru întâmplându-se în fiecare an în această perioadă, relatează Agerpres.",
-      "date": "2026-12-30T18:51:29+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Creșterea cazurilor de gripă și viroze: Ministrul Sănătății susține că sistemul medical poate gestiona afluxul de pacienți / „Nu suntem într-o situație de criză medicală”",
-          "link": "https://www.g4media.ro/cresterea-cazurilor-de-gripa-si-viroze-ministrul-sanatatii-sustine-ca-sistemul-medical-poate-gestiona-afluxul-de-pacienti-nu-suntem-intr-o-situatie-de-criza-medicala.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-30T18:51:29+00:00"
-        }
-      ],
-      "id": "t36"
-    },
-    {
-      "title": "Analiză: Vance și Rubio merg pe sârmă în ceea ce privește alegerile din 2028, după atacul din Cuba",
-      "summary": "Cei doi potențiali candidați la președinție trebuie să găsească un echilibru între ambițiile lui Trump de a-și consolida moștenirea și nemulțumirea bazei republicane.",
-      "date": "2026-12-30T18:49:24+00:00",
-      "sources": [
-        "BBC News – World"
-      ],
-      "items": [
-        {
-          "title": "Analiză: Vance și Rubio merg pe sârmă în ceea ce privește alegerile din 2028, după atacul din Cuba",
-          "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "date": "2026-12-30T18:49:24+00:00"
-        }
-      ],
-      "id": "t37"
-    },
-    {
-      "title": "Serviciile de informații americane estimează că regimul cubanez rămâne ferm înrădăcinat, în ciuda presiunilor exercitate de mai bine de un a",
-      "summary": "Serviciile de informații americane estimează că regimul cubanez rămâne ferm înrădăcinat, în ciuda presiunilor exercitate de mai bine de un an de către administrația Trump.",
-      "date": "2026-12-30T18:47:36+00:00",
-      "sources": [
-        "Sputnic necenzurat TG"
-      ],
-      "items": [
-        {
-          "title": "Serviciile de informații americane estimează că regimul cubanez rămâne ferm înrădăcinat, în ciuda presiunilor exercitate de mai bine de un a",
-          "link": "https://t.me/sputnecenzurat/81775",
-          "source": "Sputnic necenzurat TG",
-          "date": "2026-12-30T18:47:36+00:00"
-        }
-      ],
-      "id": "t38"
-    },
-    {
-      "title": "People may still be buried under rubble following Ukrainian strike on Lgov — governor",
-      "summary": "Salvatorii continuă să îndepărteze dărâmăturile, a declarat Alexander Khinshtein.",
-      "date": "2026-12-30T18:39:53+00:00",
-      "sources": [
-        "TASS (EN)"
-      ],
-      "items": [
-        {
-          "title": "People may still be buried under rubble following Ukrainian strike on Lgov — governor",
-          "link": "https://tass.com/politics/2243703",
-          "source": "TASS (EN)",
-          "date": "2026-12-30T18:39:53+00:00"
-        }
-      ],
-      "id": "t39"
-    },
-    {
-      "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
-      "summary": "2026 war ein wechselhaftes Jahr an der Börse. Rekordhochs trafen auf geopolitische Schocks, Inflations- und Zinsängste. Die KI-Branche erlebte ein Wechselbad der Gefühle. Von Till Bücker.",
-      "date": "2026-12-30T18:37:32+00:00",
-      "sources": [
-        "Tagesschau (DE)"
-      ],
-      "items": [
-        {
-          "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
-          "source": "Tagesschau (DE)",
-          "date": "2026-12-30T18:37:32+00:00"
-        }
-      ],
-      "id": "t40"
-    },
-    {
-      "title": "O bancnotă comemorativă românească de 100 de lei câștigă premiul I la o competiție internațională",
-      "summary": "Bancnota de 100 de lei dedicată lui Eugeniu Carada, fondatorul BNR, a câștigat titlul de „Cea mai bună bancnotă comemorativă a anului 2026”, într-o competiție organizată de International Bank Note Society (IBNS), prin filiala sa, Mosaic.",
-      "date": "2026-12-30T18:36:15+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "O bancnotă comemorativă românească de 100 de lei câștigă premiul I la o competiție internațională",
-          "link": "https://www.mediafax.ro/social/o-bancnota-comemorativa-romaneasca-de-100-de-lei-castiga-premiul-i-la-o-competitie-internationala-23867868",
-          "source": "Mediafax",
-          "date": "2026-12-30T18:36:15+00:00"
-        }
-      ],
-      "id": "t41"
-    },
-    {
-      "title": "Snap schließt Vergleich im Jugendschutz-Streit in den USA",
-      "summary": "Der App Snapchat wird vorgeworfen, junge Nutzer süchtig zu machen. Jetzt will der Betreiber Snap bis zu eine halbe Milliarde Dollar zahlen, um Klagen in den USA beizulegen. Zudem soll es neue Regeln für die Nutzung der App geben.",
-      "date": "2026-12-30T18:35:56+00:00",
-      "sources": [
-        "Tagesschau (DE)"
-      ],
-      "items": [
-        {
-          "title": "Snap schließt Vergleich im Jugendschutz-Streit in den USA",
-          "link": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html",
-          "source": "Tagesschau (DE)",
-          "date": "2026-12-30T18:35:56+00:00"
-        }
-      ],
-      "id": "t42"
-    },
-    {
-      "title": "Ultima ședință de Guvern din 2026. Luca Niculescu: „A fost un an complicat, dar pe care îl terminăm cu perspective mai bune”",
-      "summary": "Guvernul s-a reunit miercuri, 30 decembrie, începând cu ora 16:30, în a treia ședință din această săptămână și ultima din acest an.",
-      "date": "2026-12-30T18:35:48+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Ultima ședință de Guvern din 2026. Luca Niculescu: „A fost un an complicat, dar pe care îl terminăm cu perspective mai bune”",
-          "link": "https://www.digi24.ro/stiri/guvernul-s-a-reunit-miercuri-pentru-a-treia-sedinta-din-aceasta-saptamana-sunt-asteptate-declaratii-la-final-4100411",
-          "source": "Digi24",
-          "date": "2026-12-30T18:35:48+00:00"
-        }
-      ],
-      "id": "t43"
-    },
-    {
-      "title": "Plane en route from Luxembourg to US returns to departure point due to emergency",
-      "summary": "Sursa a menționat că decizia privind posibilitatea continuării zborului către destinație este luată de specialiști din cadrul serviciilor operaționale și tehnice, precum și de către compania transportatoare.",
-      "date": "2026-12-30T18:34:14+00:00",
-      "sources": [
-        "TASS (EN)"
-      ],
-      "items": [
-        {
-          "title": "Plane en route from Luxembourg to US returns to departure point due to emergency",
-          "link": "https://tass.com/world/2243701",
-          "source": "TASS (EN)",
-          "date": "2026-12-30T18:34:14+00:00"
-        }
-      ],
-      "id": "t44"
-    },
-    {
-      "title": "Scott Jennings: Cuba operation ‘is clearly Marco Rubio’s portfolio’",
-      "summary": "Comentatorul conservator Scott Jennings a considerat operațiunea militară a SUA împotriva Cubei o completare evidentă a „portofoliului” secretarului de stat Marco Rubio. „Acesta este în mod clar portofoliul lui Marco Rubio.",
-      "date": "2026-12-30T18:33:59+00:00",
-      "sources": [
-        "The Hill"
-      ],
-      "items": [
-        {
-          "title": "Scott Jennings: Cuba operation ‘is clearly Marco Rubio’s portfolio’",
-          "link": "https://thehill.com/homenews/administration/6308398-rubio-cuba-strikes-gop-race/",
-          "source": "The Hill",
-          "date": "2026-12-30T18:33:59+00:00"
-        }
-      ],
-      "id": "t45"
-    },
-    {
-      "title": "🏍 UAV cu reacție spre Berezan dinspre nord în regiunea Kiev.",
-      "summary": "🏍 UAV cu reacție spre Berezan dinspre nordul regiunii Kiev.",
-      "date": "2026-12-30T18:33:11+00:00",
-      "sources": [
-        "Forțele Aeriene ale Ucrainei"
-      ],
-      "items": [
-        {
-          "title": "🏍 UAV cu reacție spre Berezan dinspre nord în regiunea Kiev.",
-          "link": "https://t.me/kpszsu/109090",
-          "source": "Forțele Aeriene ale Ucrainei",
-          "date": "2026-12-30T18:33:11+00:00"
-        }
-      ],
-      "id": "t46"
-    },
-    {
-      "title": "Schauspielerin Gudrun Ritter im Alter von 90 Jahren gestorben",
-      "summary": "Die Berliner Theater- und Filmschauspielerin Gudrun Ritter ist im Alter von 90 Jahren gestorben. Bekannt wurde sie durch zahlreiche DEFA-Produktionen, nach der Wende konnte sie ihre Bühnen- und Filmkarriere nahtlos fortsetzen.",
-      "date": "2026-12-30T18:32:46+00:00",
-      "sources": [
-        "Tagesschau (DE)"
-      ],
-      "items": [
-        {
-          "title": "Schauspielerin Gudrun Ritter im Alter von 90 Jahren gestorben",
-          "link": "https://www.tagesschau.de/kultur/gudrun-ritter-gestorben-100.html",
-          "source": "Tagesschau (DE)",
-          "date": "2026-12-30T18:32:46+00:00"
-        }
-      ],
-      "id": "t47"
-    },
-    {
-      "title": "Oferte de Revelion în Cluj: De la intrarea de 50 de lei în club până la cine festive de 950 de lei de persoană",
-      "summary": "Clujenii care nu și-au făcut încă planuri pentru noaptea dintre ani au de unde alege, în funcție de buget și de atmosfera pe care o caută, anunță Actual de Cluj. În Cluj-Napoca sunt organizate petreceri în cluburi și restaurante, cine festive cu meniuri elaborate, dar și evenimente în aer liber, cu acces gratuit.",
-      "date": "2026-12-30T18:32:21+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Oferte de Revelion în Cluj: De la intrarea de 50 de lei în club până la cine festive de 950 de lei de persoană",
-          "link": "https://www.g4media.ro/oferte-de-revelion-in-cluj-de-la-intrarea-de-50-de-lei-in-club-pana-la-cine-festive-de-950-de-lei-de-persoana.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-30T18:32:21+00:00"
-        }
-      ],
-      "id": "t48"
-    },
-    {
-      "title": "UK family sentenced over 84 dogs kept in ‘filth and squalor’",
-      "summary": "Miercuri, o instanță din Regatul Unit a condamnat un soț și o soție la pedepse cu suspendare pentru infracțiuni împotriva bunăstării animalelor, după ce au ținut 84 de câini în condiții mizerabile.",
-      "date": "2026-12-30T18:32:01+00:00",
+      "title": "Why Japan’s drone build-up faces a shelf-life risk – and a warship dilemma",
+      "summary": "Deși Japonia are expertiza de producție necesară pentru a-și atinge obiectivul de a fabrica 80.000 de drone pe an până în 2030, analiștii spun că găsirea unui număr suficient de cumpărători pe timp de pace pentru a menține fabricile în funcțiune s-ar putea dovedi o problemă mult mai mare.",
+      "date": "2026-12-31T00:00:21+00:00",
       "sources": [
         "South China Morning Post – China"
       ],
       "items": [
         {
-          "title": "UK family sentenced over 84 dogs kept in ‘filth and squalor’",
-          "link": "https://www.scmp.com/news/world/europe/article/3379864/uk-family-sentenced-over-84-dogs-kept-filth-and-squalor",
+          "title": "Why Japan’s drone build-up faces a shelf-life risk – and a warship dilemma",
+          "link": "https://www.scmp.com/week-asia/politics/article/3379835/why-japans-drone-build-faces-shelf-life-risk-and-warship-dilemma",
           "source": "South China Morning Post – China",
-          "date": "2026-12-30T18:32:01+00:00"
+          "date": "2026-12-31T00:00:21+00:00"
         }
       ],
-      "id": "t49"
+      "id": "t2"
     },
     {
-      "title": "Court rules in favor of 90-year-old artist Ivan Marchuk's fight to protect rights to his work",
-      "summary": "Marchuk a intentat o acțiune în justiție după ce a descoperit că un acord din 2020 pe care el și asistenta sa de lungă durată l-au semnat, crezând că este o declarație de intenție fără caracter obligatoriu, ar putea acorda trei persoane drepturi extinse de a utiliza reproduceri ale operelor sale de artă timp de 100 de…",
-      "date": "2026-12-30T18:31:20+00:00",
+      "title": "Cum blochează un aliat NATO atacurile hackerilor ruși. Avertismentul transmis SUA",
+      "summary": "Letonia a respins sute de atacuri asupra site-urilor sale în ultimele luni, unele atribuite hackerilor ruși, fără ca acestea să provoace breșe de securitate. Autoritățile de la Riga își consolidează apărarea cibernetică și cooperarea cu aliații NATO.",
+      "date": "2026-12-30T22:06:54+00:00",
       "sources": [
-        "Kyiv Independent"
+        "Mediafax"
       ],
       "items": [
         {
-          "title": "Court rules in favor of 90-year-old artist Ivan Marchuk's fight to protect rights to his work",
-          "link": "https://kyivindependent.com/court-rules-in-favor-of-90-year-old-artist-ivan-marchuks-fight-to-protect-rights-to-his-work/",
-          "source": "Kyiv Independent",
-          "date": "2026-12-30T18:31:20+00:00"
+          "title": "Cum blochează un aliat NATO atacurile hackerilor ruși. Avertismentul transmis SUA",
+          "link": "https://www.mediafax.ro/externe/cum-blocheaza-un-aliat-nato-atacurile-hackerilor-rusi-avertismentul-transmis-sua-23867903",
+          "source": "Mediafax",
+          "date": "2026-12-30T22:06:54+00:00"
         }
       ],
-      "id": "t50"
+      "id": "t3"
     },
     {
-      "title": "AUR răspunde criticilor primite pentru plângerile împotriva unor formatori de opinie: „Cine v-a dat dreptul să umiliți milioane de români?”",
-      "summary": "Deputata AUR Laura Gherasim a reacționat la criticile primite de partid pentru plângerile penale pe care le-a depus la Parchetul General împotriva mai multor persoane publice, pe care le acuză de incitare la ură, violență sau discriminare.",
-      "date": "2026-12-30T18:30:56+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "AUR răspunde criticilor primite pentru plângerile împotriva unor formatori de opinie: „Cine v-a dat dreptul să umiliți milioane de români?”",
-          "link": "https://hotnews.ro/aur-raspunde-criticilor-primite-pentru-plangerile-impotriva-unor-formatori-de-opinie-cine-v-a-dat-dreptul-sa-umiliti-milioane-de-romani-2445978",
-          "source": "HotNews.ro",
-          "date": "2026-12-30T18:30:56+00:00"
-        }
-      ],
-      "id": "t51"
-    },
-    {
-      "title": "Rio de Janeiro faces power cuts amid heatwave ahead of New Year",
-      "summary": "Mai multe cartiere ale orașului brazilian se confruntă cu întreruperi de curent care durează ore întregi – inclusiv Leme și Copacabana – iar comercianții raportează pierderi importante, chiar în momentul în care orașul se umple de oameni pentru Anul Nou.",
-      "date": "2026-12-30T18:30:08+00:00",
-      "sources": [
-        "Euronews"
-      ],
-      "items": [
-        {
-          "title": "Rio de Janeiro faces power cuts amid heatwave ahead of New Year",
-          "link": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year",
-          "source": "Euronews",
-          "date": "2026-12-30T18:30:08+00:00"
-        }
-      ],
-      "id": "t52"
-    },
-    {
-      "title": "Singapore se confruntă cu un val de atacuri cibernetice, în timp ce un furnizor de tratamente împotriva HIV dezvăluie o cerere de răscumpărare",
-      "summary": "O organizație nonprofit din Singapore care oferă servicii de prevenire și tratament al HIV a declarat marți că a primit o cerere de răscumpărare de la un hacker care pretinde că a spart sistemul său de înregistrare a testelor, cel mai recent dintr-o serie de incidente cibernetice care afectează țara.",
-      "date": "2026-12-30T18:30:00+00:00",
-      "sources": [
-        "The Record (cyber)"
-      ],
-      "items": [
-        {
-          "title": "Singapore se confruntă cu un val de atacuri cibernetice, în timp ce un furnizor de tratamente împotriva HIV dezvăluie o cerere de răscumpărare",
-          "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
-          "source": "The Record (cyber)",
-          "date": "2026-12-30T18:30:00+00:00"
-        }
-      ],
-      "id": "t53"
-    },
-    {
-      "title": "Adolescenta de 16 ani, reținută în cazul mașinilor incendiate în parcările unor blocuri din Ploiești",
-      "summary": "O adolescentă de 16 ani a fost reținută pentru 24 de ore, fiind suspectată că ar fi incendiat mai multe mașini în parcările unor blocuri din Ploiești, în noaptea de marți spre miercuri, a anunțat Inspectoratul de Poliție Județean (IPJ) Prahova. Șase autovehicule au fost afectate.",
-      "date": "2026-12-30T18:29:22+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Adolescenta de 16 ani, reținută în cazul mașinilor incendiate în parcările unor blocuri din Ploiești",
-          "link": "https://www.digi24.ro/stiri/actualitate/justitie/adolescenta-de-16-ani-retinuta-in-cazul-masinilor-incendiate-in-parcarile-unor-blocuri-din-ploiesti-4100803",
-          "source": "Digi24",
-          "date": "2026-12-30T18:29:22+00:00"
-        }
-      ],
-      "id": "t54"
-    },
-    {
-      "title": "Noi reguli la interviurile de angajare. Ce s-ar putea schimba pentru românii care își caută un loc de muncă",
-      "summary": "Salariul nu va mai fi un secret la angajare. Camera Deputaților a adoptat legea transparenței salariale care obligă angajatorii să le spună candidaților salariul sau intervalul salarial al postului. De asemenea, nu mai au voie să-i întrebe cât câștigă în prezent.",
-      "date": "2026-12-30T18:24:53+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Noi reguli la interviurile de angajare. Ce s-ar putea schimba pentru românii care își caută un loc de muncă",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/noi-reguli-la-interviurile-de-angajare-ce-s-ar-putea-schimba-pentru-romanii-care-isi-cauta-un-loc-de-munca-4100769",
-          "source": "Digi24",
-          "date": "2026-12-30T18:24:53+00:00"
-        }
-      ],
-      "id": "t55"
-    },
-    {
-      "title": "Gucci-Chefs sprechen abfällig über Kundschaft",
-      "summary": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her. Ein geleaktes Video kursiert im Internet, und auch die Börse reagiert.",
-      "date": "2026-12-30T18:21:58+00:00",
+      "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+      "summary": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer.",
+      "date": "2026-12-31T00:03:17+00:00",
       "sources": [
         "Tagesschau (DE)"
       ],
       "items": [
         {
-          "title": "Gucci-Chefs sprechen abfällig über Kundschaft",
-          "link": "https://www.tagesschau.de/wirtschaft/unternehmen/gucci-lucademeo-100.html",
+          "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+          "link": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
           "source": "Tagesschau (DE)",
-          "date": "2026-12-30T18:21:58+00:00"
+          "date": "2026-12-31T00:03:17+00:00"
         }
       ],
-      "id": "t56"
+      "id": "t4"
     },
     {
-      "title": "„Nu mâncăm ca să nu fim nevoiți să folosim toaleta”: Zeci de clădiri din orașul arctic rusesc sunt încă fără apă sau căldură în a noua zi de întrerupere a utilităților",
-      "summary": "Timp de nouă zile, echipele au încercat să repare daunele cauzate de o pană de utilități în Dudinka, un oraș din nordul ținutului Krasnoiarsk, Rusia. Aproximativ 1.000 de membri ai personalului de urgență lucrează în orașul arctic, iar criza a atras atenția autorităților federale și a Comitetului de Anchetă.",
-      "date": "2026-12-30T18:21:55+00:00",
+      "title": "Trump a informat oficial Congresul cu privire la atacurile din Cuba și a calificat atacul drept „limitat, măsurat, planificat”",
+      "summary": "Președintele Donald Trump a notificat oficial Congresul cu privire la acțiunea sa militară în Cuba, calificând atacurile aeriene asupra unui șantier naval din Havana drept „conforme cu responsabilitatea mea de a proteja americanii și interesele Statelor Unite atât pe plan intern, cât și în străinătate și în sprijinul s…",
+      "date": "2026-12-30T23:47:25+00:00",
       "sources": [
-        "Meduza (EN)"
+        "The Hindu – International"
       ],
       "items": [
         {
-          "title": "„Nu mâncăm ca să nu fim nevoiți să folosim toaleta”: Zeci de clădiri din orașul arctic rusesc sunt încă fără apă sau căldură în a noua zi de întrerupere a utilităților",
-          "link": "https://meduza.io/en/feature/2026/12/30/we-re-not-eating-so-we-don-t-have-to-use-the-toilet-dozens-of-buildings-in-russian-arctic-city-still-without-water-or-heat-on-day-nine-of-utility-outage",
-          "source": "Meduza (EN)",
-          "date": "2026-12-30T18:21:55+00:00"
+          "title": "Trump a informat oficial Congresul cu privire la atacurile din Cuba și a calificat atacul drept „limitat, măsurat, planificat”",
+          "link": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece",
+          "source": "The Hindu – International",
+          "date": "2026-12-30T23:47:25+00:00"
         }
       ],
-      "id": "t57"
+      "id": "t5"
     },
     {
-      "title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures",
-      "summary": "L’institution de la rue de Montpensier, saisie par le premier ministre et plusieurs parlementaires après l’adoption de ces textes par 49.3, à la fin de décembre, a retoqué plusieurs mesures sans toucher au cœur des deux textes.",
-      "date": "2026-12-30T18:20:48+00:00",
+      "title": "N. Korea to hold New Year's Eve celebration in Pyongyang",
+      "summary": "SEOUL, Dec. 31 (Yonhap) -- North Korea will hold a New Year's Eve celebration fe...",
+      "date": "2026-12-30T23:45:45+00:00",
+      "sources": [
+        "Yonhap (Coreea de Sud)"
+      ],
+      "items": [
+        {
+          "title": "N. Korea to hold New Year's Eve celebration in Pyongyang",
+          "link": "https://en.yna.co.kr/view/AEN20261231001200315",
+          "source": "Yonhap (Coreea de Sud)",
+          "date": "2026-12-30T23:45:45+00:00"
+        }
+      ],
+      "id": "t6"
+    },
+    {
+      "title": "DeSantis says ‘the worst Democrat’ would win over ‘your favorite Republican’ if presidential election held now",
+      "summary": "Guvernatorul Floridei, Ron DeSantis (R), care își încheie mandatul, a declarat că marca republicană se confruntă în prezent cu provocări, dar a prezis că democrații ar putea deveni nepopulari în următorii doi ani, înainte de alegerile prezidențiale din 2028.",
+      "date": "2026-12-30T23:40:13+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "DeSantis says ‘the worst Democrat’ would win over ‘your favorite Republican’ if presidential election held now",
+          "link": "https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/",
+          "source": "The Hill",
+          "date": "2026-12-30T23:40:13+00:00"
+        }
+      ],
+      "id": "t7"
+    },
+    {
+      "title": "Ukrainian army carries out 12 attacks on DPR territory in past day",
+      "summary": "Majoritatea atacurilor au fost raportate în zona Gorlovka",
+      "date": "2026-12-30T23:40:01+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Ukrainian army carries out 12 attacks on DPR territory in past day",
+          "link": "https://tass.com/politics/2243763",
+          "source": "TASS (EN)",
+          "date": "2026-12-30T23:40:01+00:00"
+        }
+      ],
+      "id": "t8"
+    },
+    {
+      "title": "O țară mică din Asia ar putea deveni prima din lume care introduce taxiurile zburătoare pentru turiști",
+      "summary": "O țară insulară din Asia ar putea deveni prima din lume care permite turiștilor să viziteze obiective turistice cu taxiuri aeriene autonome, după ce autoritățile au acordat unei companii chineze primul certificat de operator aerian în afara Chinei.",
+      "date": "2026-12-30T23:38:12+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "O țară mică din Asia ar putea deveni prima din lume care introduce taxiurile zburătoare pentru turiști",
+          "link": "https://www.mediafax.ro/externe/o-tara-mica-din-asia-ar-putea-deveni-prima-din-lume-care-introduce-taxiurile-zburatoare-pentru-turisti-23867921",
+          "source": "Mediafax",
+          "date": "2026-12-30T23:38:12+00:00"
+        }
+      ],
+      "id": "t9"
+    },
+    {
+      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "summary": "Herzog le spune cetățenilor palestinieni din Israel că există „toleranță zero” față de rasism sub orice formă.",
+      "date": "2026-12-30T23:29:19+00:00",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "items": [
+        {
+          "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+          "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-30T23:29:19+00:00"
+        }
+      ],
+      "id": "t10"
+    },
+    {
+      "title": "Trump Blocks Somalis From Sending Money Home?",
+      "summary": "Președintele Trump a anunțat planurile de a interzice transferurile de numerar din SUA către Somalia, susținând, fără dovezi, că banii ajungeau la teroriști.",
+      "date": "2026-12-30T23:24:58+00:00",
+      "sources": [
+        "The New York Times – World"
+      ],
+      "items": [
+        {
+          "title": "Trump Blocks Somalis From Sending Money Home?",
+          "link": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-30T23:24:58+00:00"
+        }
+      ],
+      "id": "t11"
+    },
+    {
+      "title": "India sets up commission to redraw country's electoral map",
+      "summary": "Noua comisie are sarcina de a realiza o reformă electorală majoră, care ar extinde, de asemenea, parlamentul Indiei și ar deschide calea pentru mai multe femei parlamentare. Însă partidele de opoziție se tem că această măsură va aduce beneficii partidului aflat la guvernare, BJP.",
+      "date": "2026-12-30T23:19:00+00:00",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "items": [
+        {
+          "title": "India sets up commission to redraw country's electoral map",
+          "link": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "date": "2026-12-30T23:19:00+00:00"
+        }
+      ],
+      "id": "t12"
+    },
+    {
+      "title": "Filmele indiene „liniștite” care și-au lăsat amprenta în 2026",
+      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+      "date": "2026-12-30T23:17:53+00:00",
+      "sources": [
+        "BBC News – World"
+      ],
+      "items": [
+        {
+          "title": "Filmele indiene „liniștite” care și-au lăsat amprenta în 2026",
+          "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2026-12-30T23:17:53+00:00"
+        }
+      ],
+      "id": "t13"
+    },
+    {
+      "title": "Leverkusen building collapse: crews clear debris after eight killed",
+      "summary": "Lucrătorii de urgență îndepărtează dărâmăturile dintr-un bloc de locuințe prăbușit, unde opt persoane au fost ucise, în Leverkusen, Germania, pe 30 decembrie 2026.",
+      "date": "2026-12-30T23:14:59+00:00",
+      "sources": [
+        "Euronews"
+      ],
+      "items": [
+        {
+          "title": "Leverkusen building collapse: crews clear debris after eight killed",
+          "link": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed",
+          "source": "Euronews",
+          "date": "2026-12-30T23:14:59+00:00"
+        }
+      ],
+      "id": "t14"
+    },
+    {
+      "title": "Anthropic a blocat accesul companiilor lui Elon Musk la Claude. Ce ar fi făcut inginerii SpaceX și Tesla pe ascuns",
+      "summary": "SpaceX și Tesla au pierdut temporar accesul la modelele de inteligență artificială ale companiei Anthropic, după ce mai mulți ingineri ai firmelor lui Elon Musk le-ar fi folosit timp de peste un an pentru a antrena chatbotul Grok, potrivit unei investigații a publicației The New York Times.",
+      "date": "2026-12-30T23:12:01+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Anthropic a blocat accesul companiilor lui Elon Musk la Claude. Ce ar fi făcut inginerii SpaceX și Tesla pe ascuns",
+          "link": "https://www.mediafax.ro/externe/anthropic-a-blocat-accesul-companiilor-lui-elon-musk-la-claude-ce-ar-fi-facut-inginerii-spacex-si-tesla-pe-ascuns-23867915",
+          "source": "Mediafax",
+          "date": "2026-12-30T23:12:01+00:00"
+        }
+      ],
+      "id": "t15"
+    },
+    {
+      "title": "Disidenții cubanezi și grupurile pentru drepturile omului spun că guvernul ia măsuri represive",
+      "summary": "Președintele Cubei afirmă că țara sa nu va „îngenunchea în fața imperiului”, în timp ce președintele Trump afirmă că SUA nu au terminat cu Cuba și că națiunea comunistă „va fi liberă în curând”.",
+      "date": "2026-12-30T23:11:23+00:00",
+      "sources": [
+        "NPR – World"
+      ],
+      "items": [
+        {
+          "title": "Disidenții cubanezi și grupurile pentru drepturile omului spun că guvernul ia măsuri represive",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
+          "source": "NPR – World",
+          "date": "2026-12-30T23:11:23+00:00"
+        }
+      ],
+      "id": "t16"
+    },
+    {
+      "title": "👀 Lgov (regiunea Kursk): printre răniții grav se numără comandantul batalionului „Vaha” al forțelor speciale „Akhmat”, cunoscut sub numele de cod",
+      "summary": "👀 Lgov (regiunea Kursk): printre răniții grav se numără comandantul batalionului „Vaha” al forțelor speciale „Akhmat”, cunoscut sub numele de cod „Cherkes”",
+      "date": "2026-12-30T22:49:42+00:00",
+      "sources": [
+        "Warriors Ukrainian"
+      ],
+      "items": [
+        {
+          "title": "👀 Lgov (regiunea Kursk): printre răniții grav se numără comandantul batalionului „Vaha” al forțelor speciale „Akhmat”, cunoscut sub numele de cod",
+          "link": "https://t.me/warriorsukrainian/138589",
+          "source": "Warriors Ukrainian",
+          "date": "2026-12-30T22:49:42+00:00"
+        }
+      ],
+      "id": "t17"
+    },
+    {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "summary": "Guvernul SUA avertizează că descoperirile matematice făcute de laboratoarele de IA pun în pericol unii algoritmi de criptare utilizați pe scară largă, inclusiv criptografia pe curbă eliptică, care ajută la securizarea traficului web, a software-ului și a conectărilor la distanță. [...]",
+      "date": "2026-12-30T22:47:28+00:00",
+      "sources": [
+        "BleepingComputer"
+      ],
+      "items": [
+        {
+          "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+          "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+          "source": "BleepingComputer",
+          "date": "2026-12-30T22:47:28+00:00"
+        }
+      ],
+      "id": "t18"
+    },
+    {
+      "title": "Administrația Trump analizează noi acțiuni militare împotriva Iranului și ar putea discuta și situația Cubei",
+      "summary": "Consilierii de securitate națională ai lui Donald Trump s-au reunit miercuri la Mar-a-Lago pentru a discuta următorii pași în privința Iranului, inclusiv posibile noi acțiuni militare. Situația Cubei ar putea fi, de asemenea, pe agenda întâlnirii.",
+      "date": "2026-12-30T22:43:34+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Administrația Trump analizează noi acțiuni militare împotriva Iranului și ar putea discuta și situația Cubei",
+          "link": "https://www.mediafax.ro/externe/administratia-trump-analizeaza-noi-actiuni-militare-impotriva-iranului-si-ar-putea-discuta-si-situatia-cubei-23867908",
+          "source": "Mediafax",
+          "date": "2026-12-30T22:43:34+00:00"
+        }
+      ],
+      "id": "t19"
+    },
+    {
+      "title": "Paula Jacques, les livres, la radio et l’Egypte au cœur",
+      "summary": "Elle avait obtenu le prix Femina en 1991 pour son roman « Deborah et les anges dissipés ». Elle est morte le 29 décembre à l’âge de 77 ans.",
+      "date": "2026-12-30T22:42:55+00:00",
       "sources": [
         "Le Monde"
       ],
       "items": [
         {
-          "title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
+          "title": "Paula Jacques, les livres, la radio et l’Egypte au cœur",
+          "link": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html",
           "source": "Le Monde",
-          "date": "2026-12-30T18:20:48+00:00"
+          "date": "2026-12-30T22:42:55+00:00"
         }
       ],
-      "id": "t58"
+      "id": "t20"
     },
     {
-      "title": "Un fenomen El Nino de intensitate record face ravagii. Meteorologii avertizează că 2027 ar putea fi cel mai călduros an din istorie",
-      "summary": "Temperatura medie globală a depășit din nou cu peste 2°C nivelul din perioada preindustrială, în contextul în care actualul episod El Niño, de o intensitate record, nu dă semne de slăbire.",
-      "date": "2026-12-30T18:20:22+00:00",
+      "title": "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40",
+      "summary": "Khinshtein a raportat, de asemenea, avarierea a cinci blocuri de locuințe și a unei case particulare. Echipele de intervenție în situații de urgență au continuat să îndepărteze dărâmăturile, iar autoritățile regionale au avertizat că ar putea fi prinse sub acestea și mai multe persoane.",
+      "date": "2026-12-30T22:25:54+00:00",
       "sources": [
-        "Digi24"
+        "Kyiv Independent"
       ],
       "items": [
         {
-          "title": "Un fenomen El Nino de intensitate record face ravagii. Meteorologii avertizează că 2027 ar putea fi cel mai călduros an din istorie",
-          "link": "https://www.digi24.ro/stiri/sci-tech/natura-si-mediu/un-fenomen-el-nino-de-intensitate-record-face-ravagii-meteorologii-avertizeaza-ca-2027-ar-putea-fi-cel-mai-calduros-an-din-istorie-4100755",
-          "source": "Digi24",
-          "date": "2026-12-30T18:20:22+00:00"
+          "title": "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40",
+          "link": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
+          "source": "Kyiv Independent",
+          "date": "2026-12-30T22:25:54+00:00"
         }
       ],
-      "id": "t59"
-    },
-    {
-      "title": "„Care e diferența dintre dumneavoastră și Bolojan?” / Angajații din Guvern îl acuză pe premierul Niculescu că menține austeritatea",
-      "summary": "Sindicatul Angajaților din Aparatul de Lucru al Guvernului (SAALG) a transmis o scrisoare deschisă premierului Luca Niculescu și conducerii PSD, în care îl acuză că a preluat și perpetuat măsurile de austeritate instituite de fostul prim-ministru Ilie Bolojan, în ciuda promisiunilor privind restabilirea puterii de cump…",
-      "date": "2026-12-30T18:17:39+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "„Care e diferența dintre dumneavoastră și Bolojan?” / Angajații din Guvern îl acuză pe premierul Niculescu că menține austeritatea",
-          "link": "https://www.g4media.ro/care-e-diferenta-dintre-dumneavoastra-si-bolojan-angajatii-din-guvern-il-acuza-pe-premierul-niculescu-ca-mentine-austeritatea.html",
-          "source": "G4Media.ro",
-          "date": "2026-12-30T18:17:39+00:00"
-        }
-      ],
-      "id": "t60"
+      "id": "t21"
     }
   ]
 }
