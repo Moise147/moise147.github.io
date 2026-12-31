@@ -1,8 +1,32 @@
 {
-  "generated": "2026-12-31T00:08:58.393075+00:00",
+  "generated": "2026-12-31T06:30:43.313558+00:00",
   "day": "2026-12-31",
-  "count": 21,
+  "count": 60,
   "topics": [
+    {
+      "title": "Donald Trump a semnat legea care interzice vânzarea mașinilor chinezești în SUA până în 2042",
+      "summary": "Președintele american Donald Trump a promulgat miercuri o lege care interzice producătorilor chinezi să vândă mașini în Statele Unite până cel puțin în 2042, pe fondul îngrijorărilor legate de securitatea națională și de protejarea locurilor de muncă din industria auto americană, a declarat un oficial de la Casa Albă p…",
+      "date": "2026-12-31T05:43:53+00:00",
+      "sources": [
+        "G4Media.ro",
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Donald Trump a semnat legea care interzice vânzarea mașinilor chinezești în SUA până în 2042",
+          "link": "https://www.g4media.ro/donald-trump-a-semnat-legea-care-interzice-vanzarea-masinilor-chinezesti-in-sua-pana-in-2042.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-31T05:43:53+00:00"
+        },
+        {
+          "title": "Donald Trump a semnat o lege care interzice mașinile chinezești pe piața din SUA",
+          "link": "https://hotnews.ro/donald-trump-a-semnat-o-lege-care-interzice-masinile-chinezesti-pe-piata-din-sua-2446109",
+          "source": "HotNews.ro",
+          "date": "2026-12-31T05:37:10+00:00"
+        }
+      ],
+      "id": "t1"
+    },
     {
       "title": "Zelenski, mesaj pentru Trump, în timp ce Kievul e în beznă: Cât își dorește Putin să încheie războiul se înțelege privind întunericul",
       "summary": "Volodimir Zelenski a respins iritat, miercuri, sugestia făcută mai devreme de Donald Trump care, după o nouă convorbire cu Vladimir Putin, a opta de anul acesta, a spus că are convingerea fermă că liderul de la Kremlin „doreşte să pună capăt războiului” din Ucraina, în condiţiile în care Moscova a bombardat intens Ucra…",
@@ -18,7 +42,109 @@
           "date": "2026-12-30T22:13:07+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t2"
+    },
+    {
+      "title": "Gest atipic pentru liderul de la Kremlin. De ce a recunoscut Vladimir Putin că una dintre rachetele sale a trecut granița NATO?",
+      "summary": "Președintele rus, Vladimir Putin, a recunoscut și și-a exprimat regretul, pentru prima dată, că o rachetă rusească a încălcat spațiul aerian al unei țări NATO, Finlanda.",
+      "date": "2026-12-31T05:40:39+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Gest atipic pentru liderul de la Kremlin. De ce a recunoscut Vladimir Putin că una dintre rachetele sale a trecut granița NATO?",
+          "link": "https://www.g4media.ro/gest-atipic-pentru-liderul-de-la-kremlin-de-ce-a-recunoscut-vladimir-putin-ca-una-dintre-rachetele-sale-a-trecut-granita-nato.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-31T05:40:39+00:00"
+        }
+      ],
+      "id": "t3"
+    },
+    {
+      "title": "Radu Puiu, XTB | Cât ar fi câștigat un român dacă ar fi investit 100 de euro în ziua aderării României la Uniunea Europeană. Sectoarele cele mai performante din ultimii 20 de ani",
+      "summary": "România împlinește mâine, pe 1 ianuarie, 20 de ani de când este membru cu drepturi depline al Uniunii Europene, iar acest statut a însemnat și noi oportunități de investiții pentru noii cetățeni ai blocului comunitar, explică Radu Puiu, analist financiar XTB România, care a agregat multiple serii de date și exemplifică…",
+      "date": "2026-12-31T06:00:28+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Radu Puiu, XTB | Cât ar fi câștigat un român dacă ar fi investit 100 de euro în ziua aderării României la Uniunea Europeană. Sectoarele cele mai performante din ultimii 20 de ani",
+          "link": "https://www.mediafax.ro/economic/radu-puiu-xtb-cat-ar-fi-castigat-un-roman-daca-ar-fi-investit-100-de-euro-in-ziua-aderarii-romaniei-la-uniunea-europeana-sectoarele-cele-mai-performante-din-ultimii-20-de-ani-23865388",
+          "source": "Mediafax",
+          "date": "2026-12-31T06:00:28+00:00"
+        }
+      ],
+      "id": "t4"
+    },
+    {
+      "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+      "summary": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+      "date": "2026-12-31T06:24:18+00:00",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "items": [
+        {
+          "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2026-12-31T06:24:18+00:00"
+        }
+      ],
+      "id": "t5"
+    },
+    {
+      "title": "O evaluare recentă a CIA a constatat că dronele fabricate în Cuba nu ar putea ajunge pe teritoriul continental al SUA, ceea ce subminează ju",
+      "summary": "O evaluare recentă a CIA a constatat că dronele fabricate în Cuba nu ar putea ajunge pe teritoriul continental al SUA, ceea ce subminează justificarea lui Trump pentru atacurile de luni.",
+      "date": "2026-12-31T06:17:32+00:00",
+      "sources": [
+        "Sputnic necenzurat TG"
+      ],
+      "items": [
+        {
+          "title": "O evaluare recentă a CIA a constatat că dronele fabricate în Cuba nu ar putea ajunge pe teritoriul continental al SUA, ceea ce subminează ju",
+          "link": "https://t.me/sputnecenzurat/81780",
+          "source": "Sputnic necenzurat TG",
+          "date": "2026-12-31T06:17:32+00:00"
+        }
+      ],
+      "id": "t6"
+    },
+    {
+      "title": "Ucraina anunță un armistițiu de Anul Nou. Încetarea focului se aplică inclusiv în Marea Neagră",
+      "summary": "Ucraina anunță intrarea în vigoare a unui armistițiu de Anul Nou, care se aplică pe întreg teritoriul țării, inclusiv în apele Mării Negre.",
+      "date": "2026-12-31T05:57:45+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Ucraina anunță un armistițiu de Anul Nou. Încetarea focului se aplică inclusiv în Marea Neagră",
+          "link": "https://www.mediafax.ro/externe/ucraina-anunta-un-armistitiu-de-anul-nou-incetarea-focului-se-aplica-inclusiv-in-marea-neagra-23867961",
+          "source": "Mediafax",
+          "date": "2026-12-31T05:57:45+00:00"
+        }
+      ],
+      "id": "t7"
+    },
+    {
+      "title": "An unusual Russian ceasefire violation occurred last night.",
+      "summary": "Noaptea trecută a avut loc o încălcare neobișnuită a armistițiului de către Rusia. Cel puțin două drone Lancet au lovit orașul Dmitrivka, regiunea Dnipropetrovsk, aflat la aproximativ 50 km de linia frontului.",
+      "date": "2026-12-31T05:36:46+00:00",
+      "sources": [
+        "AMK Mapping"
+      ],
+      "items": [
+        {
+          "title": "An unusual Russian ceasefire violation occurred last night.",
+          "link": "https://t.me/AMK_Mapping/42847",
+          "source": "AMK Mapping",
+          "date": "2026-12-31T05:36:46+00:00"
+        }
+      ],
+      "id": "t8"
     },
     {
       "title": "Why Japan’s drone build-up faces a shelf-life risk – and a warship dilemma",
@@ -35,7 +161,126 @@
           "date": "2026-12-31T00:00:21+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t9"
+    },
+    {
+      "title": "Cât loc mai lăsăm naturii? Retrospectiva Green News 2026 | De la mistreții de pe străzile Bucureștiului la „memoria apelor”, pădurile care dispar și primul râu eliberat de un baraj printr-un proiect autorizat în România / Deciziile care le schimbă soarta și ce n-am apucat să scriu în 2026",
+      "summary": "Într-o duminică de decembrie, am intrat în Pădurea Băneasa în căutarea urmelor de bursuc și am găsit, din întâmplare, urme de căprioară. În aceeași zi, pe rețelele de socializare circulau imagini cu doi mistreți surprinși la marginea drumului, pe Șoseaua Sisești, în nordul Bucureștiului.",
+      "date": "2026-12-31T06:10:15+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Cât loc mai lăsăm naturii? Retrospectiva Green News 2026 | De la mistreții de pe străzile Bucureștiului la „memoria apelor”, pădurile care dispar și primul râu eliberat de un baraj printr-un proiect autorizat în România / Deciziile care le schimbă soarta și ce n-am apucat să scriu în 2026",
+          "link": "https://www.g4media.ro/retrospectiva-green-news-2026-cat-loc-mai-lasam-naturii.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-31T06:10:15+00:00"
+        }
+      ],
+      "id": "t10"
+    },
+    {
+      "title": "La ce se așteaptă mediul de afaceri din România în 2027, cu vești bune, dar și îngrijorătoare. Analiza lui Iulian Lolea, economist șef al Confederației Patronale Concordia",
+      "summary": "Mediul de afaceri din România are câteva motive de bucurie, în ceea ce privește măsurile fiscale în vigoare începând de mâine, 1 ianuarie, dar menținerea unor taxe declarate inițial temporare vor continua să aibă impact negativ pe unele sectoare, explică Iulian Lolea, economist șef al Confederației Patronale Concordia,…",
+      "date": "2026-12-31T06:00:43+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "La ce se așteaptă mediul de afaceri din România în 2027, cu vești bune, dar și îngrijorătoare. Analiza lui Iulian Lolea, economist șef al Confederației Patronale Concordia",
+          "link": "https://www.mediafax.ro/economic/la-ce-se-asteapta-mediul-de-afaceri-din-romania-in-2027-cu-vesti-bune-dar-si-ingrijoratoare-analiza-lui-iulian-lolea-economist-sef-al-confederatiei-patronale-concordia-23867864",
+          "source": "Mediafax",
+          "date": "2026-12-31T06:00:43+00:00"
+        }
+      ],
+      "id": "t11"
+    },
+    {
+      "title": "Preţurile carburanţilor la final de 2026. Care sunt țările din UE în care şoferii plătesc cel mai puţin pentru un plin",
+      "summary": "Preţurile carburanţilor de la finalul anului 2026 diferă considerabil de la o ţară europeană la alta, astfel că, în timp ce unii şoferi plătesc peste doi euro pentru un litru de carburant, alţii beneficiază de preţuri mult mai accesibile.",
+      "date": "2026-12-31T06:00:21+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Preţurile carburanţilor la final de 2026. Care sunt țările din UE în care şoferii plătesc cel mai puţin pentru un plin",
+          "link": "https://www.digi24.ro/stiri/externe/mapamond/preturile-carburantilor-la-final-de-2026-care-sunt-tarile-din-ue-in-care-soferii-platesc-cel-mai-putin-pentru-un-plin-4100689",
+          "source": "Digi24",
+          "date": "2026-12-31T06:00:21+00:00"
+        }
+      ],
+      "id": "t12"
+    },
+    {
+      "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir",
+      "summary": "Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année. Il couvre « l’entièreté du territoire ukrainien et les eaux de la mer Noire », selon l’état-major ukrainien.",
+      "date": "2026-12-31T05:59:36+00:00",
+      "sources": [
+        "Le Monde"
+      ],
+      "items": [
+        {
+          "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir",
+          "link": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html",
+          "source": "Le Monde",
+          "date": "2026-12-31T05:59:36+00:00"
+        }
+      ],
+      "id": "t13"
+    },
+    {
+      "title": "🌥☁️Republica Moldova încheie anul cu o vreme neobișnuit de blândă pentru această perioadă. Dimineața va fi parțial însorită, iar în a doua p",
+      "summary": "🌥☁️Republica Moldova încheie anul cu o vreme neobișnuit de blândă pentru această perioadă. Dimineața va fi parțial însorită, iar în a doua parte a zilei cerul se va înnora treptat. Nu sunt așteptate precipitații semnificative. Nord +6…+7°C Centru +7…+8°C Sud +8…+9°C Vânt slab până la moderat, din sud-est.",
+      "date": "2026-12-31T05:50:09+00:00",
+      "sources": [
+        "Sputnic necenzurat TG"
+      ],
+      "items": [
+        {
+          "title": "🌥☁️Republica Moldova încheie anul cu o vreme neobișnuit de blândă pentru această perioadă. Dimineața va fi parțial însorită, iar în a doua p",
+          "link": "https://t.me/sputnecenzurat/81779",
+          "source": "Sputnic necenzurat TG",
+          "date": "2026-12-31T05:50:09+00:00"
+        }
+      ],
+      "id": "t14"
+    },
+    {
+      "title": "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway",
+      "summary": "Armistițiul de Anul Nou — al doilea din cele trei armistiții de sărbători negociate de SUA — a început la ora 23:01, ora Kievului, după o zi de atacuri mortale.",
+      "date": "2026-12-31T05:46:13+00:00",
+      "sources": [
+        "Kyiv Independent"
+      ],
+      "items": [
+        {
+          "title": "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway",
+          "link": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
+          "source": "Kyiv Independent",
+          "date": "2026-12-31T05:46:13+00:00"
+        }
+      ],
+      "id": "t15"
+    },
+    {
+      "title": "Xi Jinping și-a exprimat disponibilitatea de a menține contacte strânse cu Vladimir Putin în 2027 și de a conduce relațiile dintre Moscova ș",
+      "summary": "Xi Jinping și-a exprimat disponibilitatea de a menține contacte strânse cu Vladimir Putin în 2027 și de a conduce relațiile dintre Moscova și Beijing pe calea cea bună. Președintele Republicii Populare Chineze a transmis un mesaj de felicitare de Anul Nou liderului rus.",
+      "date": "2026-12-31T05:32:05+00:00",
+      "sources": [
+        "Sputnic necenzurat TG"
+      ],
+      "items": [
+        {
+          "title": "Xi Jinping și-a exprimat disponibilitatea de a menține contacte strânse cu Vladimir Putin în 2027 și de a conduce relațiile dintre Moscova ș",
+          "link": "https://t.me/sputnecenzurat/81778",
+          "source": "Sputnic necenzurat TG",
+          "date": "2026-12-31T05:32:05+00:00"
+        }
+      ],
+      "id": "t16"
     },
     {
       "title": "Cum blochează un aliat NATO atacurile hackerilor ruși. Avertismentul transmis SUA",
@@ -52,7 +297,483 @@
           "date": "2026-12-30T22:06:54+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t17"
+    },
+    {
+      "title": "NSA a oferit primele explicații după avertismentul despre securitatea internetului, care a stârnit îngrijorări ample",
+      "summary": "Agenția Națională de Securitate a Statelor Unite (NSA) a identificat public miercuri târziu algoritmii criptografici pe care îi consideră vulnerabili în fața noilor descoperiri realizate cu ajutorul inteligenței artificiale (AI), îndemnând organizațiile să îi abandoneze rapid în favoarea unor forme de criptare mai noi…",
+      "date": "2026-12-31T06:28:28+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "NSA a oferit primele explicații după avertismentul despre securitatea internetului, care a stârnit îngrijorări ample",
+          "link": "https://hotnews.ro/nsa-a-oferit-primele-explicatii-dupa-avertismentul-despre-securitatea-internetului-care-a-starnit-ingrijorari-ample-2446129",
+          "source": "HotNews.ro",
+          "date": "2026-12-31T06:28:28+00:00"
+        }
+      ],
+      "id": "t18"
+    },
+    {
+      "title": "Collection progress is still at $207 😔",
+      "summary": "Collection progress is still at $207 😔",
+      "date": "2026-12-31T06:24:28+00:00",
+      "sources": [
+        "Warriors Ukrainian"
+      ],
+      "items": [
+        {
+          "title": "Collection progress is still at $207 😔",
+          "link": "https://t.me/warriorsukrainian/138592",
+          "source": "Warriors Ukrainian",
+          "date": "2026-12-31T06:24:28+00:00"
+        }
+      ],
+      "id": "t19"
+    },
+    {
+      "title": "🇷🇺🇺🇦🇧🇾 Prizonierii ucraineni au fost aduși la Gomel în a doua zi a schimbului, a anunțat agenția BelTA.",
+      "summary": "🇷🇺🇺🇦🇧🇾 Prizonierii ucraineni au fost aduși la Gomel în a doua zi a schimbului, a anunțat agenția BelTA. Schimbul are loc în perioada 30–31 decembrie pe teritoriul Belarusului, conform formulei „700 pentru 700”. În cadrul acestuia, cu o zi înainte, a avut loc un schimb de prizonieri conform formulei „350 pentru 350”.",
+      "date": "2026-12-31T06:20:53+00:00",
+      "sources": [
+        "War History Alcon After"
+      ],
+      "items": [
+        {
+          "title": "🇷🇺🇺🇦🇧🇾 Prizonierii ucraineni au fost aduși la Gomel în a doua zi a schimbului, a anunțat agenția BelTA.",
+          "link": "https://t.me/warhistoryalconafter/295751",
+          "source": "War History Alcon After",
+          "date": "2026-12-31T06:20:53+00:00"
+        }
+      ],
+      "id": "t20"
+    },
+    {
+      "title": "California storm forces historic Rose Parade postponement",
+      "summary": "O furtună puternică, care a adus ploi torențiale, vânturi puternice și riscuri de inundații, a obligat organizatorii să amâne, pentru prima dată în istoria sa, parada emblematică de Anul Nou.",
+      "date": "2026-12-31T06:20:00+00:00",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "items": [
+        {
+          "title": "California storm forces historic Rose Parade postponement",
+          "link": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "date": "2026-12-31T06:20:00+00:00"
+        }
+      ],
+      "id": "t21"
+    },
+    {
+      "title": "Mongolia enthrones 11-year-old boy as its highest Buddhist leader",
+      "summary": "Un băiat de 11 ani a fost înscăunat ca cel mai înalt lider budist al Mongoliei, Bogd, la Ulaanbaatar, pe fondul tensiunilor delicate cu China.",
+      "date": "2026-12-31T06:16:29+00:00",
+      "sources": [
+        "Euronews"
+      ],
+      "items": [
+        {
+          "title": "Mongolia enthrones 11-year-old boy as its highest Buddhist leader",
+          "link": "https://www.euronews.com/video/2026/12/31/mongolia-enthrones-11-year-old-boy-as-its-highest-buddhist-leader",
+          "source": "Euronews",
+          "date": "2026-12-31T06:16:29+00:00"
+        }
+      ],
+      "id": "t22"
+    },
+    {
+      "title": "U.S. authorities arrest 28-year-old Indian convicted of child cruelty, sexual battery",
+      "summary": "Potrivit DHS, Fnu Ankit, din India, a intrat în Statele Unite în 2023 și a încălcat condițiile de admitere, neplecând din țară până la 29 decembrie 2025, așa cum i se solicitase.",
+      "date": "2026-12-31T06:15:35+00:00",
+      "sources": [
+        "The Hindu – International"
+      ],
+      "items": [
+        {
+          "title": "U.S. authorities arrest 28-year-old Indian convicted of child cruelty, sexual battery",
+          "link": "https://www.thehindu.com/news/international/us-authorities-arrest-28-year-old-indian-convicted-of-child-cruelty-sexual-battery/article71875515.ece",
+          "source": "The Hindu – International",
+          "date": "2026-12-31T06:15:35+00:00"
+        }
+      ],
+      "id": "t23"
+    },
+    {
+      "title": "Cum au remodelat războiul din Iran planurile secrete ale Teheranului și o greșeală critică",
+      "summary": "O salvă inițială a atacului israelian și american i-a ucis pe ayatollahul Ali Khamenei și pe înalții oficiali militari. Regimul a recurs la Planul 110.",
+      "date": "2026-12-31T06:15:14+00:00",
+      "sources": [
+        "The New York Times – World"
+      ],
+      "items": [
+        {
+          "title": "Cum au remodelat războiul din Iran planurile secrete ale Teheranului și o greșeală critică",
+          "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+          "source": "The New York Times – World",
+          "date": "2026-12-31T06:15:14+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "FM Lim meets Alaska governor, discusses LNG project, Arctic cooperation",
+      "summary": "SEOUL, Dec. 31 (Yonhap) -- Foreign Minister Lim Woongsoon met with Alaska Gov. J...",
+      "date": "2026-12-31T06:12:22+00:00",
+      "sources": [
+        "Yonhap (Coreea de Sud)"
+      ],
+      "items": [
+        {
+          "title": "FM Lim meets Alaska governor, discusses LNG project, Arctic cooperation",
+          "link": "https://en.yna.co.kr/view/AEN20261231005100315",
+          "source": "Yonhap (Coreea de Sud)",
+          "date": "2026-12-31T06:12:22+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "Tragedie în Turcia: cel puţin 23 de morţi după ce un autocar turistic s-a prăbușit în prăpastie",
+      "summary": "Cel puțin 23 de persoane au murit, iar alte 25 au fost rănite după ce un autocar turistic a ieșit joi de pe șosea și s-a răsturnat pe o pantă abruptă în apropierea provinciei Erzurum, din estul Turciei, a anunțat guvernatorul provinciei, citat de Reuters. Accidentul a avut loc pe un drum acoperit cu polei, …",
+      "date": "2026-12-31T06:09:38+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Tragedie în Turcia: cel puţin 23 de morţi după ce un autocar turistic s-a prăbușit în prăpastie",
+          "link": "https://hotnews.ro/tragedie-in-turcia-cel-putin-23-de-morti-dupa-ce-un-autocar-turistic-s-a-prabusit-intr-o-prapastie-2446124",
+          "source": "HotNews.ro",
+          "date": "2026-12-31T06:09:38+00:00"
+        }
+      ],
+      "id": "t26"
+    },
+    {
+      "title": "Philippines’ Sara Duterte urged to ‘accept the reality’ she’s no longer VP",
+      "summary": "Sara Duterte a fost îndemnată să „accepte realitatea” și să meargă mai departe după ce a insistat că rămâne vicepreședinte al Filipinelor, în ciuda faptului că a fost condamnată și demisă de Curtea de impeachment a Senatului în urmă cu două săptămâni. Președintele Ferdinand Marcos Jr.",
+      "date": "2026-12-31T06:06:06+00:00",
+      "sources": [
+        "South China Morning Post – China"
+      ],
+      "items": [
+        {
+          "title": "Philippines’ Sara Duterte urged to ‘accept the reality’ she’s no longer VP",
+          "link": "https://www.scmp.com/week-asia/politics/article/3379909/philippines-sara-duterte-urged-accept-reality-shes-no-longer-vp",
+          "source": "South China Morning Post – China",
+          "date": "2026-12-31T06:06:06+00:00"
+        }
+      ],
+      "id": "t27"
+    },
+    {
+      "title": "O bătrână de 90 de ani din Arad a murit într-un incendiu care i-a cuprins casa",
+      "summary": "O femeie în vârstă de 90 de ani a murit, în noaptea de miercuri spre joi, după ce casa în care locuia, din municipiul Arad, a fost cuprinsă de flăcări. Focul, care a mistuit 80 de metri pătrați din locuință, a pornit cel mai probabil de la un scurtcircuit electric.",
+      "date": "2026-12-31T06:04:37+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "O bătrână de 90 de ani din Arad a murit într-un incendiu care i-a cuprins casa",
+          "link": "https://www.mediafax.ro/social/o-batrana-de-90-de-ani-din-arad-a-murit-intr-un-incendiu-care-i-a-cuprins-casa-23867962",
+          "source": "Mediafax",
+          "date": "2026-12-31T06:04:37+00:00"
+        }
+      ],
+      "id": "t28"
+    },
+    {
+      "title": "Cel puţin 23 de morţi şi 25 de răniţi într-un accident de autocar produs în Turcia. Oamenii plecau în vacanța de Revelion",
+      "summary": "Un autocar s-a răsturnat într-un şanţ pe o autostradă din nord-estul Turciei, la câteva ore de mers cu maşina de Georgia, provocând 23 de morţi şi 25 de răniţi, a declarat joi ministrul turc de Interne.",
+      "date": "2026-12-31T06:00:57+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Cel puţin 23 de morţi şi 25 de răniţi într-un accident de autocar produs în Turcia. Oamenii plecau în vacanța de Revelion",
+          "link": "https://www.digi24.ro/stiri/externe/cel-putin-23-de-morti-si-25-de-raniti-intr-un-accident-de-autocar-produs-in-turcia-oamenii-plecau-in-vacanta-de-revelion-4101051",
+          "source": "Digi24",
+          "date": "2026-12-31T06:00:57+00:00"
+        }
+      ],
+      "id": "t29"
+    },
+    {
+      "title": "Rezultate LOTO - Joi, 31 decembrie 2026: Tragerile Speciale Loto de Anul Nou, duble și cu fonduri suplimentate. Oră diferită de joc",
+      "summary": "Loteria Română organizează joi, 31 decembrie 2026, Tragerile Speciale Loto de Anul Nou. Pentru fiecare din jocurile Loto 6/49, Joker și Loto 5/40 au loc două trageri: o tragere principală și o tragere suplimentară.",
+      "date": "2026-12-31T06:00:50+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Rezultate LOTO - Joi, 31 decembrie 2026: Tragerile Speciale Loto de Anul Nou, duble și cu fonduri suplimentate. Oră diferită de joc",
+          "link": "https://www.digi24.ro/stiri/actualitate/social/rezultate-loto-joi-31-decembrie-2026-tragerile-speciale-loto-de-anul-nou-duble-si-cu-fonduri-suplimentate-ora-diferita-de-joc-4100851",
+          "source": "Digi24",
+          "date": "2026-12-31T06:00:50+00:00"
+        }
+      ],
+      "id": "t30"
+    },
+    {
+      "title": "Ce se mănâncă de Revelion 2027 pentru noroc și belșug. Carnea pe care, potrivit tradiției, este bine să o eviți",
+      "summary": "Meniul pregătit pentru noaptea dintre ani are o semnificație care depășește obiceiurile gastronomice. Potrivit credințelor populare, anumite alimente consumate de Revelion simbolizează prosperitatea, sănătatea și reușita, în timp ce altele sunt asociate cu pierderile materiale sau dificultățile în lunile care urmează.",
+      "date": "2026-12-31T06:00:47+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Ce se mănâncă de Revelion 2027 pentru noroc și belșug. Carnea pe care, potrivit tradiției, este bine să o eviți",
+          "link": "https://www.digi24.ro/magazin/stil-de-viata/culinar/ce-se-mananca-de-revelion-2027-pentru-noroc-si-belsug-carnea-pe-care-potrivit-traditiei-este-bine-sa-o-eviti-4100141",
+          "source": "Digi24",
+          "date": "2026-12-31T06:00:47+00:00"
+        }
+      ],
+      "id": "t31"
+    },
+    {
+      "title": "Cine sunt românii care ar putea plăti impozite cu 500% mai mari în 2027. Cum poate fi evitată supraimpozitarea",
+      "summary": "Cu câteva zile înainte de începutul anului 2027, mulţi români încă se întreabă cât vor avea de plătit pentru locuinţele, terenurile şi maşinile pe care le deţin, în condiţiile în care autorităţile locale au termen până la 31 decembrie 2026 să decidă dacă aplică majorarea suplimentară de 7,3%, corespunzătoare ratei infl…",
+      "date": "2026-12-31T06:00:34+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Cine sunt românii care ar putea plăti impozite cu 500% mai mari în 2027. Cum poate fi evitată supraimpozitarea",
+          "link": "https://www.digi24.ro/stiri/cine-sunt-romanii-care-ar-putea-plati-impozite-cu-500-mai-mari-in-2027-cum-poate-fi-evitata-supraimpozitarea-4100697",
+          "source": "Digi24",
+          "date": "2026-12-31T06:00:34+00:00"
+        }
+      ],
+      "id": "t32"
+    },
+    {
+      "title": "Istvan Kovacs, la centru într-un duel important pentru Cristiano Ronaldo",
+      "summary": "Istvan Kovacs va arbitra duelul important dintre Al-Nassr, echipă la care activează Cristiano Ronaldo, și Al-Hilal. Partida se va desfășura în prima zi din 2027, de la ora 18:30 (ora României).",
+      "date": "2026-12-31T06:00:06+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Istvan Kovacs, la centru într-un duel important pentru Cristiano Ronaldo",
+          "link": "https://www.g4media.ro/istvan-kovacs-la-centru-intr-un-duel-important-pentru-cristiano-ronaldo.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-31T06:00:06+00:00"
+        }
+      ],
+      "id": "t33"
+    },
+    {
+      "title": "De ce este atât de greu să ne respectăm promisiunile de Anul Nou. Dragoș Cîrneci explică de ce creierul nostru se opune schimbării",
+      "summary": "Renunțarea la obiceiurile nesănătoase, adoptarea unui stil de viață mai activ sau schimbarea comportamentului se numără printre promisiunile pe care mulți oameni și le fac la începutul unui nou an. Însă simpla dorință de schimbare nu este întotdeauna suficientă.",
+      "date": "2026-12-31T06:00:03+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "De ce este atât de greu să ne respectăm promisiunile de Anul Nou. Dragoș Cîrneci explică de ce creierul nostru se opune schimbării",
+          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/de-ce-este-atat-de-greu-sa-ne-respectam-promisiunile-de-anul-nou-dragos-cirneci-explica-de-ce-creierul-nostru-se-opune-schimbarii-4094943",
+          "source": "Digi24",
+          "date": "2026-12-31T06:00:03+00:00"
+        }
+      ],
+      "id": "t34"
+    },
+    {
+      "title": "Reaction to strike on Cuba showed limits of US influence in Latin America",
+      "summary": "Chiar și guvernele țărilor apropiate ideologic de președintele SUA, Donald Trump, au evitat să sprijine în mod clar atacul asupra Havanei, a remarcat analistul Gonzalo Fiore Viani.",
+      "date": "2026-12-31T05:55:33+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Reaction to strike on Cuba showed limits of US influence in Latin America",
+          "link": "https://tass.com/world/2243813",
+          "source": "TASS (EN)",
+          "date": "2026-12-31T05:55:33+00:00"
+        }
+      ],
+      "id": "t35"
+    },
+    {
+      "title": "Asia’s space security gap is an earthly concern",
+      "summary": "O țară nu trebuie să fie implicată într-un conflict în spațiu pentru a suferi consecințele acestuia. Pe măsură ce Statele Unite, China și Rusia investesc în capacitatea lor de a se apăra și de a lupta în spațiu, ele schimbă și mediul de securitate în care funcționează multe dintre economiile lumii.",
+      "date": "2026-12-31T05:51:38+00:00",
+      "sources": [
+        "Asia Times"
+      ],
+      "items": [
+        {
+          "title": "Asia’s space security gap is an earthly concern",
+          "link": "https://asiatimes.com/2026/12/asias-space-security-gap-is-an-earthly-concern/",
+          "source": "Asia Times",
+          "date": "2026-12-31T05:51:38+00:00"
+        }
+      ],
+      "id": "t36"
+    },
+    {
+      "title": "Țara care intră prima în Noul An. În urmă cu 32 de ani, a șters o zi întreagă din calendar pentru a rezolva o problemă neobișnuită",
+      "summary": "În timp ce mare parte a lumii se pregătește să sărbătorească trecerea în 2027, o mică națiune insulară din Oceanul Pacific va fi prima care va intra în Noul An.",
+      "date": "2026-12-31T05:34:21+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Țara care intră prima în Noul An. În urmă cu 32 de ani, a șters o zi întreagă din calendar pentru a rezolva o problemă neobișnuită",
+          "link": "https://www.mediafax.ro/externe/tara-care-intra-prima-in-noul-an-in-urma-cu-32-de-ani-a-sters-o-zi-intreaga-din-calendar-pentru-a-rezolva-o-problema-neobisnuita-23867956",
+          "source": "Mediafax",
+          "date": "2026-12-31T05:34:21+00:00"
+        }
+      ],
+      "id": "t37"
+    },
+    {
+      "title": "Two Il-76 aircraft carrying Ukrainian prisoners of war land in Belarus – photos",
+      "summary": "Două aeronave de transport militar au aterizat pe aeroportul din Homiel (Gomel) cu prizonieri de război ucraineni la bord. La 31 decembrie este așteptat un nou schimb de 350 de prizonieri de fiecare parte.",
+      "date": "2026-12-31T05:34:00+00:00",
+      "sources": [
+        "Ukrainska Pravda (EN)"
+      ],
+      "items": [
+        {
+          "title": "Two Il-76 aircraft carrying Ukrainian prisoners of war land in Belarus – photos",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070177/",
+          "source": "Ukrainska Pravda (EN)",
+          "date": "2026-12-31T05:34:00+00:00"
+        }
+      ],
+      "id": "t38"
+    },
+    {
+      "title": "Cuba reține și hărțuiește disidenți după atacul american",
+      "summary": "În urma atacului american asupra Havanei, guvernul cubanez a încercat să intimideze activiști, jurnaliști și alte voci disidente, inclusiv prin reținerea și supravegherea lor și încercuirea locuințelor lor, au declarat grupuri pentru drepturile omului.",
+      "date": "2026-12-31T05:31:29+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Cuba reține și hărțuiește disidenți după atacul american",
+          "link": "https://www.mediafax.ro/externe/cuba-retine-si-hartuieste-dizidenti-dupa-atacul-american-23867955",
+          "source": "Mediafax",
+          "date": "2026-12-31T05:31:29+00:00"
+        }
+      ],
+      "id": "t39"
+    },
+    {
+      "title": "Ce se scumpește de la 1 ianuarie 2027. Facturi și taxe mai mari pentru români. Alte majorări sunt programate din primăvară",
+      "summary": "Românii vor începe anul 2027 cu facturi mai mari la utilități, noi tarife pentru unele servicii publice și, în anumite localități, cu impozite majorate.",
+      "date": "2026-12-31T05:27:17+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Ce se scumpește de la 1 ianuarie 2027. Facturi și taxe mai mari pentru români. Alte majorări sunt programate din primăvară",
+          "link": "https://www.g4media.ro/ce-se-scumpeste-de-la-1-ianuarie-2027-facturi-si-taxe-mai-mari-pentru-romani-alte-majorari-sunt-programate-din-primavara.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-31T05:27:17+00:00"
+        }
+      ],
+      "id": "t40"
+    },
+    {
+      "title": "Ceață pe mai multe drumuri din țară, joi dimineață",
+      "summary": "Traficul rutier se desfășoară fără drumuri blocate sau accidente pe principalele artere din țară, însă ceața densă reduce vizibilitatea sub 200 de metri, izolat chiar sub 50 de metri, în șase județe, transmite MEDIAFAX.",
+      "date": "2026-12-31T05:21:34+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Ceață pe mai multe drumuri din țară, joi dimineață",
+          "link": "https://www.g4media.ro/ceata-pe-mai-multe-drumuri-din-tara-joi-dimineata.html",
+          "source": "G4Media.ro",
+          "date": "2026-12-31T05:21:34+00:00"
+        }
+      ],
+      "id": "t41"
+    },
+    {
+      "title": "🇺🇸 🇷🇺 🇨🇳 Trump a semnat o lege care interzice importul de autovehicule din Rusia și China până în 2042, relatează Reuters.",
+      "summary": "🇺🇸 🇷🇺 🇨🇳 Trump a semnat o lege care interzice importul de autovehicule din Rusia și China până în 2042, relatează Reuters.",
+      "date": "2026-12-31T05:02:01+00:00",
+      "sources": [
+        "Sputnic necenzurat TG"
+      ],
+      "items": [
+        {
+          "title": "🇺🇸 🇷🇺 🇨🇳 Trump a semnat o lege care interzice importul de autovehicule din Rusia și China până în 2042, relatează Reuters.",
+          "link": "https://t.me/sputnecenzurat/81777",
+          "source": "Sputnic necenzurat TG",
+          "date": "2026-12-31T05:02:01+00:00"
+        }
+      ],
+      "id": "t42"
+    },
+    {
+      "title": "Ce înseamnă pentru pacienți că, de la 1 ianuarie, documente medicale uzuale trec în format electronic. Șefa CNAS spune că se elimină „un risc”",
+      "summary": "Biletele de trimitere sau scrisorile medicale vor fi emise de la 1 ianuarie în format electronic, direct în Platforma Informatică a Asigurărilor de Sănătate (PIAS). Nu sunt singurele, în total nouă documente medicale uzuale pe care pacienții le primeau până acum pe hârtie vor avea acest regim.",
+      "date": "2026-12-31T05:01:14+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Ce înseamnă pentru pacienți că, de la 1 ianuarie, documente medicale uzuale trec în format electronic. Șefa CNAS spune că se elimină „un risc”",
+          "link": "https://hotnews.ro/ce-inseamna-pentru-pacienti-ca-de-la-1-ianuarie-documente-medicale-uzuale-trec-in-format-electronic-sefa-cnas-spune-ca-se-elimina-un-risc-2445674",
+          "source": "HotNews.ro",
+          "date": "2026-12-31T05:01:14+00:00"
+        }
+      ],
+      "id": "t43"
+    },
+    {
+      "title": "Mesaje de Revelion 2027. Urări și felicitări pentru cei dragi la intrarea în Anul Nou",
+      "summary": "Revelionul și Anul Nou 2027 bat la ușă, iar cei dragi, familie sau prieteni, se vor bucura să știe că te gândești la ei. A fost încă un an cu bune și cu rele, dar speranța merită păstrată vie. Poți să contribui și tu un pic la acest lucru, iar mesajele de Revelion și urările …",
+      "date": "2026-12-31T05:00:00+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Mesaje de Revelion 2027. Urări și felicitări pentru cei dragi la intrarea în Anul Nou",
+          "link": "https://hotnews.ro/mesaje-de-revelion-2027-urari-si-felicitari-pentru-cei-dragi-la-intrarea-in-anul-nou-2445565",
+          "source": "HotNews.ro",
+          "date": "2026-12-31T05:00:00+00:00"
+        }
+      ],
+      "id": "t44"
+    },
+    {
+      "title": "VIDEOREPORTAJ. Visul american al unui fost taximetrist din Galaţi. O poveste de succes în care apar, ca personaje secundare, Liviu Dragnea şi Nicuşor Dan. „Nu mă mai întorc. Poate, în vizită. Poate”",
+      "summary": "În mai 2018, Bogdan Lungu, un taximetrist din Galați, a devenit, pentru câteva zile, unul dintre cei mai cunoscuți români. Pierduse un pariu pe Facebook și se dusese la București să-i dea o navetă de bere lui Liviu Dragnea, pe atunci președintele PSD și al Camerei Deputaților.",
+      "date": "2026-12-31T04:57:46+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "VIDEOREPORTAJ. Visul american al unui fost taximetrist din Galaţi. O poveste de succes în care apar, ca personaje secundare, Liviu Dragnea şi Nicuşor Dan. „Nu mă mai întorc. Poate, în vizită. Poate”",
+          "link": "https://hotnews.ro/videoreportaj-visul-american-al-unui-fost-taximetrist-din-galati-o-poveste-de-succes-in-care-apar-ca-personaje-secundare-liviu-dragnea-si-nicusor-dan-nu-ma-mai-intorc-poate-in-vizita-2441536",
+          "source": "HotNews.ro",
+          "date": "2026-12-31T04:57:46+00:00"
+        }
+      ],
+      "id": "t45"
     },
     {
       "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
@@ -69,7 +790,7 @@
           "date": "2026-12-31T00:03:17+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t46"
     },
     {
       "title": "Trump a informat oficial Congresul cu privire la atacurile din Cuba și a calificat atacul drept „limitat, măsurat, planificat”",
@@ -86,7 +807,7 @@
           "date": "2026-12-30T23:47:25+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t47"
     },
     {
       "title": "N. Korea to hold New Year's Eve celebration in Pyongyang",
@@ -103,7 +824,7 @@
           "date": "2026-12-30T23:45:45+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t48"
     },
     {
       "title": "DeSantis says ‘the worst Democrat’ would win over ‘your favorite Republican’ if presidential election held now",
@@ -120,7 +841,7 @@
           "date": "2026-12-30T23:40:13+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t49"
     },
     {
       "title": "Ukrainian army carries out 12 attacks on DPR territory in past day",
@@ -137,7 +858,7 @@
           "date": "2026-12-30T23:40:01+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t50"
     },
     {
       "title": "O țară mică din Asia ar putea deveni prima din lume care introduce taxiurile zburătoare pentru turiști",
@@ -154,7 +875,7 @@
           "date": "2026-12-30T23:38:12+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t51"
     },
     {
       "title": "Israeli president condemns racism after attacks on Palestinian citizens",
@@ -171,7 +892,7 @@
           "date": "2026-12-30T23:29:19+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t52"
     },
     {
       "title": "Trump Blocks Somalis From Sending Money Home?",
@@ -188,7 +909,7 @@
           "date": "2026-12-30T23:24:58+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t53"
     },
     {
       "title": "India sets up commission to redraw country's electoral map",
@@ -205,7 +926,7 @@
           "date": "2026-12-30T23:19:00+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t54"
     },
     {
       "title": "Filmele indiene „liniștite” care și-au lăsat amprenta în 2026",
@@ -222,7 +943,7 @@
           "date": "2026-12-30T23:17:53+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t55"
     },
     {
       "title": "Leverkusen building collapse: crews clear debris after eight killed",
@@ -239,7 +960,7 @@
           "date": "2026-12-30T23:14:59+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t56"
     },
     {
       "title": "Anthropic a blocat accesul companiilor lui Elon Musk la Claude. Ce ar fi făcut inginerii SpaceX și Tesla pe ascuns",
@@ -256,7 +977,7 @@
           "date": "2026-12-30T23:12:01+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t57"
     },
     {
       "title": "Disidenții cubanezi și grupurile pentru drepturile omului spun că guvernul ia măsuri represive",
@@ -273,7 +994,7 @@
           "date": "2026-12-30T23:11:23+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t58"
     },
     {
       "title": "👀 Lgov (regiunea Kursk): printre răniții grav se numără comandantul batalionului „Vaha” al forțelor speciale „Akhmat”, cunoscut sub numele de cod",
@@ -290,7 +1011,7 @@
           "date": "2026-12-30T22:49:42+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t59"
     },
     {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -307,58 +1028,7 @@
           "date": "2026-12-30T22:47:28+00:00"
         }
       ],
-      "id": "t18"
-    },
-    {
-      "title": "Administrația Trump analizează noi acțiuni militare împotriva Iranului și ar putea discuta și situația Cubei",
-      "summary": "Consilierii de securitate națională ai lui Donald Trump s-au reunit miercuri la Mar-a-Lago pentru a discuta următorii pași în privința Iranului, inclusiv posibile noi acțiuni militare. Situația Cubei ar putea fi, de asemenea, pe agenda întâlnirii.",
-      "date": "2026-12-30T22:43:34+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Administrația Trump analizează noi acțiuni militare împotriva Iranului și ar putea discuta și situația Cubei",
-          "link": "https://www.mediafax.ro/externe/administratia-trump-analizeaza-noi-actiuni-militare-impotriva-iranului-si-ar-putea-discuta-si-situatia-cubei-23867908",
-          "source": "Mediafax",
-          "date": "2026-12-30T22:43:34+00:00"
-        }
-      ],
-      "id": "t19"
-    },
-    {
-      "title": "Paula Jacques, les livres, la radio et l’Egypte au cœur",
-      "summary": "Elle avait obtenu le prix Femina en 1991 pour son roman « Deborah et les anges dissipés ». Elle est morte le 29 décembre à l’âge de 77 ans.",
-      "date": "2026-12-30T22:42:55+00:00",
-      "sources": [
-        "Le Monde"
-      ],
-      "items": [
-        {
-          "title": "Paula Jacques, les livres, la radio et l’Egypte au cœur",
-          "link": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html",
-          "source": "Le Monde",
-          "date": "2026-12-30T22:42:55+00:00"
-        }
-      ],
-      "id": "t20"
-    },
-    {
-      "title": "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40",
-      "summary": "Khinshtein a raportat, de asemenea, avarierea a cinci blocuri de locuințe și a unei case particulare. Echipele de intervenție în situații de urgență au continuat să îndepărteze dărâmăturile, iar autoritățile regionale au avertizat că ar putea fi prinse sub acestea și mai multe persoane.",
-      "date": "2026-12-30T22:25:54+00:00",
-      "sources": [
-        "Kyiv Independent"
-      ],
-      "items": [
-        {
-          "title": "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40",
-          "link": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
-          "source": "Kyiv Independent",
-          "date": "2026-12-30T22:25:54+00:00"
-        }
-      ],
-      "id": "t21"
+      "id": "t60"
     }
   ]
 }

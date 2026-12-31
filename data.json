@@ -1,144 +1,165 @@
 {
   "news": [
     {
-      "title": "Armistițiul de Anul Nou între Rusia și Ucraina a intrat în vigoare",
-      "summary": "Un armistițiu de 48 de ore între Rusia și Ucraina a intrat în vigoare în ajunul Anului Nou, incluzând și Marea Neagră, în cadrul negocierilor mediate de Washington. În timp ce Donald Trump și-a exprimat convingerea că liderul de la Kremlin dorește încheierea războiului, președintele Volodimir Zelenski a respins această idee, subliniind că atacurile masive asupra Ucrainei continuă.",
+      "title": "Armistițiu de Anul Nou între Ucraina și Rusia, mediat de SUA",
+      "summary": "Un armistițiu de 48 de ore negociat sub egida Statelor Unite a intrat în vigoare miercuri seară în Ucraina. Încetarea focului se aplică pe întreg teritoriul țării, inclusiv în apele Mării Negre.",
       "category": "război",
       "importance": 9,
-      "status": "single",
-      "date": "2026-12-30T22:13:07+00:00",
+      "status": "confirmed",
+      "date": "2026-12-31T05:59:36+00:00",
       "sources": [
         {
-          "name": "Digi24",
+          "name": "Le Monde",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/zelenski-mesaj-pentru-trump-in-timp-ce-kievul-e-in-bezna-cat-isi-doreste-putin-sa-incheie-razboiul-se-intelege-privind-intunericul-4101005"
+          "link": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html"
         },
         {
-          "name": "Digi24",
+          "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/armistitiul-de-anul-nou-intre-rusia-si-ucraina-a-intrat-in-vigoare-incetarea-focului-se-aplica-si-in-marea-neagra-4100983"
+          "link": "https://www.mediafax.ro/externe/ucraina-anunta-un-armistitiu-de-anul-nou-incetarea-focului-se-aplica-inclusiv-in-marea-neagra-23867961"
+        },
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/"
         }
       ],
       "ai": true
     },
     {
-      "title": "Administrația Trump ia măsuri militare și economice împotriva Cubei",
-      "summary": "Președintele Donald Trump a informat oficial Congresul despre atacurile aeriene limitate lansate asupra unui șantier naval din Havana, calificându-le drept o măsură necesară pentru securitatea națională. În timp ce liderul cubanez a declarat că țara nu va îngenunchea, disidenții și grupurile pentru drepturile omului semnalează o intensificare a represiunii interne.",
+      "title": "Avertismentul NSA privind vulnerabilitatea algoritmilor criptografici în fața AI",
+      "summary": "Agenția Națională de Securitate a SUA a identificat public mai mulți algoritmi criptografici considerați vulnerabili în fața noilor evoluții ale inteligenței artificiale. Instituția îndeamnă organizațiile să renunțe rapid la aceștia în favoarea unor forme de criptare mai sigure.",
+      "category": "cyber",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-31T06:28:28+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/nsa-a-oferit-primele-explicatii-dupa-avertismentul-despre-securitatea-internetului-care-a-starnit-ingrijorari-ample-2446129"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Schimb de prizonieri de război între Ucraina și Rusia în Belarus",
+      "summary": "Un amplu schimb de prizonieri între Ucraina și Rusia, mediat de Emiratele Arabe Unite și SUA, are loc în perioada 30-31 decembrie pe teritoriul Belarusului. Operațiunea vizează un total de 700 de deținuți de fiecare parte, formula fiind de 350 pe zi.",
+      "category": "război",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2026-12-31T06:20:53+00:00",
+      "sources": [
+        {
+          "name": "War History Alcon After",
+          "kind": "telegram",
+          "link": "https://t.me/warhistoryalconafter/295751"
+        },
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070177/"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "SUA interzic prin lege importul de mașini din China și Rusia până în 2042",
+      "summary": "Președintele american Donald Trump a promulgat o lege care interzice vânzarea de mașini din China și Rusia în Statele Unite până cel puțin în 2042. Măsura a fost motivată prin riscuri la adresa securității naționale legate de colectarea de date și prin protejarea industriei auto interne.",
       "category": "externe",
       "importance": 8,
       "status": "confirmed",
-      "date": "2026-12-30T23:47:25+00:00",
+      "date": "2026-12-31T05:43:53+00:00",
       "sources": [
-        {
-          "name": "The Hindu – International",
-          "kind": "rss",
-          "link": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece"
-        },
-        {
-          "name": "NPR – World",
-          "kind": "rss",
-          "link": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/administratia-trump-analizeaza-noi-actiuni-militare-impotriva-iranului-si-ar-putea-discuta-si-situatia-cubei-23867908"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Mesaj RO-ALERT în județul Tulcea privind o posibilă incursiune de drone",
-      "summary": "Un mesaj RO-ALERT a fost emis miercuri seara în județul Tulcea pentru a avertiza populația asupra unei posibile incursiuni de drone în apropierea graniței cu Ucraina. Cetățenii au fost sfătuiți să se adăpostească în beciuri sau să rămână în interiorul locuințelor, departe de ferestre.",
-      "category": "securitate",
-      "importance": 8,
-      "status": "single",
-      "date": "2026-12-30T21:07:15+00:00",
-      "sources": [
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/posibila-incursiune-de-drone-in-apropierea-granitei-romaniei-mesaj-ro-alert-transmis-in-tulcea-4100895"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Letonia respinge atacurile cibernetice rusești și colaborează cu NATO",
-      "summary": "Autoritățile din Letonia au anunțat respingerea a sute de atacuri cibernetice atribuite unor grupuri rusești în ultimele luni, fără a fi înregistrate breșe majore de securitate. Țara își consolidează continuu infrastructura digitală și cooperarea cu aliații din NATO.",
-      "category": "cyber",
-      "importance": 7,
-      "status": "single",
-      "date": "2026-12-30T22:06:54+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/cum-blocheaza-un-aliat-nato-atacurile-hackerilor-rusi-avertismentul-transmis-sua-23867903"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Premierul Luca Niculescu pledează pentru stabilitate guvernamentală",
-      "summary": "Premierul român Luca Niculescu a declarat că are o relație foarte bună și colaborează strâns cu liderii PSD, formând o echipă unită la conducerea Guvernului. Totodată, el a avertizat parlamentarii din opoziție să se gândească bine înainte de a depune o moțiune de cenzură, pentru a evita declanșarea unei noi crize politice.",
-      "category": "politică",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2026-12-30T21:50:52+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/politic/luca-niculescu-lauda-colaborarea-cu-psd-si-respinge-ideea-unor-tabere-in-guvern-formam-o-echipa-23867904"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/luca-niculescu-apel-catre-parlamentarii-din-opozitie-sa-se-gandeasca-de-doua-ori-cei-care-vor-sa-depuna-motiune-de-cenzura-o-alta-criza-politica-nu-va-face-situatia-mai-buna-2446042"
-        },
         {
           "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.g4media.ro/video-luca-niculescu-lauda-psd-formam-o-echipa-avem-o-relatie-foarte-buna-in-care-comunicam-foarte-mult-am-o-relatie-buna-cu-domnul-presedinte.html"
+          "link": "https://www.g4media.ro/donald-trump-a-semnat-legea-care-interzice-vanzarea-masinilor-chinezesti-in-sua-pana-in-2042.html"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/donald-trump-a-semnat-o-lege-care-interzice-masinile-chinezesti-pe-piata-din-sua-2446109"
+        },
+        {
+          "name": "Sputnic necenzurat TG",
+          "kind": "telegram",
+          "link": "https://t.me/sputnecenzurat/81777"
         }
       ],
       "ai": true
     },
     {
-      "title": "Zeci de firme financiare din Italia, lovite de un atac cibernetic",
-      "summary": "O breșă de securitate la furnizorului de servicii IT Xchanging Italy a afectat zeci de instituții financiare din țară. O parte dintre clienți au fost notificați abia la câteva luni după ce datele lor personale și financiare fuseseră furate.",
-      "category": "cyber",
+      "title": "Vladimir Putin a recunoscut că o rachetă rusă a încălcat spațiul aerian NATO",
+      "summary": "Președintele rus Vladimir Putin a recunoscut și și-a exprimat regretul pentru o încălcare a spațiului aerian al Finlandei de către o rachetă rusească. Liderul de la Kremlin a calificat incidentul drept o „eroare tehnică”.",
+      "category": "securitate",
+      "importance": 8,
+      "status": "single",
+      "date": "2026-12-31T05:40:39+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/gest-atipic-pentru-liderul-de-la-kremlin-de-ce-a-recunoscut-vladimir-putin-ca-una-dintre-rachetele-sale-a-trecut-granita-nato.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Brazilia respinge afirmațiile SUA privind programul de drone al Cubei",
+      "summary": "Președintele Braziliei a respins acuzițiile formulate de Statele Unite referitoare la presupuse capabilități ofensive ale programului de drone din Cuba. Poziția reflectă rezervele mai multor state din America Latină față de acțiunile Washingtonului.",
+      "category": "externe",
       "importance": 7,
       "status": "single",
-      "date": "2026-12-30T21:30:45+00:00",
+      "date": "2026-12-31T06:24:18+00:00",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "kind": "rss",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Tragedie rutieră în Turcia: cel puțin 23 de morți după ce un autocar s-a prăbușit în prăpastie",
+      "summary": "Cel puțin 23 de persoane au murit și alte 25 au fost rănite după ce un autocar turistic a ieșit de pe carosabil pe un drum acoperit cu polei și s-a răsturnat într-o zonă muntoasă din estul Turciei.",
+      "category": "externe",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2026-12-31T06:09:38+00:00",
       "sources": [
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/zeci-de-firme-financiare-din-italia-lovite-de-un-atac-cibernetic-clientii-au-fost-anuntati-dupa-cateva-saptamani-ca-le-au-fost-furate-datele-2446058"
+          "link": "https://hotnews.ro/tragedie-in-turcia-cel-putin-23-de-morti-dupa-ce-un-autocar-turistic-s-a-prabusit-intr-o-prapastie-2446124"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/cel-putin-23-de-morti-si-25-de-raniti-intr-un-accident-de-autocar-produs-in-turcia-oamenii-plecau-in-vacanta-de-revelion-4101051"
         }
       ],
       "ai": true
     },
     {
-      "title": "Guvernul speră la aderarea României la OCDE pentru reducerea dobânzilor",
-      "summary": "Premierul Luca Niculescu și-a exprimat speranța că România va adera în următoarele luni la Organizația pentru Cooperare și Dezvoltare Economică, ceea ce ar reduce costurile de împrumut și dobânzile. Singurul obstacol rămas este obținerea consensului unanim din partea celor 38 de state membre asupra ultimului capitol de negociere.",
-      "category": "economie",
+      "title": "Noi scumpiri și taxe mai mari pentru români de la 1 ianuarie",
+      "summary": "Românii întâmpină noul an cu facturi majorate la utilități, tarife noi pentru servicii publice și taxe locale majorate în anumite localități. Alte scumpiri, precum cele la accizele pentru țigări și alcool, sunt programate pentru primăvară.",
+      "category": "România",
       "importance": 7,
       "status": "single",
-      "date": "2026-12-30T20:51:53+00:00",
+      "date": "2026-12-31T05:27:17+00:00",
       "sources": [
         {
-          "name": "Digi24",
+          "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-despre-aderarea-romaniei-la-ocde-vor-scadea-dobanzile-ne-vom-imprumuta-mai-ieftin-ce-obstacol-mai-exista-4100945"
+          "link": "https://www.g4media.ro/ce-se-scumpeste-de-la-1-ianuarie-2027-facturi-si-taxe-mai-mari-pentru-romani-alte-majorari-sunt-programate-din-primavara.html"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2026-12-31T00:08:58.393075+00:00",
+  "script_run_time": "2026-12-31T06:30:43.313558+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -150,7 +171,7 @@
   "stats": {
     "sources_ok": 40,
     "sources_total": 51,
-    "candidates": 34,
+    "candidates": 46,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -159,7 +180,7 @@
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 18,
+        "found": 17,
         "used": 6
       },
       "South Front": {
@@ -170,11 +191,11 @@
       "Kiber Boroshno": {
         "ok": true,
         "found": 19,
-        "used": 5
+        "used": 4
       },
       "War History Alcon After": {
         "ok": true,
-        "found": 12,
+        "found": 11,
         "used": 6
       },
       "Warriors Ukrainian": {
@@ -189,7 +210,7 @@
       },
       "CASELS": {
         "ok": true,
-        "found": 17,
+        "found": 14,
         "used": 6
       },
       "Sputnic necenzurat TG": {
@@ -199,7 +220,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 27,
+        "found": 28,
         "used": 6
       },
       "The Guardian – World": {
@@ -370,7 +391,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 4
+        "used": 6
       },
       "South China Morning Post – China": {
         "ok": true,
