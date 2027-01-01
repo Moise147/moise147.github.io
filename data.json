@@ -1,180 +1,207 @@
 {
   "news": [
     {
-      "title": "Armistițiu de Anul Nou și schimb de 700 de prizonieri între Rusia și Ucraina",
-      "summary": "Rusia și Ucraina au efectuat un schimb de 700 de prizonieri de război în cadrul unui armistițiu de Anul Nou mediat de SUA. În același timp, analizele recente arată că armata rusă a înregistrat avansuri teritoriale minime pe parcursul anului 2026, în timp ce pe front soldații ucraineni au marcat sărbătorile folosind mijloace alternative, precum drone și roboți terestri.",
+      "title": "Evoluții pe frontul din Ucraina și prioritățile Norvegiei la conducerea OSCE",
+      "summary": "Potrivit oficialilor occidentali, Rusia folosește echipamente militare învechite pe front, în timp ce Norvegia preia președinția OSCE și anunță un nou ajutor militar semnificativ pentru Ucraina în 2027.",
       "category": "război",
-      "importance": 9,
+      "importance": 8,
       "status": "confirmed",
-      "date": "2027-01-01T09:46:09+00:00",
+      "date": "2027-01-01T18:16:01.793075+00:00",
       "sources": [
         {
-          "name": "Warriors Ukrainian",
-          "kind": "telegram",
-          "link": "https://t.me/warriorsukrainian/138741"
-        },
-        {
-          "name": "Euronews",
+          "name": "CNN – Top Stories",
           "kind": "rss",
-          "link": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce"
-        },
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/noua-teorie-a-victoriei-pentru-putin-dupa-un-an-in-care-armata-rusa-a-castigat-doar-70-km-patrati-in-ucraina-2446975"
+          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
         },
         {
           "name": "Ukrainska Pravda (EN)",
           "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070325/"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Uniunea Europeană interzice oficial importurile de gaz natural lichefiat din Rusia",
-      "summary": "Comisia Europeană a confirmat intrarea în vigoare a interdicției totale privind importurile de gaz natural lichefiat (GNL) rusesc în UE, punând capăt unei surse majore de finanțare pentru Moscova. Reprezentanții UE au subliniat că măsura elimină instrumentul de șantajenergetic folosit de Rusia.",
-      "category": "securitate",
-      "importance": 9,
-      "status": "confirmed",
-      "date": "2027-01-01T08:52:45+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/intra-in-vigoare-interdictia-la-importurile-de-gnl-rusesc-in-uniunea-europeana.html"
-        },
-        {
-          "name": "Kyiv Independent",
-          "kind": "rss",
-          "link": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/"
+          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070388/"
         },
         {
           "name": "Sputnic necenzurat TG",
           "kind": "telegram",
-          "link": "https://t.me/sputnecenzurat/81807"
+          "link": "https://t.me/sputnecenzurat/81822"
         }
       ],
       "ai": true
     },
     {
-      "title": "România marchează 20 de ani de la aderarea la Uniunea Europeană",
-      "summary": "România sărbătorește două decenii de la integrarea în Uniunea Europeană, interval în care a absorbit fonduri substanțiale pentru infrastructură și agricultură. Liderii politici de la București au subliniat importanța parcursului european, în timp ce președintele Republicii Moldova, Maia Sandu, a evidențiat transformările profunde prin care a trecut România în acest interval.",
-      "category": "România",
+      "title": "Cuba confirmă existența unei fabrici de drone, susținând că avea scop defensiv",
+      "summary": "Autoritățile cubaneze au recunoscut că în complexul militar bombardat de Statele Unite funcționa o fabrică de drone aeriene și navale, insistând că acestea erau destinate exclusiv apărării, pe fondul acuzațiilor americane bazate pe rapoarte de intelligence.",
+      "category": "externe",
       "importance": 8,
       "status": "confirmed",
-      "date": "2027-01-01T09:48:43+00:00",
+      "date": "2027-01-01T18:09:14+00:00",
       "sources": [
+        {
+          "name": "TASS (EN)",
+          "kind": "rss",
+          "link": "https://tass.com/world/2244123"
+        },
+        {
+          "name": "The Hill",
+          "kind": "rss",
+          "link": "https://thehill.com/policy/defense/6311797-intel-officials-report-cuban-drones/"
+        },
+        {
+          "name": "Al Jazeera",
+          "kind": "rss",
+          "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
+        },
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/politic/maia-sandu-celor-care-se-intreaba-cum-ar-fi-aratat-romania-astazi-daca-nu-ar-fi-aderat-la-uniunea-europeana-le-propun-sa-priveasca-la-experienta-republicii-moldova-23868268"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/romania-implineste-20-de-ani-in-ue-mesajele-liderilor-politici-nicusor-dan-este-momentul-sa-facem-un-pas-mai-departe-4102071"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/romania-la-20-de-ani-in-ue-ce-am-castigat-cu-adevarat-din-cele-80-de-miliarde-de-euro-si-ce-mai-avem-de-facut-4101949"
-        },
-        {
-          "name": "Digi24",
-          "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/economie/agricultura/romania-la-20-de-ani-de-la-aderarea-la-ue-ce-s-a-schimbat-in-agricultura-dupa-investitii-de-aproape-45-de-miliarde-de-euro-4101973"
+          "link": "https://www.mediafax.ro/externe/cuba-confirma-existenta-unei-fabrici-de-drone-bombardate-de-sua-dar-sustine-ca-acestea-aveau-exclusiv-scop-defensiv-23868451"
         }
       ],
       "ai": true
     },
     {
-      "title": "Donald Trump reactivează Comunist Control Act după acțiunile din Cuba",
-      "summary": "Președintele american Donald Trump a repus în vigoare o lege anticomunistă din 1954, vizând persoane asociate regimului din Cuba, la doar câteva zile după un bombardament în această țară.",
+      "title": "Comandanții forțelor navale din Ucraina, Turcia, România și Bulgaria se vor întâlni la Istanbul",
+      "summary": "O întâlnire de coordonare privind securitatea la Marea Neagră va avea loc pe 7 ianuarie la Istanbul, reunind comandanții forțelor navale din Ucraina, Turcia, Bulgaria și România.",
+      "category": "securitate",
+      "importance": 8,
+      "status": "single",
+      "date": "2027-01-01T17:39:13+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/comandantii-fortelor-navale-din-ucrainaturciaromania-si-bulgaria-intalnire-pe-tema-securitatii-la-marea-neagra-pe-7-ianurie.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Iranul va găzdui discuții cu puteri regionale în plină criză cu SUA",
+      "summary": "Ministerul iranian de Externe a anunțat o reuniune la Teheran cu oficiali din Egipt, Pakistan, Qatar, Arabia Saudită și Turcia, în timp ce Washingtonul analizează posibile noi acțiuni militare.",
+      "category": "externe",
+      "importance": 7,
+      "status": "single",
+      "date": "2027-01-01T18:14:21+00:00",
+      "sources": [
+        {
+          "name": "The New York Times – World",
+          "kind": "rss",
+          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Incidente cibernetice raportate de Michelin România și lanțul de magazine Animax",
+      "summary": "Producătorul de anvelope Michelin și lanțul de magazine pentru animale de companie Animax au anunțat incidente de securitate cibernetică care afectează sisteme informatice și date ale clienților.",
+      "category": "cyber",
+      "importance": 7,
+      "status": "single",
+      "date": "2027-01-01T18:04:54+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/datele-personale-ale-unor-clienti-animax-au-fost-compromise-avertismentul-transmis-de-companie-23868466"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/michelin-anunta-un-incident-de-securitate-cibernetica-grupul-francez-detine-trei-fabrici-in-romania-23868464"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Cel puțin 72 de morți în Kashmirul indian în urma unei avalanșe masive",
+      "summary": "O avalanșă masivă produsă în regiunea Kashmir a provocat moartea a cel puțin 72 de persoane, satele rămânând izolate timp de câteva zile din cauza distrugerii căilor de comunicație.",
       "category": "externe",
       "importance": 7,
       "status": "confirmed",
-      "date": "2027-01-01T09:42:07+00:00",
+      "date": "2027-01-01T18:02:14+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
+          "name": "France 24 (EN)",
           "kind": "rss",
-          "link": "https://www.g4media.ro/trump-dezgroapa-o-lege-anticomunista-din-perioada-razboiului-rece-dupa-lovitura-sa-in-cuba.html"
+          "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
         },
+        {
+          "name": "BBC News – World",
+          "kind": "rss",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Hindu – International",
+          "kind": "rss",
+          "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Val de gripă în România: 25 de decese și avertismente privind copiii mici",
+      "summary": "Gripa se extinde rapid în România, autoritățile raportând 25 de decese, în timp ce medicii pediatri avertizează că cei mici de sub 5 ani sunt cei mai expuși la complicații severe.",
+      "category": "România",
+      "importance": 7,
+      "status": "single",
+      "date": "2027-01-01T17:44:46+00:00",
+      "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/trump-reactiveaza-comunist-control-act-dupa-atacul-asupra-cubei-starnind-controverse-4102055"
+          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/val-de-gripa-in-romania-pediatru-copiii-sub-5-ani-sunt-cei-mai-expusi-complicatiilor-severe-cum-trebuie-sa-procedeze-parintii-4102619"
         }
       ],
       "ai": true
     },
     {
-      "title": "Grecia devine prima țară din UE care interzice rețelele sociale pentru copiii sub 15 ani",
-      "summary": "O lege națională a intrat în vigoare în Grecia, interzicând accesul la platformele de social media minorilor cu vârsta sub 15 ani și impunând restricții stricte privind crearea de conturi noi, fără excepții.",
-      "category": "externe",
-      "importance": 7,
-      "status": "single",
-      "date": "2027-01-01T08:49:51+00:00",
+      "title": "Trecere limitată redeschisă pe Podul Crimeea după atacuri recente",
+      "summary": "Potrivit unor canale de Telegram, traficul rutier a fost reluat parțial pe tronsonul feroviar al Podului Crimeea, în urma avariilor suferite în urma atacurilor ucrainene cu drone și rachete.",
+      "category": "război",
+      "importance": 6,
+      "status": "unverified",
+      "date": "2027-01-01T18:12:27+00:00",
       "sources": [
         {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/grecia-interzice-accesul-la-retelele-sociale-pentru-copiii-sub-15-ani-devenind-prima-tara-din-ue-care-introduce-o-limita-de-varsta-cum-se-aplica-interdictia.html"
+          "name": "DD Geopolitics",
+          "kind": "telegram",
+          "link": "https://t.me/DDGeopolitics/203812"
         }
       ],
       "ai": true
     },
     {
-      "title": "Misiune dificilă de salvare în Munții Maramureșului: un salvamontist a fost rănit",
-      "summary": "O intervenție pentru salvarea unui cetățean ucrainean în Munții Maramureșului s-a complicat după ce un salvamontist a fost accidentat. Din cauza vremii nefavorabile, echipele suplimentare intervin terestru pentru evacuare.",
+      "title": "Lituania interzice cetățenilor ruși și belaruși achiziționarea de proprietăți strategice",
+      "summary": "O lege adoptată de parlamentul lituanian interzice cetățenilor din Rusia și Belarus să cumpere imobile în apropierea obiectivelor militare și strategice, legea intrând în vigoare la 1 ianuarie.",
+      "category": "securitate",
+      "importance": 6,
+      "status": "unverified",
+      "date": "2027-01-01T17:40:15+00:00",
+      "sources": [
+        {
+          "name": "Sputnic necenzurat TG",
+          "kind": "telegram",
+          "link": "https://t.me/sputnecenzurat/81823"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Digitalizarea documentelor medicale în România începe oficial",
+      "summary": "Începând cu 1 ianuarie, biletele de trimitere și scrisorile medicale pot fi eliberate în format electronic prin platforma dedicată, măsura urmând să devină obligatorie din luna iulie, în timp ce medicii avertizează asupra posibilelor blocaje.",
       "category": "România",
       "importance": 6,
       "status": "single",
-      "date": "2027-01-01T09:18:01+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/social/salvamontist-accidentat-in-timpul-unei-misiuni-de-salvare-a-unui-ucrainean-23868264"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Avertisment politic privind riscurile la guvernare în România pentru anul 2027",
-      "summary": "Politologul Cristian Pîrvulescu avertizează că principalele tensiuni politice interne ale anului 2027 vor gravita în jurul încercărilor PSD de a domina Executivul, punând presiune pe partenerii de coaliție PNL și UDMR.",
-      "category": "politică",
-      "importance": 6,
-      "status": "single",
-      "date": "2027-01-01T09:03:33+00:00",
-      "sources": [
-        {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/cel-mai-mare-pericol-in-politica-din-romania-din-2027-avertismentul-unui-cunoscut-politolog-2446985"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Leonard Orban exclude discuțiile despre aderarea României la zona euro în contextul actual",
-      "summary": "Fostul comisar european Leonard Orban a declarat că discuțiile privind trecerea României la moneda euro sunt nerealiste în prezent, din cauza inflației ridicate și a problemelor legate de deficitul bugetar.",
-      "category": "economie",
-      "importance": 6,
-      "status": "single",
-      "date": "2027-01-01T08:59:21+00:00",
+      "date": "2027-01-01T16:46:30+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/leonard-orban-in-conditiile-actule-orice-discutie-serioasa-despre-aderarea-romaniei-la-zona-euro-nu-poate-sa-aiba-loc-4101963"
+          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/digitalizarea-documentelor-medicale-incepe-de-astazi-medicii-se-tem-de-blocaje-specificatiile-au-fost-trimise-tarziu-4102577"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2027-01-01T09:51:14.759446+00:00",
+  "script_run_time": "2027-01-01T18:16:01.793075+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -184,14 +211,14 @@
   },
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 40,
+    "sources_ok": 39,
     "sources_total": 51,
-    "candidates": 42,
+    "candidates": 41,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
         "found": 20,
-        "used": 3
+        "used": 1
       },
       "AMK Mapping": {
         "ok": true,
@@ -201,26 +228,26 @@
       "South Front": {
         "ok": true,
         "found": 12,
-        "used": 6
+        "used": 2
       },
       "Kiber Boroshno": {
         "ok": true,
         "found": 19,
-        "used": 6
+        "used": 3
       },
       "War History Alcon After": {
-        "ok": true,
-        "found": 13,
-        "used": 6
-      },
-      "Warriors Ukrainian": {
         "ok": true,
         "found": 11,
         "used": 6
       },
+      "Warriors Ukrainian": {
+        "ok": true,
+        "found": 18,
+        "used": 6
+      },
       "DD Geopolitics": {
         "ok": true,
-        "found": 17,
+        "found": 16,
         "used": 6
       },
       "CASELS": {
@@ -235,7 +262,7 @@
       },
       "BBC News – World": {
         "ok": true,
-        "found": 37,
+        "found": 40,
         "used": 6
       },
       "The Guardian – World": {
@@ -254,9 +281,9 @@
         "used": 6
       },
       "Euronews": {
-        "ok": true,
-        "found": 40,
-        "used": 6
+        "ok": false,
+        "found": 0,
+        "used": 0
       },
       "Kyiv Independent": {
         "ok": true,
@@ -281,22 +308,22 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 4
+        "used": 2
       },
       "The Record (cyber)": {
         "ok": true,
         "found": 5,
-        "used": 4
+        "used": 0
       },
       "The Moscow Times": {
         "ok": true,
         "found": 40,
-        "used": 2
+        "used": 0
       },
       "Meduza (EN)": {
         "ok": true,
         "found": 30,
-        "used": 6
+        "used": 4
       },
       "TASS (EN)": {
         "ok": true,
@@ -366,7 +393,7 @@
       "NPR – World": {
         "ok": true,
         "found": 10,
-        "used": 6
+        "used": 3
       },
       "The New York Times – World": {
         "ok": true,
@@ -406,7 +433,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 3
       },
       "South China Morning Post – China": {
         "ok": true,
@@ -416,12 +443,12 @@
       "The Diplomat (Asia-Pacific/security)": {
         "ok": true,
         "found": 40,
-        "used": 6
+        "used": 1
       },
       "Asia Times": {
         "ok": true,
         "found": 20,
-        "used": 6
+        "used": 3
       },
       "Yonhap (Coreea de Sud)": {
         "ok": true,

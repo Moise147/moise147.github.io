@@ -1,8 +1,107 @@
 {
-  "generated": "2027-01-01T09:51:14.759446+00:00",
+  "generated": "2027-01-01T18:16:01.793075+00:00",
   "day": "2027-01-01",
   "count": 60,
   "topics": [
+    {
+      "title": "Cuba recunoaşte că fabrica drone în complexul bombardat de SUA, dar susţine că erau „defensive”",
+      "summary": "Un responsabil militar cubanez a recunoscut vineri că Cuba fabrica drone „aeriene” şi „navale” în situl bombardat luni de SUA, dar a precizat că acestea erau strict defensive, cu prilejul unei vizite la faţa locului deschise presei, relatează AFP şi Reuters.",
+      "date": "2027-01-01T17:22:02+00:00",
+      "sources": [
+        "Digi24",
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Cuba recunoaşte că fabrica drone în complexul bombardat de SUA, dar susţine că erau „defensive”",
+          "link": "https://www.digi24.ro/stiri/externe/cuba-recunoaste-ca-fabrica-drone-in-complexul-bombardat-de-sua-dar-sustine-ca-erau-defensive-4102603",
+          "source": "Digi24",
+          "date": "2027-01-01T17:22:02+00:00"
+        },
+        {
+          "title": "Cuba recunoaşte că fabrica drone în complexul bombardat de SUA, dar susţine că erau „defensive”",
+          "link": "https://www.g4media.ro/cuba-recunoaste-ca-fabrica-drone-in-complexul-bombardat-de-sua-dar-sustine-ca-erau-defensive.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-01T17:21:39+00:00"
+        }
+      ],
+      "id": "t1"
+    },
+    {
+      "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+      "summary": "Vineri, salvatorii au căutat printre straturile groase de zăpadă supraviețuitori și cadavre, după ce o avalanșă a îngropat sate îndepărtate din Himalaya, în regiunea Kashmir controlată de India, provocând moartea a cel puțin 72 de persoane și dispariția altor 10.",
+      "date": "2027-01-01T18:02:14+00:00",
+      "sources": [
+        "BBC News – World",
+        "France 24 (EN)"
+      ],
+      "items": [
+        {
+          "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+          "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+          "source": "France 24 (EN)",
+          "date": "2027-01-01T18:02:14+00:00"
+        },
+        {
+          "title": "At least 60 dead after avalanche buries Kashmir village",
+          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2027-01-01T01:43:18+00:00"
+        }
+      ],
+      "id": "t2"
+    },
+    {
+      "title": "🇷🇺 Mașinile circulă din nou pe Podul Crimeii, după atacurile din decembrie ale dronelor și rachetelor ucrainene.",
+      "summary": "🇷🇺 Mașinile trec din nou peste Podul Crimeii după atacurile din decembrie ale dronelor și rachetelor ucrainene. Acestea traversează pe tronsonul feroviar, pe o singură bandă, alternând între direcții. Imaginile arată, de asemenea, deteriorarea arcului. 🔴 @DDGeopolitics",
+      "date": "2027-01-01T18:12:27+00:00",
+      "sources": [
+        "DD Geopolitics"
+      ],
+      "items": [
+        {
+          "title": "🇷🇺 Mașinile circulă din nou pe Podul Crimeii, după atacurile din decembrie ale dronelor și rachetelor ucrainene.",
+          "link": "https://t.me/DDGeopolitics/203812",
+          "source": "DD Geopolitics",
+          "date": "2027-01-01T18:12:27+00:00"
+        }
+      ],
+      "id": "t3"
+    },
+    {
+      "title": "Zelenskyy speaks to Norwegian PM as Norway takes over OSCE chairmanship",
+      "summary": "Volodimir Zelenski și Jonas Gahr Støre au discutat despre cooperarea dintre Ucraina și NB8 și despre prioritățile Norvegiei în calitate de președinte al OSCE. Oslo intenționează să acorde Ucrainei un ajutor militar în valoare de 7 miliarde EUR în 2027.",
+      "date": "2027-01-01T17:58:00+00:00",
+      "sources": [
+        "Ukrainska Pravda (EN)"
+      ],
+      "items": [
+        {
+          "title": "Zelenskyy speaks to Norwegian PM as Norway takes over OSCE chairmanship",
+          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070388/",
+          "source": "Ukrainska Pravda (EN)",
+          "date": "2027-01-01T17:58:00+00:00"
+        }
+      ],
+      "id": "t4"
+    },
+    {
+      "title": "Comandanţii forţelor navale din Ucraina,Turcia,România şi Bulgaria, întâlnire pe tema securității la Marea Neagră, pe 7 ianurie",
+      "summary": "O întâlnire de coordonare privind securitatea la Marea Neagră în care vor fi implicaţi comandanţii forţelor navale din Ucraina, Turcia, Bulgaria şi România va avea loc la Istanbul pe 7 ianuarie, a declarat purtătorul de cuvânt al Ministerului turc al Apărării, contraamiralul Zeki Akturk într-un briefing săptămânal, rel…",
+      "date": "2027-01-01T17:39:13+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Comandanţii forţelor navale din Ucraina,Turcia,România şi Bulgaria, întâlnire pe tema securității la Marea Neagră, pe 7 ianurie",
+          "link": "https://www.g4media.ro/comandantii-fortelor-navale-din-ucrainaturciaromania-si-bulgaria-intalnire-pe-tema-securitatii-la-marea-neagra-pe-7-ianurie.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-01T17:39:13+00:00"
+        }
+      ],
+      "id": "t5"
+    },
     {
       "title": "Maia Sandu: Celor care se întreabă cum ar fi arătat România astăzi dacă nu ar fi aderat la Uniunea Europeană le propun să privească la experiența Republicii Moldova",
       "summary": "Președinta Republicii Moldova, Maia Sandu, a transmis vineri un mesaj de felicitare cu ocazia împlinirii a 20 de ani de la aderarea României la Uniunea Europeană, în care remarcă progresul țării noastre în ultimele două decenii.",
@@ -18,7 +117,7 @@
           "date": "2027-01-01T09:48:43+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t6"
     },
     {
       "title": "România împlinește 20 de ani în UE. Mesajele liderilor politici. Nicușor Dan: „Este momentul să facem un pas mai departe”",
@@ -35,7 +134,7 @@
           "date": "2027-01-01T09:43:14+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t7"
     },
     {
       "title": "România la 20 de ani în UE: Ce-am câștigat cu adevărat din cele 80 de miliarde de euro și ce mai avem de făcut",
@@ -52,7 +151,7 @@
           "date": "2027-01-01T09:11:36+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t8"
     },
     {
       "title": "România, la 20 de ani de la aderarea la UE. Ce s-a schimbat în agricultură după investiții de aproape 45 de miliarde de euro",
@@ -69,7 +168,7 @@
           "date": "2027-01-01T09:03:43+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t9"
     },
     {
       "title": "Zelenskyy explains why Putin wants holiday ceasefires",
@@ -86,7 +185,7 @@
           "date": "2027-01-01T08:49:00+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t10"
     },
     {
       "title": "20 de ani de la aderarea României la UE. Mesajele transmise de politicieni la două decenii de la intrarea în Uniunea Europeană",
@@ -103,7 +202,7 @@
           "date": "2027-01-01T08:32:57+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t11"
     },
     {
       "title": "România, la 20 de ani de la aderarea la UE. Cum s-a schimbat țara: de la 228 de kilometri de autostradă și salarii de 1.000 de lei la o economie tot mai aproape de nivelul Occidentului",
@@ -120,7 +219,75 @@
           "date": "2026-12-31T23:15:46+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t12"
+    },
+    {
+      "title": "Cuba started drone development as early as 2022, intel officials tell lawmakers",
+      "summary": "Cuba a început să producă drone pe plan intern încă din 2022 și, probabil, testează unele sisteme fără pilot de mai bine de un an, au declarat joi oficiali de rang înalt din serviciile de informații în fața legislatorilor.",
+      "date": "2027-01-01T17:58:55+00:00",
+      "sources": [
+        "The Hill"
+      ],
+      "items": [
+        {
+          "title": "Cuba started drone development as early as 2022, intel officials tell lawmakers",
+          "link": "https://thehill.com/policy/defense/6311797-intel-officials-report-cuban-drones/",
+          "source": "The Hill",
+          "date": "2027-01-01T17:58:55+00:00"
+        }
+      ],
+      "id": "t13"
+    },
+    {
+      "title": "Cuba relying on China to develop drones, US intel assessment claims",
+      "summary": "Noul raport dezvăluie legăturile militare din ce în ce mai strânse ale Havanei cu Beijingul, pe fondul întrebărilor tot mai numeroase cu privire la atacul SUA.",
+      "date": "2027-01-01T17:42:13+00:00",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "items": [
+        {
+          "title": "Cuba relying on China to develop drones, US intel assessment claims",
+          "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2027-01-01T17:42:13+00:00"
+        }
+      ],
+      "id": "t14"
+    },
+    {
+      "title": "Cuba confirmă existența unei fabrici de drone bombardate de SUA, dar susține că acestea aveau exclusiv scop defensiv",
+      "summary": "Autoritățile cubaneze au confirmat vineri că în complexul militar-industrial bombardat de Statele Unite funcționa o fabrică de drone, susținând însă că acestea erau destinate exclusiv apărării.",
+      "date": "2027-01-01T17:33:08+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Cuba confirmă existența unei fabrici de drone bombardate de SUA, dar susține că acestea aveau exclusiv scop defensiv",
+          "link": "https://www.mediafax.ro/externe/cuba-confirma-existenta-unei-fabrici-de-drone-bombardate-de-sua-dar-sustine-ca-acestea-aveau-exclusiv-scop-defensiv-23868451",
+          "source": "Mediafax",
+          "date": "2027-01-01T17:33:08+00:00"
+        }
+      ],
+      "id": "t15"
+    },
+    {
+      "title": "Cum va arăta lumea în 2027. Previziunile Financial Times: Trump rămâne la putere, Le Pen câștigă în Franța, iar Putin continuă războiul",
+      "summary": "Cum va arăta lumea în 2027? Financial Times a prezentat 20 de previziuni, care acoperă o gamă largă de domenii. Previziunile vizează războiul din Ucraina, politica internațională, economia, tehnologia, sportul și cultura. Pentru anul 2026, 14 dintre cele 20 de previziuni ale FT s-au adeverit.",
+      "date": "2027-01-01T17:12:36+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Cum va arăta lumea în 2027. Previziunile Financial Times: Trump rămâne la putere, Le Pen câștigă în Franța, iar Putin continuă războiul",
+          "link": "https://www.digi24.ro/stiri/externe/cum-va-arata-lumea-in-2027-in-viziunea-financial-times-trump-nu-va-fi-destituit-le-pen-castiga-in-franta-si-putin-isi-vede-de-razboi-4102437",
+          "source": "Digi24",
+          "date": "2027-01-01T17:12:36+00:00"
+        }
+      ],
+      "id": "t16"
     },
     {
       "title": "🎄🇺🇦 Soldații ucraineni au livrat cadouri de Anul Nou și brazi de Crăciun camarazilor lor de arme folosind drone și roboți terestri.",
@@ -137,7 +304,7 @@
           "date": "2027-01-01T09:46:09+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t17"
     },
     {
       "title": "Administrația prezidențială evocă într-un clip video parcursul României în cei 20 de ani de la aderarea la Uniunea Europeană",
@@ -154,7 +321,7 @@
           "date": "2027-01-01T09:01:21+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t18"
     },
     {
       "title": "Noua teorie a victoriei pentru Putin după un an în care armata rusă a câștigat doar 70 km pătrați în Ucraina",
@@ -171,7 +338,7 @@
           "date": "2027-01-01T08:57:59+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t19"
     },
     {
       "title": "Grecia interzice accesul la rețelele sociale pentru copiii sub 15 ani, devenind prima țară din UE care introduce o limită de vârstă / Cum se aplică interdicția",
@@ -188,7 +355,7 @@
           "date": "2027-01-01T08:49:51+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t20"
     },
     {
       "title": "China solicită controale stricte asupra inteligenței artificiale",
@@ -205,7 +372,92 @@
           "date": "2027-01-01T08:45:46+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t21"
+    },
+    {
+      "title": "Michelin anunță un incident de securitate cibernetică | Grupul francez deține trei fabrici în România",
+      "summary": "Producătorul francez de anvelope Michelin a anunțat vineri, 1 ianuarie, că o parte a sistemelor sale informatice este afectată de un incident de securitate cibernetică. Grupul avertizează că măsurile de protecție adoptate ar putea perturba furnizarea unor servicii.",
+      "date": "2027-01-01T17:50:53+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Michelin anunță un incident de securitate cibernetică | Grupul francez deține trei fabrici în România",
+          "link": "https://www.mediafax.ro/externe/michelin-anunta-un-incident-de-securitate-cibernetica-grupul-francez-detine-trei-fabrici-in-romania-23868464",
+          "source": "Mediafax",
+          "date": "2027-01-01T17:50:53+00:00"
+        }
+      ],
+      "id": "t22"
+    },
+    {
+      "title": "Val de gripă în România. Pediatru: „Copiii sub 5 ani sunt cei mai expuși complicațiilor severe”. Cum trebuie să procedeze părinții",
+      "summary": "Gripa continuă să se răspândească în România, iar numărul cazurilor grave și al deceselor este în creștere. Până acum, 25 de persoane au murit din cauza bolii, în timp ce și infectările cu COVID-19 sunt tot mai numeroase.",
+      "date": "2027-01-01T17:44:46+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Val de gripă în România. Pediatru: „Copiii sub 5 ani sunt cei mai expuși complicațiilor severe”. Cum trebuie să procedeze părinții",
+          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/val-de-gripa-in-romania-pediatru-copiii-sub-5-ani-sunt-cei-mai-expusi-complicatiilor-severe-cum-trebuie-sa-procedeze-parintii-4102619",
+          "source": "Digi24",
+          "date": "2027-01-01T17:44:46+00:00"
+        }
+      ],
+      "id": "t23"
+    },
+    {
+      "title": "INTERVIU. „Pentru țări precum România, care nu sunt superputeri, solidaritatea și sprijinul reciproc vor fi singurele mijloace de supraviețuire”, spune un scriitor francez de succes",
+      "summary": "Olivier Norek a petrecut 17 ani în poliția franceză, perioadă care l-a făcut să spună că „a ajuns să nu mai aibă încredere în nimeni”. Azi este un scriitor de succes de romane polițiste, inspirate din experiența sa sau din evenimente istorice.",
+      "date": "2027-01-01T17:30:09+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "INTERVIU. „Pentru țări precum România, care nu sunt superputeri, solidaritatea și sprijinul reciproc vor fi singurele mijloace de supraviețuire”, spune un scriitor francez de succes",
+          "link": "https://hotnews.ro/interviu-pentru-tari-precum-romania-care-nu-sunt-superputeri-solidaritatea-si-sprijinul-reciproc-vor-fi-singurele-mijloace-de-supravietuire-spune-un-scriitor-francez-de-succes-2447174",
+          "source": "HotNews.ro",
+          "date": "2027-01-01T17:30:09+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "Succes remarcabil de Revelion: TVR 1, pe locul al patrulea inclusiv pe publicul comercial",
+      "summary": "Televiziunea Română începe anul 2027 cu o performanță spectaculoasă de audiență. Programul aniversar dedicat celor 70 de ani de existență ai TVR a propulsat postul public pe locul al patrulea în clasamentul televiziunilor din România, la trecerea dintre ani, pe toate cele patru segmente de public.",
+      "date": "2027-01-01T17:11:24+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Succes remarcabil de Revelion: TVR 1, pe locul al patrulea inclusiv pe publicul comercial",
+          "link": "https://comunicate.mediafax.ro/stirile-zilei/succes-remarcabil-de-revelion-tvr-1-pe-locul-al-patrulea-inclusiv-pe-publicul-comercial-23868445",
+          "source": "Mediafax",
+          "date": "2027-01-01T17:11:24+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "Ministrul norvegian de externe, Espen Barth Eide, afirmă că conflictul din Ucraina va rămâne principala problemă de pe agenda Organizației p",
+      "summary": "Ministrul norvegian de externe, Espen Barth Eide, afirmă că conflictul din Ucraina va rămâne principala problemă de pe agenda Organizației pentru Securitate și Cooperare în Europa (OSCE) sub președinția de la Oslo în acest an.",
+      "date": "2027-01-01T17:03:12+00:00",
+      "sources": [
+        "Sputnic necenzurat TG"
+      ],
+      "items": [
+        {
+          "title": "Ministrul norvegian de externe, Espen Barth Eide, afirmă că conflictul din Ucraina va rămâne principala problemă de pe agenda Organizației p",
+          "link": "https://t.me/sputnecenzurat/81822",
+          "source": "Sputnic necenzurat TG",
+          "date": "2027-01-01T17:03:12+00:00"
+        }
+      ],
+      "id": "t26"
     },
     {
       "title": "Rusia și Ucraina fac schimb de 700 de prizonieri de război în cadrul armistițiului de Anul Nou",
@@ -222,7 +474,7 @@
           "date": "2027-01-01T09:27:06+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t27"
     },
     {
       "title": "🇺🇦 Ucraina a fost suspectată de trafic ilegal de țesuturi umane cu Europa",
@@ -239,7 +491,7 @@
           "date": "2027-01-01T09:17:04+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t28"
     },
     {
       "title": "În 2026, președintele rus Vladimir Putin a semnat peste 1.000 de decrete, ordine și legi federale al căror conținut era cunoscut publicului,",
@@ -256,7 +508,7 @@
           "date": "2027-01-01T09:10:15+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t29"
     },
     {
       "title": "„Cel mai mare pericol” în politica din România din 2027. Avertismentul unui cunoscut politolog",
@@ -273,7 +525,7 @@
           "date": "2027-01-01T09:03:33+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t30"
     },
     {
       "title": "Leonard Orban: „În condițiile actuale, orice discuţie serioasă despre aderarea României la zona euro nu poate să aibă loc”",
@@ -290,7 +542,7 @@
           "date": "2027-01-01T08:59:21+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t31"
     },
     {
       "title": "Intră în vigoare interdicţia la importurile de GNL rusesc în Uniunea Europeană",
@@ -307,7 +559,7 @@
           "date": "2027-01-01T08:52:45+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t32"
     },
     {
       "title": "Ministerul Sănătății din România a declarat alertă epidemiologică din cauza gripei. Peste 8.000 de cazuri au fost diagnosticate în țară în u",
@@ -324,7 +576,7 @@
           "date": "2027-01-01T08:21:24+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t33"
     },
     {
       "title": "Potrivit oficialilor occidentali, Rusia „merge înapoi” în ceea ce privește echipamentele și desfășoară tancuri din perioada de după cel de-al Doilea Război Mondial",
@@ -341,7 +593,7 @@
           "date": "2027-01-01T02:12:23.464449+00:00"
         }
       ],
-      "id": "t20"
+      "id": "t34"
     },
     {
       "title": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception",
@@ -358,7 +610,7 @@
           "date": "2027-01-01T02:01:23+00:00"
         }
       ],
-      "id": "t21"
+      "id": "t35"
     },
     {
       "title": "🇰🇵 RPDC a efectuat teste reușite ale unui sistem național de rachete antiaeriene capabil să doboare rachete balistice, a declarat Kim Jong Un.",
@@ -375,7 +627,7 @@
           "date": "2027-01-01T01:33:39+00:00"
         }
       ],
-      "id": "t22"
+      "id": "t36"
     },
     {
       "title": "Kyrgyzstan assumes presidency in Eurasian Economic Union",
@@ -392,7 +644,381 @@
           "date": "2027-01-01T01:11:00+00:00"
         }
       ],
-      "id": "t23"
+      "id": "t37"
+    },
+    {
+      "title": "Figură centrală a Brexitului, politicianul britanic Nigel Farage s-ar fi căsătorit cu partenera sa în noaptea de Revelion, organizând o ceremonie surpriză",
+      "summary": "Cunoscut în special ca una dintre figurile centrale ale Brexitului, liderul formaţiunii Reform UK, Nigel Farage, s-a căsătorit cu partenera într-o ceremonie secretă care ar fi avut loc în noaptea de Revelion, relatează dpa.",
+      "date": "2027-01-01T18:15:01+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Figură centrală a Brexitului, politicianul britanic Nigel Farage s-ar fi căsătorit cu partenera sa în noaptea de Revelion, organizând o ceremonie surpriză",
+          "link": "https://www.g4media.ro/figura-centrala-a-brexitului-politicianul-britanic-nigel-farage-s-ar-fi-casatorit-cu-partenera-sa-in-noaptea-de-revelion-organizand-o-ceremonie-surpriza.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-01T18:15:01+00:00"
+        }
+      ],
+      "id": "t38"
+    },
+    {
+      "title": "La doar șase luni de la deschidere, magazinul din București al unui cunoscut om de afaceri s-a închis chiar de pe 1 ianuarie",
+      "summary": "Magazinul „Dor de gusturi românești”, dezvoltat și promovat de omul de afaceri Călin Donca, s-a închis în prima zi a anului. Lansat pe șoseaua Nicolae Titulescu, magazinul a afișat un anunț prin care informează clienții că se va închide începând cu 1 ianuarie 2027, scrie site-ul Economedia.",
+      "date": "2027-01-01T18:14:39+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "La doar șase luni de la deschidere, magazinul din București al unui cunoscut om de afaceri s-a închis chiar de pe 1 ianuarie",
+          "link": "https://hotnews.ro/la-doar-sase-luni-de-la-deschidere-magazinul-unui-cunoscut-om-de-afaceri-s-a-inchis-chiar-de-pe-1-ianuarie-2447244",
+          "source": "HotNews.ro",
+          "date": "2027-01-01T18:14:39+00:00"
+        }
+      ],
+      "id": "t39"
+    },
+    {
+      "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+      "summary": "Ministerul iranian de Externe a declarat că se va întâlni la Teheran cu oficiali din Egipt, Pakistan, Qatar, Arabia Saudită și Turcia, în timp ce președintele Trump ia în considerare reluarea atacurilor după luni de impas.",
+      "date": "2027-01-01T18:14:21+00:00",
+      "sources": [
+        "The New York Times – World"
+      ],
+      "items": [
+        {
+          "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+          "source": "The New York Times – World",
+          "date": "2027-01-01T18:14:21+00:00"
+        }
+      ],
+      "id": "t40"
+    },
+    {
+      "title": "US intelligence says Cuba ramped up UAV production to prepare for attack — news outlet",
+      "summary": "US intelligence says Cuba ramped up UAV production to prepare for attack — news outlet",
+      "date": "2027-01-01T18:09:14+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "US intelligence says Cuba ramped up UAV production to prepare for attack — news outlet",
+          "link": "https://tass.com/world/2244123",
+          "source": "TASS (EN)",
+          "date": "2027-01-01T18:09:14+00:00"
+        }
+      ],
+      "id": "t41"
+    },
+    {
+      "title": "Datele personale ale unor clienți Animax au fost compromise | Avertismentul transmis de companie",
+      "summary": "Lanțul de magazine pentru animale de companie Animax anunță că datele personale ale unor clienți au fost accesate și extrase fără autorizare, în urma unui incident de securitate cibernetică produs la un furnizor extern de servicii. Compania avertizează asupra riscului unor tentative de fraudă.",
+      "date": "2027-01-01T18:04:54+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Datele personale ale unor clienți Animax au fost compromise | Avertismentul transmis de companie",
+          "link": "https://www.mediafax.ro/externe/datele-personale-ale-unor-clienti-animax-au-fost-compromise-avertismentul-transmis-de-companie-23868466",
+          "source": "Mediafax",
+          "date": "2027-01-01T18:04:54+00:00"
+        }
+      ],
+      "id": "t42"
+    },
+    {
+      "title": "Şefa opoziţiei din Venezuela, apel la manifestaţii pentru organizarea alegerilor în 2027/ În prezent țara e guvernată de Delcy Rodriguez, fosta vicepreşedintă a lui Nicolas Maduro",
+      "summary": "Lidera opoziţiei din Venezuela Maria Corina Machado, laureata premiului Nobel pentru pace din 2025, a lansat vineri un apel la participarea la manifestaţii pentru organizarea de alegeri în 2027 în ţara guvernată de Delcy Rodriguez, fosta vicepreşedintă a lui Nicolas Maduro, capturat de armata americană în urma unei ope…",
+      "date": "2027-01-01T18:03:58+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Şefa opoziţiei din Venezuela, apel la manifestaţii pentru organizarea alegerilor în 2027/ În prezent țara e guvernată de Delcy Rodriguez, fosta vicepreşedintă a lui Nicolas Maduro",
+          "link": "https://www.g4media.ro/sefa-opozitiei-din-venezuela-apel-la-manifestatii-pentru-organizarea-alegerilor-in-2027-in-prezent-tara-e-guvernata-de-delcy-rodriguez-fosta-vicepresedinta-a-lui-nicolas-maduro.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-01T18:03:58+00:00"
+        }
+      ],
+      "id": "t43"
+    },
+    {
+      "title": "💀 În decursul a cinci zile, au avut loc 3 sinucideri și 2 crime comise de militari ruși împotriva propriilor camarazi de arme în regiunile ucrainene.",
+      "summary": "💀 În decursul a cinci zile, au avut loc 3 sinucideri și 2 crime ale unor militari ruși comise de propriii lor camarazi de arme în regiunile ucrainene învecinate cu regiunea Belgorod, potrivit canalelor rusești. ❗️Forțele Armate ale Ucrainei nu au fost implicate în aceste incidente.",
+      "date": "2027-01-01T17:57:45+00:00",
+      "sources": [
+        "Warriors Ukrainian"
+      ],
+      "items": [
+        {
+          "title": "💀 În decursul a cinci zile, au avut loc 3 sinucideri și 2 crime comise de militari ruși împotriva propriilor camarazi de arme în regiunile ucrainene.",
+          "link": "https://t.me/warriorsukrainian/138779",
+          "source": "Warriors Ukrainian",
+          "date": "2027-01-01T17:57:45+00:00"
+        }
+      ],
+      "id": "t44"
+    },
+    {
+      "title": "Entre spas pour chevaux et toboggan de mille mètres, la ville de Kisvarda est devenue l’emblème de la corruption jusqu’à l’absurde des années Orban en Hongrie",
+      "summary": "Une luxueuse maison de retraite sans retraités, des écuries sans chevaux, une académie de tennis délaissée… Les infrastructures de la ville en disent long sur un régime qui se serait servi de l’argent public et des subventions européennes pour construire des complexes sans usage et démesurés dans le but d’enrichir quel…",
+      "date": "2027-01-01T17:56:25+00:00",
+      "sources": [
+        "Le Monde"
+      ],
+      "items": [
+        {
+          "title": "Entre spas pour chevaux et toboggan de mille mètres, la ville de Kisvarda est devenue l’emblème de la corruption jusqu’à l’absurde des années Orban en Hongrie",
+          "link": "https://www.lemonde.fr/international/article/2027/01/01/entre-spas-pour-chevaux-et-toboggan-de-mille-metres-la-ville-de-kisvarda-est-devenue-l-embleme-de-la-corruption-jusqu-a-l-absurde-des-annees-orban-en-hongrie_6827316_3211.html",
+          "source": "Le Monde",
+          "date": "2027-01-01T17:56:25+00:00"
+        }
+      ],
+      "id": "t45"
+    },
+    {
+      "title": "Eșec la Curtea Supremă pentru guvernatorul Californiei. Nu va putea comuta condamnările la moarte",
+      "summary": "Curtea Supremă a Californiei a respins joi cererea guvernatorului Gavin Newsom de a comuta toate pedepsele de condamnare la moarte pronunțate în acest stat american, potrivit unei scrisori care i-a fost adresată de președinta instanței și consultată de agenția France Presse.",
+      "date": "2027-01-01T17:46:26+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Eșec la Curtea Supremă pentru guvernatorul Californiei. Nu va putea comuta condamnările la moarte",
+          "link": "https://hotnews.ro/esec-la-curtea-suprema-pentru-guvernatorul-californiei-nu-va-putea-comuta-condamnarile-la-moarte-2447238",
+          "source": "HotNews.ro",
+          "date": "2027-01-01T17:46:26+00:00"
+        }
+      ],
+      "id": "t46"
+    },
+    {
+      "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+      "summary": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
+      "date": "2027-01-01T17:45:53+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+          "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
+          "source": "Tagesschau (DE)",
+          "date": "2027-01-01T17:45:53+00:00"
+        }
+      ],
+      "id": "t47"
+    },
+    {
+      "title": "O lege adoptată de parlamentul lituanian care interzice cetățenilor ruși și belaruși să achiziționeze proprietăți în apropierea instalațiilo",
+      "summary": "O lege adoptată de parlamentul lituanian care interzice cetățenilor ruși și belaruși să achiziționeze proprietăți în apropierea instalațiilor militare și strategice importante a intrat în vigoare la 1 ianuarie.",
+      "date": "2027-01-01T17:40:15+00:00",
+      "sources": [
+        "Sputnic necenzurat TG"
+      ],
+      "items": [
+        {
+          "title": "O lege adoptată de parlamentul lituanian care interzice cetățenilor ruși și belaruși să achiziționeze proprietăți în apropierea instalațiilo",
+          "link": "https://t.me/sputnecenzurat/81823",
+          "source": "Sputnic necenzurat TG",
+          "date": "2027-01-01T17:40:15+00:00"
+        }
+      ],
+      "id": "t48"
+    },
+    {
+      "title": "Miting pro-Gaza la Istanbul de Anul Nou: Au participat zeci de mii de persoane, dar și fiul cel mic al președintelui Erdoğan",
+      "summary": "Pentru al patrulea an consecutiv, sute de mii de oameni, printre care vedete, artiști și scriitori, au participat la o manifestație anuală de susținere a Palestinei și a Gazei, organizată la Istanbul în ziua de Anul Nou.",
+      "date": "2027-01-01T17:39:26+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Miting pro-Gaza la Istanbul de Anul Nou: Au participat zeci de mii de persoane, dar și fiul cel mic al președintelui Erdoğan",
+          "link": "https://www.mediafax.ro/externe/miting-pro-gaza-la-istanbul-de-anul-nou-au-participat-zeci-de-mii-de-persoane-dar-si-fiul-cel-mic-al-presedintelui-erdogan-23868437",
+          "source": "Mediafax",
+          "date": "2027-01-01T17:39:26+00:00"
+        }
+      ],
+      "id": "t49"
+    },
+    {
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Localnicii au fost lăsați să caute singuri supraviețuitori, deoarece rețelele de telefonie mobilă erau întrerupte, iar drumurile erau blocate.",
+      "date": "2027-01-01T17:37:50+00:00",
+      "sources": [
+        "BBC News – World"
+      ],
+      "items": [
+        {
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2027-01-01T17:37:50+00:00"
+        }
+      ],
+      "id": "t50"
+    },
+    {
+      "title": "O călătorie în timp: ce citeau românii în ziare în primele zile ale anului 1927 / Octavian Goga lăuda realizările guvernului, în timp ce românii se plângeau de scumpiri și salarii prea mici",
+      "summary": "Dispute politice, nemulțumiri privind bugetul statului, scumpirea vieții, salarii care nu țineau pasul cu prețurile și lucrări de infrastructură neterminate. Ziarele românești apărute la începutul anului 1927 oferă o imagine surprinzător de familiară a societății de acum 100 de ani.",
+      "date": "2027-01-01T17:37:11+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "O călătorie în timp: ce citeau românii în ziare în primele zile ale anului 1927 / Octavian Goga lăuda realizările guvernului, în timp ce românii se plângeau de scumpiri și salarii prea mici",
+          "link": "https://www.mediafax.ro/stirile-zilei/o-calatorie-in-timp-ce-citeau-romanii-in-ziare-in-primele-zile-ale-anului-1927-octavian-goga-lauda-realizarile-guvernului-in-timp-ce-romanii-se-plangeau-de-scumpiri-si-salarii-prea-mici-23868449",
+          "source": "Mediafax",
+          "date": "2027-01-01T17:37:11+00:00"
+        }
+      ],
+      "id": "t51"
+    },
+    {
+      "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+      "summary": "Israelul și Statele Unite au solicitat retragerea sa, dar Franța a făcut campanie pentru prelungirea unora dintre misiunile sale până în 2027, ceea ce a fost aprobat în decembrie de Consiliul de Securitate al ONU.",
+      "date": "2027-01-01T17:34:40+00:00",
+      "sources": [
+        "The Hindu – International"
+      ],
+      "items": [
+        {
+          "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+          "link": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
+          "source": "The Hindu – International",
+          "date": "2027-01-01T17:34:40+00:00"
+        }
+      ],
+      "id": "t52"
+    },
+    {
+      "title": "Mamelodi Sundowns, două tragedii în șase luni: Fotbalistul Arthur Sales a murit după o accidentare gravă la cap suferită la un antrenament",
+      "summary": "Spitalizat din 19 decembrie, în urma unei lovituri puternice la cap suferite în timpul unui antrenament, atacantul brazilian al echipei Mamelodi Sundowns, Arthur Sales, a murit la vârsta de 24 de ani. Clubul său a făcut anunțul vineri, informează L’Equipe.",
+      "date": "2027-01-01T17:30:12+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Mamelodi Sundowns, două tragedii în șase luni: Fotbalistul Arthur Sales a murit după o accidentare gravă la cap suferită la un antrenament",
+          "link": "https://www.g4media.ro/mamelodi-sundowns-doua-tragedii-in-sase-luni-fotbalistul-arthur-sales-a-murit-dupa-o-accidentare-grava-la-cap-suferita-la-un-antrenament.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-01T17:30:12+00:00"
+        }
+      ],
+      "id": "t53"
+    },
+    {
+      "title": "Edi Iordănescu începe anul cu o înfrângere la Watford: eșec la limită cu QPR acasă",
+      "summary": "Watford a cedat pe teren propriu meciul din etapa a 25-a din Championship cu QPR. Echipa antrenată de Edward Iordănescu a pierdut cu 0-1 pe Vicarage Road și încheie seria de trei meciui consecutive fără eșec. Unicul gol al partidei a venit în minutul 3.",
+      "date": "2027-01-01T17:18:53+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Edi Iordănescu începe anul cu o înfrângere la Watford: eșec la limită cu QPR acasă",
+          "link": "https://www.g4media.ro/edi-iordanescu-incepe-anul-cu-o-infrangere-la-watford-esec-la-limita-cu-qpr-acasa.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-01T17:18:53+00:00"
+        }
+      ],
+      "id": "t54"
+    },
+    {
+      "title": "Raul Castro și Miguel Diaz-Canel, apel la unitate în mesajul lor de Anul Nou: „Vom depăși toate obstacolele”",
+      "summary": "Președintele cubanez Miguel Diaz-Canel și predecesorul său Raul Castro au făcut apel la unitatea Cubei în mesajul lor de Anul Nou, la patru zile după primele lovituri americane împotriva insulei din 1961, relatează AFP, conform Agerpres. „Patria sau moartea!",
+      "date": "2027-01-01T17:12:46+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Raul Castro și Miguel Diaz-Canel, apel la unitate în mesajul lor de Anul Nou: „Vom depăși toate obstacolele”",
+          "link": "https://hotnews.ro/raul-castro-si-miguel-diaz-canel-apel-la-unitate-in-mesajul-lor-de-anul-nou-vom-depasi-toate-obstacolele-2447220",
+          "source": "HotNews.ro",
+          "date": "2027-01-01T17:12:46+00:00"
+        }
+      ],
+      "id": "t55"
+    },
+    {
+      "title": "„Taiwanul este Taiwan, iar China este China”. Replica președintelui taiwanez după afirmațiile lui Donald Trump despre cipuri",
+      "summary": "Președintele Taiwanului, Lai Ching-te, i-a răspuns lui Donald Trump după ce liderul american a descris insula ca făcând parte din China și a afirmat că aproape toate cipurile sunt fabricate acolo.",
+      "date": "2027-01-01T16:57:34+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "„Taiwanul este Taiwan, iar China este China”. Replica președintelui taiwanez după afirmațiile lui Donald Trump despre cipuri",
+          "link": "https://www.digi24.ro/stiri/externe/mapamond/taiwanul-este-taiwan-iar-china-este-china-replica-presedintelui-taiwanez-dupa-afirmatiile-lui-donald-trump-despre-cipuri-4102589",
+          "source": "Digi24",
+          "date": "2027-01-01T16:57:34+00:00"
+        }
+      ],
+      "id": "t56"
+    },
+    {
+      "title": "Bilanț de Revelion întocmit de MAI. Zeci de persoane au ajuns la spital din cauza petardelor",
+      "summary": "Ministerul de Interne transmite vineri un bilanț al evenimentelor care s-au produs de Revelion și anunță că utilizarea necorespunzătoare a articolelor pirotehnice a dus la rănirea a 43 de persoane, în 16 județe și în Capitală.",
+      "date": "2027-01-01T16:54:53+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Bilanț de Revelion întocmit de MAI. Zeci de persoane au ajuns la spital din cauza petardelor",
+          "link": "https://hotnews.ro/bilant-de-revelion-intocmit-de-mai-zeci-de-persoane-au-ajuns-la-spital-din-cauza-petardelor-2447213",
+          "source": "HotNews.ro",
+          "date": "2027-01-01T16:54:53+00:00"
+        }
+      ],
+      "id": "t57"
+    },
+    {
+      "title": "Digitalizarea documentelor medicale începe de astăzi. Medicii se tem de blocaje: „Specificațiile au fost trimise târziu”",
+      "summary": "Pacienții ar urma să scape de drumurile între cabinete pentru obținerea documentelor medicale. De la 1 ianuarie, biletele de trimitere, scrisorile medicale și alte documente vor putea fi eliberate în format electronic, prin platforma informatică. Măsura devine obligatorie de la 1 iulie.",
+      "date": "2027-01-01T16:46:30+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Digitalizarea documentelor medicale începe de astăzi. Medicii se tem de blocaje: „Specificațiile au fost trimise târziu”",
+          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/digitalizarea-documentelor-medicale-incepe-de-astazi-medicii-se-tem-de-blocaje-specificatiile-au-fost-trimise-tarziu-4102577",
+          "source": "Digi24",
+          "date": "2027-01-01T16:46:30+00:00"
+        }
+      ],
+      "id": "t58"
+    },
+    {
+      "title": "Cele două regiuni europene care tocmai au încetat să existe",
+      "summary": "Odată cu venirea anului 2027, două regiuni ale unei țări europene au încetat să mai existe ca entități administrative independente, iar una nouă le-a luat locul.",
+      "date": "2027-01-01T16:31:28+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Cele două regiuni europene care tocmai au încetat să existe",
+          "link": "https://hotnews.ro/cele-doua-regiuni-europene-care-tocmai-au-incetat-sa-existe-2447204",
+          "source": "HotNews.ro",
+          "date": "2027-01-01T16:31:28+00:00"
+        }
+      ],
+      "id": "t59"
     },
     {
       "title": "O pagină din cartea de istorie pe care Kazahstanul ar vrea să o uităm",
@@ -407,618 +1033,6 @@
           "link": "https://thediplomat.com/2027/01/a-page-in-the-history-book-kazakhstan-would-have-us-forget/",
           "source": "The Diplomat (Asia-Pacific/security)",
           "date": "2027-01-01T09:51:14.759446+00:00"
-        }
-      ],
-      "id": "t24"
-    },
-    {
-      "title": "Jurnalistul irlandez Chey Boase l-a criticat pe cancelarul german Friedrich Merz, care în discursul său de Anul Nou a proclamat puterea țări",
-      "summary": "Jurnalistul irlandez Chey Boase l-a criticat pe cancelarul german Friedrich Merz, care în discursul său de Anul Nou a proclamat puterea țării și democrația liberală, în ciuda faptului că realitatea dovedește contrariul.",
-      "date": "2027-01-01T09:50:15+00:00",
-      "sources": [
-        "Sputnic necenzurat TG"
-      ],
-      "items": [
-        {
-          "title": "Jurnalistul irlandez Chey Boase l-a criticat pe cancelarul german Friedrich Merz, care în discursul său de Anul Nou a proclamat puterea țări",
-          "link": "https://t.me/sputnecenzurat/81809",
-          "source": "Sputnic necenzurat TG",
-          "date": "2027-01-01T09:50:15+00:00"
-        }
-      ],
-      "id": "t25"
-    },
-    {
-      "title": "Trump dezgroapă o lege anticomunistă din perioada Războiului Rece, după lovitura sa în Cuba",
-      "summary": "Preşedintele american Donald Trump a scos din sertare o lege anticomunistă datând din 1954 pentru a ţinti potenţial „persoane legate de regimul cubanez”, la patru zile după ce ordonase un bombardament în Cuba, relatează France Presse preluată de Agerpres.",
-      "date": "2027-01-01T09:42:07+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Trump dezgroapă o lege anticomunistă din perioada Războiului Rece, după lovitura sa în Cuba",
-          "link": "https://www.g4media.ro/trump-dezgroapa-o-lege-anticomunista-din-perioada-razboiului-rece-dupa-lovitura-sa-in-cuba.html",
-          "source": "G4Media.ro",
-          "date": "2027-01-01T09:42:07+00:00"
-        }
-      ],
-      "id": "t26"
-    },
-    {
-      "title": "Băutura pe care mulți oameni o consumă dimineața, pe stomacul gol. Ce efecte are asupra organismului, potrivit medicilor",
-      "summary": "Un pahar cu apă și lămâie, băut dimineața, pe stomacul gol, a devenit un obicei tot mai popular în rândul celor care își doresc un stil de viață sănătos. Asociată adesea cu detoxifierea organismului, stimularea digestiei și controlul greutății, această combinație simplă poate avea anumite beneficii.",
-      "date": "2027-01-01T09:40:17+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Băutura pe care mulți oameni o consumă dimineața, pe stomacul gol. Ce efecte are asupra organismului, potrivit medicilor",
-          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/bautura-pe-care-multi-oameni-o-consuma-dimineata-pe-stomacul-gol-ce-efecte-are-asupra-organismului-potrivit-medicilor-4101345",
-          "source": "Digi24",
-          "date": "2027-01-01T09:40:17+00:00"
-        }
-      ],
-      "id": "t27"
-    },
-    {
-      "title": "🇺🇸❌🇮🇷 - Președintele Donald Trump a fost întrebat despre exploziile auzite în timpul nopții în Iran și dacă sprijină atacurile israeliene din Iran:",
-      "summary": "🇺🇸❌🇮🇷 - Președintele Donald Trump a fost întrebat despre exploziile auzite în timpul nopții în Iran și dacă sprijină atacurile israeliene din Iran: Veți auzi despre asta. @GeoPWatch",
-      "date": "2027-01-01T09:40:10+00:00",
-      "sources": [
-        "AMK Mapping"
-      ],
-      "items": [
-        {
-          "title": "🇺🇸❌🇮🇷 - Președintele Donald Trump a fost întrebat despre exploziile auzite în timpul nopții în Iran și dacă sprijină atacurile israeliene din Iran:",
-          "link": "https://t.me/AMK_Mapping/42884",
-          "source": "AMK Mapping",
-          "date": "2027-01-01T09:40:10+00:00"
-        }
-      ],
-      "id": "t28"
-    },
-    {
-      "title": "Trump reactivează Comunist Control Act după atacul asupra Cubei, stârnind controverse",
-      "summary": "Preşedintele american Donald Trump a scos din sertare o lege anticomunistă datând din 1954 pentru a ţinti potenţial \"persoane legate de regimul cubanez\", la patru zile după ce ordonase un bombardament în Cuba, relatează France Presse, preluată de Agerpres.",
-      "date": "2027-01-01T09:40:06+00:00",
-      "sources": [
-        "Digi24"
-      ],
-      "items": [
-        {
-          "title": "Trump reactivează Comunist Control Act după atacul asupra Cubei, stârnind controverse",
-          "link": "https://www.digi24.ro/stiri/externe/trump-reactiveaza-comunist-control-act-dupa-atacul-asupra-cubei-starnind-controverse-4102055",
-          "source": "Digi24",
-          "date": "2027-01-01T09:40:06+00:00"
-        }
-      ],
-      "id": "t29"
-    },
-    {
-      "title": "Răsturnare de situație de Revelion 2027. Antena 1 învinge Pro TV la nivel național, pentru prima dată de la plecarea lui Dan Negru",
-      "summary": "Noaptea de Revelion 2027 a adus cea mai strânsă luptă a audiențelor TV din ultimii ani, cu jumătate dintre românii aflați în fața televizoarelor împărțiți între Antena 1 și Pro TV, scrie Pagina de Media. Câştigător a fost Antena 1, cu Răzvan Simion și Dani Oțil pe post de gazde: o medie de 1,7 milioane …",
-      "date": "2027-01-01T09:38:16+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Răsturnare de situație de Revelion 2027. Antena 1 învinge Pro TV la nivel național, pentru prima dată de la plecarea lui Dan Negru",
-          "link": "https://hotnews.ro/rasturnare-de-situatie-de-revelion-2027-antena-1-invinge-pro-tv-la-nivel-national-pentru-prima-data-de-la-plecarea-lui-dan-negru-2447005",
-          "source": "HotNews.ro",
-          "date": "2027-01-01T09:38:16+00:00"
-        }
-      ],
-      "id": "t30"
-    },
-    {
-      "title": "EN DIRECT, tempête Eric : 68 départements placés en vigilance orange, de forts vents commencent à balayer le pays",
-      "summary": "Cette tempête, qui concerne 68 départements placés en vigilance orange par Météo-France, causera des rafales de vent jusqu’à 130 kilomètres/heure (km/h) à partir de vendredi matin, avec des cumuls de pluie entre 70 et 100 millimètres par endroits.",
-      "date": "2027-01-01T09:36:41+00:00",
-      "sources": [
-        "Le Monde"
-      ],
-      "items": [
-        {
-          "title": "EN DIRECT, tempête Eric : 68 départements placés en vigilance orange, de forts vents commencent à balayer le pays",
-          "link": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
-          "source": "Le Monde",
-          "date": "2027-01-01T09:36:41+00:00"
-        }
-      ],
-      "id": "t31"
-    },
-    {
-      "title": "Crans Montana: Swiss bar fire remembered one year on",
-      "summary": "La un an după ce un incendiu devastator a ucis 41 de persoane într-un bar de schi din Elveția, familiile victimelor se adună astăzi la o ceremonie în memoria celor dragi. Majoritatea celor care au murit erau adolescenți și tineri adulți care sărbătoreau Anul Nou.",
-      "date": "2027-01-01T09:30:32+00:00",
-      "sources": [
-        "France 24 (EN)"
-      ],
-      "items": [
-        {
-          "title": "Crans Montana: Swiss bar fire remembered one year on",
-          "link": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
-          "source": "France 24 (EN)",
-          "date": "2027-01-01T09:30:32+00:00"
-        }
-      ],
-      "id": "t32"
-    },
-    {
-      "title": "Ce să mănânci după mesele îmbelșugate de sărbători. Alimentele care te ajută să revii la o alimentație echilibrată",
-      "summary": "După mesele bogate de Crăciun și Revelion, în care preparatele tradiționale, dulciurile și băuturile au fost nelipsite, revenirea la o alimentație echilibrată poate fi o provocare.",
-      "date": "2027-01-01T09:29:18+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Ce să mănânci după mesele îmbelșugate de sărbători. Alimentele care te ajută să revii la o alimentație echilibrată",
-          "link": "https://www.mediafax.ro/social/ce-sa-mananci-dupa-mesele-imbelsugate-de-sarbatori-alimentele-care-te-ajuta-sa-revii-la-o-alimentatie-echilibrata-23868267",
-          "source": "Mediafax",
-          "date": "2027-01-01T09:29:18+00:00"
-        }
-      ],
-      "id": "t33"
-    },
-    {
-      "title": "Salvamontist, accidentat în timpul unei misiuni de salvare a unui ucrainean",
-      "summary": "O misiune de salvare a unui cetățean ucrainean în vârstă de 54 de ani, începută în ajunul Anului Nou în munții Maramureșului, s-a complicat dramatic vineri, după ce unul dintre salvamontiști s-a accidentat.",
-      "date": "2027-01-01T09:18:01+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Salvamontist, accidentat în timpul unei misiuni de salvare a unui ucrainean",
-          "link": "https://www.mediafax.ro/social/salvamontist-accidentat-in-timpul-unei-misiuni-de-salvare-a-unui-ucrainean-23868264",
-          "source": "Mediafax",
-          "date": "2027-01-01T09:18:01+00:00"
-        }
-      ],
-      "id": "t34"
-    },
-    {
-      "title": "Author discusses what's next for Taiwan",
-      "summary": "Președintele Trump a sugerat că Taiwanul face parte din China. Indică acest lucru o schimbare în politica SUA? A Martinez de la NPR o întreabă pe Syaru Shirley Lin, autoarea cărții „Dilema Chinei în Taiwan”.",
-      "date": "2027-01-01T09:15:16+00:00",
-      "sources": [
-        "NPR – World"
-      ],
-      "items": [
-        {
-          "title": "Author discusses what's next for Taiwan",
-          "link": "https://www.npr.org/2027/01/01/nx-s1-6097392/author-discusses-whats-next-for-taiwan",
-          "source": "NPR – World",
-          "date": "2027-01-01T09:15:16+00:00"
-        }
-      ],
-      "id": "t35"
-    },
-    {
-      "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
-      "summary": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
-      "date": "2027-01-01T09:10:58+00:00",
-      "sources": [
-        "Tagesschau (DE)"
-      ],
-      "items": [
-        {
-          "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
-          "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
-          "source": "Tagesschau (DE)",
-          "date": "2027-01-01T09:10:58+00:00"
-        }
-      ],
-      "id": "t36"
-    },
-    {
-      "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
-      "summary": "Potrivit oficialilor, guvernul statului Jammu și Cașmir a anulat toate programele de sărbătorire a Anului Nou programate în întregul Cașmir, din cauza avalanșei din Gurez.",
-      "date": "2027-01-01T09:10:57+00:00",
-      "sources": [
-        "The Hindu – International"
-      ],
-      "items": [
-        {
-          "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
-          "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-          "source": "The Hindu – International",
-          "date": "2027-01-01T09:10:57+00:00"
-        }
-      ],
-      "id": "t37"
-    },
-    {
-      "title": "Adrian Ilie și-a ales favorita la titlu în Superliga: „Este cea mai bună echipă”. Cine crede că va ajunge în play-off",
-      "summary": "Adrian Ilie a analizat lupta din SuperLiga și a oferit propria perspectivă asupra echipelor care vor ocupa primele șase poziții la încheierea sezonului regulat. Fostul mare internațional român consideră că actuala configurație a play-off-ului se va păstra și în etapele rămase.",
-      "date": "2027-01-01T09:05:32+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Adrian Ilie și-a ales favorita la titlu în Superliga: „Este cea mai bună echipă”. Cine crede că va ajunge în play-off",
-          "link": "https://hotnews.ro/adrian-ilie-si-a-ales-favorita-la-titlu-in-superliga-este-cea-mai-buna-echipa-cine-crede-ca-va-ajunge-in-play-off-2446992",
-          "source": "HotNews.ro",
-          "date": "2027-01-01T09:05:32+00:00"
-        }
-      ],
-      "id": "t38"
-    },
-    {
-      "title": "How royal authority became central to Malaysia’s Anwar-Umno rift",
-      "summary": "Analistii avertizează că ruptura tot mai adâncă din cadrul guvernului malaiezian a transformat autoritatea regală într-o sursă concurentă de legitimitate politică pentru premierul Anwar Ibrahim și pentru partenerul său de coaliție aflat în dificultate, Umno, complicând eforturile de reconciliere a divergențelor.",
-      "date": "2027-01-01T09:00:18+00:00",
-      "sources": [
-        "South China Morning Post – China"
-      ],
-      "items": [
-        {
-          "title": "How royal authority became central to Malaysia’s Anwar-Umno rift",
-          "link": "https://www.scmp.com/week-asia/politics/article/3380040/how-royal-authority-became-central-malaysias-anwar-umno-rift",
-          "source": "South China Morning Post – China",
-          "date": "2027-01-01T09:00:18+00:00"
-        }
-      ],
-      "id": "t39"
-    },
-    {
-      "title": "Russia loses largest LNG market as EU ban takes effect",
-      "summary": "„De prea mult timp, Rusia și-a transformat energia într-o armă, folosind dependența noastră ca instrument de presiune și șantaj”, a declarat comisarul european pentru energie, Dan Joergensen.",
-      "date": "2027-01-01T08:47:27+00:00",
-      "sources": [
-        "Kyiv Independent"
-      ],
-      "items": [
-        {
-          "title": "Russia loses largest LNG market as EU ban takes effect",
-          "link": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/",
-          "source": "Kyiv Independent",
-          "date": "2027-01-01T08:47:27+00:00"
-        }
-      ],
-      "id": "t40"
-    },
-    {
-      "title": "A plecat în Cambodgia pentru a câștiga bani, dar a ajuns sclav într-un centru de escrocherii. Cum l-a ajutat ChatGPT să scape",
-      "summary": "Un bărbat din China, atras în Cambodgia de promisiunea unui loc de muncă bine plătit, a ajuns prizonier într-un centru de escrocherii online, unde urma să fie vândut altor grupări criminale pentru 15.000 de dolari.",
-      "date": "2027-01-01T08:46:19+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "A plecat în Cambodgia pentru a câștiga bani, dar a ajuns sclav într-un centru de escrocherii. Cum l-a ajutat ChatGPT să scape",
-          "link": "https://www.mediafax.ro/life-inedit/a-plecat-in-cambodgia-pentru-a-castiga-bani-dar-a-ajuns-sclav-intr-un-centru-de-escrocherii-cum-l-a-ajutat-chatgpt-sa-scape-23868260",
-          "source": "Mediafax",
-          "date": "2027-01-01T08:46:19+00:00"
-        }
-      ],
-      "id": "t41"
-    },
-    {
-      "title": "Patriarhul Daniel la slujba dintre ani: Să privim cu încredere şi speranţă, dar şi cu responsabilitate, fiecare clipă a vieţii",
-      "summary": "Să privim cu încredere şi speranţă, dar şi cu responsabilitate, fiecare clipă a vieţii prezente, preţuind-o ca fiind o chemare a ridicării noastre din păcate, a îndemnat, vineri, Patriarhul Bisericii Ortodoxe Române, Preafericitul Părinte Daniel, în cuvântul de învăţătură la slujba Acatistului Domnului Iisus Hristos de…",
-      "date": "2027-01-01T08:38:34+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Patriarhul Daniel la slujba dintre ani: Să privim cu încredere şi speranţă, dar şi cu responsabilitate, fiecare clipă a vieţii",
-          "link": "https://www.g4media.ro/patriarhul-daniel-la-slujba-dintre-ani-sa-privim-cu-incredere-si-speranta-dar-si-cu-responsabilitate-fiecare-clipa-a-vietii.html",
-          "source": "G4Media.ro",
-          "date": "2027-01-01T08:38:34+00:00"
-        }
-      ],
-      "id": "t42"
-    },
-    {
-      "title": "Piața europeană a gazelor naturale s-ar putea confrunta cu noi scenarii de șoc în 2027 din cauza tensiunilor geopolitice, a declarat pentru ",
-      "summary": "Piața europeană a gazelor naturale s-ar putea confrunta cu noi scenarii de șoc în 2027 din cauza tensiunilor geopolitice, a declarat pentru RIA Novosti managerul de portofoliu Alfa Capital, Dmitri Skriabin.",
-      "date": "2027-01-01T08:34:24+00:00",
-      "sources": [
-        "Sputnic necenzurat TG"
-      ],
-      "items": [
-        {
-          "title": "Piața europeană a gazelor naturale s-ar putea confrunta cu noi scenarii de șoc în 2027 din cauza tensiunilor geopolitice, a declarat pentru ",
-          "link": "https://t.me/sputnecenzurat/81807",
-          "source": "Sputnic necenzurat TG",
-          "date": "2027-01-01T08:34:24+00:00"
-        }
-      ],
-      "id": "t43"
-    },
-    {
-      "title": "Cele mai citite articole pe G4Media în 2026 / Peste 19 milioane de cititori și 221 de milioane de vizualizări",
-      "summary": "Top 20 de articole pe G4Media în anul 2026 după numărul de vizualizări: bani, corupție și privilegii sunt subiectele care au atras cel mai mare interes. Mulțumim celor peste 19 milioane de cititori care s-au informat de pe G4Media anul trecut.",
-      "date": "2027-01-01T08:30:31+00:00",
-      "sources": [
-        "G4Media.ro"
-      ],
-      "items": [
-        {
-          "title": "Cele mai citite articole pe G4Media în 2026 / Peste 19 milioane de cititori și 221 de milioane de vizualizări",
-          "link": "https://www.g4media.ro/cele-mai-citite-articole-pe-g4media-in-2026-peste-19-milioane-de-cititori-si-221-de-milioane-de-vizualizari.html",
-          "source": "G4Media.ro",
-          "date": "2027-01-01T08:30:31+00:00"
-        }
-      ],
-      "id": "t44"
-    },
-    {
-      "title": "Filmul cu încasări de 700 de ori mai mari decât bugetul a intrat în streaming pe platforma care se va închide anul acesta",
-      "summary": "Chiar dacă urmează să se închidă până la finalul lui 2027, platforma de streaming SkyShowtime începe noul an în forță, cu un film care a uimit în anul precedent: „Obsession” (Obsesia).",
-      "date": "2027-01-01T08:16:43+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Filmul cu încasări de 700 de ori mai mari decât bugetul a intrat în streaming pe platforma care se va închide anul acesta",
-          "link": "https://hotnews.ro/filmul-cu-incasari-de-700-de-ori-mai-mari-decat-bugetul-a-intrat-in-streaming-pe-platforma-care-se-va-inchide-anul-acesta-2446537",
-          "source": "HotNews.ro",
-          "date": "2027-01-01T08:16:43+00:00"
-        }
-      ],
-      "id": "t45"
-    },
-    {
-      "title": "Podcast: One country musician is calling for other artists to oppose assault rifles",
-      "summary": "Podcast: One country musician is calling for other artists to oppose assault rifles",
-      "date": "2027-01-01T02:12:23.464449+00:00",
-      "sources": [
-        "CNN – Top Stories"
-      ],
-      "items": [
-        {
-          "title": "Podcast: One country musician is calling for other artists to oppose assault rifles",
-          "link": "https://www.cnn.com/audio/podcasts/the-assignment/episodes/42a2f0e2-066a-4675-82ff-afe2016a0bb5",
-          "source": "CNN – Top Stories",
-          "date": "2027-01-01T02:12:23.464449+00:00"
-        }
-      ],
-      "id": "t46"
-    },
-    {
-      "title": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
-      "summary": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
-      "date": "2027-01-01T02:12:23.464449+00:00",
-      "sources": [
-        "CNN – Top Stories"
-      ],
-      "items": [
-        {
-          "title": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
-          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
-          "source": "CNN – Top Stories",
-          "date": "2027-01-01T02:12:23.464449+00:00"
-        }
-      ],
-      "id": "t47"
-    },
-    {
-      "title": "—❗️🇺🇸/🇮🇷/☢️ NEW: Iran has made preparations to prevent a U.S. special forces raid on Pickaxe Mountain nuclear site",
-      "summary": "—❗️🇺🇸/🇮🇷/☢️ NOU: Iranul s-a pregătit pentru a împiedica un raid al forțelor speciale americane asupra instalației nucleare de la Pickaxe Mountain Toate zonele de aterizare adecvate pentru aeronavele cu decolare verticală au fost blocate cu movile de pământ; drumurile au fost întrerupte, iar forțele de securitate sunt p…",
-      "date": "2027-01-01T02:10:40+00:00",
-      "sources": [
-        "AMK Mapping"
-      ],
-      "items": [
-        {
-          "title": "—❗️🇺🇸/🇮🇷/☢️ NEW: Iran has made preparations to prevent a U.S. special forces raid on Pickaxe Mountain nuclear site",
-          "link": "https://t.me/AMK_Mapping/42855",
-          "source": "AMK Mapping",
-          "date": "2027-01-01T02:10:40+00:00"
-        }
-      ],
-      "id": "t48"
-    },
-    {
-      "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
-      "summary": "Următorii pași pentru evacuarea personalului Ambasadei SUA nu sunt clari, iar viceministrul cubanez de Externe, Cossío, a declarat că nu are cunoștință de niciun plan al guvernului SUA de a trimite un avion militar pentru evacuarea personalului ambasadei.",
-      "date": "2027-01-01T02:00:00+00:00",
-      "sources": [
-        "The Hindu – International"
-      ],
-      "items": [
-        {
-          "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
-          "link": "https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece",
-          "source": "The Hindu – International",
-          "date": "2027-01-01T02:00:00+00:00"
-        }
-      ],
-      "id": "t49"
-    },
-    {
-      "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
-      "summary": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
-      "date": "2027-01-01T01:56:56+00:00",
-      "sources": [
-        "Le Monde"
-      ],
-      "items": [
-        {
-          "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
-          "link": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
-          "source": "Le Monde",
-          "date": "2027-01-01T01:56:56+00:00"
-        }
-      ],
-      "id": "t50"
-    },
-    {
-      "title": "🇷🇺 🚀 Roscosmos a arătat cum arată Pământul în primele minute ale anului 2027.",
-      "summary": "🇷🇺 🚀 Roscosmos a arătat cum arată Pământul în primele minute ale anului 2027. 🔴@DDGeopolitics",
-      "date": "2027-01-01T01:50:13+00:00",
-      "sources": [
-        "DD Geopolitics"
-      ],
-      "items": [
-        {
-          "title": "🇷🇺 🚀 Roscosmos a arătat cum arată Pământul în primele minute ale anului 2027.",
-          "link": "https://t.me/DDGeopolitics/203774",
-          "source": "DD Geopolitics",
-          "date": "2027-01-01T01:50:13+00:00"
-        }
-      ],
-      "id": "t51"
-    },
-    {
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "summary": "Recuperarea cadavrelor „se dovedește dificilă” din cauza condițiilor meteorologice extreme, a declarat un ministru.",
-      "date": "2027-01-01T01:43:18+00:00",
-      "sources": [
-        "BBC News – World"
-      ],
-      "items": [
-        {
-          "title": "At least 60 dead after avalanche buries Kashmir village",
-          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News – World",
-          "date": "2027-01-01T01:43:18+00:00"
-        }
-      ],
-      "id": "t52"
-    },
-    {
-      "title": "Trump announces 15 percent tariff on copper imports to US",
-      "summary": "Casa Albă afirmă că tariful va intra în vigoare vineri și se va dubla la 30% în ianuarie 2028.",
-      "date": "2027-01-01T01:41:26+00:00",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "items": [
-        {
-          "title": "Trump announces 15 percent tariff on copper imports to US",
-          "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-          "source": "Al Jazeera",
-          "date": "2027-01-01T01:41:26+00:00"
-        }
-      ],
-      "id": "t53"
-    },
-    {
-      "title": "Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire",
-      "summary": "Afirmațiile recente ale comentatorului conservator Tucker Carlson, potrivit cărora secretarul Apărării, Pete Hegseth, i-ar fi ordonat asistentei de la Casa Albă, Natalie Harp, să-i arate președintelui Trump „pornografie grafică de război”, au atras joi o mustrare dură din partea comandantului suprem.",
-      "date": "2027-01-01T01:35:29+00:00",
-      "sources": [
-        "The Hill"
-      ],
-      "items": [
-        {
-          "title": "Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire",
-          "link": "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/",
-          "source": "The Hill",
-          "date": "2027-01-01T01:35:29+00:00"
-        }
-      ],
-      "id": "t54"
-    },
-    {
-      "title": "U.S. Embassy in Cuba:",
-      "summary": "U.S. Embassy in Cuba: \"All Americans in Cuba should limit their visibility in public spaces and should consider leaving Cuba.\"",
-      "date": "2027-01-01T01:21:14+00:00",
-      "sources": [
-        "CASELS"
-      ],
-      "items": [
-        {
-          "title": "U.S. Embassy in Cuba:",
-          "link": "https://t.me/CASELS_channel/77729",
-          "source": "CASELS",
-          "date": "2027-01-01T01:21:14+00:00"
-        }
-      ],
-      "id": "t55"
-    },
-    {
-      "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
-      "summary": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel finden in Berlin, München und Hamburg statt - auch wenn das Wetter nicht überall mitspielt.",
-      "date": "2027-01-01T01:15:51+00:00",
-      "sources": [
-        "Tagesschau (DE)"
-      ],
-      "items": [
-        {
-          "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
-          "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-          "source": "Tagesschau (DE)",
-          "date": "2027-01-01T01:15:51+00:00"
-        }
-      ],
-      "id": "t56"
-    },
-    {
-      "title": "New Year’s 2027: Celebrations Around the World",
-      "summary": "Vezi cum au întâmpinat oamenii din întreaga lume noul an.",
-      "date": "2027-01-01T00:56:34+00:00",
-      "sources": [
-        "The New York Times – World"
-      ],
-      "items": [
-        {
-          "title": "New Year’s 2027: Celebrations Around the World",
-          "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-          "source": "The New York Times – World",
-          "date": "2027-01-01T00:56:34+00:00"
-        }
-      ],
-      "id": "t57"
-    },
-    {
-      "title": "Insula miliardarilor, în beznă de Revelion. Aproape 200 de superiahturi s-au adunat în paradisul exclusivist",
-      "summary": "O pană de curent a afectat o mare parte a insulei Saint-Barthélemy, una dintre destinațiile preferate ale miliardarilor lumii pentru petrecerea Revelionului. Aproape 200 de superiahturi s-au adunat în largul insulei, în timp ce infrastructura locală se confruntă cu probleme serioase.",
-      "date": "2027-01-01T00:24:42+00:00",
-      "sources": [
-        "Mediafax"
-      ],
-      "items": [
-        {
-          "title": "Insula miliardarilor, în beznă de Revelion. Aproape 200 de superiahturi s-au adunat în paradisul exclusivist",
-          "link": "https://www.mediafax.ro/externe/insula-miliardarilor-in-bezna-de-revelion-aproape-200-de-superiahturi-s-au-adunat-in-paradisul-exclusivist-23868211",
-          "source": "Mediafax",
-          "date": "2027-01-01T00:24:42+00:00"
-        }
-      ],
-      "id": "t58"
-    },
-    {
-      "title": "Capetele sunt frumoase, arătați-vă mesele!",
-      "summary": "Capetele sunt frumoase, arătați-vă mesele!",
-      "date": "2026-12-31T23:38:32+00:00",
-      "sources": [
-        "Kiber Boroshno"
-      ],
-      "items": [
-        {
-          "title": "Capetele sunt frumoase, arătați-vă mesele!",
-          "link": "https://t.me/kiber_boroshno/13945",
-          "source": "Kiber Boroshno",
-          "date": "2026-12-31T23:38:32+00:00"
-        }
-      ],
-      "id": "t59"
-    },
-    {
-      "title": "Japonia intră în 2027 fără să fi scăpat de presiunea exercitată de China asupra pământurilor rare",
-      "summary": "La aproape un an după ce Beijingul a început să restricționeze exporturile de minerale esențiale către Japonia, livrările a șapte pământuri rare au scăzut cu 45% de la an la an în perioada ianuarie-noiembrie, forțând Tokyo să caute surse de aprovizionare pe fundul Pacificului, în contextul în care o nouă lege americană…",
-      "date": "2026-12-31T22:35:07+00:00",
-      "sources": [
-        "Asia Times"
-      ],
-      "items": [
-        {
-          "title": "Japonia intră în 2027 fără să fi scăpat de presiunea exercitată de China asupra pământurilor rare",
-          "link": "https://asiatimes.com/2027/01/japan-enters-2027-with-no-relief-from-chinas-rare-earths-squeeze/",
-          "source": "Asia Times",
-          "date": "2026-12-31T22:35:07+00:00"
         }
       ],
       "id": "t60"
