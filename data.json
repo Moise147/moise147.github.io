@@ -1,6 +1,180 @@
 {
-  "news": [],
-  "script_run_time": "2027-01-01T02:12:23.464449+00:00",
+  "news": [
+    {
+      "title": "Armistițiu de Anul Nou și schimb de 700 de prizonieri între Rusia și Ucraina",
+      "summary": "Rusia și Ucraina au efectuat un schimb de 700 de prizonieri de război în cadrul unui armistițiu de Anul Nou mediat de SUA. În același timp, analizele recente arată că armata rusă a înregistrat avansuri teritoriale minime pe parcursul anului 2026, în timp ce pe front soldații ucraineni au marcat sărbătorile folosind mijloace alternative, precum drone și roboți terestri.",
+      "category": "război",
+      "importance": 9,
+      "status": "confirmed",
+      "date": "2027-01-01T09:46:09+00:00",
+      "sources": [
+        {
+          "name": "Warriors Ukrainian",
+          "kind": "telegram",
+          "link": "https://t.me/warriorsukrainian/138741"
+        },
+        {
+          "name": "Euronews",
+          "kind": "rss",
+          "link": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce"
+        },
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/noua-teorie-a-victoriei-pentru-putin-dupa-un-an-in-care-armata-rusa-a-castigat-doar-70-km-patrati-in-ucraina-2446975"
+        },
+        {
+          "name": "Ukrainska Pravda (EN)",
+          "kind": "rss",
+          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070325/"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Uniunea Europeană interzice oficial importurile de gaz natural lichefiat din Rusia",
+      "summary": "Comisia Europeană a confirmat intrarea în vigoare a interdicției totale privind importurile de gaz natural lichefiat (GNL) rusesc în UE, punând capăt unei surse majore de finanțare pentru Moscova. Reprezentanții UE au subliniat că măsura elimină instrumentul de șantajenergetic folosit de Rusia.",
+      "category": "securitate",
+      "importance": 9,
+      "status": "confirmed",
+      "date": "2027-01-01T08:52:45+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/intra-in-vigoare-interdictia-la-importurile-de-gnl-rusesc-in-uniunea-europeana.html"
+        },
+        {
+          "name": "Kyiv Independent",
+          "kind": "rss",
+          "link": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/"
+        },
+        {
+          "name": "Sputnic necenzurat TG",
+          "kind": "telegram",
+          "link": "https://t.me/sputnecenzurat/81807"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "România marchează 20 de ani de la aderarea la Uniunea Europeană",
+      "summary": "România sărbătorește două decenii de la integrarea în Uniunea Europeană, interval în care a absorbit fonduri substanțiale pentru infrastructură și agricultură. Liderii politici de la București au subliniat importanța parcursului european, în timp ce președintele Republicii Moldova, Maia Sandu, a evidențiat transformările profunde prin care a trecut România în acest interval.",
+      "category": "România",
+      "importance": 8,
+      "status": "confirmed",
+      "date": "2027-01-01T09:48:43+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/politic/maia-sandu-celor-care-se-intreaba-cum-ar-fi-aratat-romania-astazi-daca-nu-ar-fi-aderat-la-uniunea-europeana-le-propun-sa-priveasca-la-experienta-republicii-moldova-23868268"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/romania-implineste-20-de-ani-in-ue-mesajele-liderilor-politici-nicusor-dan-este-momentul-sa-facem-un-pas-mai-departe-4102071"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/actualitate/romania-la-20-de-ani-in-ue-ce-am-castigat-cu-adevarat-din-cele-80-de-miliarde-de-euro-si-ce-mai-avem-de-facut-4101949"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/economie/agricultura/romania-la-20-de-ani-de-la-aderarea-la-ue-ce-s-a-schimbat-in-agricultura-dupa-investitii-de-aproape-45-de-miliarde-de-euro-4101973"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Donald Trump reactivează Comunist Control Act după acțiunile din Cuba",
+      "summary": "Președintele american Donald Trump a repus în vigoare o lege anticomunistă din 1954, vizând persoane asociate regimului din Cuba, la doar câteva zile după un bombardament în această țară.",
+      "category": "externe",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2027-01-01T09:42:07+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/trump-dezgroapa-o-lege-anticomunista-din-perioada-razboiului-rece-dupa-lovitura-sa-in-cuba.html"
+        },
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/trump-reactiveaza-comunist-control-act-dupa-atacul-asupra-cubei-starnind-controverse-4102055"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Grecia devine prima țară din UE care interzice rețelele sociale pentru copiii sub 15 ani",
+      "summary": "O lege națională a intrat în vigoare în Grecia, interzicând accesul la platformele de social media minorilor cu vârsta sub 15 ani și impunând restricții stricte privind crearea de conturi noi, fără excepții.",
+      "category": "externe",
+      "importance": 7,
+      "status": "single",
+      "date": "2027-01-01T08:49:51+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/grecia-interzice-accesul-la-retelele-sociale-pentru-copiii-sub-15-ani-devenind-prima-tara-din-ue-care-introduce-o-limita-de-varsta-cum-se-aplica-interdictia.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Misiune dificilă de salvare în Munții Maramureșului: un salvamontist a fost rănit",
+      "summary": "O intervenție pentru salvarea unui cetățean ucrainean în Munții Maramureșului s-a complicat după ce un salvamontist a fost accidentat. Din cauza vremii nefavorabile, echipele suplimentare intervin terestru pentru evacuare.",
+      "category": "România",
+      "importance": 6,
+      "status": "single",
+      "date": "2027-01-01T09:18:01+00:00",
+      "sources": [
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/social/salvamontist-accidentat-in-timpul-unei-misiuni-de-salvare-a-unui-ucrainean-23868264"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Avertisment politic privind riscurile la guvernare în România pentru anul 2027",
+      "summary": "Politologul Cristian Pîrvulescu avertizează că principalele tensiuni politice interne ale anului 2027 vor gravita în jurul încercărilor PSD de a domina Executivul, punând presiune pe partenerii de coaliție PNL și UDMR.",
+      "category": "politică",
+      "importance": 6,
+      "status": "single",
+      "date": "2027-01-01T09:03:33+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/cel-mai-mare-pericol-in-politica-din-romania-din-2027-avertismentul-unui-cunoscut-politolog-2446985"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Leonard Orban exclude discuțiile despre aderarea României la zona euro în contextul actual",
+      "summary": "Fostul comisar european Leonard Orban a declarat că discuțiile privind trecerea României la moneda euro sunt nerealiste în prezent, din cauza inflației ridicate și a problemelor legate de deficitul bugetar.",
+      "category": "economie",
+      "importance": 6,
+      "status": "single",
+      "date": "2027-01-01T08:59:21+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/leonard-orban-in-conditiile-actule-orice-discutie-serioasa-despre-aderarea-romaniei-la-zona-euro-nu-poate-sa-aiba-loc-4101963"
+        }
+      ],
+      "ai": true
+    }
+  ],
+  "script_run_time": "2027-01-01T09:51:14.759446+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -12,7 +186,7 @@
   "stats": {
     "sources_ok": 40,
     "sources_total": 51,
-    "candidates": 23,
+    "candidates": 42,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
@@ -21,7 +195,7 @@
       },
       "AMK Mapping": {
         "ok": true,
-        "found": 16,
+        "found": 18,
         "used": 6
       },
       "South Front": {
@@ -41,17 +215,17 @@
       },
       "Warriors Ukrainian": {
         "ok": true,
-        "found": 16,
+        "found": 11,
         "used": 6
       },
       "DD Geopolitics": {
         "ok": true,
-        "found": 15,
+        "found": 17,
         "used": 6
       },
       "CASELS": {
         "ok": true,
-        "found": 16,
+        "found": 17,
         "used": 6
       },
       "Sputnic necenzurat TG": {
@@ -107,7 +281,7 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 5
+        "used": 4
       },
       "The Record (cyber)": {
         "ok": true,
@@ -152,7 +326,7 @@
       "EUobserver": {
         "ok": true,
         "found": 20,
-        "used": 2
+        "used": 1
       },
       "Tagesschau (DE)": {
         "ok": true,
@@ -192,7 +366,7 @@
       "NPR – World": {
         "ok": true,
         "found": 10,
-        "used": 4
+        "used": 6
       },
       "The New York Times – World": {
         "ok": true,
@@ -232,7 +406,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 1
+        "used": 6
       },
       "South China Morning Post – China": {
         "ok": true,

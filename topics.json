@@ -1,8 +1,110 @@
 {
-  "generated": "2027-01-01T02:12:23.464449+00:00",
+  "generated": "2027-01-01T09:51:14.759446+00:00",
   "day": "2027-01-01",
-  "count": 21,
+  "count": 60,
   "topics": [
+    {
+      "title": "Maia Sandu: Celor care se întreabă cum ar fi arătat România astăzi dacă nu ar fi aderat la Uniunea Europeană le propun să privească la experiența Republicii Moldova",
+      "summary": "Președinta Republicii Moldova, Maia Sandu, a transmis vineri un mesaj de felicitare cu ocazia împlinirii a 20 de ani de la aderarea României la Uniunea Europeană, în care remarcă progresul țării noastre în ultimele două decenii.",
+      "date": "2027-01-01T09:48:43+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Maia Sandu: Celor care se întreabă cum ar fi arătat România astăzi dacă nu ar fi aderat la Uniunea Europeană le propun să privească la experiența Republicii Moldova",
+          "link": "https://www.mediafax.ro/politic/maia-sandu-celor-care-se-intreaba-cum-ar-fi-aratat-romania-astazi-daca-nu-ar-fi-aderat-la-uniunea-europeana-le-propun-sa-priveasca-la-experienta-republicii-moldova-23868268",
+          "source": "Mediafax",
+          "date": "2027-01-01T09:48:43+00:00"
+        }
+      ],
+      "id": "t1"
+    },
+    {
+      "title": "România împlinește 20 de ani în UE. Mesajele liderilor politici. Nicușor Dan: „Este momentul să facem un pas mai departe”",
+      "summary": "România marchează vineri, 1 ianuarie 2027, două decenii de la aderarea la Uniunea Europeană.",
+      "date": "2027-01-01T09:43:14+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "România împlinește 20 de ani în UE. Mesajele liderilor politici. Nicușor Dan: „Este momentul să facem un pas mai departe”",
+          "link": "https://www.digi24.ro/stiri/actualitate/romania-implineste-20-de-ani-in-ue-mesajele-liderilor-politici-nicusor-dan-este-momentul-sa-facem-un-pas-mai-departe-4102071",
+          "source": "Digi24",
+          "date": "2027-01-01T09:43:14+00:00"
+        }
+      ],
+      "id": "t2"
+    },
+    {
+      "title": "România la 20 de ani în UE: Ce-am câștigat cu adevărat din cele 80 de miliarde de euro și ce mai avem de făcut",
+      "summary": "La 20 de ani de la aderarea la Uniunea Europeană, România arată complet diferit de momentul în care a făcut acest pas. Aproape 80 de miliarde de euro a încasat țara noastră în aceste două decenii, bani gratis cu care am construit drumuri, școli, spitale, rețele de apă și programe pentru firme și agricultură.",
+      "date": "2027-01-01T09:11:36+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "România la 20 de ani în UE: Ce-am câștigat cu adevărat din cele 80 de miliarde de euro și ce mai avem de făcut",
+          "link": "https://www.digi24.ro/stiri/actualitate/romania-la-20-de-ani-in-ue-ce-am-castigat-cu-adevarat-din-cele-80-de-miliarde-de-euro-si-ce-mai-avem-de-facut-4101949",
+          "source": "Digi24",
+          "date": "2027-01-01T09:11:36+00:00"
+        }
+      ],
+      "id": "t3"
+    },
+    {
+      "title": "România, la 20 de ani de la aderarea la UE. Ce s-a schimbat în agricultură după investiții de aproape 45 de miliarde de euro",
+      "summary": "România împlinește, la 1 ianuarie 2027, 20 de ani de la aderarea la Uniunea Europeană. În cele două decenii, agricultura românească a beneficiat de aproape 45 de miliarde de euro din fonduri europene, iar valoarea producției agricole a crescut de peste patru ori.",
+      "date": "2027-01-01T09:03:43+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "România, la 20 de ani de la aderarea la UE. Ce s-a schimbat în agricultură după investiții de aproape 45 de miliarde de euro",
+          "link": "https://www.digi24.ro/stiri/economie/agricultura/romania-la-20-de-ani-de-la-aderarea-la-ue-ce-s-a-schimbat-in-agricultura-dupa-investitii-de-aproape-45-de-miliarde-de-euro-4101973",
+          "source": "Digi24",
+          "date": "2027-01-01T09:03:43+00:00"
+        }
+      ],
+      "id": "t4"
+    },
+    {
+      "title": "Zelenskyy explains why Putin wants holiday ceasefires",
+      "summary": "Zelenski consideră că Putin folosește încetările focului de sărbători ca pe o șmecherie pentru a-și păstra bunăvoința lui Trump și Kushner, și nu ca pe un pas către pace.",
+      "date": "2027-01-01T08:49:00+00:00",
+      "sources": [
+        "Ukrainska Pravda (EN)"
+      ],
+      "items": [
+        {
+          "title": "Zelenskyy explains why Putin wants holiday ceasefires",
+          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070325/",
+          "source": "Ukrainska Pravda (EN)",
+          "date": "2027-01-01T08:49:00+00:00"
+        }
+      ],
+      "id": "t5"
+    },
+    {
+      "title": "20 de ani de la aderarea României la UE. Mesajele transmise de politicieni la două decenii de la intrarea în Uniunea Europeană",
+      "summary": "România marchează vineri 20 de ani de la aderarea la Uniunea Europeană. Cu această ocazie, mai mulți lideri politici au transmis mesaje în care au evocat parcursul european al țării și schimbările din ultimele două decenii.",
+      "date": "2027-01-01T08:32:57+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "20 de ani de la aderarea României la UE. Mesajele transmise de politicieni la două decenii de la intrarea în Uniunea Europeană",
+          "link": "https://www.mediafax.ro/politic/premierul-luca-niculescu-mesaj-ocazia-implinirii-a-20-de-ani-de-la-aderarea-romaniei-la-uniunea-europeana-cele-mai-importante-doua-decenii-de-transformare-si-modernizare-a-romaniei-23868239",
+          "source": "Mediafax",
+          "date": "2027-01-01T08:32:57+00:00"
+        }
+      ],
+      "id": "t6"
+    },
     {
       "title": "România, la 20 de ani de la aderarea la UE. Cum s-a schimbat țara: de la 228 de kilometri de autostradă și salarii de 1.000 de lei la o economie tot mai aproape de nivelul Occidentului",
       "summary": "România marchează, la 1 ianuarie 2027, două decenii de apartenență la Uniunea Europeană.",
@@ -18,7 +120,211 @@
           "date": "2026-12-31T23:15:46+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t7"
+    },
+    {
+      "title": "🎄🇺🇦 Soldații ucraineni au livrat cadouri de Anul Nou și brazi de Crăciun camarazilor lor de arme folosind drone și roboți terestri.",
+      "summary": "🎄🇺🇦 Soldații ucraineni au livrat cadouri de Anul Nou și brazi de Crăciun camarazilor lor de arme folosind drone și roboți terestri. Imaginile cu festivitățile au fost publicate de Brigada 122 de Apărare Teritorială Independentă.",
+      "date": "2027-01-01T09:46:09+00:00",
+      "sources": [
+        "Warriors Ukrainian"
+      ],
+      "items": [
+        {
+          "title": "🎄🇺🇦 Soldații ucraineni au livrat cadouri de Anul Nou și brazi de Crăciun camarazilor lor de arme folosind drone și roboți terestri.",
+          "link": "https://t.me/warriorsukrainian/138741",
+          "source": "Warriors Ukrainian",
+          "date": "2027-01-01T09:46:09+00:00"
+        }
+      ],
+      "id": "t8"
+    },
+    {
+      "title": "Administrația prezidențială evocă într-un clip video parcursul României în cei 20 de ani de la aderarea la Uniunea Europeană",
+      "summary": "Administrația prezidențială a publicat, vineri, un clip video în care evocă parcursul României în cei 20 de ani de la aderarea la Uniunea Europeană, la 1 ianuarie 2007. „La 1 ianuarie 2007, România a devenit parte a Uniunii Europene.",
+      "date": "2027-01-01T09:01:21+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Administrația prezidențială evocă într-un clip video parcursul României în cei 20 de ani de la aderarea la Uniunea Europeană",
+          "link": "https://www.g4media.ro/administratia-prezidentiala-evoca-intr-un-clip-video-parcursul-romaniei-in-cei-20-de-ani-de-la-aderarea-la-uniunea-europeana.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-01T09:01:21+00:00"
+        }
+      ],
+      "id": "t9"
+    },
+    {
+      "title": "Noua teorie a victoriei pentru Putin după un an în care armata rusă a câștigat doar 70 km pătrați în Ucraina",
+      "summary": "Rușii nu au înregistrat practic niciun avans în 2026 în Ucraina, câștigurile teritoriale semnificative obținute la începutul anului fiind anulate de forțele ucrainene, care au recâștigat din nou teren în decembrie, potrivit unei analize AFP și ultimei evaluări a Institutului pentru Studiul Războiului (ISW).",
+      "date": "2027-01-01T08:57:59+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Noua teorie a victoriei pentru Putin după un an în care armata rusă a câștigat doar 70 km pătrați în Ucraina",
+          "link": "https://hotnews.ro/noua-teorie-a-victoriei-pentru-putin-dupa-un-an-in-care-armata-rusa-a-castigat-doar-70-km-patrati-in-ucraina-2446975",
+          "source": "HotNews.ro",
+          "date": "2027-01-01T08:57:59+00:00"
+        }
+      ],
+      "id": "t10"
+    },
+    {
+      "title": "Grecia interzice accesul la rețelele sociale pentru copiii sub 15 ani, devenind prima țară din UE care introduce o limită de vârstă / Cum se aplică interdicția",
+      "summary": "Interdicția privind accesul la rețelele sociale pentru copiii sub 15 ani din Grecia a intrat în vigoare, făcând din această țară prima din Uniunea Europeană care introduce o limită națională de vârstă pentru rețelele sociale, relatează Euronews.",
+      "date": "2027-01-01T08:49:51+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Grecia interzice accesul la rețelele sociale pentru copiii sub 15 ani, devenind prima țară din UE care introduce o limită de vârstă / Cum se aplică interdicția",
+          "link": "https://www.g4media.ro/grecia-interzice-accesul-la-retelele-sociale-pentru-copiii-sub-15-ani-devenind-prima-tara-din-ue-care-introduce-o-limita-de-varsta-cum-se-aplica-interdictia.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-01T08:49:51+00:00"
+        }
+      ],
+      "id": "t11"
+    },
+    {
+      "title": "China solicită controale stricte asupra inteligenței artificiale",
+      "summary": "China a lansat vineri un proiect de propunere pentru o nouă lege cuprinzătoare care abordează utilizarea inteligenței artificiale , care stabilește sancțiuni legale și financiare pentru furnizorii de IA și le impune acestora să își controleze modelele, promovând în același timp dezvoltarea IA și integrarea acesteia în…",
+      "date": "2027-01-01T08:45:46+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "China solicită controale stricte asupra inteligenței artificiale",
+          "link": "https://www.mediafax.ro/externe/china-solicita-controale-stricte-asupra-inteligentei-artificiale-23868259",
+          "source": "Mediafax",
+          "date": "2027-01-01T08:45:46+00:00"
+        }
+      ],
+      "id": "t12"
+    },
+    {
+      "title": "Rusia și Ucraina fac schimb de 700 de prizonieri de război în cadrul armistițiului de Anul Nou",
+      "summary": "Rusia și Ucraina fac schimb de 700 de prizonieri în cadrul unui acord mediat de SUA, odată cu intrarea în vigoare a unui armistițiu de Anul Nou, cu scene emoționante la întoarcerea acasă a soldaților eliberați.",
+      "date": "2027-01-01T09:27:06+00:00",
+      "sources": [
+        "Euronews"
+      ],
+      "items": [
+        {
+          "title": "Rusia și Ucraina fac schimb de 700 de prizonieri de război în cadrul armistițiului de Anul Nou",
+          "link": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+          "source": "Euronews",
+          "date": "2027-01-01T09:27:06+00:00"
+        }
+      ],
+      "id": "t13"
+    },
+    {
+      "title": "🇺🇦 Ucraina a fost suspectată de trafic ilegal de țesuturi umane cu Europa",
+      "summary": "🇺🇦 Ucraina este suspectată de trafic ilegal de țesuturi umane cu Europa Publicația norvegiană Steigan scrie că este posibil ca firmele medicale din Marea Britanie, Germania și Țările de Jos să fi primit țesuturi umane prelevate ilegal în Ucraina.",
+      "date": "2027-01-01T09:17:04+00:00",
+      "sources": [
+        "War History Alcon After"
+      ],
+      "items": [
+        {
+          "title": "🇺🇦 Ucraina a fost suspectată de trafic ilegal de țesuturi umane cu Europa",
+          "link": "https://t.me/warhistoryalconafter/295847",
+          "source": "War History Alcon After",
+          "date": "2027-01-01T09:17:04+00:00"
+        }
+      ],
+      "id": "t14"
+    },
+    {
+      "title": "În 2026, președintele rus Vladimir Putin a semnat peste 1.000 de decrete, ordine și legi federale al căror conținut era cunoscut publicului,",
+      "summary": "În 2026, președintele rus Vladimir Putin a semnat peste 1.000 de decrete, ordine și legi federale al căror conținut era cunoscut publicului, potrivit datelor de pe portalul oficial de acte juridice, consultate de RIA Novosti.",
+      "date": "2027-01-01T09:10:15+00:00",
+      "sources": [
+        "Sputnic necenzurat TG"
+      ],
+      "items": [
+        {
+          "title": "În 2026, președintele rus Vladimir Putin a semnat peste 1.000 de decrete, ordine și legi federale al căror conținut era cunoscut publicului,",
+          "link": "https://t.me/sputnecenzurat/81808",
+          "source": "Sputnic necenzurat TG",
+          "date": "2027-01-01T09:10:15+00:00"
+        }
+      ],
+      "id": "t15"
+    },
+    {
+      "title": "„Cel mai mare pericol” în politica din România din 2027. Avertismentul unui cunoscut politolog",
+      "summary": "Decanul Facultăţii de Ştiinţe Politice de la SNSPA, Cristian Pîrvulescu, anticipează că principalul risc intern al lui 2027 va fi încercarea PSD de a acapara complet Guvernul, slăbind astfel sprijinul parlamentar din partea PNL şi UDMR.",
+      "date": "2027-01-01T09:03:33+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "„Cel mai mare pericol” în politica din România din 2027. Avertismentul unui cunoscut politolog",
+          "link": "https://hotnews.ro/cel-mai-mare-pericol-in-politica-din-romania-din-2027-avertismentul-unui-cunoscut-politolog-2446985",
+          "source": "HotNews.ro",
+          "date": "2027-01-01T09:03:33+00:00"
+        }
+      ],
+      "id": "t16"
+    },
+    {
+      "title": "Leonard Orban: „În condițiile actuale, orice discuţie serioasă despre aderarea României la zona euro nu poate să aibă loc”",
+      "summary": "Fostul comisar european Leonard Orban, fost negociator pentru aderarea ţării noastre la Uniunea Europeană, susţine că în condiţiile actuale, marcate de inflaţia ridicată şi de dificultăţile în reducerea deficitului bugetar, „orice fel de discuţie serioasă despre aderarea României la zona euro nu poate să aibă loc”, rel…",
+      "date": "2027-01-01T08:59:21+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Leonard Orban: „În condițiile actuale, orice discuţie serioasă despre aderarea României la zona euro nu poate să aibă loc”",
+          "link": "https://www.digi24.ro/stiri/leonard-orban-in-conditiile-actule-orice-discutie-serioasa-despre-aderarea-romaniei-la-zona-euro-nu-poate-sa-aiba-loc-4101963",
+          "source": "Digi24",
+          "date": "2027-01-01T08:59:21+00:00"
+        }
+      ],
+      "id": "t17"
+    },
+    {
+      "title": "Intră în vigoare interdicţia la importurile de GNL rusesc în Uniunea Europeană",
+      "summary": "Uniunea Europeană a încetat să mai cumpere de joi, ora 00:00, gaz natural lichefiat (GNL) provenind din Rusia, dar nu a pus capăt încă total importurilor de hidrocarburi ruseşti, relatează AFP preluată de Agerpres.",
+      "date": "2027-01-01T08:52:45+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Intră în vigoare interdicţia la importurile de GNL rusesc în Uniunea Europeană",
+          "link": "https://www.g4media.ro/intra-in-vigoare-interdictia-la-importurile-de-gnl-rusesc-in-uniunea-europeana.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-01T08:52:45+00:00"
+        }
+      ],
+      "id": "t18"
+    },
+    {
+      "title": "Ministerul Sănătății din România a declarat alertă epidemiologică din cauza gripei. Peste 8.000 de cazuri au fost diagnosticate în țară în u",
+      "summary": "Ministerul Sănătății din România a declarat alertă epidemiologică din cauza gripei. Peste 8.000 de cazuri au fost diagnosticate în țară în ultima săptămână, iar 25 de decese, a relatat serviciul de presă al Institutului de Sănătate Publică.",
+      "date": "2027-01-01T08:21:24+00:00",
+      "sources": [
+        "Sputnic necenzurat TG"
+      ],
+      "items": [
+        {
+          "title": "Ministerul Sănătății din România a declarat alertă epidemiologică din cauza gripei. Peste 8.000 de cazuri au fost diagnosticate în țară în u",
+          "link": "https://t.me/sputnecenzurat/81806",
+          "source": "Sputnic necenzurat TG",
+          "date": "2027-01-01T08:21:24+00:00"
+        }
+      ],
+      "id": "t19"
     },
     {
       "title": "Potrivit oficialilor occidentali, Rusia „merge înapoi” în ceea ce privește echipamentele și desfășoară tancuri din perioada de după cel de-al Doilea Război Mondial",
@@ -35,7 +341,7 @@
           "date": "2027-01-01T02:12:23.464449+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t20"
     },
     {
       "title": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception",
@@ -52,7 +358,7 @@
           "date": "2027-01-01T02:01:23+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t21"
     },
     {
       "title": "🇰🇵 RPDC a efectuat teste reușite ale unui sistem național de rachete antiaeriene capabil să doboare rachete balistice, a declarat Kim Jong Un.",
@@ -69,7 +375,7 @@
           "date": "2027-01-01T01:33:39+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t22"
     },
     {
       "title": "Kyrgyzstan assumes presidency in Eurasian Economic Union",
@@ -86,7 +392,381 @@
           "date": "2027-01-01T01:11:00+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t23"
+    },
+    {
+      "title": "O pagină din cartea de istorie pe care Kazahstanul ar vrea să o uităm",
+      "summary": "În urmă cu cinci ani, peste 230 de persoane au fost ucise în timpul protestelor la nivel național. Violențele din acea perioadă nu au fost niciodată abordate pe deplin, iar represiunea guvernamentală continuă.",
+      "date": "2027-01-01T09:51:14.759446+00:00",
+      "sources": [
+        "The Diplomat (Asia-Pacific/security)"
+      ],
+      "items": [
+        {
+          "title": "O pagină din cartea de istorie pe care Kazahstanul ar vrea să o uităm",
+          "link": "https://thediplomat.com/2027/01/a-page-in-the-history-book-kazakhstan-would-have-us-forget/",
+          "source": "The Diplomat (Asia-Pacific/security)",
+          "date": "2027-01-01T09:51:14.759446+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "Jurnalistul irlandez Chey Boase l-a criticat pe cancelarul german Friedrich Merz, care în discursul său de Anul Nou a proclamat puterea țări",
+      "summary": "Jurnalistul irlandez Chey Boase l-a criticat pe cancelarul german Friedrich Merz, care în discursul său de Anul Nou a proclamat puterea țării și democrația liberală, în ciuda faptului că realitatea dovedește contrariul.",
+      "date": "2027-01-01T09:50:15+00:00",
+      "sources": [
+        "Sputnic necenzurat TG"
+      ],
+      "items": [
+        {
+          "title": "Jurnalistul irlandez Chey Boase l-a criticat pe cancelarul german Friedrich Merz, care în discursul său de Anul Nou a proclamat puterea țări",
+          "link": "https://t.me/sputnecenzurat/81809",
+          "source": "Sputnic necenzurat TG",
+          "date": "2027-01-01T09:50:15+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "Trump dezgroapă o lege anticomunistă din perioada Războiului Rece, după lovitura sa în Cuba",
+      "summary": "Preşedintele american Donald Trump a scos din sertare o lege anticomunistă datând din 1954 pentru a ţinti potenţial „persoane legate de regimul cubanez”, la patru zile după ce ordonase un bombardament în Cuba, relatează France Presse preluată de Agerpres.",
+      "date": "2027-01-01T09:42:07+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Trump dezgroapă o lege anticomunistă din perioada Războiului Rece, după lovitura sa în Cuba",
+          "link": "https://www.g4media.ro/trump-dezgroapa-o-lege-anticomunista-din-perioada-razboiului-rece-dupa-lovitura-sa-in-cuba.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-01T09:42:07+00:00"
+        }
+      ],
+      "id": "t26"
+    },
+    {
+      "title": "Băutura pe care mulți oameni o consumă dimineața, pe stomacul gol. Ce efecte are asupra organismului, potrivit medicilor",
+      "summary": "Un pahar cu apă și lămâie, băut dimineața, pe stomacul gol, a devenit un obicei tot mai popular în rândul celor care își doresc un stil de viață sănătos. Asociată adesea cu detoxifierea organismului, stimularea digestiei și controlul greutății, această combinație simplă poate avea anumite beneficii.",
+      "date": "2027-01-01T09:40:17+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Băutura pe care mulți oameni o consumă dimineața, pe stomacul gol. Ce efecte are asupra organismului, potrivit medicilor",
+          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/bautura-pe-care-multi-oameni-o-consuma-dimineata-pe-stomacul-gol-ce-efecte-are-asupra-organismului-potrivit-medicilor-4101345",
+          "source": "Digi24",
+          "date": "2027-01-01T09:40:17+00:00"
+        }
+      ],
+      "id": "t27"
+    },
+    {
+      "title": "🇺🇸❌🇮🇷 - Președintele Donald Trump a fost întrebat despre exploziile auzite în timpul nopții în Iran și dacă sprijină atacurile israeliene din Iran:",
+      "summary": "🇺🇸❌🇮🇷 - Președintele Donald Trump a fost întrebat despre exploziile auzite în timpul nopții în Iran și dacă sprijină atacurile israeliene din Iran: Veți auzi despre asta. @GeoPWatch",
+      "date": "2027-01-01T09:40:10+00:00",
+      "sources": [
+        "AMK Mapping"
+      ],
+      "items": [
+        {
+          "title": "🇺🇸❌🇮🇷 - Președintele Donald Trump a fost întrebat despre exploziile auzite în timpul nopții în Iran și dacă sprijină atacurile israeliene din Iran:",
+          "link": "https://t.me/AMK_Mapping/42884",
+          "source": "AMK Mapping",
+          "date": "2027-01-01T09:40:10+00:00"
+        }
+      ],
+      "id": "t28"
+    },
+    {
+      "title": "Trump reactivează Comunist Control Act după atacul asupra Cubei, stârnind controverse",
+      "summary": "Preşedintele american Donald Trump a scos din sertare o lege anticomunistă datând din 1954 pentru a ţinti potenţial \"persoane legate de regimul cubanez\", la patru zile după ce ordonase un bombardament în Cuba, relatează France Presse, preluată de Agerpres.",
+      "date": "2027-01-01T09:40:06+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Trump reactivează Comunist Control Act după atacul asupra Cubei, stârnind controverse",
+          "link": "https://www.digi24.ro/stiri/externe/trump-reactiveaza-comunist-control-act-dupa-atacul-asupra-cubei-starnind-controverse-4102055",
+          "source": "Digi24",
+          "date": "2027-01-01T09:40:06+00:00"
+        }
+      ],
+      "id": "t29"
+    },
+    {
+      "title": "Răsturnare de situație de Revelion 2027. Antena 1 învinge Pro TV la nivel național, pentru prima dată de la plecarea lui Dan Negru",
+      "summary": "Noaptea de Revelion 2027 a adus cea mai strânsă luptă a audiențelor TV din ultimii ani, cu jumătate dintre românii aflați în fața televizoarelor împărțiți între Antena 1 și Pro TV, scrie Pagina de Media. Câştigător a fost Antena 1, cu Răzvan Simion și Dani Oțil pe post de gazde: o medie de 1,7 milioane …",
+      "date": "2027-01-01T09:38:16+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Răsturnare de situație de Revelion 2027. Antena 1 învinge Pro TV la nivel național, pentru prima dată de la plecarea lui Dan Negru",
+          "link": "https://hotnews.ro/rasturnare-de-situatie-de-revelion-2027-antena-1-invinge-pro-tv-la-nivel-national-pentru-prima-data-de-la-plecarea-lui-dan-negru-2447005",
+          "source": "HotNews.ro",
+          "date": "2027-01-01T09:38:16+00:00"
+        }
+      ],
+      "id": "t30"
+    },
+    {
+      "title": "EN DIRECT, tempête Eric : 68 départements placés en vigilance orange, de forts vents commencent à balayer le pays",
+      "summary": "Cette tempête, qui concerne 68 départements placés en vigilance orange par Météo-France, causera des rafales de vent jusqu’à 130 kilomètres/heure (km/h) à partir de vendredi matin, avec des cumuls de pluie entre 70 et 100 millimètres par endroits.",
+      "date": "2027-01-01T09:36:41+00:00",
+      "sources": [
+        "Le Monde"
+      ],
+      "items": [
+        {
+          "title": "EN DIRECT, tempête Eric : 68 départements placés en vigilance orange, de forts vents commencent à balayer le pays",
+          "link": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
+          "source": "Le Monde",
+          "date": "2027-01-01T09:36:41+00:00"
+        }
+      ],
+      "id": "t31"
+    },
+    {
+      "title": "Crans Montana: Swiss bar fire remembered one year on",
+      "summary": "La un an după ce un incendiu devastator a ucis 41 de persoane într-un bar de schi din Elveția, familiile victimelor se adună astăzi la o ceremonie în memoria celor dragi. Majoritatea celor care au murit erau adolescenți și tineri adulți care sărbătoreau Anul Nou.",
+      "date": "2027-01-01T09:30:32+00:00",
+      "sources": [
+        "France 24 (EN)"
+      ],
+      "items": [
+        {
+          "title": "Crans Montana: Swiss bar fire remembered one year on",
+          "link": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+          "source": "France 24 (EN)",
+          "date": "2027-01-01T09:30:32+00:00"
+        }
+      ],
+      "id": "t32"
+    },
+    {
+      "title": "Ce să mănânci după mesele îmbelșugate de sărbători. Alimentele care te ajută să revii la o alimentație echilibrată",
+      "summary": "După mesele bogate de Crăciun și Revelion, în care preparatele tradiționale, dulciurile și băuturile au fost nelipsite, revenirea la o alimentație echilibrată poate fi o provocare.",
+      "date": "2027-01-01T09:29:18+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Ce să mănânci după mesele îmbelșugate de sărbători. Alimentele care te ajută să revii la o alimentație echilibrată",
+          "link": "https://www.mediafax.ro/social/ce-sa-mananci-dupa-mesele-imbelsugate-de-sarbatori-alimentele-care-te-ajuta-sa-revii-la-o-alimentatie-echilibrata-23868267",
+          "source": "Mediafax",
+          "date": "2027-01-01T09:29:18+00:00"
+        }
+      ],
+      "id": "t33"
+    },
+    {
+      "title": "Salvamontist, accidentat în timpul unei misiuni de salvare a unui ucrainean",
+      "summary": "O misiune de salvare a unui cetățean ucrainean în vârstă de 54 de ani, începută în ajunul Anului Nou în munții Maramureșului, s-a complicat dramatic vineri, după ce unul dintre salvamontiști s-a accidentat.",
+      "date": "2027-01-01T09:18:01+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Salvamontist, accidentat în timpul unei misiuni de salvare a unui ucrainean",
+          "link": "https://www.mediafax.ro/social/salvamontist-accidentat-in-timpul-unei-misiuni-de-salvare-a-unui-ucrainean-23868264",
+          "source": "Mediafax",
+          "date": "2027-01-01T09:18:01+00:00"
+        }
+      ],
+      "id": "t34"
+    },
+    {
+      "title": "Author discusses what's next for Taiwan",
+      "summary": "Președintele Trump a sugerat că Taiwanul face parte din China. Indică acest lucru o schimbare în politica SUA? A Martinez de la NPR o întreabă pe Syaru Shirley Lin, autoarea cărții „Dilema Chinei în Taiwan”.",
+      "date": "2027-01-01T09:15:16+00:00",
+      "sources": [
+        "NPR – World"
+      ],
+      "items": [
+        {
+          "title": "Author discusses what's next for Taiwan",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6097392/author-discusses-whats-next-for-taiwan",
+          "source": "NPR – World",
+          "date": "2027-01-01T09:15:16+00:00"
+        }
+      ],
+      "id": "t35"
+    },
+    {
+      "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+      "summary": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+      "date": "2027-01-01T09:10:58+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+          "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+          "source": "Tagesschau (DE)",
+          "date": "2027-01-01T09:10:58+00:00"
+        }
+      ],
+      "id": "t36"
+    },
+    {
+      "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
+      "summary": "Potrivit oficialilor, guvernul statului Jammu și Cașmir a anulat toate programele de sărbătorire a Anului Nou programate în întregul Cașmir, din cauza avalanșei din Gurez.",
+      "date": "2027-01-01T09:10:57+00:00",
+      "sources": [
+        "The Hindu – International"
+      ],
+      "items": [
+        {
+          "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
+          "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+          "source": "The Hindu – International",
+          "date": "2027-01-01T09:10:57+00:00"
+        }
+      ],
+      "id": "t37"
+    },
+    {
+      "title": "Adrian Ilie și-a ales favorita la titlu în Superliga: „Este cea mai bună echipă”. Cine crede că va ajunge în play-off",
+      "summary": "Adrian Ilie a analizat lupta din SuperLiga și a oferit propria perspectivă asupra echipelor care vor ocupa primele șase poziții la încheierea sezonului regulat. Fostul mare internațional român consideră că actuala configurație a play-off-ului se va păstra și în etapele rămase.",
+      "date": "2027-01-01T09:05:32+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Adrian Ilie și-a ales favorita la titlu în Superliga: „Este cea mai bună echipă”. Cine crede că va ajunge în play-off",
+          "link": "https://hotnews.ro/adrian-ilie-si-a-ales-favorita-la-titlu-in-superliga-este-cea-mai-buna-echipa-cine-crede-ca-va-ajunge-in-play-off-2446992",
+          "source": "HotNews.ro",
+          "date": "2027-01-01T09:05:32+00:00"
+        }
+      ],
+      "id": "t38"
+    },
+    {
+      "title": "How royal authority became central to Malaysia’s Anwar-Umno rift",
+      "summary": "Analistii avertizează că ruptura tot mai adâncă din cadrul guvernului malaiezian a transformat autoritatea regală într-o sursă concurentă de legitimitate politică pentru premierul Anwar Ibrahim și pentru partenerul său de coaliție aflat în dificultate, Umno, complicând eforturile de reconciliere a divergențelor.",
+      "date": "2027-01-01T09:00:18+00:00",
+      "sources": [
+        "South China Morning Post – China"
+      ],
+      "items": [
+        {
+          "title": "How royal authority became central to Malaysia’s Anwar-Umno rift",
+          "link": "https://www.scmp.com/week-asia/politics/article/3380040/how-royal-authority-became-central-malaysias-anwar-umno-rift",
+          "source": "South China Morning Post – China",
+          "date": "2027-01-01T09:00:18+00:00"
+        }
+      ],
+      "id": "t39"
+    },
+    {
+      "title": "Russia loses largest LNG market as EU ban takes effect",
+      "summary": "„De prea mult timp, Rusia și-a transformat energia într-o armă, folosind dependența noastră ca instrument de presiune și șantaj”, a declarat comisarul european pentru energie, Dan Joergensen.",
+      "date": "2027-01-01T08:47:27+00:00",
+      "sources": [
+        "Kyiv Independent"
+      ],
+      "items": [
+        {
+          "title": "Russia loses largest LNG market as EU ban takes effect",
+          "link": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/",
+          "source": "Kyiv Independent",
+          "date": "2027-01-01T08:47:27+00:00"
+        }
+      ],
+      "id": "t40"
+    },
+    {
+      "title": "A plecat în Cambodgia pentru a câștiga bani, dar a ajuns sclav într-un centru de escrocherii. Cum l-a ajutat ChatGPT să scape",
+      "summary": "Un bărbat din China, atras în Cambodgia de promisiunea unui loc de muncă bine plătit, a ajuns prizonier într-un centru de escrocherii online, unde urma să fie vândut altor grupări criminale pentru 15.000 de dolari.",
+      "date": "2027-01-01T08:46:19+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "A plecat în Cambodgia pentru a câștiga bani, dar a ajuns sclav într-un centru de escrocherii. Cum l-a ajutat ChatGPT să scape",
+          "link": "https://www.mediafax.ro/life-inedit/a-plecat-in-cambodgia-pentru-a-castiga-bani-dar-a-ajuns-sclav-intr-un-centru-de-escrocherii-cum-l-a-ajutat-chatgpt-sa-scape-23868260",
+          "source": "Mediafax",
+          "date": "2027-01-01T08:46:19+00:00"
+        }
+      ],
+      "id": "t41"
+    },
+    {
+      "title": "Patriarhul Daniel la slujba dintre ani: Să privim cu încredere şi speranţă, dar şi cu responsabilitate, fiecare clipă a vieţii",
+      "summary": "Să privim cu încredere şi speranţă, dar şi cu responsabilitate, fiecare clipă a vieţii prezente, preţuind-o ca fiind o chemare a ridicării noastre din păcate, a îndemnat, vineri, Patriarhul Bisericii Ortodoxe Române, Preafericitul Părinte Daniel, în cuvântul de învăţătură la slujba Acatistului Domnului Iisus Hristos de…",
+      "date": "2027-01-01T08:38:34+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Patriarhul Daniel la slujba dintre ani: Să privim cu încredere şi speranţă, dar şi cu responsabilitate, fiecare clipă a vieţii",
+          "link": "https://www.g4media.ro/patriarhul-daniel-la-slujba-dintre-ani-sa-privim-cu-incredere-si-speranta-dar-si-cu-responsabilitate-fiecare-clipa-a-vietii.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-01T08:38:34+00:00"
+        }
+      ],
+      "id": "t42"
+    },
+    {
+      "title": "Piața europeană a gazelor naturale s-ar putea confrunta cu noi scenarii de șoc în 2027 din cauza tensiunilor geopolitice, a declarat pentru ",
+      "summary": "Piața europeană a gazelor naturale s-ar putea confrunta cu noi scenarii de șoc în 2027 din cauza tensiunilor geopolitice, a declarat pentru RIA Novosti managerul de portofoliu Alfa Capital, Dmitri Skriabin.",
+      "date": "2027-01-01T08:34:24+00:00",
+      "sources": [
+        "Sputnic necenzurat TG"
+      ],
+      "items": [
+        {
+          "title": "Piața europeană a gazelor naturale s-ar putea confrunta cu noi scenarii de șoc în 2027 din cauza tensiunilor geopolitice, a declarat pentru ",
+          "link": "https://t.me/sputnecenzurat/81807",
+          "source": "Sputnic necenzurat TG",
+          "date": "2027-01-01T08:34:24+00:00"
+        }
+      ],
+      "id": "t43"
+    },
+    {
+      "title": "Cele mai citite articole pe G4Media în 2026 / Peste 19 milioane de cititori și 221 de milioane de vizualizări",
+      "summary": "Top 20 de articole pe G4Media în anul 2026 după numărul de vizualizări: bani, corupție și privilegii sunt subiectele care au atras cel mai mare interes. Mulțumim celor peste 19 milioane de cititori care s-au informat de pe G4Media anul trecut.",
+      "date": "2027-01-01T08:30:31+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Cele mai citite articole pe G4Media în 2026 / Peste 19 milioane de cititori și 221 de milioane de vizualizări",
+          "link": "https://www.g4media.ro/cele-mai-citite-articole-pe-g4media-in-2026-peste-19-milioane-de-cititori-si-221-de-milioane-de-vizualizari.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-01T08:30:31+00:00"
+        }
+      ],
+      "id": "t44"
+    },
+    {
+      "title": "Filmul cu încasări de 700 de ori mai mari decât bugetul a intrat în streaming pe platforma care se va închide anul acesta",
+      "summary": "Chiar dacă urmează să se închidă până la finalul lui 2027, platforma de streaming SkyShowtime începe noul an în forță, cu un film care a uimit în anul precedent: „Obsession” (Obsesia).",
+      "date": "2027-01-01T08:16:43+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Filmul cu încasări de 700 de ori mai mari decât bugetul a intrat în streaming pe platforma care se va închide anul acesta",
+          "link": "https://hotnews.ro/filmul-cu-incasari-de-700-de-ori-mai-mari-decat-bugetul-a-intrat-in-streaming-pe-platforma-care-se-va-inchide-anul-acesta-2446537",
+          "source": "HotNews.ro",
+          "date": "2027-01-01T08:16:43+00:00"
+        }
+      ],
+      "id": "t45"
     },
     {
       "title": "Podcast: One country musician is calling for other artists to oppose assault rifles",
@@ -103,7 +783,7 @@
           "date": "2027-01-01T02:12:23.464449+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t46"
     },
     {
       "title": "Dominion are în continuare procese în curs împotriva celor care contestă rezultatele alegerilor, cum ar fi Rudy Giuliani și Sidney Powell.",
@@ -120,7 +800,7 @@
           "date": "2027-01-01T02:12:23.464449+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t47"
     },
     {
       "title": "—❗️🇺🇸/🇮🇷/☢️ NEW: Iran has made preparations to prevent a U.S. special forces raid on Pickaxe Mountain nuclear site",
@@ -137,7 +817,7 @@
           "date": "2027-01-01T02:10:40+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t48"
     },
     {
       "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
@@ -154,7 +834,7 @@
           "date": "2027-01-01T02:00:00+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t49"
     },
     {
       "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
@@ -171,7 +851,7 @@
           "date": "2027-01-01T01:56:56+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t50"
     },
     {
       "title": "🇷🇺 🚀 Roscosmos a arătat cum arată Pământul în primele minute ale anului 2027.",
@@ -188,7 +868,7 @@
           "date": "2027-01-01T01:50:13+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t51"
     },
     {
       "title": "At least 60 dead after avalanche buries Kashmir village",
@@ -205,7 +885,7 @@
           "date": "2027-01-01T01:43:18+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t52"
     },
     {
       "title": "Trump announces 15 percent tariff on copper imports to US",
@@ -222,7 +902,7 @@
           "date": "2027-01-01T01:41:26+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t53"
     },
     {
       "title": "Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire",
@@ -239,7 +919,7 @@
           "date": "2027-01-01T01:35:29+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t54"
     },
     {
       "title": "U.S. Embassy in Cuba:",
@@ -256,7 +936,7 @@
           "date": "2027-01-01T01:21:14+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t55"
     },
     {
       "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
@@ -273,7 +953,7 @@
           "date": "2027-01-01T01:15:51+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t56"
     },
     {
       "title": "New Year’s 2027: Celebrations Around the World",
@@ -290,7 +970,7 @@
           "date": "2027-01-01T00:56:34+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t57"
     },
     {
       "title": "Insula miliardarilor, în beznă de Revelion. Aproape 200 de superiahturi s-au adunat în paradisul exclusivist",
@@ -307,7 +987,7 @@
           "date": "2027-01-01T00:24:42+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t58"
     },
     {
       "title": "Capetele sunt frumoase, arătați-vă mesele!",
@@ -324,7 +1004,7 @@
           "date": "2026-12-31T23:38:32+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t59"
     },
     {
       "title": "Japonia intră în 2027 fără să fi scăpat de presiunea exercitată de China asupra pământurilor rare",
@@ -341,24 +1021,7 @@
           "date": "2026-12-31T22:35:07+00:00"
         }
       ],
-      "id": "t20"
-    },
-    {
-      "title": "Oare cum ne-am comporta dacă, atunci când plecăm cu copilul acasă din maternitate, ni s-ar da o foaie pe care să fie doar atât: „Cândva va scrie o carte despre tine”",
-      "summary": "Acesta e, întotdeauna, cel mai greu de realizat articol al anului. Mai greu decât cele circa 170 de știri, opinii și texte pe care le-am scris în 2026. Și mai dificil decât cele 450 de articole editate pentru colegii mei talentați și valoroși. Cifrele sunt acum lesne de evaluat. AI vede și măsoară tot. Dar …",
-      "date": "2026-12-31T22:15:04+00:00",
-      "sources": [
-        "HotNews.ro"
-      ],
-      "items": [
-        {
-          "title": "Oare cum ne-am comporta dacă, atunci când plecăm cu copilul acasă din maternitate, ni s-ar da o foaie pe care să fie doar atât: „Cândva va scrie o carte despre tine”",
-          "link": "https://hotnews.ro/bun-de-tipar-2026-oare-cum-ne-am-comporta-daca-atunci-cand-plecam-cu-copilul-acasa-din-maternitate-ni-s-ar-da-o-foaie-pe-care-sa-fie-doar-atat-candva-va-scrie-o-carte-despre-tine-2446816",
-          "source": "HotNews.ro",
-          "date": "2026-12-31T22:15:04+00:00"
-        }
-      ],
-      "id": "t21"
+      "id": "t60"
     }
   ]
 }
