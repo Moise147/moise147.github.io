@@ -1,207 +1,123 @@
 {
   "news": [
     {
-      "title": "Evoluții pe frontul din Ucraina și prioritățile Norvegiei la conducerea OSCE",
-      "summary": "Potrivit oficialilor occidentali, Rusia folosește echipamente militare învechite pe front, în timp ce Norvegia preia președinția OSCE și anunță un nou ajutor militar semnificativ pentru Ucraina în 2027.",
-      "category": "război",
-      "importance": 8,
+      "title": "Atacuri masive americano-israeliene asupra Iranului; Teheranul amenințat cu anihilarea",
+      "summary": "Statele Unite și Israelul au lansat un val masiv de lovituri aeriene și cu rachete asupra mai multor orașe din Iran, inclusiv Teheran și Mashhad. Președintele Donald Trump a avertizat Teheranul că infrastructura sa va fi distrusă în cazul unor represalii, în timp ce Israelul a impus restricții interne și suspendarea zborurilor, existând și relatări neconfirmate despre o tentativă de asasinare a liderului suprem Mojtaba Khamenei.",
+      "category": "externe",
+      "importance": 10,
       "status": "confirmed",
-      "date": "2027-01-01T18:16:01.793075+00:00",
+      "date": "2027-01-01T23:50:06+00:00",
       "sources": [
         {
-          "name": "CNN – Top Stories",
-          "kind": "rss",
-          "link": "https://www.cnn.com/europe/live-news/russia-ukraine-war-news-04-18-23/index.html"
-        },
-        {
-          "name": "Ukrainska Pravda (EN)",
-          "kind": "rss",
-          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070388/"
-        },
-        {
-          "name": "Sputnic necenzurat TG",
+          "name": "War History Alcon After",
           "kind": "telegram",
-          "link": "https://t.me/sputnecenzurat/81822"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Cuba confirmă existența unei fabrici de drone, susținând că avea scop defensiv",
-      "summary": "Autoritățile cubaneze au recunoscut că în complexul militar bombardat de Statele Unite funcționa o fabrică de drone aeriene și navale, insistând că acestea erau destinate exclusiv apărării, pe fondul acuzațiilor americane bazate pe rapoarte de intelligence.",
-      "category": "externe",
-      "importance": 8,
-      "status": "confirmed",
-      "date": "2027-01-01T18:09:14+00:00",
-      "sources": [
-        {
-          "name": "TASS (EN)",
-          "kind": "rss",
-          "link": "https://tass.com/world/2244123"
-        },
-        {
-          "name": "The Hill",
-          "kind": "rss",
-          "link": "https://thehill.com/policy/defense/6311797-intel-officials-report-cuban-drones/"
-        },
-        {
-          "name": "Al Jazeera",
-          "kind": "rss",
-          "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/cuba-confirma-existenta-unei-fabrici-de-drone-bombardate-de-sua-dar-sustine-ca-acestea-aveau-exclusiv-scop-defensiv-23868451"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Comandanții forțelor navale din Ucraina, Turcia, România și Bulgaria se vor întâlni la Istanbul",
-      "summary": "O întâlnire de coordonare privind securitatea la Marea Neagră va avea loc pe 7 ianuarie la Istanbul, reunind comandanții forțelor navale din Ucraina, Turcia, Bulgaria și România.",
-      "category": "securitate",
-      "importance": 8,
-      "status": "single",
-      "date": "2027-01-01T17:39:13+00:00",
-      "sources": [
-        {
-          "name": "G4Media.ro",
-          "kind": "rss",
-          "link": "https://www.g4media.ro/comandantii-fortelor-navale-din-ucrainaturciaromania-si-bulgaria-intalnire-pe-tema-securitatii-la-marea-neagra-pe-7-ianurie.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Iranul va găzdui discuții cu puteri regionale în plină criză cu SUA",
-      "summary": "Ministerul iranian de Externe a anunțat o reuniune la Teheran cu oficiali din Egipt, Pakistan, Qatar, Arabia Saudită și Turcia, în timp ce Washingtonul analizează posibile noi acțiuni militare.",
-      "category": "externe",
-      "importance": 7,
-      "status": "single",
-      "date": "2027-01-01T18:14:21+00:00",
-      "sources": [
-        {
-          "name": "The New York Times – World",
-          "kind": "rss",
-          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Incidente cibernetice raportate de Michelin România și lanțul de magazine Animax",
-      "summary": "Producătorul de anvelope Michelin și lanțul de magazine pentru animale de companie Animax au anunțat incidente de securitate cibernetică care afectează sisteme informatice și date ale clienților.",
-      "category": "cyber",
-      "importance": 7,
-      "status": "single",
-      "date": "2027-01-01T18:04:54+00:00",
-      "sources": [
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/datele-personale-ale-unor-clienti-animax-au-fost-compromise-avertismentul-transmis-de-companie-23868466"
-        },
-        {
-          "name": "Mediafax",
-          "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/michelin-anunta-un-incident-de-securitate-cibernetica-grupul-francez-detine-trei-fabrici-in-romania-23868464"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Cel puțin 72 de morți în Kashmirul indian în urma unei avalanșe masive",
-      "summary": "O avalanșă masivă produsă în regiunea Kashmir a provocat moartea a cel puțin 72 de persoane, satele rămânând izolate timp de câteva zile din cauza distrugerii căilor de comunicație.",
-      "category": "externe",
-      "importance": 7,
-      "status": "confirmed",
-      "date": "2027-01-01T18:02:14+00:00",
-      "sources": [
-        {
-          "name": "France 24 (EN)",
-          "kind": "rss",
-          "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
-        },
-        {
-          "name": "BBC News – World",
-          "kind": "rss",
-          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+          "link": "https://t.me/warhistoryalconafter/295948"
         },
         {
           "name": "The Hindu – International",
           "kind": "rss",
-          "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+          "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
+        },
+        {
+          "name": "The New York Times – World",
+          "kind": "rss",
+          "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/infrastructura-si-economia-vor-fi-distruse-simultan-trump-confirma-atacurile-asupra-iranului-si-ameninta-teheranul-23868544"
         }
       ],
       "ai": true
     },
     {
-      "title": "Val de gripă în România: 25 de decese și avertismente privind copiii mici",
-      "summary": "Gripa se extinde rapid în România, autoritățile raportând 25 de decese, în timp ce medicii pediatri avertizează că cei mici de sub 5 ani sunt cei mai expuși la complicații severe.",
-      "category": "România",
+      "title": "Premierul polonez avertizează că Rusia va intensifica războiul hibrid în 2027",
+      "summary": "Premierul polonez Donald Tusk a avertizat că anul 2027 va fi extrem de dificil din cauza intensificării operațiunilor de război hibrid ale Rusiei, incluzând sabotaje, atacuri cibernetice și dezinformare.",
+      "category": "securitate",
+      "importance": 8,
+      "status": "single",
+      "date": "2027-01-01T21:31:57+00:00",
+      "sources": [
+        {
+          "name": "Digi24",
+          "kind": "rss",
+          "link": "https://www.digi24.ro/stiri/externe/rusia/donald-tusk-avertizeaza-rusia-ar-putea-intensifica-razboiul-hibrid-in-2027-va-fi-un-an-extrem-de-dificil-4102753"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Alerte de rachete și drone în Ucraina la începutul noului an",
+      "summary": "Autoritățile ucrainene au emis alerte de rachete în Kiev și alte regiuni imediat după expirarea armistițiului de Anul Nou, în timp ce pe front au fost semnalate activități de drone inamice.",
+      "category": "război",
+      "importance": 7,
+      "status": "confirmed",
+      "date": "2027-01-01T23:50:47+00:00",
+      "sources": [
+        {
+          "name": "Forțele Aeriene ale Ucrainei",
+          "kind": "telegram",
+          "link": "https://t.me/kpszsu/109137"
+        },
+        {
+          "name": "Mediafax",
+          "kind": "rss",
+          "link": "https://www.mediafax.ro/externe/alerte-de-rachete-in-kiev-la-cateva-minute-dupa-incheierea-armistitiului-de-anul-nou-23868527"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Tensiuni diplomatice între SUA, Taiwan și UE după declarațiile lui Donald Trump",
+      "summary": "Președintele taiwanez Lai Ching-te a respins declarațiile lui Donald Trump care au asociat Taiwanul cu China, o abordare care a provocat îngrijorare la Taipei și a atras implicarea Uniunii Europene în controversă.",
+      "category": "externe",
       "importance": 7,
       "status": "single",
-      "date": "2027-01-01T17:44:46+00:00",
+      "date": "2027-01-01T21:57:09+00:00",
+      "sources": [
+        {
+          "name": "HotNews.ro",
+          "kind": "rss",
+          "link": "https://hotnews.ro/trump-starneste-iar-ingrijorare-cu-declaratii-despre-taiwan-si-china-cum-ii-raspunde-presedintele-insulei-ue-intervine-in-controversa-2447331"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Cel puțin 20 de morți în Fâșia Gaza în urma unui atac israelian",
+      "summary": "Aproximativ 20 de persoane au fost ucise în Fâșia Gaza în urma unor atacuri israeliene, marcând cel mai ridicat bilanț zilnic de la preluarea conducerii guvernului israelian de către Gadi Eisenkot, pe fondul agravării condițiilor cauzate de ploi și frig.",
+      "category": "externe",
+      "importance": 7,
+      "status": "single",
+      "date": "2027-01-01T21:45:41+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/val-de-gripa-in-romania-pediatru-copiii-sub-5-ani-sunt-cei-mai-expusi-complicatiilor-severe-cum-trebuie-sa-procedeze-parintii-4102619"
+          "link": "https://www.digi24.ro/stiri/externe/20-de-persoane-au-murit-in-gaza-in-urma-unui-atac-israelian-ploile-si-frigul-agraveaza-conditiile-din-teritoriul-palestinian-4102785"
         }
       ],
       "ai": true
     },
     {
-      "title": "Trecere limitată redeschisă pe Podul Crimeea după atacuri recente",
-      "summary": "Potrivit unor canale de Telegram, traficul rutier a fost reluat parțial pe tronsonul feroviar al Podului Crimeea, în urma avariilor suferite în urma atacurilor ucrainene cu drone și rachete.",
-      "category": "război",
-      "importance": 6,
-      "status": "unverified",
-      "date": "2027-01-01T18:12:27+00:00",
-      "sources": [
-        {
-          "name": "DD Geopolitics",
-          "kind": "telegram",
-          "link": "https://t.me/DDGeopolitics/203812"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Lituania interzice cetățenilor ruși și belaruși achiziționarea de proprietăți strategice",
-      "summary": "O lege adoptată de parlamentul lituanian interzice cetățenilor din Rusia și Belarus să cumpere imobile în apropierea obiectivelor militare și strategice, legea intrând în vigoare la 1 ianuarie.",
-      "category": "securitate",
-      "importance": 6,
-      "status": "unverified",
-      "date": "2027-01-01T17:40:15+00:00",
-      "sources": [
-        {
-          "name": "Sputnic necenzurat TG",
-          "kind": "telegram",
-          "link": "https://t.me/sputnecenzurat/81823"
-        }
-      ],
-      "ai": true
-    },
-    {
-      "title": "Digitalizarea documentelor medicale în România începe oficial",
-      "summary": "Începând cu 1 ianuarie, biletele de trimitere și scrisorile medicale pot fi eliberate în format electronic prin platforma dedicată, măsura urmând să devină obligatorie din luna iulie, în timp ce medicii avertizează asupra posibilelor blocaje.",
-      "category": "România",
+      "title": "Serviciile de informații din Irak au capturat trei lideri ai Stat Islamic",
+      "summary": "Serviciul de informații al Irakului a anunțat capturarea a trei membri importanți ai organizației teroriste Stat Islamic, inclusiv un apropiat al fostului lider Abu Bakr al-Baghdadi, în cadrul unei operațiuni coordonate regional.",
+      "category": "externe",
       "importance": 6,
       "status": "single",
-      "date": "2027-01-01T16:46:30+00:00",
+      "date": "2027-01-01T21:20:34+00:00",
       "sources": [
         {
-          "name": "Digi24",
+          "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/actualitate/sanatate/digitalizarea-documentelor-medicale-incepe-de-astazi-medicii-se-tem-de-blocaje-specificatiile-au-fost-trimise-tarziu-4102577"
+          "link": "https://hotnews.ro/trei-lideri-periculosi-ai-isis-capturati-de-irak-cine-sunt-acestia-2447326"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2027-01-01T18:16:01.793075+00:00",
+  "script_run_time": "2027-01-01T23:51:41.784483+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -211,14 +127,14 @@
   },
   "alert_min_importance": 9,
   "stats": {
-    "sources_ok": 39,
+    "sources_ok": 40,
     "sources_total": 51,
-    "candidates": 41,
+    "candidates": 27,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
         "found": 20,
-        "used": 1
+        "used": 6
       },
       "AMK Mapping": {
         "ok": true,
@@ -227,22 +143,22 @@
       },
       "South Front": {
         "ok": true,
-        "found": 12,
-        "used": 2
+        "found": 11,
+        "used": 1
       },
       "Kiber Boroshno": {
         "ok": true,
         "found": 19,
-        "used": 3
+        "used": 4
       },
       "War History Alcon After": {
         "ok": true,
-        "found": 11,
+        "found": 12,
         "used": 6
       },
       "Warriors Ukrainian": {
         "ok": true,
-        "found": 18,
+        "found": 15,
         "used": 6
       },
       "DD Geopolitics": {
@@ -252,7 +168,7 @@
       },
       "CASELS": {
         "ok": true,
-        "found": 17,
+        "found": 19,
         "used": 6
       },
       "Sputnic necenzurat TG": {
@@ -281,9 +197,9 @@
         "used": 6
       },
       "Euronews": {
-        "ok": false,
-        "found": 0,
-        "used": 0
+        "ok": true,
+        "found": 40,
+        "used": 6
       },
       "Kyiv Independent": {
         "ok": true,
@@ -308,7 +224,7 @@
       "BleepingComputer": {
         "ok": true,
         "found": 15,
-        "used": 2
+        "used": 1
       },
       "The Record (cyber)": {
         "ok": true,
@@ -393,7 +309,7 @@
       "NPR – World": {
         "ok": true,
         "found": 10,
-        "used": 3
+        "used": 5
       },
       "The New York Times – World": {
         "ok": true,
@@ -433,7 +349,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 3
+        "used": 2
       },
       "South China Morning Post – China": {
         "ok": true,
@@ -448,7 +364,7 @@
       "Asia Times": {
         "ok": true,
         "found": 20,
-        "used": 3
+        "used": 0
       },
       "Yonhap (Coreea de Sud)": {
         "ok": true,
