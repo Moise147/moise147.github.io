@@ -1,8 +1,25 @@
 {
-  "generated": "2027-01-01T23:51:41.784483+00:00",
+  "generated": "2027-01-02T06:29:34.886686+00:00",
   "day": "2027-01-02",
-  "count": 20,
+  "count": 58,
   "topics": [
+    {
+      "title": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+      "summary": "Donald Trump a revendiqué dans un communiqué, vendredi, « une attaque combinant des missiles, des frappes aériennes et des drones, d’une ampleur rarement vue dans l’histoire militaire moderne ».",
+      "date": "2027-01-02T05:54:45+00:00",
+      "sources": [
+        "Le Monde"
+      ],
+      "items": [
+        {
+          "title": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+          "link": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html",
+          "source": "Le Monde",
+          "date": "2027-01-02T05:54:45+00:00"
+        }
+      ],
+      "id": "t1"
+    },
     {
       "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack",
       "summary": "Iranian state media reports explosions in Tehran and other cities",
@@ -18,7 +35,7 @@
           "date": "2027-01-01T23:47:46+00:00"
         }
       ],
-      "id": "t1"
+      "id": "t2"
     },
     {
       "title": "Live updates: Trump announces US-Israeli strikes against Iran",
@@ -35,7 +52,143 @@
           "date": "2027-01-01T23:37:48+00:00"
         }
       ],
-      "id": "t2"
+      "id": "t3"
+    },
+    {
+      "title": "Alertă privind posibile incursiuni de drone pentru judeţul Tulcea. A fost emis mesaj RO-Alert",
+      "summary": "Un mesaj RO-Alert privind posibile incursiuni de drone a fost emis sâmbătă dimineaţă pentru judeţul Tulcea, locuitorii fiind sfătuiţi să se adăpostească.",
+      "date": "2027-01-02T06:27:37+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Alertă privind posibile incursiuni de drone pentru judeţul Tulcea. A fost emis mesaj RO-Alert",
+          "link": "https://www.digi24.ro/stiri/actualitate/alerta-privind-posibile-incursiuni-de-drone-pentru-judetul-tulcea-a-fost-emis-mesaj-ro-alert-4102907",
+          "source": "Digi24",
+          "date": "2027-01-02T06:27:37+00:00"
+        }
+      ],
+      "id": "t4"
+    },
+    {
+      "title": "Un ucrainean a traversat ilegal spațiul aerian al Republicii Moldova și a ajuns în România cu un motodeltaplan",
+      "summary": "Un cetățean ucrainean a fost reținut în România după ce aparatul de zbor pe care îl pilota a survolat fără autorizație teritoriul Republicii Moldova. Incidentul a fost detectat de sistemele de monitorizare aeriană și este investigat în prezent de autoritățile celor două state.",
+      "date": "2027-01-02T06:05:50+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Un ucrainean a traversat ilegal spațiul aerian al Republicii Moldova și a ajuns în România cu un motodeltaplan",
+          "link": "https://www.mediafax.ro/stirile-zilei/un-ucrainean-a-traversat-ilegal-spatiul-aerian-al-republicii-moldova-si-a-ajuns-in-romania-cu-un-motodeltaplan-23868652",
+          "source": "Mediafax",
+          "date": "2027-01-02T06:05:50+00:00"
+        }
+      ],
+      "id": "t5"
+    },
+    {
+      "title": "🇮🇷❌🇮🇶 — At least one Iranian kamikaze UAV struck a Kurdistan Democratic Party of Iran militia base in Balisan, Erbil Governorate, a KDPI off",
+      "summary": "🇮🇷❌🇮🇶 — Cel puțin o dronă kamikaze iraniană a lovit o bază a miliției Partidului Democrat din Kurdistanul iranian din Balisan, provincia Erbil, a declarat un oficial al Partidului Democrat din Kurdistanul iranian pentru The New Region.",
+      "date": "2027-01-02T06:28:16+00:00",
+      "sources": [
+        "AMK Mapping"
+      ],
+      "items": [
+        {
+          "title": "🇮🇷❌🇮🇶 — At least one Iranian kamikaze UAV struck a Kurdistan Democratic Party of Iran militia base in Balisan, Erbil Governorate, a KDPI off",
+          "link": "https://t.me/AMK_Mapping/43085",
+          "source": "AMK Mapping",
+          "date": "2027-01-02T06:28:16+00:00"
+        }
+      ],
+      "id": "t6"
+    },
+    {
+      "title": "Iran reports destroying three US THAAD missile defense systems in Middle East",
+      "summary": "În afară de cele trei sisteme de apărare antirachetă THAAD, un radar american de apărare antirachetă modernizat pe insula emiratului Sir Abu Nu'ayr și un radar strategic american TPS-70 în Qatar",
+      "date": "2027-01-02T06:18:23+00:00",
+      "sources": [
+        "TASS (EN)"
+      ],
+      "items": [
+        {
+          "title": "Iran reports destroying three US THAAD missile defense systems in Middle East",
+          "link": "https://tass.com/world/2244263",
+          "source": "TASS (EN)",
+          "date": "2027-01-02T06:18:23+00:00"
+        }
+      ],
+      "id": "t7"
+    },
+    {
+      "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+      "summary": "Președintele a declarat că nu știe încă dacă atacurile l-au ucis pe liderul suprem și că sancțiunile economice ar dura prea mult pentru a influența Iranul. „Sunt mai degrabă o persoană «cinetică»”, a spus el.",
+      "date": "2027-01-02T06:14:05+00:00",
+      "sources": [
+        "The New York Times – World"
+      ],
+      "items": [
+        {
+          "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+          "source": "The New York Times – World",
+          "date": "2027-01-02T06:14:05+00:00"
+        }
+      ],
+      "id": "t8"
+    },
+    {
+      "title": "Germania nu va mai finanța compensațiile pentru resursele energetice în Republica Moldova.",
+      "summary": "Germania nu va mai finanța compensațiile pentru resursele energetice în Republica Moldova. Despre aceasta a anunțat ambasadorul Germaniei în Republica Moldova, Hubert Knirsch, în cadrul emisiunii de la Moldova 1.",
+      "date": "2027-01-02T06:02:24+00:00",
+      "sources": [
+        "Sputnic necenzurat TG"
+      ],
+      "items": [
+        {
+          "title": "Germania nu va mai finanța compensațiile pentru resursele energetice în Republica Moldova.",
+          "link": "https://t.me/sputnecenzurat/81829",
+          "source": "Sputnic necenzurat TG",
+          "date": "2027-01-02T06:02:24+00:00"
+        }
+      ],
+      "id": "t9"
+    },
+    {
+      "title": "Zboruri anulate sau întârziate în urma atacului asupra Iranului. Cursele care îi afectează pe pasagerii români",
+      "summary": "Din cauza situației militare din Orientul Mijlociu, mai multe zboruri spre România din data de 2 ianuarie sunt anulate ori întârziate.",
+      "date": "2027-01-02T05:49:15+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Zboruri anulate sau întârziate în urma atacului asupra Iranului. Cursele care îi afectează pe pasagerii români",
+          "link": "https://www.digi24.ro/stiri/actualitate/zboruri-anulate-sau-intarziate-in-urma-atacului-asupra-iranului-cursele-care-ii-afecteaza-pe-pasagerii-romani-4102865",
+          "source": "Digi24",
+          "date": "2027-01-02T05:49:15+00:00"
+        }
+      ],
+      "id": "t10"
+    },
+    {
+      "title": "Răspunsul Iranului: rachete lansate spre mai multe țări din Golf și spre Israel. O persoană a murit în Dubai",
+      "summary": "Gardienii Revoluției Islamice (IRGC) au anunțat că atacă baze americane din Golf, ca răspuns la bombardamentele americano-israeliene asupra Iranului. Mai multe țări din regiune au raportat atacuri din partea Teheranului.",
+      "date": "2027-01-02T05:46:39+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Răspunsul Iranului: rachete lansate spre mai multe țări din Golf și spre Israel. O persoană a murit în Dubai",
+          "link": "https://hotnews.ro/explozii-si-interceptari-de-rachete-in-dubai-o-persoana-a-murit-2447403",
+          "source": "HotNews.ro",
+          "date": "2027-01-02T05:46:39+00:00"
+        }
+      ],
+      "id": "t11"
     },
     {
       "title": "🏍 Regiunea Odesa: o dronă cu reacție a trecut pe lângă Podilsk, îndreptându-se spre regiunea Vinnița",
@@ -52,7 +205,7 @@
           "date": "2027-01-01T23:50:47+00:00"
         }
       ],
-      "id": "t3"
+      "id": "t12"
     },
     {
       "title": "Alerte de rachete în Kiev, la câteva minute după încheierea armistițiului de Anul Nou",
@@ -69,7 +222,500 @@
           "date": "2027-01-01T22:22:29+00:00"
         }
       ],
-      "id": "t4"
+      "id": "t13"
+    },
+    {
+      "title": "Trenul metropolitan al Capitalei va ajunge și în Prahova /  Investiție de 1,5 miliarde de lei",
+      "summary": "Trenul metropolitan al Capitalei ar urma să ajungă și în județul Prahova, la Crivina, potrivit proiectului pentru care a fost depusă cererea de finanțare, anunță Observator de Prahova.",
+      "date": "2027-01-02T06:29:25+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Trenul metropolitan al Capitalei va ajunge și în Prahova /  Investiție de 1,5 miliarde de lei",
+          "link": "https://www.g4media.ro/trenul-metropolitan-al-capitalei-va-ajunge-si-in-prahova-investitie-de-15-miliarde-de-lei.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-02T06:29:25+00:00"
+        }
+      ],
+      "id": "t14"
+    },
+    {
+      "title": "⚡️🇮🇶🇺🇸🇮🇷 Ambasada SUA din Bagdad este vizată.",
+      "summary": "⚡️🇮🇶🇺🇸🇮🇷 Ambasada SUA din Bagdad este vizată. @wfwitness 💧 Rainbet.com cazinoul și casa de pariuri sportive cripto nr. 1 fără KYC @rainbetcom +18",
+      "date": "2027-01-02T06:28:20+00:00",
+      "sources": [
+        "CASELS"
+      ],
+      "items": [
+        {
+          "title": "⚡️🇮🇶🇺🇸🇮🇷 Ambasada SUA din Bagdad este vizată.",
+          "link": "https://t.me/CASELS_channel/78141",
+          "source": "CASELS",
+          "date": "2027-01-02T06:28:20+00:00"
+        }
+      ],
+      "id": "t15"
+    },
+    {
+      "title": "🇮🇱 În ultimele ore, în Ierusalim au fost declanșate pentru a cincea oară sirenele de raid aerian. Au fost emise avertismente și în alte părți ale Israelului.",
+      "summary": "🇮🇱 În ultimele ore, în Ierusalim au fost declanșate pentru a cincea oară sirenele de raid aerian. Au fost emise avertismente și în alte părți ale Israelului. Acest lucru a fost relatat de la fața locului de corespondenta RT, Charlotte Dubensky. 🔴@DDGeopolitics",
+      "date": "2027-01-02T06:27:33+00:00",
+      "sources": [
+        "DD Geopolitics"
+      ],
+      "items": [
+        {
+          "title": "🇮🇱 În ultimele ore, în Ierusalim au fost declanșate pentru a cincea oară sirenele de raid aerian. Au fost emise avertismente și în alte părți ale Israelului.",
+          "link": "https://t.me/DDGeopolitics/203993",
+          "source": "DD Geopolitics",
+          "date": "2027-01-02T06:27:33+00:00"
+        }
+      ],
+      "id": "t16"
+    },
+    {
+      "title": "Nepal records highest-ever foreign tourist arrivals in 2026, Indians top list",
+      "summary": "Nepal records highest-ever foreign tourist arrivals in 2026, Indians top list",
+      "date": "2027-01-02T06:25:48+00:00",
+      "sources": [
+        "The Hindu – International"
+      ],
+      "items": [
+        {
+          "title": "Nepal records highest-ever foreign tourist arrivals in 2026, Indians top list",
+          "link": "https://www.thehindu.com/news/international/nepal-records-highest-ever-foreign-tourist-arrivals-in-2026-indians-top-list/article71882776.ece",
+          "source": "The Hindu – International",
+          "date": "2027-01-02T06:25:48+00:00"
+        }
+      ],
+      "id": "t17"
+    },
+    {
+      "title": "Liveblog: ++ Israel startet neue Angriffswelle in Iran ++",
+      "summary": "Die israelische Armee hat nach eigenen Angaben eine neue Angriffswelle auf Ziele in Iran gestartet. Das Militär meldet zudem weitere Raketen aus Iran, die israelische Luftabwehr sei im Einsatz.",
+      "date": "2027-01-02T06:25:07+00:00",
+      "sources": [
+        "Tagesschau (DE)"
+      ],
+      "items": [
+        {
+          "title": "Liveblog: ++ Israel startet neue Angriffswelle in Iran ++",
+          "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+          "source": "Tagesschau (DE)",
+          "date": "2027-01-02T06:25:07+00:00"
+        }
+      ],
+      "id": "t18"
+    },
+    {
+      "title": "Cele mai bune restaurante din lume în 2026. Primul loc este ocupat de un local specializat în prepararea alimentelor la foc de lemn",
+      "summary": "Cel mai bun restaurant din lume în 2026 a fost Asador Etxebarri, situat într-o mică localitate din Țara Bascilor, Spania. Capitala Thailandei, Bangkok, are 5 restaurante între primele 40 la nivel mondial, în timp ce Statele Unite au unul singur, iar Londra și Tokyo nu sunt reprezentate. Citește mai mult la profit.ro",
+      "date": "2027-01-02T06:24:41+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Cele mai bune restaurante din lume în 2026. Primul loc este ocupat de un local specializat în prepararea alimentelor la foc de lemn",
+          "link": "https://hotnews.ro/cele-mai-bune-restaurante-din-lume-in-2026-primul-loc-este-ocupat-de-un-local-specializat-in-prepararea-alimentelor-la-foc-de-lemn-2447465",
+          "source": "HotNews.ro",
+          "date": "2027-01-02T06:24:41+00:00"
+        }
+      ],
+      "id": "t19"
+    },
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "SUA declară că au lansat „Mama tuturor bombelor” asupra Iranului, despre care se spune că este cea mai puternică muniție non-nucleară a lor.",
+      "date": "2027-01-02T06:21:36+00:00",
+      "sources": [
+        "BBC News – World"
+      ],
+      "items": [
+        {
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News – World",
+          "date": "2027-01-02T06:21:36+00:00"
+        }
+      ],
+      "id": "t20"
+    },
+    {
+      "title": "SUA și Israel au lansat lovituri asupra Iranului: A fost folosită „mama tuturor bombelor”, a fost vizat Mojtaba Khamenei",
+      "summary": "Statele Unite și Israelul au lansat azi-noapte noi atacuri de amploare împotriva Iranului. Americanii au folosit „mama tuturor bombelor”, cea mai puternică armă non-nucleară din arsenalul american. Donald Trump vorbește de un atac de succes.",
+      "date": "2027-01-02T06:21:33+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "SUA și Israel au lansat lovituri asupra Iranului: A fost folosită „mama tuturor bombelor”, a fost vizat Mojtaba Khamenei",
+          "link": "https://www.digi24.ro/stiri/externe/update-fortele-de-aparare-ale-israelului-idf-au-precizat-ca-sirenele-de-alarma-indeamna-populatia-sa-ia-masuri-pentru-a-si-spori-gradul-de-pregatire-si-sa-urmeze-instructiunile-c-4102793",
+          "source": "Digi24",
+          "date": "2027-01-02T06:21:33+00:00"
+        }
+      ],
+      "id": "t21"
+    },
+    {
+      "title": "Ce e „Mama tuturor bombelor” pe care SUA a aruncat-o asupra Iranului / A fost folosit ultima dată în Afganistan / E cea mai mare armă non-nucleară din arsenalul american",
+      "summary": "Armata SUA a folosit o bombă GBU-43 (Massive Ordnance Air Blast) în cadrul noilor atacuri asupra Iranului, anunță Axios. Este prima dată când armata folosește această bombă — cunoscută sub numele de „Mama tuturor bombelor” (MOAB) — în aproape un deceniu.",
+      "date": "2027-01-02T06:21:19+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Ce e „Mama tuturor bombelor” pe care SUA a aruncat-o asupra Iranului / A fost folosit ultima dată în Afganistan / E cea mai mare armă non-nucleară din arsenalul american",
+          "link": "https://www.g4media.ro/ce-e-mama-tuturor-bombelor-pe-care-sua-a-aruncat-o-asupra-iranului-a-fost-folosit-ultima-data-in-afganistan-e-cea-mai-mare-arma-non-nucleara-din-arsenalul-american.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-02T06:21:19+00:00"
+        }
+      ],
+      "id": "t22"
+    },
+    {
+      "title": "🏍 UAV cu reacție în direcția Izmail, regiunea Odesa.",
+      "summary": "🏍 UAV cu reacție în direcția Izmail, regiunea Odesa.",
+      "date": "2027-01-02T06:21:12+00:00",
+      "sources": [
+        "Forțele Aeriene ale Ucrainei"
+      ],
+      "items": [
+        {
+          "title": "🏍 UAV cu reacție în direcția Izmail, regiunea Odesa.",
+          "link": "https://t.me/kpszsu/109199",
+          "source": "Forțele Aeriene ale Ucrainei",
+          "date": "2027-01-02T06:21:12+00:00"
+        }
+      ],
+      "id": "t23"
+    },
+    {
+      "title": "Digistoria – cele mai importante evenimente petrecute pe 2 ianuarie",
+      "summary": "Digistoria – cele mai importante evenimente petrecute pe 2 ianuarie",
+      "date": "2027-01-02T06:19:35+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Digistoria – cele mai importante evenimente petrecute pe 2 ianuarie",
+          "link": "https://www.digi24.ro/digistoria/digistoria-cele-mai-importante-evenimente-petrecute-pe-2-ianuarie-3-4102895",
+          "source": "Digi24",
+          "date": "2027-01-02T06:19:35+00:00"
+        }
+      ],
+      "id": "t24"
+    },
+    {
+      "title": "Trump spune care sunt șansele ca Mojtaba Khamenei și liderul IRGC să fi fost uciși în atac. „Nu mai discut, vreau victorie”",
+      "summary": "Președintele american Donald Trump spune că există o șansă de „50-50, poate 70-30” ca liderul suprem al Iranului, Mojtaba Khamenei, și șeful Corpului Gardienilor Revoluției Islamice, Ahmad Vahidi, să fi fost uciși în atacul american care i-a vizat, relatează Times of Israel.",
+      "date": "2027-01-02T06:18:28+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Trump spune care sunt șansele ca Mojtaba Khamenei și liderul IRGC să fi fost uciși în atac. „Nu mai discut, vreau victorie”",
+          "link": "https://hotnews.ro/trump-spune-care-sunt-sansele-ca-mojtaba-khamenei-si-liderul-irgc-sa-fi-fost-ucisi-in-atac-nu-mai-discut-vreau-victorie-2447453",
+          "source": "HotNews.ro",
+          "date": "2027-01-02T06:18:28+00:00"
+        }
+      ],
+      "id": "t25"
+    },
+    {
+      "title": "Incendiu de amploare la un restaurant din București. A fost emis un mesaj Ro Alert",
+      "summary": "Echipajele ISU Bucureşti-Ilfov intervin sâmbătă dimineaţă pentru stingerea unui incendiu produs la acoperişul unui restaurant situat pe Şoseaua Virtuţii din Capitală, existând riscul de propagare la un alt restaurant lipit de acesta. A fost emis un mesaj de informare şi avertizare a populaţiei prin sistemul Ro Alert.",
+      "date": "2027-01-02T06:15:27+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Incendiu de amploare la un restaurant din București. A fost emis un mesaj Ro Alert",
+          "link": "https://www.digi24.ro/stiri/actualitate/evenimente/incendiu-de-amploare-la-un-restaurant-din-bucuresti-a-fost-emis-un-mesaj-ro-alert-4102877",
+          "source": "Digi24",
+          "date": "2027-01-02T06:15:27+00:00"
+        }
+      ],
+      "id": "t26"
+    },
+    {
+      "title": "Iranian Embassy in Seoul urges int'l community to condemn U.S.-Israeli strikes",
+      "summary": "SEUL, 2 ianuarie (Yonhap) -- Ambasada Iranului la Seul a condamnat sâmbătă...",
+      "date": "2027-01-02T06:12:43+00:00",
+      "sources": [
+        "Yonhap (Coreea de Sud)"
+      ],
+      "items": [
+        {
+          "title": "Iranian Embassy in Seoul urges int'l community to condemn U.S.-Israeli strikes",
+          "link": "https://en.yna.co.kr/view/AEN20270102001900315",
+          "source": "Yonhap (Coreea de Sud)",
+          "date": "2027-01-02T06:12:43+00:00"
+        }
+      ],
+      "id": "t27"
+    },
+    {
+      "title": "INTERVIU. Medic: Un specialist primește 68 de lei pentru o consultație de la stat, iar creșterea la 84 de lei s-a amânat iar. „Eu în condițiile acestea nu mai pot”",
+      "summary": "Începând cu ianuarie 2027, o parte dintre medicii specialiști din policlinicile publice sau dintre cei cu cabinete individuale se gândesc să plece și să nu mai ofere consultații gratuite pentru pacienți, spune Cosmin Alexandrescu, președintele Asociației Profesionale a Medicilor de Ambulator, într-un interviu pentru pu…",
+      "date": "2027-01-02T06:05:24+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "INTERVIU. Medic: Un specialist primește 68 de lei pentru o consultație de la stat, iar creșterea la 84 de lei s-a amânat iar. „Eu în condițiile acestea nu mai pot”",
+          "link": "https://hotnews.ro/interviu-medic-un-specialist-primeste-68-de-lei-pentru-o-consultatie-de-la-stat-iar-cresterea-la-84-de-lei-s-a-amanat-iar-eu-in-conditiile-acestea-nu-mai-pot-2447222",
+          "source": "HotNews.ro",
+          "date": "2027-01-02T06:05:24+00:00"
+        }
+      ],
+      "id": "t28"
+    },
+    {
+      "title": "SUA și Israelul bombardează Iranul | Lider important al regimului, ucis | Iranul ripostează | Trump: „Nu am terminat nici pe departe” | Oficial american despre liderul suprem al Iranului: „Dacă era acolo, este mort”",
+      "summary": "Explozii au fost auzite în noaptea de vineri spre sâmbătă în mai multe orașe din Iran, inclusiv în capitala Teheran, potrivit presei de stat iraniene. Israelul ar fi încercat să îl asasineze pe liderul suprem iranian Mojtaba Khamenei, în orașul Mashhad, potrivit Axios.",
+      "date": "2027-01-02T06:05:18+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "SUA și Israelul bombardează Iranul | Lider important al regimului, ucis | Iranul ripostează | Trump: „Nu am terminat nici pe departe” | Oficial american despre liderul suprem al Iranului: „Dacă era acolo, este mort”",
+          "link": "https://www.mediafax.ro/externe/sua-si-israelul-bombardeaza-iranul-lider-important-al-regimului-ucis-iranul-riposteaza-trump-nu-am-terminat-nici-pe-departe-oficial-american-despre-liderul-suprem-al-iranul-23868533",
+          "source": "Mediafax",
+          "date": "2027-01-02T06:05:18+00:00"
+        }
+      ],
+      "id": "t29"
+    },
+    {
+      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+      "date": "2027-01-02T06:01:19+00:00",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "items": [
+        {
+          "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+          "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+          "source": "Al Jazeera",
+          "date": "2027-01-02T06:01:19+00:00"
+        }
+      ],
+      "id": "t30"
+    },
+    {
+      "title": "De la Velázquez la Miró, Kahlo, Monet și Rembrandt / Marile expoziții de neratat în Europa în 2027",
+      "summary": "Marile figuri ale artei contemporane, de la Cindy Sherman la Louise Bourgeois. Maeștrii trecutului și icoanele secolului al XX-lea. Iată toate evenimentele de neratat dedicate artei de seamă, în Italia și în străinătate, prezentate de La Repubblica.",
+      "date": "2027-01-02T06:01:07+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "De la Velázquez la Miró, Kahlo, Monet și Rembrandt / Marile expoziții de neratat în Europa în 2027",
+          "link": "https://www.g4media.ro/de-la-velazquez-la-miro-kahlo-monet-si-rembrandt-marile-expozitii-de-neratat-in-europa-in-2027.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-02T06:01:07+00:00"
+        }
+      ],
+      "id": "t31"
+    },
+    {
+      "title": "Iranul interzice acostarea petrolierelor în Golful Persic și Golful Oman. Gardienii Revoluției amenință cu atacuri",
+      "summary": "Gardienii Revoluției din Iran au interzis petrolierelor să acosteze la terminalele petroliere din Golful Persic și Golful Oman și au avertizat că orice instalație care încalcă interdicția va deveni o „țintă legitimă”.",
+      "date": "2027-01-02T06:00:46+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Iranul interzice acostarea petrolierelor în Golful Persic și Golful Oman. Gardienii Revoluției amenință cu atacuri",
+          "link": "https://www.mediafax.ro/externe/iranul-interzice-acostarea-petrolierelor-in-golful-persic-si-golful-oman-gardienii-revolutiei-ameninta-cu-atacuri-23868657",
+          "source": "Mediafax",
+          "date": "2027-01-02T06:00:46+00:00"
+        }
+      ],
+      "id": "t32"
+    },
+    {
+      "title": "Latest news bulletin | January 2nd, 2027 – Morning",
+      "summary": "Aflați cele mai importante știri din întreaga Europă și din lume din 2 ianuarie 2027 – ultimele știri, știri de ultimă oră, internaționale, economice, din domeniul divertismentului, politic, cultural, de călătorii.",
+      "date": "2027-01-02T06:00:32+00:00",
+      "sources": [
+        "Euronews"
+      ],
+      "items": [
+        {
+          "title": "Latest news bulletin | January 2nd, 2027 – Morning",
+          "link": "https://www.euronews.com/video/2027/01/02/latest-news-bulletin-january-2nd-2027-morning",
+          "source": "Euronews",
+          "date": "2027-01-02T06:00:32+00:00"
+        }
+      ],
+      "id": "t33"
+    },
+    {
+      "title": "Weekend trending în București, 2-3 ianuarie: retrospective de stand-up, concert regal de Anul Nou, Jumanji și Vârcolacul pe marile ecrane",
+      "summary": "Primul weekend din 2027 nu vine cu o paletă foarte încărcată de evenimente, dar chiar și așa sunt suficiente opțiuni pentru cei care nu vor să prelungească prea mult pauza de după Revelion.",
+      "date": "2027-01-02T05:58:54+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "Weekend trending în București, 2-3 ianuarie: retrospective de stand-up, concert regal de Anul Nou, Jumanji și Vârcolacul pe marile ecrane",
+          "link": "https://hotnews.ro/weekend-trending-in-bucuresti-2-3-ianuarie-retrospective-de-stand-up-concert-regal-de-anul-nou-jumanji-si-varcolacul-pe-marile-ecrane-2445739",
+          "source": "HotNews.ro",
+          "date": "2027-01-02T05:58:54+00:00"
+        }
+      ],
+      "id": "t34"
+    },
+    {
+      "title": "Reacția oficială a Teheranului după atacul SUA și Israelului: Iranul invocă dreptul la autoapărare și cere intervenția ONU",
+      "summary": "Ministerul Afacerilor Externe de la Teheran condamnă ferm recentul atac, pe care îl califică drept o „încălcare flagrantă” a Cartei ONU și a dreptului internațional, acuzând Statele Unite și Israelul de agresiune militară.",
+      "date": "2027-01-02T05:47:42+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Reacția oficială a Teheranului după atacul SUA și Israelului: Iranul invocă dreptul la autoapărare și cere intervenția ONU",
+          "link": "https://www.mediafax.ro/externe/reactia-oficiala-a-teheranului-dupa-atacul-sua-si-israelului-iranul-invoca-dreptul-la-autoaparare-si-cere-interventia-onu-23868646",
+          "source": "Mediafax",
+          "date": "2027-01-02T05:47:42+00:00"
+        }
+      ],
+      "id": "t35"
+    },
+    {
+      "title": "Incendiu puternic la un restaurant de pe Șoseaua Virtuții din Capitală / Intervin 11 autospeciale / Mesaj Ro-Alert, locuitorilor din zonă li se cere să țină geamurile închise din cauza fumului",
+      "summary": "Un incendiu a izbucnit, sâmbătă dimineața, la acoperișul unui restaurant de pe Șoseaua Virtuții din București, în zona ieșirii din pasaj.",
+      "date": "2027-01-02T05:45:24+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Incendiu puternic la un restaurant de pe Șoseaua Virtuții din Capitală / Intervin 11 autospeciale / Mesaj Ro-Alert, locuitorilor din zonă li se cere să țină geamurile închise din cauza fumului",
+          "link": "https://www.g4media.ro/incendiu-puternic-la-un-restaurant-de-pe-soseaua-virtutii-din-capitala-intervin-11-autospeciale-mesaj-ro-alert-locuitorilor-din-zona-li-se-cere-sa-tina-geamurile-inchise-din-cauza-fumului.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-02T05:45:24+00:00"
+        }
+      ],
+      "id": "t36"
+    },
+    {
+      "title": "Iranul susține că a atacat baze militare americane din Golf. Arabia Saudită, Qatarul, Kuweitul și Emiratele Arabe Unite anunță interceptări",
+      "summary": "Gardienii Revoluției din Iran susțin că au vizat mai multe instalații militare americane din Orientul Mijlociu, ca răspuns la atacurile SUA și Israelului. În același timp, mai multe state din Golf au anunțat că au interceptat atacuri aeriene lansate asupra teritoriilor lor.",
+      "date": "2027-01-02T05:43:08+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Iranul susține că a atacat baze militare americane din Golf. Arabia Saudită, Qatarul, Kuweitul și Emiratele Arabe Unite anunță interceptări",
+          "link": "https://www.mediafax.ro/externe/iranul-sustine-ca-a-atacat-baze-militare-americane-din-golf-arabia-saudita-qatarul-kuweitul-si-emiratele-arabe-unite-anunta-interceptari-23868648",
+          "source": "Mediafax",
+          "date": "2027-01-02T05:43:08+00:00"
+        }
+      ],
+      "id": "t37"
+    },
+    {
+      "title": "SUA și Israelul au atacat iar masiv Iranul. Trump: „E mai ușor să-i învingem decât să încheiem un acord cu ei”. Primele informații despre riposta Teheranului",
+      "summary": "Statele Unite și Israelul au lansat sâmbătă o nouă serie de bombardamente masive împotriva Iranului, care a ripostat cu lovituri împotriva mai multor țări din regiune și cu angajamentul că își va „îngenunchea” dușmanii, transmit AFP și Reuters.",
+      "date": "2027-01-02T05:42:37+00:00",
+      "sources": [
+        "HotNews.ro"
+      ],
+      "items": [
+        {
+          "title": "SUA și Israelul au atacat iar masiv Iranul. Trump: „E mai ușor să-i învingem decât să încheiem un acord cu ei”. Primele informații despre riposta Teheranului",
+          "link": "https://hotnews.ro/sua-si-israelul-au-atacat-iar-masiv-iranul-trump-e-mai-usor-sa-i-invingem-decat-sa-incheiem-un-acord-cu-ei-primele-informatii-despre-riposta-teheranului-2447404",
+          "source": "HotNews.ro",
+          "date": "2027-01-02T05:42:37+00:00"
+        }
+      ],
+      "id": "t38"
+    },
+    {
+      "title": "Un timișorean a devenit milionar în euro în ultima zi a anului 2026 / Cu doar 200 de lei, un jucător a câștigat2,5 milioane de euro la Loto 6/49",
+      "summary": "Marele premiu de categoria I la Loto 6/49, în valoare de peste 13,21 milioane de lei (aproximativ 2,47 milioane de euro), a fost câștigat la tragerea suplimentară organizată joi, 31 decembrie 2026. Norocoul câștigător e din Timișoara, anunță De Banat.",
+      "date": "2027-01-02T05:34:20+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Un timișorean a devenit milionar în euro în ultima zi a anului 2026 / Cu doar 200 de lei, un jucător a câștigat2,5 milioane de euro la Loto 6/49",
+          "link": "https://www.g4media.ro/un-timisorean-a-devenit-milionar-in-euro-in-ultima-zi-a-anului-2026-cu-doar-200-de-lei-un-jucator-a-castigat25-milioane-de-euro-la-loto-6-49.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-02T05:34:20+00:00"
+        }
+      ],
+      "id": "t39"
+    },
+    {
+      "title": "Noi reguli rutiere în Grecia, în 2027: trusă medicală obligatorie de tip nou și amendă de până la 2.000 de euro pentru cei care au numerele de înmatriculare de la mașini murdare",
+      "summary": "Noi reguli rutiere în Grecia, în 2027: Românii care intenționează să își petreacă vacanța în Grecia și să călătorească cu mașina personală trebuie să țină cont de mai multe modificări ale legislației rutiere elene, relatează Alba24.",
+      "date": "2027-01-02T05:28:40+00:00",
+      "sources": [
+        "G4Media.ro"
+      ],
+      "items": [
+        {
+          "title": "Noi reguli rutiere în Grecia, în 2027: trusă medicală obligatorie de tip nou și amendă de până la 2.000 de euro pentru cei care au numerele de înmatriculare de la mașini murdare",
+          "link": "https://www.g4media.ro/noi-reguli-rutiere-in-grecia-in-2027-trusa-medicala-obligatorie-de-tip-nou-si-amenda-de-pana-la-2-000-de-euro-pentru-cei-care-au-numerele-de-inmatriculare-de-la-masini-murdare.html",
+          "source": "G4Media.ro",
+          "date": "2027-01-02T05:28:40+00:00"
+        }
+      ],
+      "id": "t40"
+    },
+    {
+      "title": "Ceață densă și risc de polei pe drumurile din 27 de județe",
+      "summary": "Centrul INFOTRAFIC din Inspectoratul General al Poliţiei Române informează că, la această oră, nu sunt semnalate drumuri naționale sau autostrăzi cu circulația oprită ca urmare a vreunui eveniment rutier sau a condițiilor meteo nefavorabile, însă ceața scade vizibilitatea pe mai multe drumuri din țară.",
+      "date": "2027-01-02T05:18:01+00:00",
+      "sources": [
+        "Mediafax"
+      ],
+      "items": [
+        {
+          "title": "Ceață densă și risc de polei pe drumurile din 27 de județe",
+          "link": "https://www.mediafax.ro/social/ceata-densa-si-risc-de-polei-pe-drumurile-din-27-de-judete-23868641",
+          "source": "Mediafax",
+          "date": "2027-01-02T05:18:01+00:00"
+        }
+      ],
+      "id": "t41"
+    },
+    {
+      "title": "Cine a fost Saeed Jalili, fostul negociator în dosarul nuclear iranian, ucis în atacurile americano-israeliene",
+      "summary": "Fostul negociator-şef în dosarul nuclear iranian, Saeed Jalili, care a candidat, de asemenea, de trei ori la alegerile prezidenţiale, a fost ucis sâmbătă în atacurile americano-israeliene asupra Iranului, a relatat televiziunea de stat.",
+      "date": "2027-01-02T05:04:41+00:00",
+      "sources": [
+        "Digi24"
+      ],
+      "items": [
+        {
+          "title": "Cine a fost Saeed Jalili, fostul negociator în dosarul nuclear iranian, ucis în atacurile americano-israeliene",
+          "link": "https://www.digi24.ro/stiri/externe/cine-a-fost-saeed-jalili-fostul-negociator-in-dosarul-nuclear-iranian-ucis-in-atacurile-americano-israeliene-4102823",
+          "source": "Digi24",
+          "date": "2027-01-02T05:04:41+00:00"
+        }
+      ],
+      "id": "t42"
     },
     {
       "title": "🇮🇷 În Iran a fost întrerupt accesul la internet.",
@@ -86,7 +732,7 @@
           "date": "2027-01-01T23:50:06+00:00"
         }
       ],
-      "id": "t5"
+      "id": "t43"
     },
     {
       "title": "🇮🇶🇺🇸 Se pare că guvernul irakian a amplasat sisteme de apărare aeriană de fabricație rusească în apropierea ambasadei SUA din Bagdad.",
@@ -103,7 +749,7 @@
           "date": "2027-01-01T23:50:06+00:00"
         }
       ],
-      "id": "t6"
+      "id": "t44"
     },
     {
       "title": "Doi dintre cei mai importanți democrați din Senat spun că au fost informați de administrația Trump.",
@@ -120,7 +766,7 @@
           "date": "2027-01-01T23:45:50+00:00"
         }
       ],
-      "id": "t7"
+      "id": "t45"
     },
     {
       "title": "„Infrastructura și economia vor fi distruse simultan”. Trump confirmă atacurile asupra Iranului și amenință Teheranul",
@@ -137,7 +783,7 @@
           "date": "2027-01-01T23:45:49+00:00"
         }
       ],
-      "id": "t8"
+      "id": "t46"
     },
     {
       "title": "US and Israel launch massive strikes across Iran, Trump warns Tehran against retaliation",
@@ -154,7 +800,7 @@
           "date": "2027-01-01T23:43:42+00:00"
         }
       ],
-      "id": "t9"
+      "id": "t47"
     },
     {
       "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
@@ -171,7 +817,7 @@
           "date": "2027-01-01T23:42:46+00:00"
         }
       ],
-      "id": "t10"
+      "id": "t48"
     },
     {
       "title": "Israel tried to assassinate Iran’s supreme leader — Axios",
@@ -188,7 +834,7 @@
           "date": "2027-01-01T23:38:44+00:00"
         }
       ],
-      "id": "t11"
+      "id": "t49"
     },
     {
       "title": "Israelul suspendă toate zborurile comerciale și impune restricții la nivel național după atacurile asupra Iranului",
@@ -205,7 +851,7 @@
           "date": "2027-01-01T23:36:48+00:00"
         }
       ],
-      "id": "t12"
+      "id": "t50"
     },
     {
       "title": "USA und Israel greifen Iran an",
@@ -222,7 +868,7 @@
           "date": "2027-01-01T23:36:19+00:00"
         }
       ],
-      "id": "t13"
+      "id": "t51"
     },
     {
       "title": "În ceea ce privește Iranul, pe X circulă multe imagini și mesaje de stânga.",
@@ -239,7 +885,7 @@
           "date": "2027-01-01T23:35:36+00:00"
         }
       ],
-      "id": "t14"
+      "id": "t52"
     },
     {
       "title": "Oameni scoși de sub dărâmături după exploziile din orașul iranian Mashhad. Două clădiri s-au prăbușit",
@@ -256,7 +902,7 @@
           "date": "2027-01-01T23:30:24+00:00"
         }
       ],
-      "id": "t15"
+      "id": "t53"
     },
     {
       "title": "🇺🇸🇮🇷 Trump on Iran:",
@@ -273,7 +919,7 @@
           "date": "2027-01-01T23:23:08+00:00"
         }
       ],
-      "id": "t16"
+      "id": "t54"
     },
     {
       "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
@@ -290,7 +936,7 @@
           "date": "2027-01-01T23:14:56+00:00"
         }
       ],
-      "id": "t17"
+      "id": "t55"
     },
     {
       "title": "Explozii în trei mari orașe din Iran. Axios: Israelul ar fi încercat să îl asasineze pe liderul suprem Mojtaba Khamenei",
@@ -307,7 +953,7 @@
           "date": "2027-01-01T23:06:18+00:00"
         }
       ],
-      "id": "t18"
+      "id": "t56"
     },
     {
       "title": "California legalizează transformarea corpurilor umane în compost. Cât costă și de ce este considerată mai ecologică",
@@ -324,7 +970,7 @@
           "date": "2027-01-01T22:46:28+00:00"
         }
       ],
-      "id": "t19"
+      "id": "t57"
     },
     {
       "title": "ȘTIRE DE ULTIMĂ ORĂ: Trump a ordonat o nouă serie de lovituri aeriene asupra Iranului, relatează New York Post.",
@@ -341,7 +987,7 @@
           "date": "2027-01-01T22:46:21+00:00"
         }
       ],
-      "id": "t20"
+      "id": "t58"
     }
   ]
 }

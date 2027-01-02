@@ -1,123 +1,139 @@
 {
   "news": [
     {
-      "title": "Atacuri masive americano-israeliene asupra Iranului; Teheranul amenințat cu anihilarea",
-      "summary": "Statele Unite și Israelul au lansat un val masiv de lovituri aeriene și cu rachete asupra mai multor orașe din Iran, inclusiv Teheran și Mashhad. Președintele Donald Trump a avertizat Teheranul că infrastructura sa va fi distrusă în cazul unor represalii, în timp ce Israelul a impus restricții interne și suspendarea zborurilor, existând și relatări neconfirmate despre o tentativă de asasinare a liderului suprem Mojtaba Khamenei.",
+      "title": "SUA și Israelul au lansat atacuri masive împotriva Iranului",
+      "summary": "Statele Unite și Israelul au efectuat o serie de bombardamente aeriene, cu rachete și drone asupra Iranului, în cadrul cărora armata americană a folosit bomba non-nucleară MOAB. Teheranul a răspuns prin lansarea de rachete spre Israel și spre state din Golf care adăpostesc baze americane, în timp ce oficialii iranieni au raportat uciderea unor figuri importante, precum fostul negociator Saeed Jalili.",
       "category": "externe",
       "importance": 10,
       "status": "confirmed",
-      "date": "2027-01-01T23:50:06+00:00",
+      "date": "2027-01-02T06:25:07+00:00",
       "sources": [
         {
-          "name": "War History Alcon After",
-          "kind": "telegram",
-          "link": "https://t.me/warhistoryalconafter/295948"
+          "name": "Tagesschau (DE)",
+          "kind": "rss",
+          "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html"
         },
         {
-          "name": "The Hindu – International",
+          "name": "BBC News – World",
           "kind": "rss",
-          "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "The New York Times – World",
+          "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration"
+          "link": "https://www.digi24.ro/stiri/externe/update-fortele-de-aparare-ale-israelului-idf-au-precizat-ca-sirenele-de-alarma-indeamna-populatia-sa-ia-masuri-pentru-a-si-spori-gradul-de-pregatire-si-sa-urmeze-instructiunile-c-4102793"
         },
         {
-          "name": "Mediafax",
+          "name": "G4Media.ro",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/infrastructura-si-economia-vor-fi-distruse-simultan-trump-confirma-atacurile-asupra-iranului-si-ameninta-teheranul-23868544"
+          "link": "https://www.g4media.ro/ce-e-mama-tuturor-bombelor-pe-care-sua-a-aruncat-o-asupra-iranului-a-fost-folosit-ultima-data-in-afganistan-e-cea-mai-mare-arma-non-nucleara-din-arsenalul-american.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Premierul polonez avertizează că Rusia va intensifica războiul hibrid în 2027",
-      "summary": "Premierul polonez Donald Tusk a avertizat că anul 2027 va fi extrem de dificil din cauza intensificării operațiunilor de război hibrid ale Rusiei, incluzând sabotaje, atacuri cibernetice și dezinformare.",
-      "category": "securitate",
+      "title": "Alertă RO-Alert în județul Tulcea privind posibile incursiuni de drone",
+      "summary": "Un mesaj RO-Alert a fost emis pentru județul Tulcea, locuitorii fiind sfătuiți să se adăpostească din cauza unor posibile incursiuni de drone în contextul conflictului din regiune.",
+      "category": "România",
       "importance": 8,
       "status": "single",
-      "date": "2027-01-01T21:31:57+00:00",
+      "date": "2027-01-02T06:27:37+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/rusia/donald-tusk-avertizeaza-rusia-ar-putea-intensifica-razboiul-hibrid-in-2027-va-fi-un-an-extrem-de-dificil-4102753"
+          "link": "https://www.digi24.ro/stiri/actualitate/alerta-privind-posibile-incursiuni-de-drone-pentru-judetul-tulcea-a-fost-emis-mesaj-ro-alert-4102907"
         }
       ],
       "ai": true
     },
     {
-      "title": "Alerte de rachete și drone în Ucraina la începutul noului an",
-      "summary": "Autoritățile ucrainene au emis alerte de rachete în Kiev și alte regiuni imediat după expirarea armistițiului de Anul Nou, în timp ce pe front au fost semnalate activități de drone inamice.",
-      "category": "război",
+      "title": "Cetățean ucrainean reținut în România după ce a zburat ilegal din Ucraina",
+      "summary": "Un cetățean ucrainean a fost reținut în România după ce a traversat fără autorizație spațiul aerian al Republicii Moldova la bordul unui motodeltaplan.",
+      "category": "securitate",
       "importance": 7,
-      "status": "confirmed",
-      "date": "2027-01-01T23:50:47+00:00",
+      "status": "single",
+      "date": "2027-01-02T06:05:50+00:00",
       "sources": [
-        {
-          "name": "Forțele Aeriene ale Ucrainei",
-          "kind": "telegram",
-          "link": "https://t.me/kpszsu/109137"
-        },
         {
           "name": "Mediafax",
           "kind": "rss",
-          "link": "https://www.mediafax.ro/externe/alerte-de-rachete-in-kiev-la-cateva-minute-dupa-incheierea-armistitiului-de-anul-nou-23868527"
+          "link": "https://www.mediafax.ro/stirile-zilei/un-ucrainean-a-traversat-ilegal-spatiul-aerian-al-republicii-moldova-si-a-ajuns-in-romania-cu-un-motodeltaplan-23868652"
         }
       ],
       "ai": true
     },
     {
-      "title": "Tensiuni diplomatice între SUA, Taiwan și UE după declarațiile lui Donald Trump",
-      "summary": "Președintele taiwanez Lai Ching-te a respins declarațiile lui Donald Trump care au asociat Taiwanul cu China, o abordare care a provocat îngrijorare la Taipei și a atras implicarea Uniunii Europene în controversă.",
-      "category": "externe",
+      "title": "Germania va siste finanțarea compensațiilor energetice în Republica Moldova",
+      "summary": "Potrivit ambasadorului Germaniei la Chișinău, Germania nu va mai finanța compensațiile pentru resursele energetice destinate Republicii Moldova, întrucât aceasta a reușit să obțină independența față de gazele rusești.",
+      "category": "securitate",
       "importance": 7,
-      "status": "single",
-      "date": "2027-01-01T21:57:09+00:00",
+      "status": "unverified",
+      "date": "2027-01-02T06:02:24+00:00",
       "sources": [
         {
-          "name": "HotNews.ro",
-          "kind": "rss",
-          "link": "https://hotnews.ro/trump-starneste-iar-ingrijorare-cu-declaratii-despre-taiwan-si-china-cum-ii-raspunde-presedintele-insulei-ue-intervine-in-controversa-2447331"
+          "name": "Sputnic necenzurat TG",
+          "kind": "telegram",
+          "link": "https://t.me/sputnecenzurat/81829"
         }
       ],
       "ai": true
     },
     {
-      "title": "Cel puțin 20 de morți în Fâșia Gaza în urma unui atac israelian",
-      "summary": "Aproximativ 20 de persoane au fost ucise în Fâșia Gaza în urma unor atacuri israeliene, marcând cel mai ridicat bilanț zilnic de la preluarea conducerii guvernului israelian de către Gadi Eisenkot, pe fondul agravării condițiilor cauzate de ploi și frig.",
-      "category": "externe",
-      "importance": 7,
+      "title": "Proiect pentru extinderea trenului metropolitan din Capitală până în Prahova",
+      "summary": "A fost depusă cererea de finanțare pentru extinderea trenului metropolitan al Bucureștiului până la Crivina, în județul Prahova, printr-o investiție estimată la 1,5 miliarde de lei.",
+      "category": "România",
+      "importance": 6,
       "status": "single",
-      "date": "2027-01-01T21:45:41+00:00",
+      "date": "2027-01-02T06:29:25+00:00",
+      "sources": [
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/trenul-metropolitan-al-capitalei-va-ajunge-si-in-prahova-investitie-de-15-miliarde-de-lei.html"
+        }
+      ],
+      "ai": true
+    },
+    {
+      "title": "Incendiu puternic la un restaurant de pe Șoseaua Virtuții din București",
+      "summary": "Un incendiu a izbucnit la acoperișul unui restaurant din Capitală, fiind emis un mesaj RO-Alert din cauza fumului dens și a riscului de propagare.",
+      "category": "România",
+      "importance": 6,
+      "status": "confirmed",
+      "date": "2027-01-02T06:15:27+00:00",
       "sources": [
         {
           "name": "Digi24",
           "kind": "rss",
-          "link": "https://www.digi24.ro/stiri/externe/20-de-persoane-au-murit-in-gaza-in-urma-unui-atac-israelian-ploile-si-frigul-agraveaza-conditiile-din-teritoriul-palestinian-4102785"
+          "link": "https://www.digi24.ro/stiri/actualitate/evenimente/incendiu-de-amploare-la-un-restaurant-din-bucuresti-a-fost-emis-un-mesaj-ro-alert-4102877"
+        },
+        {
+          "name": "G4Media.ro",
+          "kind": "rss",
+          "link": "https://www.g4media.ro/incendiu-puternic-la-un-restaurant-de-pe-soseaua-virtutii-din-capitala-intervin-11-autospeciale-mesaj-ro-alert-locuitorilor-din-zona-li-se-cere-sa-tina-geamurile-inchise-din-cauza-fumului.html"
         }
       ],
       "ai": true
     },
     {
-      "title": "Serviciile de informații din Irak au capturat trei lideri ai Stat Islamic",
-      "summary": "Serviciul de informații al Irakului a anunțat capturarea a trei membri importanți ai organizației teroriste Stat Islamic, inclusiv un apropiat al fostului lider Abu Bakr al-Baghdadi, în cadrul unei operațiuni coordonate regional.",
-      "category": "externe",
+      "title": "Nemulțumiri majore în sistemul medical din România privind tarifele de consultație",
+      "summary": "Medicii specialiști din ambulatoriu amenință că nu vor mai oferi consultații gratuite în cadrul sistemului de stat, nemulțumiți de tarifele mici primite de la Casa Națională de Asigurări de Sănătate.",
+      "category": "politică",
       "importance": 6,
       "status": "single",
-      "date": "2027-01-01T21:20:34+00:00",
+      "date": "2027-01-02T06:05:24+00:00",
       "sources": [
         {
           "name": "HotNews.ro",
           "kind": "rss",
-          "link": "https://hotnews.ro/trei-lideri-periculosi-ai-isis-capturati-de-irak-cine-sunt-acestia-2447326"
+          "link": "https://hotnews.ro/interviu-medic-un-specialist-primeste-68-de-lei-pentru-o-consultatie-de-la-stat-iar-cresterea-la-84-de-lei-s-a-amanat-iar-eu-in-conditiile-acestea-nu-mai-pot-2447222"
         }
       ],
       "ai": true
     }
   ],
-  "script_run_time": "2027-01-01T23:51:41.784483+00:00",
+  "script_run_time": "2027-01-02T06:29:34.886686+00:00",
   "ai": true,
   "model": "gemini-3.5-flash-lite",
   "ai_error": null,
@@ -129,11 +145,11 @@
   "stats": {
     "sources_ok": 40,
     "sources_total": 51,
-    "candidates": 27,
+    "candidates": 43,
     "sources": {
       "Forțele Aeriene ale Ucrainei": {
         "ok": true,
-        "found": 20,
+        "found": 17,
         "used": 6
       },
       "AMK Mapping": {
@@ -143,8 +159,8 @@
       },
       "South Front": {
         "ok": true,
-        "found": 11,
-        "used": 1
+        "found": 5,
+        "used": 4
       },
       "Kiber Boroshno": {
         "ok": true,
@@ -153,22 +169,22 @@
       },
       "War History Alcon After": {
         "ok": true,
-        "found": 12,
+        "found": 13,
         "used": 6
       },
       "Warriors Ukrainian": {
         "ok": true,
-        "found": 15,
+        "found": 16,
         "used": 6
       },
       "DD Geopolitics": {
         "ok": true,
-        "found": 16,
+        "found": 17,
         "used": 6
       },
       "CASELS": {
         "ok": true,
-        "found": 19,
+        "found": 17,
         "used": 6
       },
       "Sputnic necenzurat TG": {
@@ -293,7 +309,7 @@
       },
       "Mediafax": {
         "ok": true,
-        "found": 30,
+        "found": 29,
         "used": 6
       },
       "Euronews România": {
@@ -309,7 +325,7 @@
       "NPR – World": {
         "ok": true,
         "found": 10,
-        "used": 5
+        "used": 6
       },
       "The New York Times – World": {
         "ok": true,
@@ -349,7 +365,7 @@
       "CGTN – World": {
         "ok": true,
         "found": 40,
-        "used": 2
+        "used": 6
       },
       "South China Morning Post – China": {
         "ok": true,
